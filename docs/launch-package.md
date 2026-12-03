@@ -114,9 +114,15 @@ Topic, passage, story hook and visual "aha". Passages to be verified verbatim at
 **Sequencing:** ep002 worry has the strongest search demand. Unanswered prayer and loneliness have strong felt need. The order can follow early analytics.
 
 ## 8. Cadence
-- **Weekly:** one 8–12 minute long-form plus 1–2 Shorts adapted from it. Each Short has its own hook and its related video set to the long-form.
+*Updated 2026-12-03 per PR #1 comment 7390221225. The reviewer relayed it as an owner-approved strategy update; the owner can confirm.*
+
+- **Target:** two premium long-form uploads a week, **Wednesday and Sunday**. That plans to about 8–9 long-form packages a month.
+- **Runtime:** flexible, **3–13 minutes**, set by what the story needs. No padding to reach the 8-minute mid-roll length.
+- **Quality first:** skip a slot rather than publish mediocre work.
+- **Shorts:** adapted Shorts on **Monday and Friday** are a proposed supporting cadence, not a quota. Each has its own hook and its related video set to the long-form.
 - **Release gate:** owner playback (section 6) and a reviewer pass in PR #1 before each upload.
-- **Later:** 2–3 per week only once quality holds and the production time per episode is measured (ep002 measures it).
+- **Not building scheduling infrastructure now.** Uploads are scheduled by hand in YouTube Studio at launch.
+- **Throughput:** two a week has not been measured yet. Ep002 measures production time; if two premium episodes a week don't fit, Sunday-only is the fallback.
 
 ## 9. Monetization strategy and watch-hour math
 
@@ -131,11 +137,14 @@ Topic, passage, story hook and visual "aha". Passages to be verified verbatim at
 
 **Watch-hour math for long-form.** Watch hours from Shorts in the Shorts feed don't count.
 
-| Average view duration | Views for 4,000 h | Views for 8,000 h | Per week over 52 weeks (8,000 h) |
-|---|---|---|---|
-| 4 min | 60,000 | 120,000 | ~2,300 |
-| **5 min** | **48,000** | **96,000** | **~1,850** |
-| 6 min | 40,000 | 80,000 | ~1,550 |
+| Average view duration | Views for 4,000 h | Views for 8,000 h | Per video, 104 uploads/yr (8,000 h) | Per video, 52 uploads/yr (8,000 h) |
+|---|---|---|---|---|
+| 3 min (short episodes) | 80,000 | 160,000 | ~1,540 | ~3,080 |
+| 4 min | 60,000 | 120,000 | ~1,150 | ~2,300 |
+| **5 min** | **48,000** | **96,000** | **~920** | **~1,850** |
+| 6 min | 40,000 | 80,000 | ~770 | ~1,540 |
+
+Shorter episodes (3–5 min) tend to have shorter average view durations, so they need more views per watch hour. They're still right whenever the story is short: retention and satisfaction matter more than padding.
 
 Retention (average view duration) is worth as much as views. That's why the plan puts quality before volume.
 
@@ -164,16 +173,19 @@ Retention (average view duration) is worth as much as views. That's why the plan
 - **Day 90:** go or no-go on paid upgrades (section 11) based on retention and conversion, not views alone.
 
 ## 11. 90-day cost plan
-- **Baseline:** $0 incremental, using the existing tools.
-- **Ceiling:** the reviewer's suggested ~$100/month ceiling is **not an authorization**. Any spending needs the owner's explicit approval.
-- **Ordered options**, to be used only if the free version is a meaningful quality limit (see `docs/quality-limits-and-options.md` and the hero-scene comparison):
+- **Authorization:** the current pilot authorization stays at **$0 incremental**. The **~$100/month eventual ceiling** is a planning ceiling only; any spending needs the owner's explicit approval.
+- **Volume for planning:** 8–9 long-forms a month at about 8 min average, plus up to 8 Shorts. That's about **9 × 6,000 + 8 × 900 ≈ 61,000 narration characters a month** (ep001 was ~7,600 characters for 10 min).
+- **Ordered options**, to be used only if the free version is a meaningful quality limit (see `docs/quality-limits-and-options.md` and `docs/reviews/hero-comparison.md`):
 
-| Option | When | Approximate cost (third-party prices; verify) |
-|---|---|---|
-| Voice: ElevenLabs plan separate from Son of a Story | Only if the owner's A/B prefers it | ~$6–22/month |
-| Music: YouTube Audio Library | Before any paid music | $0; check terms |
-| Music library subscription | If the Audio Library isn't usable | ~$10–15/month |
-| Character art upgrade | If the hero comparison shows a material gain worth buying | See the hero-scene report |
+| Option | When | Approximate cost (third-party prices; verify) | Fits $100/month? |
+|---|---|---|---|
+| Voice: ElevenLabs plan separate from Son of a Story | Only if the owner's A/B prefers it | Creator ~$22/month (~100k characters covers ~61k/month); Starter ~$6 (~30k) is too small at two a week | Yes |
+| Music: YouTube Audio Library | Before any paid music | $0; check terms | — |
+| Music library subscription | If the Audio Library isn't usable | ~$10–15/month | Yes |
+| Character art | Only if the hero comparison says premium art needs a paid artist | One-off; see `hero-comparison.md` | One-off, outside the monthly ceiling. Needs a separate decision. |
+| Compute | — | $0 (existing session and machine). At two a week, render time is ~1 h per long-form on 4 CPUs. | — |
+
+**Expected monthly total if both paid upgrades are approved:** about $32–37 a month, well inside $100.
 
 ## 12. Owner decisions (one list)
 1. **Name:** pick one of the three candidates, or ask for more.
@@ -185,3 +197,4 @@ Retention (average view duration) is worth as much as views. That's why the plan
 7. **Hero-scene result:** pick the art route for future episodes (see the comparison report).
 8. **Ep002 (worry):** go or no-go, once 3 and 7 are decided.
 9. **Spending:** approve or decline any item in section 11. Nothing is bought until you say so.
+10. **Cadence:** confirm Wednesday and Sunday long-forms with Monday and Friday Shorts (relayed by the reviewer as owner-approved).
