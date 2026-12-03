@@ -1,7 +1,7 @@
 // Three thumbnail concepts, one per second of "time" (render stills at 0.5, 1.5, 2.5).
 (function () {
   const { el, g } = S;
-  window.EPISODE_DURATION = 3;
+  window.EPISODE_DURATION = 4;
   const anna = { skin: '#e8b48f', hair: 'bun', hairColor: '#4a2e24', top: '#c8643b', bottom: '#2f3b5c', seed: 3 };
   const s1 = { era: 'ancient', skin: '#b67a52', hair: 'wrap', hairColor: '#c9b48e', band: '#7a5a3a', robe: '#7c8aa0', sash: '#4e5870', seed: 13 };
   const s2 = { era: 'ancient', skin: '#8a5636', hair: 'bald', hairColor: '#2a1d1a', beard: '#2a1d1a', robe: '#a68f6a', sash: '#6b5236', seed: 15 };
@@ -16,6 +16,17 @@
     const a = S.person(w, anna); a.update(0.2, { pose: S.POSE.phone, expr: Object.assign({}, S.EXPR.hurt, { lookX: 3, lookY: 4 }), turn: 0.3, idle: 0, breath: 0 });
     const ph = S.phoneScreen(root, 0, 0, 1, 'Leah'); ph.g.setAttribute('transform', 'translate(1420,800) rotate(8) scale(1.5)');
     big(root, ['NEVER', 'SAID SORRY?'], 1330, 200, 160, ['#fbf3e4', '#f2c14e'], 'middle');
+    return () => {};
+  });
+
+  // A2 — same as A, non-redundant text
+  add(3, root => {
+    S.rect(root, 0, 0, 1920, 1080, S.linGrad([[0, '#1b2340'], [1, '#2e3c70']]));
+    el('circle', { cx: 760, cy: 560, r: 620, fill: S.radGrad([[0, '#a8d4ff', 0.35], [1, '#a8d4ff', 0]]) }, root);
+    const w = g(root, { transform: 'translate(520,1640) scale(2.8)' });
+    const a = S.person(w, anna); a.update(0.2, { pose: S.POSE.phone, expr: Object.assign({}, S.EXPR.hurt, { lookX: 3, lookY: 4 }), turn: 0.3, idle: 0, breath: 0 });
+    const ph = S.phoneScreen(root, 0, 0, 1, 'Leah'); ph.g.setAttribute('transform', 'translate(1420,800) rotate(8) scale(1.5)');
+    big(root, ['STILL', 'HURTING?'], 1330, 200, 170, ['#fbf3e4', '#f2c14e'], 'middle');
     return () => {};
   });
 

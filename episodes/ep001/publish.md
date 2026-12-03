@@ -6,7 +6,8 @@ Status: pilot. No channel exists; nothing has been uploaded. Owner approval requ
 
 **Recommended title (A/B candidates)**
 
-1. How to Forgive Someone Who Never Said Sorry (Jesus' Math Will Surprise You) — *recommended*
+1. How to Forgive Someone Who Never Said Sorry — *recommended (per round-3 review)*
+1b. How to Forgive Someone Who Never Said Sorry (Jesus' Math Will Surprise You) — earlier recommendation, kept as an A/B alternative
 2. What Jesus Said About Forgiving People Who Never Apologize
 3. The Debt No One Could Pay: Jesus on Forgiveness (Matthew 18 Explained)
 
@@ -16,6 +17,7 @@ Rationale: pairs a high-felt-need "how to" (a category BibleFix performs well in
 
 | File | Concept | Pairs best with title |
 |---|---|---|
+| `thumb_A2_still_hurting.jpg` | Same composition as A, text "STILL HURTING?" so it doesn't repeat the title (**provisional pick per review**) | 1 |
 | `thumb_A_never_said_sorry.jpg` | Emotional close-up: Anna, phone showing Leah's name, "NEVER SAID SORRY?" | 1 or 2 |
 | `thumb_B_10000_vs_100.jpg` | Coin mountain vs small pouch, "10,000 vs 100" | 1 or 3 |
 | `thumb_C_forgiven_first.jpg` | The unforgiving servant grabbing his fellow servant under the king's shadow, "HE WAS FORGIVEN FIRST" | 3 |
@@ -29,16 +31,16 @@ Suggested launch test: A vs B (YouTube "Test & Compare" once the channel exists)
 > In Matthew 18, Peter asks Jesus how many times he has to forgive. Jesus answers with a story about a servant who owed a king ten thousand talents — a debt so large it would take more than 160,000 years of wages to repay. In this video we walk through the parable, the history behind the numbers, what forgiveness is (and isn't), and four practical steps for releasing a debt that may never be repaid.
 >
 > 0:00 Someone who never said sorry
-> 1:05 What unforgiveness feels like
-> 1:31 The question Peter asked
-> 2:13 The unpayable debt (the math)
-> 3:08 Forgiven… then demanding
-> 4:06 The point of the story
-> 5:00 What forgiveness is not
-> 5:37 "Vengeance belongs to me"
-> 6:15 When they never apologize
-> 7:18 Four handles to hold onto
-> 8:40 Anna's story
+> 1:07 What unforgiveness feels like
+> 1:35 The question Peter asked
+> 2:15 The unpayable debt (the math)
+> 3:12 Forgiven… then demanding
+> 4:09 The point of the story
+> 5:10 What forgiveness is not
+> 5:46 "Vengeance belongs to me"
+> 6:24 When they never apologize
+> 7:46 Four handles to hold onto
+> 9:07 Anna's story
 >
 > Scripture quotations are from the World English Bible (public domain).
 > Anna and Leah are an illustrative story, not real people.
@@ -48,17 +50,18 @@ Suggested launch test: A vs B (YouTube "Test & Compare" once the channel exists)
 >
 > Narration: synthetic voice. Illustrations, animation and music: original.
 
-*(Chapter timestamps must be regenerated from the final timings before upload — see `build/narration_timings.json`; the values above match the current 9:33 cut.)*
+*(Chapter timestamps must be regenerated from the final timings before upload — see `build/narration_timings.json`; the values above match the current 9:59 cut.)*
 
 **Tags**: forgiveness, how to forgive, forgive someone who hurt you, bible forgiveness, matthew 18, parable of the unforgiving servant, seventy times seven, christian living, bible study, forgive without apology
 
-**Disclosure settings** (per YouTube Help 14328491, "altered or synthetic content"): the video is animated and clearly unrealistic, so the *altered/synthetic* checkbox is **not** required by the published examples. We still disclose the synthetic narration in the description (above) as a trust measure. Re-check the policy page at upload time.
+**Disclosure settings** (per YouTube Help 14328491, "altered or synthetic content"): the video is animated and clearly unrealistic, so the *altered/synthetic* checkbox is **not** required by the published examples. We still disclose the synthetic narration in the description (above) as a trust measure. **Music:** the help page lists "AI generated music" as requiring disclosure. Our score is rule-based code, not a generative model, but to be safe either tick the box or swap in a library track (owner decision; see pilot report §9). Re-check the policy page at upload time.
 
 **Category**: Education (or Nonprofits & Activism). **Audience**: not made for kids.
 
 ## Short
 
-**Title**: Jesus Hid a Math Problem in This Story #shorts
+**Title**: A Debt That Would Take 164,000 Years to Repay #shorts
+Alt (earlier): Jesus Hid a Math Problem in This Story #shorts
 Alt: 10,000 Talents vs 100 Denarii — Jesus' Forgiveness Math
 
 **Description**:

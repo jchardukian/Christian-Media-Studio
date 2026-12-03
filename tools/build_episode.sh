@@ -5,7 +5,7 @@ set -euo pipefail
 EP=${1:?episode dir}; cd "$(dirname "$0")/.."
 B=$EP/build; mkdir -p $B deliverables
 python3 tools/scripture.py $EP/script.json                       # verbatim scripture gate
-python3 tools/narrate.py $EP --speed 0.98                         # long-form narration + timings
+python3 tools/narrate.py $EP --speed 1.0                          # long-form narration + timings
 python3 tools/music.py $EP                                        # original underscore
 python3 tools/sfx_mix.py $EP                                      # sound design + mix (-14 LUFS)
 node engine/render.js --scenes ../$EP/scenes.js --timings $B/narration_timings.json --out $B/video_noaudio.mp4 --workers 4

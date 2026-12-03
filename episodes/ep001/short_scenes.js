@@ -28,7 +28,7 @@
     S.rect(bg.g, -300, -300, 1700, 2600, '#1b2340'); const st = S.stars(bg.g, 90, 5, [-200, -200, 1300, 1400]);
     const led = S.ledger(mid.g, 540, 1080, 1.4, '10,000 talents');
     const q = el('text', { x: 840, y: 860, 'font-family': 'Fraunces', 'font-weight': 800, 'font-size': 220, fill: '#f2c14e', 'text-anchor': 'middle', text: '?' }, mid.g);
-    const h = headline(mid.g, 'Jesus hid a math problem in this story', 420, 92);
+    const h = headline(mid.g, 'A debt that would take 164,000 years to repay', 420, 92);
     return u => {
       st.update(u); S.camera([bg, mid], { x: 0, y: 0, z: kf(u, [[0, 1.12], [D, 1.0]]) });
       const a = ramp(u, 0, 0.5, 'back'); led.g.setAttribute('transform', `translate(540,1080) scale(${1.4 * a + 0.001}) rotate(${-6 + 4 * Math.sin(u)})`);

@@ -347,13 +347,13 @@
     const lB = S.label(mid.g, { text: '100 denarii · demanded', size: 36, bg: '#fbf3e4', fg: '#2a2438' });
     const beam = el('path', { d: 'M0,0 L700,0', stroke: '#c9a275', 'stroke-width': 14, 'stroke-linecap': 'round' }, mid.g);
     const real = S.title(mid.g, { text: 'The debt was real. The story is about scale.', x: 960, y: 140, size: 54, weight: 700 });
-    const t17 = at('b17'), t18 = at('b18'), t19 = at('b19'), tScale = sent('b18', 3, 0);
+    const t17 = at('b17'), t18 = at('b18'), t19 = at('b19'), tScale = sent('b18', 4, 0);
     return (u) => {
       st.update(u);
       S.camera([bg, mid], kf(u, [[0, { x: 0, y: 0, z: 1.05 }], [t18, { x: 0, y: 0, z: 1.0 }], [tScale, { x: 0, y: 40, z: 0.95 }], [t19, { x: -200, y: 60, z: 1.15 }], [D, { x: -260, y: 60, z: 1.22 }]]));
       mtnG.setAttribute('transform', `translate(560,900) scale(${0.9 + 0.1 * Math.sin(u * 0.3)})`);
       lA.update(u - 0.6, 560, 250, 99); lB.update(u - 1.2, 1500, 700, t19 - 1.2);
-      real.update(u - tScale, sent('b18', 5, 1) - tScale);
+      real.update(u - tScale, sent('b18', 6, 1) - tScale);
       beam.setAttribute('opacity', 0);
       pouch.setAttribute('opacity', 1);
     };
@@ -434,7 +434,7 @@
     for (let i = 0; i < 5; i++) planksA.push(S.rect(br, 700 + i * 52, 880 - Math.sin((i + 0.5) / 10 * Math.PI) * 60, 48, 22, '#b48a5a', { rx: 4 }));
     for (let i = 0; i < 5; i++) planksB.push(S.rect(br, 960 + i * 52, 880 - Math.sin((i + 5.5) / 10 * Math.PI) * 60, 48, 22, '#8a7a6a', { rx: 4, opacity: 0.35, 'stroke-dasharray': '6 6', stroke: '#fbf3e4', 'stroke-width': 2 }));
     const lbA = S.label(br, { text: 'release · your part', size: 30 }), lbB = S.label(br, { text: 'reconciliation · takes two', size: 30, bg: '#e9dcc4' });
-    const t26 = at('b26'), tBridge = sent('b26', 2, 0);
+    const t26 = at('b26'), tBridge = sent('b26', 3, 0);
     return (u) => {
       const bOn = ramp(u, tBridge - 1, tBridge + 0.2);
       crossG.setAttribute('opacity', 1 - bOn * 0.85);

@@ -8,7 +8,7 @@
    "id": "b01",
    "scene": "night",
    "kind": "commentary",
-   "text": "It's two in the morning, and a woman we'll call Anna is having an argument. The other person isn't in the room. She hasn't spoken to them in three years. But here it is again: the same conversation, replayed, rewritten, and won, one more time."
+   "text": "It's two in the morning, and Anna is having an argument. Anna isn't a real person, but you may know someone like her. The other person isn't in the room. She hasn't spoken to them in three years. But here it is again: the same conversation, replayed, rewritten, and won, one more time."
   },
   {
    "id": "b02",
@@ -38,7 +38,7 @@
    "id": "b06",
    "scene": "stones",
    "kind": "commentary",
-   "text": "And the strange thing is, the person who hurt you isn't carrying any of it. You are."
+   "text": "And the strange thing is, the person who hurt you may not be carrying much of it at all. Often, you are."
   },
   {
    "id": "b07",
@@ -98,7 +98,7 @@
    "id": "b12",
    "scene": "math",
    "kind": "context",
-   "text": "So ten thousand talents is around sixty million days of wages. If you worked every single day, it would take you more than one hundred and sixty thousand years to earn it. Jesus' first listeners would likely have laughed, or gasped. This isn't a debt anyone could pay. That's the point."
+   "text": "So ten thousand talents is around sixty million days of wages. Even working every single day, with no days off, it would take more than one hundred and sixty thousand years to earn it. Jesus' first listeners would likely have laughed, or gasped. This isn't a debt anyone could pay. That's the point."
   },
   {
    "id": "b13",
@@ -162,7 +162,7 @@
    "id": "b18",
    "scene": "contrast",
    "kind": "commentary",
-   "text": "The story ends with a sobering warning: Jesus says the Father will treat the unforgiving the same way, and that forgiveness must come from the heart. This is not a small side issue in his teaching. But notice, the story doesn't say the hundred denarii didn't matter. The debt was real. The story is about scale. The man who had been forgiven a mountain couldn't release a far smaller debt."
+   "text": "In the end, the king hands the unforgiving servant over to be punished until he pays all he owes. Then Jesus adds a sobering warning: the Father will treat the unforgiving the same way, and forgiveness must come from the heart. This is not a small side issue in his teaching. But notice, the story doesn't say the hundred denarii didn't matter. The debt was real. The story is about scale. The man who had been forgiven a debt roughly six hundred thousand times larger couldn't release a far smaller one."
   },
   {
    "id": "b19",
@@ -210,7 +210,7 @@
    "id": "b24",
    "scene": "cross",
    "kind": "scripture",
-   "text": "But what about when they never apologize? Here, Jesus himself is the example. As he was being crucified, by people who were not sorry at all, he prayed, [[LUK 23:34|Father, forgive them, for they don’t know what they are doing.]]",
+   "text": "But what about when they never apologize? Luke records that as Jesus was being crucified, he prayed, [[LUK 23:34|Father, forgive them, for they don’t know what they are doing.]] Nothing in the scene suggests anyone had asked for forgiveness. Some early manuscripts don't include this prayer, so it can't carry the whole argument on its own. But it fits what Jesus taught elsewhere.",
    "cards": [
     {
      "ref": "LUK 23:34",
@@ -234,7 +234,7 @@
    "id": "b26",
    "scene": "cross",
    "kind": "context",
-   "text": "To be fair, Scripture also talks about repentance. In Luke seventeen, Jesus says, [[LUK 17:3|If your brother sins against you, rebuke him. If he repents, forgive him.]]. Christians have thought carefully about how these fit together. A common way to understand it is this: you can release the debt in your heart on your own, but full reconciliation takes two people. Paul says, [[ROM 12:18|If it is possible, as much as it is up to you, be at peace with all men.]] As much as it is up to you. Some of it isn't.",
+   "text": "To be fair, Scripture also talks about repentance. In Luke seventeen, Jesus says, [[LUK 17:3|If your brother sins against you, rebuke him. If he repents, forgive him.]]. Christian traditions differ on how these fit together, including whether forgiveness itself depends on the other person repenting. But most agree on two things: revenge isn't ours to take, and releasing a debt isn't the same as restoring trust. You can let go of the debt in your heart, but full reconciliation takes two people. Paul says, [[ROM 12:18|If it is possible, as much as it is up to you, be at peace with all men.]] As much as it is up to you. Some of it isn't.",
    "cards": [
     {
      "ref": "LUK 17:3",
@@ -314,6 +314,6 @@
   }
  ],
  "review": {
-  "contextual_review": "independent reviewer pass, 2026-12-03; all must-fix and should-fix items applied (see docs/editorial-review.md)"
+  "contextual_review": "independent reviewer pass, 2026-12-03; all must-fix and should-fix items applied (see docs/editorial-review-ep001.md). Second review (ChatGPT via PR #1, 2026-12-03): b01, b06, b12, b18, b24, b26 revised."
  }
 }

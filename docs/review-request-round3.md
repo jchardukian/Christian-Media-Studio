@@ -13,7 +13,7 @@ You approved a limited $0 pilot for a faceless, illustrated Christian YouTube ch
 
 ## Deliverables (all produced)
 1. **Long-form video:** "How to Forgive Someone Who Never Said Sorry" (Matthew 18:21–35, the unforgiving servant). 9:33, 1080p.
-   - Structure: modern cold-open story (Anna, hurt by her sister Leah), then Peter's question, the parable, the "math" (10,000 talents ≈ 60M days' wages ≈ 164,000 years vs 100 denarii), what forgiveness is and is not, Romans 12, Jesus on the cross, release vs reconciliation, four practical steps, and the story's resolution.
+   - Structure: modern cold-open story (Anna, hurt by her closest friend Leah), then Peter's question, the parable, the "math" (10,000 talents ≈ 60M days' wages ≈ 164,000 years vs 100 denarii), what forgiveness is and is not, Romans 12, Jesus on the cross, release vs reconciliation, four practical steps, and the story's resolution.
 2. **Short:** 51 s, vertical 1080×1920.
    - Its own hook: "Jesus hid a math problem in this story."
    - Native vertical layouts, word-level captions, and a full ending ("Forgiveness starts with remembering how much you've been forgiven").
