@@ -6,7 +6,7 @@ Date: 2026-12-03 · Authorization: $0 pilot · Status: **content complete, await
 
 | Item | Location | Spec |
 |---|---|---|
-| Long-form video | `deliverables/longform.mp4` (sent to owner; not in git, >100 MB) | 1920×1080, 30 fps, H.264 CRF 17→copy + AAC 192k, 9:33 (573.1 s), ~280 MB |
+| Long-form video | `deliverables/longform.mp4` (sent to owner; not in git, >100 MB) | 1920×1080, 30 fps, H.264 (CRF 21) + AAC 192k, 9:33 (573.1 s), 187 MB |
 | Short | `deliverables/short.mp4` | 1080×1920, 30 fps, H.264 + AAC 192k, 51.3 s, 23 MB |
 | Thumbnails ×3 | `deliverables/thumbnails/*.jpg` | 1280×720 JPG |
 | Titles, descriptions, tags, chapters, sources, disclosure | `episodes/ep001/publish.md` | |
@@ -49,7 +49,7 @@ Same 346-character excerpt (numbers, "denarii", a quoted plea) rendered by each 
 - **Google Chirp 3 HD — blocked.** No Google Cloud credentials in this environment, and Cloud TTS requires a billing-enabled project even for free-tier usage. Not attempted, per the "no billable resources without approval" rule. Owner action if wanted: create a project with a billing budget alert at $0.
 - **Azure Neural free tier — blocked** for the same reason (no account/credentials; requires an Azure subscription).
 - **ElevenLabs** used only for the two comparison clips (692 characters sent; account counter rose 94,495 → 94,799 of 147,826). Not used for the full video: a 9.5-minute script is ~7,600 characters (~5% of the monthly allowance per video, ~150% per month at daily cadence), which would compete with Son of a Story.
-- Decision: **Kokoro bm_george for the pilot, not a permanent selection.** On the measured proxies ElevenLabs George is more expressive. Owner listening test requested: compare `voice-samples/` (sent with this report) and the finished video.
+- Decision: **Kokoro bm_george for the pilot, not a permanent selection.** On the measured proxies ElevenLabs George is more expressive. Owner listening test requested: compare `deliverables/voice-samples/` (A = ElevenLabs George, B = Kokoro bm_george, C = Kokoro bm_lewis) and the finished video.
 
 Full ep001 narration: Kokoro, 7,617 characters, ~150 s of CPU, speed 0.98 → 9:33 runtime, ~148 wpm.
 
