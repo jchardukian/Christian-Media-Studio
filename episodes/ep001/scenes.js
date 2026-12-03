@@ -253,10 +253,10 @@
     el('rect', { x: -200, y: -200, width: 2400, height: 1500, fill: 'url(#grainPat)', opacity: 0.08 }, bg.g);
     const lineTxt = (y, a, b, c) => {
       const gg = g(mid.g);
-      const tA = el('text', { x: 560, y, 'text-anchor': 'end', 'font-family': 'Fraunces', 'font-weight': 800, 'font-size': 72, fill: '#2a2438', text: a }, gg);
-      const eq = el('text', { x: 660, y, 'text-anchor': 'middle', 'font-family': 'Fraunces', 'font-weight': 400, 'font-size': 72, fill: '#c8643b', text: '≈' }, gg);
-      const tB = el('text', { x: 760, y, 'font-family': 'Fraunces', 'font-weight': 800, 'font-size': 72, fill: '#a9503a', text: b }, gg);
-      const sub = el('text', { x: 760, y: y + 46, 'font-family': 'Nunito', 'font-weight': 700, 'font-size': 28, fill: 'rgba(42,36,56,0.6)', text: c }, gg);
+      const tA = el('text', { x: 600, y, 'text-anchor': 'end', 'font-family': 'Fraunces', 'font-weight': 800, 'font-size': 64, fill: '#2a2438', text: a }, gg);
+      const eq = el('text', { x: 670, y, 'text-anchor': 'middle', 'font-family': 'Fraunces', 'font-weight': 400, 'font-size': 72, fill: '#c8643b', text: '≈' }, gg);
+      const tB = el('text', { x: 740, y, 'font-family': 'Fraunces', 'font-weight': 800, 'font-size': 68, fill: '#a9503a', text: b }, gg);
+      const sub = el('text', { x: 740, y: y + 46, 'font-family': 'Nunito', 'font-weight': 700, 'font-size': 28, fill: 'rgba(42,36,56,0.6)', text: c }, gg);
       return { g: gg, tB };
     };
     const l1 = lineTxt(220, '1 talent', '6,000 denarii', 'a unit of weight, not a coin');
@@ -265,18 +265,18 @@
     const l4 = lineTxt(800, 'working daily', '164,000+ years', 'to earn it');
     const big = g(mid.g); const mtn = g(big); S.coinMountain(mtn, 620, 520, 5);
     const lab = S.label(mid.g, { text: 'unpayable', size: 40, bg: '#c8643b', fg: '#fbf3e4' });
-    const c1 = sent('b11', 1, 0), c2 = sent('b11', 2, 0), c3 = at('b12'), c4 = sent('b12', 1, 0), c5 = sent('b12', 3, 0);
+    const c1 = at('b11') + 0.6, c2 = sent('b11', 2, 0), c3 = at('b12'), c4 = sent('b12', 1, 0), c5 = sent('b12', 3, 0);
     const counter = l3.tB, yrs = l4.tB;
     return (u) => {
-      S.camera([bg, mid], kf(u, [[0, { x: -60, y: -60, z: 1.15 }], [c3, { x: 0, y: 0, z: 1.0 }], [c5, { x: 60, y: 40, z: 1.04 }], [D, { x: 120, y: 60, z: 1.08 }]]));
+      S.camera([bg, mid], kf(u, [[0, { x: -60, y: -60, z: 1.15 }], [c3, { x: 0, y: 0, z: 1.0 }], [c5, { x: 0, y: 20, z: 1.0 }], [D, { x: 0, y: 20, z: 1.0 }]]));
       [[l1, c1], [l2, c2], [l3, c3], [l4, c4]].forEach(([l, t]) => { const a = ramp(u, t, t + 0.7, 'out'); l.g.setAttribute('opacity', a); l.g.setAttribute('transform', `translate(${(1 - a) * -40},0)`); });
       const n = Math.round(60000000 * ease.out(inv(c3 + 0.3, c3 + 2.6, u)));
       counter.textContent = n.toLocaleString('en-US');
       const y = Math.round(164000 * ease.out(inv(c4 + 0.3, c4 + 2.2, u)));
       yrs.textContent = (y >= 164000 ? '164,000+' : y.toLocaleString('en-US')) + ' years';
       const m = ramp(u, c3, c5, 'out');
-      mtn.setAttribute('transform', `translate(1540,${1100 - m * 220}) scale(${0.3 + 0.9 * m})`);
-      lab.update(u - c5, 1540, 380, 99); if (u < c5) lab.g.setAttribute('opacity', 0);
+      mtn.setAttribute('transform', `translate(1590,${1100 - m * 220}) scale(${0.3 + 0.65 * m})`);
+      lab.update(u - c5, 1590, 470, 99); if (u < c5) lab.g.setAttribute('opacity', 0);
     };
   }, { card: { x: 1400, y: 880, w: 760, size: 40 }, cardFor: {}, dim: 0 });
 
@@ -346,13 +346,13 @@
     const lA = S.label(mid.g, { text: '10,000 talents · forgiven', size: 36, bg: '#f2c14e', fg: '#2a2438' });
     const lB = S.label(mid.g, { text: '100 denarii · demanded', size: 36, bg: '#fbf3e4', fg: '#2a2438' });
     const beam = el('path', { d: 'M0,0 L700,0', stroke: '#c9a275', 'stroke-width': 14, 'stroke-linecap': 'round' }, mid.g);
-    const real = S.title(mid.g, { text: 'The debt was real. The story is about scale.', x: 960, y: 150, size: 54, weight: 700 });
+    const real = S.title(mid.g, { text: 'The debt was real. The story is about scale.', x: 960, y: 140, size: 54, weight: 700 });
     const t17 = at('b17'), t18 = at('b18'), t19 = at('b19'), tScale = sent('b18', 3, 0);
     return (u) => {
       st.update(u);
       S.camera([bg, mid], kf(u, [[0, { x: 0, y: 0, z: 1.05 }], [t18, { x: 0, y: 0, z: 1.0 }], [tScale, { x: 0, y: 40, z: 0.95 }], [t19, { x: -200, y: 60, z: 1.15 }], [D, { x: -260, y: 60, z: 1.22 }]]));
       mtnG.setAttribute('transform', `translate(560,900) scale(${0.9 + 0.1 * Math.sin(u * 0.3)})`);
-      lA.update(u - 0.6, 560, 200, 99); lB.update(u - 1.2, 1500, 700, 99);
+      lA.update(u - 0.6, 560, 250, 99); lB.update(u - 1.2, 1500, 700, t19 - 1.2);
       real.update(u - tScale, sent('b18', 5, 1) - tScale);
       beam.setAttribute('opacity', 0);
       pouch.setAttribute('opacity', 1);
@@ -415,7 +415,7 @@
       paper.setAttribute('opacity', 1 - ramp(u, D - 2.5, D - 0.5));
       phr.forEach(([l, tt, i]) => { l.update(u - tt, 1320, 340 + i * 120, tLift + 2 - tt); if (u < tt) l.g.setAttribute('opacity', 0); });
     };
-  }, { card: { x: 960, y: 330, w: 1200, size: 48 } });
+  }, { card: { x: 960, y: 210, w: 1200, size: 48 } });
 
   // =========================================================== 12. CROSS / no-apology / bridge
   scene('cross', ({ L, at, sent, D }) => {
