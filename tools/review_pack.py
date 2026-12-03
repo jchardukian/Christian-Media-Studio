@@ -7,7 +7,7 @@ Outputs (deliverables/review/):
   feed_mockup.jpg              - thumbnails at feed size, light and dark (neutral, unbranded layout)
   motion_*.mp4                 - short low-res excerpts of key scenes (motion check)
 
-usage: python3 tools/review_pack.py episodes/ep001
+usage: python3 tools/review_pack.py episodes/ep001 [--out DIR --videos DIR --timings FILE --thumbs DIR]
 """
 import hashlib, json, pathlib, subprocess, sys
 
@@ -76,7 +76,7 @@ def main():
         sheet(sh, OUT / "sheet_short.jpg", 16, 8, 200)
 
     # neutral feed mockup: thumbnails at typical feed width with titles, on light and dark backgrounds
-    thumbs = sorted((ROOT / "deliverables/thumbnails").glob("*.jpg"))
+    thumbs = sorted(pathlib.Path(a.get("--thumbs", ROOT / "deliverables/thumbnails")).glob("*.jpg"))
     if thumbs:
         args, chains = [], []
         for i, t in enumerate(thumbs):
@@ -92,9 +92,10 @@ def main():
     start = {}
     for b in T["beats"]:
         start.setdefault(b["scene"], b["start"])
-    for name, scene, dur in [("anna_night", "night", 12), ("king_servant", "choke", 12), ("debt_math", "math", 14)]:
+    # (clip name, scene, offset into scene, seconds): offsets land on the acted beats so before/after clips match frame for frame
+    for name, scene, off, dur in [("anna_night", "night", 26, 14), ("king_servant", "king", 2, 14), ("release", "release", 8, 14), ("choke", "choke", 6, 14), ("debt_math", "math", 16, 14)]:
         if lf.exists() and scene in start:
-            ff("-ss", f"{max(0, start[scene] - 0.5):.2f}", "-t", dur, "-i", lf, "-vf", "scale=640:-2", "-c:v", "libx264", "-crf", 28,
+            ff("-ss", f"{max(0, start[scene] + off):.2f}", "-t", dur, "-i", lf, "-vf", "scale=640:-2", "-c:v", "libx264", "-crf", 28,
                "-preset", "veryfast", "-an", "-movflags", "+faststart", OUT / f"motion_{name}.mp4")
     if sh.exists():
         ff("-t", 8, "-i", sh, "-vf", "scale=360:-2", "-c:v", "libx264", "-crf", 28, "-preset", "veryfast", "-an", "-movflags", "+faststart", OUT / "motion_short_opening.mp4")
