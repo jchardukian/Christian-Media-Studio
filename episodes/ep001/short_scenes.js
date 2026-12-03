@@ -68,6 +68,7 @@
     const led = S.ledger(fg.g, 0, 0, 1, '10,000 talents');
     const bits = []; const rr = S.rand(9); for (let i = 0; i < 24; i++) bits.push([el('rect', { width: 16, height: 12, fill: '#f3e3bf' }, fg.g), rr(), rr()]);
     const h = S.title(ui.g, { lines: ['FORGIVEN.', 'ALL OF IT.'], x: 540, y: 300, size: 110, color: '#fff2c8' });
+    h.els.forEach(e => { e.setAttribute('fill', '#4a1f26'); e.setAttribute('stroke', '#fff2c8'); e.setAttribute('stroke-width', 18); e.setAttribute('paint-order', 'stroke'); e.setAttribute('stroke-linejoin', 'round'); });
     return u => {
       rays.update(u);
       S.camera([bg, mid, fg], { x: 680, y: -360, z: kf(u, [[0, 1.55], [D, 1.65]]) }); S.camera([ui], { x: 0, y: 0, z: 1 });
@@ -127,14 +128,14 @@
     S.hill(mid.g, { y: 1400, amp: 30, color: '#7d6a7e', seed: 42, w: 2400 });
     const anna = S.person(mid.g, { skin: '#e8b48f', hair: 'bun', hairColor: '#4a2e24', top: '#c8643b', bottom: '#2f3b5c', seed: 3 });
     const h = headline(mid.g, 'Forgiveness starts with remembering how much you’ve been forgiven.', 420, 74);
-    const cta = S.label(mid.g, { text: '▶  Full story: How to Forgive Someone Who Never Said Sorry', size: 30, bg: '#fbf3e4' });
+    const cta = S.label(mid.g, { text: '▶  Watch the full story', size: 48, bg: '#fbf3e4' });
     const tcta = sent('h6', 2, -0.2);
     return u => {
       rays.update(u);
       S.camera([bg, far, mid], { x: 0, y: kf(u, [[0, 60], [D, -20]]), z: 1 });
       anna.update(u, { x: 540, y: 1430, scale: 0.75, pose: S.POSE.open, expr: S.EXPR.relieved });
       h.update(u - sent('h6', 1, -0.2), 99, 0.12);
-      cta.update(u - tcta, 540, 1200, 99); if (u < tcta) cta.g.setAttribute('opacity', 0);
+      cta.update(u - tcta, 540, 760, 99); if (u < tcta) cta.g.setAttribute('opacity', 0);
     };
   }, 0.3);
 
