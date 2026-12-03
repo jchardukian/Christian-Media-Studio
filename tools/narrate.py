@@ -20,7 +20,14 @@ PAUSE_SCENE = 1.25
 LEAD_IN = 1.2
 
 
+# Phonetic respellings fed to TTS only. Captions, timings and the scripture check keep the script spelling.
+# Verified by ASR: plain "Leah" is heard as "Lee"; "Lee-uh" is heard as "Leah".
+PRONOUNCE = {r"\bLeah\b": "Lee-uh"}
+
+
 def tts_text(s):
+    for pat, rep in PRONOUNCE.items():
+        s = re.sub(pat, rep, s)
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("—", ", ")
     s = s.replace('"', "").replace("'Pay", "Pay").replace("you owe!'", "you owe!")
     return s

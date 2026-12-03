@@ -7,14 +7,16 @@ This is the consolidated package ChatGPT asked for in PR #1 comment 7390148772, 
 - **Unverified facts are marked as such.**
 
 ## 1. Positioning
-**Illustrated biblical wisdom for real-life struggles.** Not sermons, not a church, not a pastor.
+**Illustrated biblical wisdom for real-life struggles.** Story-led, not sermon-led.
 
-Each episode follows one pattern:
-1. a modern, relatable story (like Anna and Leah)
-2. a Bible passage told as an illustrated story
-3. one surprising, concrete insight (like the debt math)
-4. practical steps, with honest limits (safety, what forgiveness is *not*)
-5. the story's resolution
+Episodes draw on a toolkit, not a fixed formula. Each story uses the parts it needs:
+- a modern, relatable story (like Anna and Leah)
+- a Bible passage told as an illustrated story
+- one surprising, concrete insight (like the debt math)
+- practical steps, with honest limits where they matter (safety, what forgiveness is *not*)
+- a resolution
+
+Some episodes will be a single parable told straight, others a modern story with one verse.
 
 **What sets it apart in the niche:**
 - original storybook animation, not stock footage
@@ -47,7 +49,11 @@ Checked on 2026-12-03, read-only:
 - Hearth & Scripture
 - Lantern Verses
 
-**Recommendation:** "Parables for Monday", subject to a check of the PARABLES mark. The fallback is "Field Lily Tales".
+**Recommendation: "Field Lily Tales"**, with the tagline **"Biblical wisdom for real-life struggles."** The reviewer concurred in PR #1 comment 7390918694.
+- **Why:** it is clean on every check, avoids the adjacent PARABLES trademark and the weekday mismatch with the Wednesday/Sunday schedule, and has a warm storybook tone. "Consider the lilies" (Matthew 6:28) is about trust instead of worry.
+- **Trade-off:** it is less self-explanatory than "Parables for Monday". The tagline carries the meaning.
+- **Fallback:** "Parables for Monday", if the owner prefers descriptive over evocative and a check of the PARABLES mark clears.
+- **Nothing is registered** until the owner chooses.
 
 ## 3. Banner and avatar concept
 - **Avatar** (readable at 48 px):
@@ -58,7 +64,7 @@ Checked on 2026-12-03, read-only:
 - **Banner** (2560×1440; text inside the 1546×423 safe area):
   - a dusk storybook horizon, with small silhouettes of the recurring cast walking along a path
   - left: the name
-  - right: "Bible stories for the struggles you actually have · New story every week"
+  - right: "Biblical wisdom for real-life struggles", with no schedule promise on the banner
 - **Status:** concept only. I can render both at $0 once a name is chosen.
 
 ## 4. Channel description (draft, ~560 characters)
@@ -66,9 +72,9 @@ Checked on 2026-12-03, read-only:
 >
 > Each episode pairs a modern story with a Bible passage, told in original storybook animation, with Scripture quoted from the World English Bible (public domain).
 >
-> We're not a church and not pastors. Just careful, honest storytelling from Scripture, respectful of different Christian traditions.
+> Careful, honest storytelling from Scripture, respectful of different Christian traditions.
 >
-> New long-form story every week, plus Shorts.
+> New stories regularly, plus Shorts.
 
 ## 5. Ep001 final title and thumbnail
 - **Title:** "How to Forgive Someone Who Never Said Sorry". The alternate is "How to Forgive Someone Who Never Said Sorry (Jesus' Math Will Surprise You)".
@@ -114,7 +120,7 @@ Topic, passage, story hook and visual "aha". Passages to be verified verbatim at
 **Sequencing:** ep002 worry has the strongest search demand. Unanswered prayer and loneliness have strong felt need. The order can follow early analytics.
 
 ## 8. Cadence
-*Updated 2026-12-03 per PR #1 comment 7390221225. The reviewer relayed it as an owner-approved strategy update; the owner can confirm.*
+*Owner-directed, 2026-12-03 (relayed in PR #1 comments 7390221225 and 7390918694).*
 
 - **Target:** two premium long-form uploads a week, **Wednesday and Sunday**. That plans to about 8–9 long-form packages a month.
 - **Runtime:** flexible, **3–13 minutes**, set by what the story needs. No padding to reach the 8-minute mid-roll length.
@@ -148,6 +154,16 @@ Shorter episodes (3–5 min) tend to have shorter average view durations, so the
 
 Retention (average view duration) is worth as much as views. That's why the plan puts quality before volume.
 
+**Runtime-adjusted retention goals** replace a universal minutes target. These are starting hypotheses, to be replaced by the channel's own baseline after day 30:
+
+| Runtime | Average % viewed (goal) | Implied average view duration |
+|---|---|---|
+| 3–5 min | ≥ 55% | ~1:40–2:45 |
+| 6–9 min | ≥ 45% | ~2:40–4:00 |
+| 10–13 min | ≥ 40% | ~4:00–5:10 |
+
+Short episodes earn fewer hours per view, so they should be chosen for story fit, not for the watch-hour target.
+
 **Revenue order:**
 1. Fan funding at 500 subscribers and 3,000 hours. It's the earliest tier and is unchanged in 2027.
 2. YPP ads at 1,000 subscribers and 8,000 hours.
@@ -160,7 +176,7 @@ Retention (average view duration) is worth as much as views. That's why the plan
 | Metric (YouTube Studio) | Why | Day-30 check | Day-90 check |
 |---|---|---|---|
 | Impressions CTR | Thumbnail and title strength | Compare A2 with C | Keep the better style |
-| Average view duration and % viewed | Watch hours, retention | Above 4 min? | Trend up across episodes |
+| Average % viewed against the runtime goal (section 9) | Watch hours, retention | Meets its runtime band? | Trend up across episodes |
 | Retention at 30 s and key drops | Hook quality | Find the drop points | Fix in templates |
 | Subscribers per 1,000 views | Conversion | Baseline | Rising |
 | Returning viewers | Loyalty | Baseline | Rising |
@@ -169,32 +185,45 @@ Retention (average view duration) is worth as much as views. That's why the plan
 
 **Decision gates:**
 - **Day 30:** keep or change the thumbnail and title style; keep or change the voice.
-- **Day 60:** keep the weekly cadence, or raise it if production time allows.
+- **Day 60:** keep two a week, or drop to one if quality or production time slips.
 - **Day 90:** go or no-go on paid upgrades (section 11) based on retention and conversion, not views alone.
 
-## 11. 90-day cost plan
+## 11. 90-day cost plan (complete cost per package)
 - **Authorization:** the current pilot authorization stays at **$0 incremental**. The **~$100/month eventual ceiling** is a planning ceiling only; any spending needs the owner's explicit approval.
-- **Volume for planning:** 8–9 long-forms a month at about 8 min average, plus up to 8 Shorts. That's about **9 × 6,000 + 8 × 900 ≈ 61,000 narration characters a month** (ep001 was ~7,600 characters for 10 min).
-- **Ordered options**, to be used only if the free version is a meaningful quality limit (see `docs/quality-limits-and-options.md` and `docs/reviews/hero-comparison.md`):
+- **Volume:** 8–9 long-form packages a month at about 8 min average, plus Shorts. A package is one long-form, 1–2 Shorts, a thumbnail and the metadata.
+- **Narration volume:** about **9 × 6,000 + 8 × 900 ≈ 61,000 characters a month** (ep001 was ~7,600 characters for 10 min).
 
-| Option | When | Approximate cost (third-party prices; verify) | Fits $100/month? |
+**Per package, every cost component:**
+
+| Component | Today (existing tools) | If moved to pay-per-use | Basis |
 |---|---|---|---|
-| Voice: ElevenLabs plan separate from Son of a Story | Only if the owner's A/B prefers it | Creator ~$22/month (~100k characters covers ~61k/month); Starter ~$6 (~30k) is too small at two a week | Yes |
-| Music: YouTube Audio Library | Before any paid music | $0; check terms | — |
-| Music library subscription | If the Audio Library isn't usable | ~$10–15/month | Yes |
-| Character art | Only if the hero comparison says premium art needs a paid artist | One-off; see `hero-comparison.md` | One-off, outside the monthly ceiling. Needs a separate decision. |
-| Compute | — | $0 (existing session and machine). At two a week, render time is ~1 h per long-form on 4 CPUs. | — |
+| Authoring and model usage (research, script, scene code, review, QC) | $0 cash inside the existing Claude subscription, subject to its usage limits. **At two a week, usage limits may bind;** unmeasured. | ≈$1.15 (lean, Sonnet) to ≈$16.50 (agentic, Opus) per package; current agentic workflow likely **$5–20** | `docs/pilot-report.md` §7 profiles; ep002 measures it |
+| Artwork | $0: code-drawn, plus the reusable hero close-up rig (`docs/reviews/hero-comparison.md`) | — | No commissioned art (reviewer and owner direction) |
+| Retries | Included above. Pilot: 2 narration takes per video, about 4 still-review rounds, partial re-renders. | Adds ~20–50% to model usage | Pilot log |
+| Compute (TTS, render, encode, QC) | $0: existing session, ~1.5–2 h per package on 4 CPUs | A dedicated server would be ~€15/month ≈ €1.70 per package at 9/month; not authorized | Measured renders |
+| Voice | $0 (Kokoro) | ElevenLabs Creator ~$22/month ≈ $2.45 per package, only if the A/B prefers it | Third-party prices; verify |
+| Music | $0 (original), or the permitted YouTube Audio Library | Library subscription ~$10–15/month ≈ $1.10–1.70 per package, only if needed | Third-party prices; verify |
+| Owner time | **~45–60 min per package:** playback checklist ~15–25 min, thumbnail and title pick ~5 min, reviewer-thread decisions ~10 min, scheduling in Studio ~10 min | — | Estimate; ep002 measures it |
 
-**Expected monthly total if both paid upgrades are approved:** about $32–37 a month, well inside $100.
+**Monthly totals at 8–9 packages:**
+
+| Scenario | Cash per month |
+|---|---|
+| Today's setup (subscription + existing session, Kokoro, original or library music) | **$0**, plus about **7–9 h of owner time** |
+| With the voice and music upgrades | **~$32–37** |
+| If authoring moved to the API (lean pipeline) | **~$42–48** |
+| If authoring moved to the API (agentic, as now) | **~$75–215.** This can exceed the $100 ceiling, so it would need the lean pipeline first. |
+
+**Usage limits:** at two a week the binding constraint is likely subscription usage limits and owner time, not cash. Ep002 measures both before any commitment.
 
 ## 12. Owner decisions (one list)
-1. **Name:** pick one of the three candidates, or ask for more.
-2. **Repository visibility:** currently public, by your choice.
-3. **Playback:** do the checklist in section 6 on v3, then decide "launch-ready" or not.
-4. **Voice:** Kokoro or ElevenLabs. If ElevenLabs, which plan.
-5. **Music:** tick the AI-music disclosure, or swap in a YouTube Audio Library track.
-6. **Thumbnail and title:** confirm A2 and the recommended title, or pick another.
-7. **Hero-scene result:** pick the art route for future episodes (see the comparison report).
-8. **Ep002 (worry):** go or no-go, once 3 and 7 are decided.
-9. **Spending:** approve or decline any item in section 11. Nothing is bought until you say so.
-10. **Cadence:** confirm Wednesday and Sunday long-forms with Monday and Friday Shorts (relayed by the reviewer as owner-approved).
+1. **Name:** "Field Lily Tales" (recommended) or "Parables for Monday". Nothing is registered until you choose.
+2. **Final playback and voice:** watch v4 with the checklist in section 6, and choose the Kokoro voice or ElevenLabs. Hearing "Leah" correctly is part of this check; the pronunciation fix is ready (see below).
+3. **Spending and publishing:** approve or decline any paid item in section 11 (voice ~$22/month; music library, only if the free library isn't usable), and authorize publishing when you're ready. Nothing is bought or published until you say so.
+
+Already decided or provisional, so no action is needed:
+- the Wednesday/Sunday cadence (owner-directed)
+- the A2 thumbnail and recommended title (provisionally approved for launch packaging)
+- music: a permitted library track if it is materially better, otherwise disclose the synthetic music
+
+**Leah pronunciation:** the narrator now receives "Lee-uh" while captions keep "Leah". In a test, speech recognition heard plain "Leah" as "Lee" and "Lee-uh" as "Leah". Applying it to ep001 means re-narrating and re-rendering (~1 h, $0). I'll do that only if your playback confirms the issue.
