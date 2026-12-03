@@ -70,7 +70,13 @@ Each pack has:
 - a feed mockup
 - motion clips (`motion_*.mp4`) at identical offsets in both versions: Anna's night, the king, the release, the choke, the debt math, and the Short's opening and ending
 
-**These media files are not committed yet.** The repository is still public, and the owner asked that no media be publicly accessible. They will be committed, or attached to the private draft release, once the owner makes the repo private. This session cannot change repo visibility or create releases (both HTTP 403), so the owner does those steps manually. The owner has the full v3 videos and side-by-side before/after clips directly.
+**Update:** at the owner's direction (2026-12-03), all review media is now committed to this repository, including watchable videos. The repository is public. See `deliverables/review/videos/README.md`:
+- **Full episode:** `ep001_longform_v3_review.mp4` (current) and `ep001_longform_v2_review.mp4` (before). These are 1080p review copies under GitHub's 100 MB limit.
+- **Shorts:** `ep001_short_v3.mp4` and `ep001_short_v2.mp4`.
+- **Comparisons:** `before_after_longform_scenes.mp4` (top = v2, bottom = v3) and `before_after_short.mp4` (left = v2, right = v3).
+- **Thumbnails:** current versions in `deliverables/thumbnails/`, v2 in `deliverables/thumbnails/v2/`.
+
+The full-quality masters stay out of git:
 
 | v3 file | Duration | SHA256 |
 |---|---|---|
@@ -113,7 +119,7 @@ Yes. The improvement in the focus scenes is material, and they appear in the ful
 - Any paid tool or asset: none bought. The options are in the limits doc.
 
 ## Owner decisions open
-1. Make the repo private, then create the draft release `review-ep001` with the v2 and v3 videos. After that I commit the review media.
+1. Repository visibility: it is public and now holds the review media, by owner choice. Making it private later hides it again from that point; anything already downloaded stays out there.
 2. Watch v3 and judge whether the revised creative standard is acceptable for ep002.
 3. Character pack: should I write the brief (free) so you can collect quotes?
 4. Still open from round 3: the voice A/B, music (disclosure or Audio Library), and the "Leah" pronunciation.
