@@ -66,7 +66,7 @@
     el('path', { d: 'M-110,300 C-60,350 70,350 120,300 C110,340 60,372 5,372 C-50,372 -100,340 -110,300Z', fill: '#a64d2a' }, torso);
     // neck with jaw shadow
     el('path', { d: 'M-68,150 L-70,310 C-30,345 40,345 78,310 L76,150Z', fill: LG([[0, SKIN_D], [0.55, SKIN], [1, SKIN]]) }, body);
-    el('path', { d: 'M-70,160 C-30,230 40,232 78,160 L78,215 C40,255 -30,255 -70,215Z', fill: '#a8694f', opacity: 0.55, filter: 'url(#hpB3)' }, body);
+    el('path', { d: 'M-70,160 C-30,230 40,232 78,160 L78,215 C40,255 -30,255 -70,215Z', fill: '#c98a68', opacity: 0.45, filter: 'url(#hpB3)' }, body);
 
     const head = g(body);       // head tilt / nod
     // ear (near side)
@@ -77,8 +77,7 @@
     el('path', { d: faceD, fill: RG([[0, SKIN_L], [0.55, SKIN], [1, SKIN_D]], 0.55, 0.45, 0.7) }, head);
     const faceShade = g(head, { 'clip-path': `url(#${fcid})` });
     // form shading: shadow side (left, away from phone), cheek blush, jaw underplane, eye sockets
-    el('ellipse', { cx: -175, cy: 10, rx: 90, ry: 260, fill: '#9c5e46', opacity: 0.38, filter: 'url(#hpB24)' }, faceShade);
-    el('ellipse', { cx: 0, cy: 260, rx: 190, ry: 60, fill: '#9c5e46', opacity: 0.35, filter: 'url(#hpB10)' }, faceShade);
+    el('ellipse', { cx: -185, cy: -40, rx: 70, ry: 150, fill: '#c07a5c', opacity: 0.3, filter: 'url(#hpB24)' }, faceShade);
     const blushL = el('ellipse', { cx: -95, cy: 95, rx: 52, ry: 30, fill: '#e77f74', opacity: 0.35, filter: 'url(#hpB10)' }, faceShade);
     const blushR = el('ellipse', { cx: 105, cy: 95, rx: 52, ry: 30, fill: '#e77f74', opacity: 0.35, filter: 'url(#hpB10)' }, faceShade);
     el('ellipse', { cx: -78, cy: -10, rx: 70, ry: 40, fill: '#b2715a', opacity: 0.28, filter: 'url(#hpB10)' }, faceShade);

@@ -186,7 +186,8 @@
     el('path', { d: faceD, fill: o.skin }, face);
     const faceClip = S.uid('fc'); { const cp = el('clipPath', { id: faceClip }, S.defs); el('path', { d: faceD }, cp); }
     const faceLight = g(face, { 'clip-path': `url(#${faceClip})` });
-    const faceShade = el('ellipse', { cx: 40, cy: 0, rx: 30, ry: 70, fill: 'rgba(40,20,60,0.18)', filter: 'url(#blur6)' }, faceLight);
+    // warm skin-tone form shadow, kept to the upper cheek/temple: never over the jaw, mouth or chin (a cool grey there reads as stubble)
+    const faceShade = el('ellipse', { cx: 40, cy: -18, rx: 20, ry: 30, fill: 'rgba(150,70,50,0.16)', filter: 'url(#blur6)' }, faceLight);
     const faceRim = el('ellipse', { cx: -48, cy: 0, rx: 8, ry: 60, fill: 'rgba(255,238,205,0.30)', filter: 'url(#blur6)' }, faceLight);
     let feat;
     const eyeColor = o.eyeColor || '#4a3226';
@@ -275,7 +276,7 @@
         // lighting: dir = -1 light from screen-left, +1 from right (world space)
         const Lt = Object.assign({ dir: -0.6, shade: 0.2, rim: 0.3 }, S.LIGHT || {}, st.light || {});
         const ld = Lt.dir * flip; // into local space
-        faceShade.setAttribute('cx', -ld * 46 + turn * 10); faceShade.setAttribute('opacity', Lt.shade / 0.2 * Math.min(1, Math.abs(ld) + 0.3));
+        faceShade.setAttribute('cx', -ld * 52 + turn * 10); faceShade.setAttribute('opacity', Math.min(0.9, Lt.shade / 0.2 * Math.min(1, Math.abs(ld) + 0.3)));
         faceRim.setAttribute('cx', ld * 48); faceRim.setAttribute('opacity', Lt.rim / 0.3 * Math.min(1, Math.abs(ld) + 0.2));
         if (Lt.rimColor) faceRim.setAttribute('fill', Lt.rimColor);
         torShade.setAttribute('cx', -ld * 70); torShade.setAttribute('opacity', Lt.shade / 0.2 * Math.min(1, Math.abs(ld) + 0.3));
