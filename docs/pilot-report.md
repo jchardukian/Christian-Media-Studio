@@ -6,8 +6,8 @@ Date: 2026-12-03 · Authorization: $0 pilot · Status: **content complete, await
 
 | Item | Location | Spec |
 |---|---|---|
-| Long-form video | `deliverables/longform.mp4` (sent to owner; not in git, >100 MB) | 1920×1080, 30 fps, H.264 (CRF 21) + AAC 192k, 9:33 (573.1 s), 187 MB |
-| Short | `deliverables/short.mp4` | 1080×1920, 30 fps, H.264 + AAC 192k, 51.3 s, 23 MB |
+| Long-form video | `deliverables/longform.mp4` (sent to owner; not in git, >100 MB) | 1920×1080, 30 fps, H.264 (CRF 21) + AAC 192k, 9:59 (598.8 s), 195 MB (v2, after round-3 script fixes; v1 was 9:33) |
+| Short | `deliverables/short.mp4` | 1080×1920, 30 fps, H.264 + AAC 192k, 53.6 s, 23 MB (v2, new hook) |
 | Thumbnails ×3 | `deliverables/thumbnails/*.jpg` | 1280×720 JPG |
 | Titles, descriptions, tags, chapters, sources, disclosure | `episodes/ep001/publish.md` | |
 | Script (verified) | `episodes/ep001/script.json`, `short.json` | 36 + 2 quotations verified verbatim |
@@ -79,7 +79,7 @@ Minimum reusable library built for this episode:
 |---|---|---|
 | Scripture wording | `tools/scripture.py` verifies every `[[REF]]` quote against the local WEB text | 36 long-form + 2 Short quotations, all verbatim |
 | Contextual accuracy | independent review agent, then fixes (`docs/editorial-review-ep001.md`) | all must-fix / should-fix items applied |
-| Pronunciation / intelligibility | Whisper small.en on the **final mix** (music + SFX included) vs script | long-form 2.0% word error over 1,403 words; Short 7.4% over 136. Almost all are numerals written as digits. **Exception: "Leah" transcribed as "Lee" five times; the name may be clipped. Listen and check.** |
+| Pronunciation / intelligibility | Whisper small.en on the **final mix** (music + SFX included) vs script | v2 long-form 0.7% word error over 1,483 words (v1: 2.0% over 1,403); Short 7.4% over 136. Almost all are numerals written as digits. **Exception: "Leah" transcribed as "Lee" five times; the name may be clipped. Listen and check.** |
 | Speech vs background | RMS of mix during speech vs pauses | long-form speech 8.9 dB above the background in pauses; Short 6.6 dB |
 | Loudness / peaks | ffmpeg ebur128 | see §5; within YouTube targets |
 | Duration / pacing (numeric) | timings | 9:33 long-form at ~147 wpm; Short 51.3 s |
