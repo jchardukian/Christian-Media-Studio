@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"EB Garamond";src:url("../assets/fonts/EBGaramond[wght].ttf");font-style:normal;font-weight:400 800}
+@font-face{font-family:"EB Garamond";src:url("../assets/fonts/EBGaramond-Italic[wght].ttf");font-style:italic;font-weight:400 800}
+@font-face{font-family:"Fraunces";src:url("../assets/fonts/Fraunces[SOFT,WONK,opsz,wght].ttf");font-weight:100 900}
+@font-face{font-family:"Nunito";src:url("../assets/fonts/Nunito[wght].ttf");font-weight:200 1000}
+html,body{margin:0;background:#000;overflow:hidden}
+svg{display:block}
+</style></head>
+<body>
+<div style="font-family:'EB Garamond';font-style:italic;position:absolute;opacity:0">a<b style="font-family:Fraunces">a</b><b style="font-family:Nunito">a</b></div>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+const q = new URLSearchParams(location.search);
+window.STAGE = { w: +(q.get('w') || 1920), h: +(q.get('h') || 1080) };
+const sv = document.getElementById('stage');
+sv.setAttribute('width', STAGE.w); sv.setAttribute('height', STAGE.h);
+sv.setAttribute('viewBox', `0 0 ${STAGE.w} ${STAGE.h}`);
+</script>
+<script src="lib/core.js"></script>
+<script src="lib/characters.js"></script>
+<script src="lib/env.js"></script>
+<script src="lib/cards.js"></script>
+<script>
+window.loadEpisode = async function (scenesUrl, timings, extra) {
+  window.TIMINGS = timings; window.EXTRA = extra || {};
+  await document.fonts.ready;
+  await Promise.all([...document.fonts].map(f => f.load().catch(() => 0)));
+  S.init();
+  await new Promise((res, rej) => { const s = document.createElement('script'); s.src = scenesUrl; s.onload = res; s.onerror = rej; document.body.appendChild(s); });
+  return { duration: window.EPISODE_DURATION || 0, scenes: S.scenes.length };
+};
+</script>
+</body></html>

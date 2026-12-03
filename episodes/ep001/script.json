@@ -1,0 +1,319 @@
+{
+ "episode": "ep001",
+ "working_title": "How to Forgive Someone Who Never Said Sorry",
+ "translation": "World English Bible (engwebp edition, public domain)",
+ "voice": "kokoro:bm_george",
+ "beats": [
+  {
+   "id": "b01",
+   "scene": "night",
+   "kind": "commentary",
+   "text": "It's two in the morning, and a woman we'll call Anna is having an argument. The other person isn't in the room. She hasn't spoken to them in three years. But here it is again: the same conversation, replayed, rewritten, and won, one more time."
+  },
+  {
+   "id": "b02",
+   "scene": "night",
+   "kind": "commentary",
+   "text": "Three years ago, Anna's closest friend, Leah, shared something Anna had told her in confidence. It spread. It cost Anna a job she loved. And Leah never apologized. Not once."
+  },
+  {
+   "id": "b03",
+   "scene": "night",
+   "kind": "commentary",
+   "text": "Maybe you have a name like that. Someone who hurt you, and simply moved on. No apology. No explanation. And you've been told, as a Christian, that you're supposed to forgive them. But how do you forgive someone who never even said sorry?"
+  },
+  {
+   "id": "b04",
+   "scene": "title",
+   "kind": "commentary",
+   "text": "Jesus was once asked how far forgiveness has to go. And he answered it with a story about a debt so large it's almost absurd. Once you see the numbers, forgiveness starts to look very different."
+  },
+  {
+   "id": "b05",
+   "scene": "stones",
+   "kind": "commentary",
+   "text": "First, let's be honest about what unforgiveness feels like. It doesn't usually feel like hatred. It feels like carrying something. Every time the memory comes back, you pick it up again and add a little weight. You rehearse what they did. You imagine what you should have said."
+  },
+  {
+   "id": "b06",
+   "scene": "stones",
+   "kind": "commentary",
+   "text": "And the strange thing is, the person who hurt you isn't carrying any of it. You are."
+  },
+  {
+   "id": "b07",
+   "scene": "peter",
+   "kind": "scripture",
+   "text": "In Matthew chapter eighteen, Peter comes to Jesus with a question that sounds very reasonable. [[MAT 18:21|Lord, how often shall my brother sin against me, and I forgive him? Until seven times?]]",
+   "cards": [
+    {
+     "ref": "MAT 18:21",
+     "text": "Lord, how often shall my brother sin against me, and I forgive him? Until seven times?"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "scene": "peter",
+   "kind": "commentary",
+   "text": "Seven times is generous. Most of us would stop well before seven. But Jesus answers, [[MAT 18:22|I don’t tell you until seven times, but, until seventy times seven.]]",
+   "cards": [
+    {
+     "ref": "MAT 18:22",
+     "text": "I don’t tell you until seven times, but, until seventy times seven."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "scene": "peter",
+   "kind": "context",
+   "text": "Many modern translations read seventy-seven times. Either way, the point isn't a number you keep track of. If you're counting, you've missed what Jesus is saying. And to show why, he tells a story."
+  },
+  {
+   "id": "b10",
+   "scene": "king",
+   "kind": "scripture",
+   "text": "A king decides to settle accounts with his servants. One servant is brought in who owes him, [[MAT 18:24|ten thousand talents]]. He can't pay. So the king orders that he, his family, and everything he owns be sold to cover the debt.",
+   "cards": [
+    {
+     "ref": "MAT 18:24",
+     "text": "ten thousand talents"
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "scene": "math",
+   "kind": "context",
+   "text": "Now, here's where the numbers matter. A talent wasn't a coin. It was a huge unit of money, roughly six thousand denarii. And a denarius was about a day's pay for a laborer. Elsewhere in Matthew, workers are hired [[MAT 20:2|for a denarius a day]].",
+   "cards": [
+    {
+     "ref": "MAT 20:2",
+     "text": "for a denarius a day"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "scene": "math",
+   "kind": "context",
+   "text": "So ten thousand talents is around sixty million days of wages. If you worked every single day, it would take you more than one hundred and sixty thousand years to earn it. Jesus' first listeners would likely have laughed, or gasped. This isn't a debt anyone could pay. That's the point."
+  },
+  {
+   "id": "b13",
+   "scene": "release",
+   "kind": "scripture",
+   "text": "The servant falls to his knees and begs, [[MAT 18:26|Lord, have patience with me, and I will repay you all!]] It's an impossible promise. And the king doesn't even ask for a payment plan. [[MAT 18:27|The lord of that servant, being moved with compassion, released him and forgave him the debt.]]",
+   "cards": [
+    {
+     "ref": "MAT 18:26",
+     "text": "Lord, have patience with me, and I will repay you all!"
+    },
+    {
+     "ref": "MAT 18:27",
+     "text": "being moved with compassion, released him and forgave him the debt."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "scene": "release",
+   "kind": "commentary",
+   "text": "All of it. Gone. The servant walks out of that room a free man."
+  },
+  {
+   "id": "b15",
+   "scene": "choke",
+   "kind": "scripture",
+   "text": "And then, on his way out, he finds a fellow servant who owes him one hundred denarii. That's real money, roughly three or four months of wages. But next to what he was just forgiven, it's almost nothing. And [[MAT 18:28|he grabbed him and took him by the throat, saying, ‘Pay me what you owe!’]]",
+   "cards": [
+    {
+     "ref": "MAT 18:28",
+     "text": "Pay me what you owe!"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "scene": "choke",
+   "kind": "scripture",
+   "text": "The second servant falls down and begs with almost the same words. [[MAT 18:29|Have patience with me, and I will repay you!]] But the first servant refuses, and has him thrown into prison until he pays.",
+   "cards": [
+    {
+     "ref": "MAT 18:29",
+     "text": "Have patience with me, and I will repay you!"
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "scene": "contrast",
+   "kind": "scripture",
+   "text": "When the king hears about it, he calls the first servant back. [[MAT 18:33|Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?]]",
+   "cards": [
+    {
+     "ref": "MAT 18:33",
+     "text": "Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "scene": "contrast",
+   "kind": "commentary",
+   "text": "The story ends with a sobering warning: Jesus says the Father will treat the unforgiving the same way, and that forgiveness must come from the heart. This is not a small side issue in his teaching. But notice, the story doesn't say the hundred denarii didn't matter. The debt was real. The story is about scale. The man who had been forgiven a mountain couldn't release a far smaller debt."
+  },
+  {
+   "id": "b19",
+   "scene": "contrast",
+   "kind": "commentary",
+   "text": "That's where Christian forgiveness starts. Not with pretending you weren't hurt, but with remembering how much you have been forgiven. As the letter to the Ephesians puts it, [[EPH 4:32|forgiving each other, just as God also in Christ forgave you.]]",
+   "cards": [
+    {
+     "ref": "EPH 4:32",
+     "text": "forgiving each other, just as God also in Christ forgave you."
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "scene": "notlist",
+   "kind": "commentary",
+   "text": "So, what does forgiveness actually mean? Christians across many traditions are careful to say what it is not. Forgiveness is not pretending it didn't hurt. The king in the story didn't pretend there was no debt. He looked at the full amount, and then he released it."
+  },
+  {
+   "id": "b21",
+   "scene": "notlist",
+   "kind": "commentary",
+   "text": "Forgiveness is not saying what they did was okay. It doesn't mean trusting them again, or staying anywhere you aren't safe. And it doesn't mean you'll forget. You may remember it for the rest of your life. Forgiveness is a decision about the debt, not a memory wipe."
+  },
+  {
+   "id": "b22",
+   "scene": "handover",
+   "kind": "scripture",
+   "text": "One of the clearest pictures comes from Paul's letter to the Romans. [[ROM 12:19|Don’t seek revenge yourselves, beloved, but give place to God’s wrath. For it is written, “Vengeance belongs to me; I will repay, says the Lord.”]]",
+   "cards": [
+    {
+     "ref": "ROM 12:19",
+     "text": "Don’t seek revenge yourselves, beloved, but give place to God’s wrath."
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "scene": "handover",
+   "kind": "commentary",
+   "text": "Paul isn't telling us that wrongs don't matter. He's saying revenge belongs to God, not to us. That doesn't rule out telling the truth, or seeking protection. And in the very next verses, he says to overcome evil with good. Forgiveness is taking the record of what they owe you out of your own hands, and placing it in God's."
+  },
+  {
+   "id": "b24",
+   "scene": "cross",
+   "kind": "scripture",
+   "text": "But what about when they never apologize? Here, Jesus himself is the example. As he was being crucified, by people who were not sorry at all, he prayed, [[LUK 23:34|Father, forgive them, for they don’t know what they are doing.]]",
+   "cards": [
+    {
+     "ref": "LUK 23:34",
+     "text": "Father, forgive them, for they don’t know what they are doing."
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "scene": "cross",
+   "kind": "scripture",
+   "text": "And in Mark's gospel, Jesus tells his followers, [[MAR 11:25|Whenever you stand praying, forgive, if you have anything against anyone]]. Notice, there's no condition there about the other person apologizing first.",
+   "cards": [
+    {
+     "ref": "MAR 11:25",
+     "text": "Whenever you stand praying, forgive, if you have anything against anyone"
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "scene": "cross",
+   "kind": "context",
+   "text": "To be fair, Scripture also talks about repentance. In Luke seventeen, Jesus says, [[LUK 17:3|If your brother sins against you, rebuke him. If he repents, forgive him.]]. Christians have thought carefully about how these fit together. A common way to understand it is this: you can release the debt in your heart on your own, but full reconciliation takes two people. Paul says, [[ROM 12:18|If it is possible, as much as it is up to you, be at peace with all men.]] As much as it is up to you. Some of it isn't.",
+   "cards": [
+    {
+     "ref": "LUK 17:3",
+     "text": "If your brother sins against you, rebuke him. If he repents, forgive him."
+    },
+    {
+     "ref": "ROM 12:18",
+     "text": "If it is possible, as much as it is up to you, be at peace with all men."
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "scene": "steps",
+   "kind": "commentary",
+   "text": "So what does this look like on an ordinary Tuesday? Here are four practical steps. They're not a formula. Think of them as handles to hold onto."
+  },
+  {
+   "id": "b28",
+   "scene": "step1",
+   "kind": "commentary",
+   "text": "One. Name the debt. Be specific. Write down what they did and what it cost you. The king knew the exact amount. You can't release a debt you refuse to look at."
+  },
+  {
+   "id": "b29",
+   "scene": "step2",
+   "kind": "commentary",
+   "text": "Two. Hand it over. In prayer, tell God plainly: this is what they owe me, and I'm giving it to you. The first letter of Peter says that when Jesus suffered, he [[1PE 2:23|committed himself to him who judges righteously]]. You're not giving up on justice. You're refusing to carry revenge yourself.",
+   "cards": [
+    {
+     "ref": "1PE 2:23",
+     "text": "committed himself to him who judges righteously"
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "scene": "step3",
+   "kind": "commentary",
+   "text": "Three. Pray for them. Jesus said, [[MAT 5:44|pray for those who mistreat you and persecute you]]. At first, that prayer might be one sentence through gritted teeth. That's okay. It still counts.",
+   "cards": [
+    {
+     "ref": "MAT 5:44",
+     "text": "pray for those who mistreat you and persecute you"
+    }
+   ]
+  },
+  {
+   "id": "b31",
+   "scene": "step4",
+   "kind": "commentary",
+   "text": "Four. Expect to do it again. When the memory comes back tomorrow, and it probably will, that doesn't mean you failed. It means it's time to release it again. In the same spirit, forgiveness can mean releasing the same wound, over and over, until it loosens its grip."
+  },
+  {
+   "id": "b32",
+   "scene": "resolution",
+   "kind": "commentary",
+   "text": "Anna did this. Not all at once. She wrote it down. She prayed one honest sentence for Leah, and then another. Some nights, the old argument still started up. And each time, she handed it back."
+  },
+  {
+   "id": "b33",
+   "scene": "resolution",
+   "kind": "commentary",
+   "text": "She and Leah aren't close again. That may never happen, and that's not entirely up to her. But months later, when Leah's name appeared on her screen, Anna noticed something. The weight was lighter. She wasn't carrying it anymore."
+  },
+  {
+   "id": "b34",
+   "scene": "ending",
+   "kind": "commentary",
+   "text": "Forgiveness doesn't change what happened. It changes who's holding the debt. If a name came to mind while you were watching, maybe take one minute today. Name what it cost you, and hand it over. As Colossians puts it, [[COL 3:13|even as Christ forgave you, so you also do.]]",
+   "cards": [
+    {
+     "ref": "COL 3:13",
+     "text": "even as Christ forgave you, so you also do."
+    }
+   ]
+  }
+ ],
+ "review": {
+  "contextual_review": "independent reviewer pass, 2026-12-03; all must-fix and should-fix items applied (see docs/editorial-review.md)"
+ }
+}

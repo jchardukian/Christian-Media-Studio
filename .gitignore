@@ -1,0 +1,6 @@
+.cache/
+node_modules/
+episodes/*/build/
+*.parts/
+deliverables/*.mp4
+__pycache__/

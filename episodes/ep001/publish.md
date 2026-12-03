@@ -1,0 +1,78 @@
+# ep001 — Publishing materials (DRAFT — not published)
+
+Status: pilot. No channel exists; nothing has been uploaded. Owner approval required before any publishing.
+
+## Long-form
+
+**Recommended title (A/B candidates)**
+
+1. How to Forgive Someone Who Never Said Sorry (Jesus' Math Will Surprise You) — *recommended*
+2. What Jesus Said About Forgiving People Who Never Apologize
+3. The Debt No One Could Pay: Jesus on Forgiveness (Matthew 18 Explained)
+
+Rationale: pairs a high-felt-need "how to" (a category BibleFix performs well in) with a curiosity element (the parable's numbers). Avoids promise language ("God will heal you", "life-changing results").
+
+**Thumbnail options** (`deliverables/thumbnails/`)
+
+| File | Concept | Pairs best with title |
+|---|---|---|
+| `thumb_A_never_said_sorry.jpg` | Emotional close-up: Anna, phone showing Leah's name, "NEVER SAID SORRY?" | 1 or 2 |
+| `thumb_B_10000_vs_100.jpg` | Coin mountain vs small pouch, "10,000 vs 100" | 1 or 3 |
+| `thumb_C_forgiven_first.jpg` | The unforgiving servant grabbing his fellow servant under the king's shadow, "HE WAS FORGIVEN FIRST" | 3 |
+
+Suggested launch test: A vs B (YouTube "Test & Compare" once the channel exists).
+
+**Description**
+
+> Someone hurt you, and they never apologized. As a Christian, you've been told to forgive — but how do you forgive someone who never said sorry?
+>
+> In Matthew 18, Peter asks Jesus how many times he has to forgive. Jesus answers with a story about a servant who owed a king ten thousand talents — a debt so large it would take more than 160,000 years of wages to repay. In this video we walk through the parable, the history behind the numbers, what forgiveness is (and isn't), and four practical steps for releasing a debt that may never be repaid.
+>
+> 0:00 Someone who never said sorry
+> 1:05 What unforgiveness feels like
+> 1:31 The question Peter asked
+> 2:13 The unpayable debt (the math)
+> 3:08 Forgiven… then demanding
+> 4:06 The point of the story
+> 5:00 What forgiveness is not
+> 5:37 "Vengeance belongs to me"
+> 6:15 When they never apologize
+> 7:18 Four handles to hold onto
+> 8:40 Anna's story
+>
+> Scripture quotations are from the World English Bible (public domain).
+> Anna and Leah are an illustrative story, not real people.
+> This channel is not a church or a pastor. For guidance on your own situation, talk with a trusted pastor, priest, or counselor. If you are in an unsafe situation, forgiveness does not require you to stay there — please contact local emergency services or a domestic-abuse helpline.
+>
+> Scriptures referenced: Matthew 18:21–35, Matthew 20:2, Ephesians 4:32, Romans 12:17–19, Luke 23:34, Mark 11:25, Luke 17:3, 1 Peter 2:23, Matthew 5:44, Colossians 3:13.
+>
+> Narration: synthetic voice. Illustrations, animation and music: original.
+
+*(Chapter timestamps must be regenerated from the final timings before upload — see `build/narration_timings.json`; the values above match the current 9:33 cut.)*
+
+**Tags**: forgiveness, how to forgive, forgive someone who hurt you, bible forgiveness, matthew 18, parable of the unforgiving servant, seventy times seven, christian living, bible study, forgive without apology
+
+**Disclosure settings** (per YouTube Help 14328491, "altered or synthetic content"): the video is animated and clearly unrealistic, so the *altered/synthetic* checkbox is **not** required by the published examples. We still disclose the synthetic narration in the description (above) as a trust measure. Re-check the policy page at upload time.
+
+**Category**: Education (or Nonprofits & Activism). **Audience**: not made for kids.
+
+## Short
+
+**Title**: Jesus Hid a Math Problem in This Story #shorts
+Alt: 10,000 Talents vs 100 Denarii — Jesus' Forgiveness Math
+
+**Description**:
+> A servant owed a king 10,000 talents — about 60 million days of wages. The king forgave all of it. Then that servant choked a man over 100 denarii. (Matthew 18:21–35, World English Bible.)
+> Full video: How to Forgive Someone Who Never Said Sorry → [link to long-form once published]
+
+**Related video link**: set the Short's "Related video" to the long-form.
+
+## Source references (for the description / pinned comment)
+
+| Claim in video | Source |
+|---|---|
+| All Scripture text | World English Bible, engwebp edition (eBible.org), public domain; local copy `data/bible/engwebp_vpl.txt` |
+| Talent ≈ 6,000 denarii; talent is a unit of weight | Standard reference value (e.g. the ESV Study Bible / NIV Study Bible notes on Matt 18:24; any Bible dictionary entry "talent"). Stated in video as "roughly". |
+| Denarius ≈ a day's wage for a laborer | Matthew 20:2 (cited on screen) |
+| 10,000 talents ≈ 60,000,000 days ≈ 164,000 years | Arithmetic: 10,000 × 6,000 = 60,000,000; ÷ 365 = 164,384 |
+| "Many modern translations read seventy-seven times" | NIV, NRSV, ESV read "seventy-seven"; KJV/WEB read "seventy times seven" |
