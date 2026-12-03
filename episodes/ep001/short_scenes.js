@@ -24,16 +24,20 @@
   const headline = (p, text, y, size = 84, color = '#fbf3e4') => S.title(p, { text, x: 540, y, size, maxW: 940, color });
 
   scene('hook', ({ L, D }) => {
+    // opening surprise: frame starts on one small man, then the camera rises up a mountain of coins he owes
     const bg = L(0.2), mid = L(1);
     S.rect(bg.g, -300, -300, 1700, 2600, '#1b2340'); const st = S.stars(bg.g, 90, 5, [-200, -200, 1300, 1400]);
-    const led = S.ledger(mid.g, 540, 1080, 1.4, '10,000 talents');
-    const q = el('text', { x: 840, y: 860, 'font-family': 'Fraunces', 'font-weight': 800, 'font-size': 220, fill: '#f2c14e', 'text-anchor': 'middle', text: '?' }, mid.g);
-    const h = headline(mid.g, 'A debt that would take 164,000 years to repay', 420, 92);
+    el('ellipse', { cx: 540, cy: 1100, rx: 700, ry: 600, fill: '#f2b44e', opacity: 0.35, filter: 'url(#blur6)' }, bg.g);
+    S.rect(mid.g, -400, 1500, 1900, 900, '#2a2a44');
+    const mtn = g(mid.g, { transform: 'translate(540,1510)' }); S.coinMountain(mtn, 1300, 1150, 4);
+    const man = S.person(mid.g, CAST.s1);
+    const h = headline(mid.g, 'A debt that would take 164,000 years to repay', 300, 92);
     return u => {
-      st.update(u); S.camera([bg, mid], { x: 0, y: 0, z: kf(u, [[0, 1.12], [D, 1.0]]) });
-      const a = ramp(u, 0, 0.5, 'back'); led.g.setAttribute('transform', `translate(540,1080) scale(${1.4 * a + 0.001}) rotate(${-6 + 4 * Math.sin(u)})`);
-      q.setAttribute('opacity', ramp(u, 1.2, 1.6)); q.setAttribute('transform', `rotate(${Math.sin(u * 3) * 6},840,800)`);
-      h.update(u, 99, 0.12);
+      st.update(u);
+      const rise = ease.inOut(inv(0.15, 2.0, u));
+      S.camera([bg, mid], { x: 0, y: 640 - rise * 640, z: 1.9 - rise * 0.9 });
+      man.update(u, { x: 540, y: 1520, scale: 0.6, pose: u < 1.1 ? S.POSE.idle : S.POSE.cover, expr: u < 0.7 ? { ...S.EXPR.neutral, lookY: -2 } : { ...S.EXPR.surprised, lookY: -8 }, turn: 0.15, light: { dir: 0, shade: 0.2, rim: 0.6, rimColor: 'rgba(255,210,120,0.7)' } });
+      h.update(u - 0.9, 99, 0.12);
     };
   }, 0.0);
 
@@ -133,7 +137,11 @@
     return u => {
       rays.update(u);
       S.camera([bg, far, mid], { x: 0, y: kf(u, [[0, 60], [D, -20]]), z: 1 });
-      anna.update(u, { x: 540, y: 1430, scale: 0.75, pose: S.POSE.open, expr: S.EXPR.relieved });
+      // acting: eyes shut, deep breath, then she lifts her face to the light and opens her arms
+      const AX = [[0, { ...S.EXPR.tearful, eye: 0.12 }], [1.4, { ...S.EXPR.relieved, lookY: -4 }], [3.0, { ...S.EXPR.smile, lookY: -5 }]];
+      const AP = [[0, 'cover'], [1.2, { ...S.POSE.relaxed }], [2.6, 'open']];
+      anna.update(u, { x: 540, y: 1430, scale: 0.75, pose: S.poseAt(u, AP, 0.9), expr: S.exprAt(u, AX, 1.0), nod: u > 1.0 && u < 2.2 ? -0.5 : 0,
+        light: { dir: 0, shade: 0.15, rim: 0.7, rimColor: 'rgba(255,214,150,0.8)' } });
       h.update(u - sent('h6', 1, -0.2), 99, 0.12);
       cta.update(u - tcta, 540, 760, 99); if (u < tcta) cta.g.setAttribute('opacity', 0);
     };

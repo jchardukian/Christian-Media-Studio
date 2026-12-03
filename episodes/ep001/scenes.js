@@ -40,7 +40,11 @@
     king: { era: 'ancient', skin: '#d9a07a', hair: 'short', hairColor: '#3b2a22', beard: '#3b2a22', robe: '#6b4a6e', mantle: '#d9a93a', sash: '#d9a93a', crown: true, seed: 11 },
     s1: { era: 'ancient', skin: '#b67a52', hair: 'wrap', hairColor: '#c9b48e', band: '#7a5a3a', robe: '#7c8aa0', sash: '#4e5870', seed: 13 },
     s2: { era: 'ancient', skin: '#8a5636', hair: 'bald', hairColor: '#2a1d1a', beard: '#2a1d1a', robe: '#a68f6a', sash: '#6b5236', seed: 15 },
+    wife: { era: 'ancient', skin: '#b67a52', hair: 'wrap', hairColor: '#6b4a6e', band: '#4e3a5a', robe: '#8fae8b', sash: '#5e7d5a', seed: 31 },
+    child: { era: 'ancient', skin: '#b67a52', hair: 'short', hairColor: '#2a1d1a', robe: '#d9c39a', sash: '#a9503a', seed: 33 },
+    guard: { era: 'ancient', skin: '#a86c47', hair: 'wrap', hairColor: '#8e3b3b', band: '#3b2a22', robe: '#8e3b3b', sash: '#3b2a22', seed: 21 },
   };
+  const PAL_LIGHT = { dir: -0.7, shade: 0.26, rim: 0.42, rimColor: 'rgba(255,226,160,0.5)' };
 
   // ---- scene helper ----
   function scene(id, build, opt = {}) {
@@ -61,6 +65,7 @@
           return { ct, card: S.scriptureCard(cardLayer, Object.assign({ text: ct.c.text, pretty: PRETTY(ct.c.ref) }, pos)) };
         });
         return (u) => {
+          S.LIGHT = opt.light || null;
           upd(u);
           let dimv = 0;
           for (const { ct, card } of cards) {
@@ -81,9 +86,11 @@
     // blanket in front of her legs
     const blanket = el('path', { d: 'M420,640 C560,600 760,600 900,630 L1290,640 L1290,800 L420,800Z', fill: '#7c8fb8', filter: 'url(#paperShadow)' }, mid.g);
     el('path', { d: 'M460,700 C640,680 900,690 1270,700', stroke: 'rgba(255,255,255,0.15)', 'stroke-width': 6, fill: 'none' }, mid.g);
-    // phone in hand (glow)
-    let phoneGlow;
-    anna.hold('R', pg => { phoneGlow = el('circle', { cx: 0, cy: -10, r: 150, fill: S.radGrad([[0, '#a8d4ff', 0.45], [1, '#a8d4ff', 0]]) }, pg); S.rect(pg, -16, -34, 32, 54, '#141828', { rx: 6 }); S.rect(pg, -12, -30, 24, 46, '#cfe6ff', { rx: 3 }); });
+    el('path', { d: 'M520,650 C600,700 640,760 620,800 M980,640 C1020,700 1100,740 1150,800', stroke: 'rgba(20,24,60,0.25)', 'stroke-width': 8, fill: 'none' }, mid.g);
+    // phone in hand (glow lights her face from below)
+    let phoneGlow, screen;
+    anna.hold('R', pg => { phoneGlow = el('circle', { cx: 0, cy: -10, r: 170, fill: S.radGrad([[0, '#a8d4ff', 0.5], [1, '#a8d4ff', 0]]) }, pg); S.rect(pg, -16, -34, 32, 54, '#141828', { rx: 6 }); screen = S.rect(pg, -12, -30, 24, 46, '#cfe6ff', { rx: 3 }); });
+    const faceGlow = el('ellipse', { cx: 0, cy: 0, rx: 70, ry: 60, fill: S.radGrad([[0, '#bfe0ff', 0.32], [1, '#bfe0ff', 0]]), style: 'mix-blend-mode:screen' }, mid.g);
     // thought bubble with mini replay
     const bub = S.bubble(fg.g, 0, 0, 520, 330);
     const mA = S.person(bub.inner, CAST.anna), mL = S.person(bub.inner, CAST.leah);
@@ -95,23 +102,35 @@
     el('text', { x: 0, y: 30, 'text-anchor': 'middle', 'font-family': 'Nunito', 'font-weight': 800, 'font-size': 26, fill: '#fbf3e4', text: 'DESK' }, job);
     const title = S.title(ui.g, { text: 'Someone who never said sorry', x: 960, y: 930, size: 64, weight: 700 });
     const tA = at('b01'), tB = at('b02'), tC = at('b03');
+    const s = (b, i, o = 0) => sent(b, i, o);
+    // performance: expression and pose keyed to the narration, blended
+    const EX = [[0, { ...S.EXPR.worried, lookY: 4, lookX: 1 }], [s('b01', 2), { ...S.EXPR.thinking, lookX: 5, lookY: -1 }], [s('b01', 3), { ...S.EXPR.sad, lookY: 3 }],
+      [s('b01', 4), { ...S.EXPR.stern, lookX: 3 }], [s('b01', 4, 3.6), { ...S.EXPR.angry, lookX: 2 }], [s('b01', 4, 5.6), { ...S.EXPR.stern, mouth: 0.25, lidTilt: -3 }],
+      [tB - 0.4, { ...S.EXPR.sad, lookY: 4 }], [s('b02', 1), { ...S.EXPR.hurt, lookY: 4 }], [s('b02', 2), { ...S.EXPR.tearful, lookY: 2, lookX: 2 }],
+      [s('b02', 3), { ...S.EXPR.tearful, lookX: 6, lookY: -2 }], [tC, { ...S.EXPR.sad, lookX: 2, lookY: 1, tear: 0.6 }], [s('b03', 4), { ...S.EXPR.worried, lookX: 4, lookY: -2 }]];
+    const PO = [[0, 'phone'], [s('b01', 4, 0.4), { ...S.POSE.phone, ls: 24, le: 40, lh: 'fist' }], [s('b01', 4, 6.2), 'phone'], [s('b02', 3), 'chest'], [s('b03', 4), { ...S.POSE.chest, tilt: 2 }]];
+    const TURN = [[0, 0.25], [s('b01', 2), 0.45], [s('b01', 3), 0.2], [s('b02', 3), 0.55, 'inOut'], [tC, 0.4], [D, 0.5]];
     return (u) => {
-      H.stars.update(u);
-      const cam = kf(u, [[0, { x: 140, y: 40, z: 1.0 }], [tB - 1, { x: 60, y: -10, z: 1.22 }, 'inOut'], [tC, { x: 120, y: -40, z: 1.18 }], [tC + 8, { x: 220, y: -40, z: 1.32 }], [D, { x: 280, y: -60, z: 1.38 }]]);
+      H.stars.update(u); H.beamMotes.update(u);
+      const cam = kf(u, [[0, { x: 120, y: 20, z: 1.08 }], [tB - 1, { x: 40, y: -20, z: 1.25 }, 'inOut'], [s('b02', 3), { x: 20, y: -40, z: 1.32 }],
+        [tC, { x: -110, y: -90, z: 1.6 }], [tC + 6, { x: -150, y: -95, z: 2.1 }], [D, { x: -158, y: -95, z: 2.3 }]]);
       S.camera([bg, mid, fg], cam);
-      // Anna sitting up in bed holding phone
-      const ex = u < tB ? (u < 6 ? 'worried' : 'stern') : u < tC ? 'hurt' : 'sad';
-      anna.update(u, { x: 720, y: 790, scale: 1.0, pose: S.POSE.phone, expr: Object.assign({}, S.EXPR[ex], { lookX: 2, lookY: 3 }), turn: 0.3 });
-      const glow = 0.75 + 0.25 * Math.sin(u * 3);
+      const sigh = Math.exp(-Math.pow((u - s('b01', 3, 1.2)) / 0.9, 2)) + Math.exp(-Math.pow((u - s('b02', 4, 0.4)) / 0.9, 2));
+      const ex = S.exprAt(u, EX, 0.7);
+      const muttering = u > s('b01', 4, 0.3) && u < s('b01', 4, 5.4);
+      anna.update(u, { x: 720, y: 790, scale: 1.0, pose: S.poseAt(u, PO, 0.8), expr: ex, turn: kf(u, TURN), talk: muttering, leanAdd: -3 * sigh, nod: sigh * 0.8 + (u > s('b02', 4) && u < tC ? 0.8 : 0), breath: 1 + sigh * 3,
+        light: { dir: 0.75, shade: 0.3, rim: 0.55, rimColor: 'rgba(185,205,255,0.6)' } });
+      const glow = 0.8 + 0.2 * Math.sin(u * 3);
       phoneGlow.setAttribute('opacity', 0.6 * glow);
+      screen.setAttribute('fill', muttering ? '#e9f3ff' : '#cfe6ff');
+      faceGlow.setAttribute('transform', `translate(${735},${425})`); faceGlow.setAttribute('opacity', u < s('b02', 3) ? 0.9 : 0.35);
       // bubble timing: replay argument (b01), confidence spreading (b02)
       const bOn = Math.min(ramp(u, 2.0, 2.8, 'out'), 1 - ramp(u, tC - 0.8, tC, 'sine'));
       bub.g.setAttribute('transform', `translate(${1170},${300}) scale(${0.2 + 0.8 * bOn})`); bub.g.setAttribute('opacity', bOn);
       const phase2 = u > tB;
-      // argument replay: two mini characters, Anna gesturing
       const loop = (u * 0.8) % 2;
-      mA.update(u, { x: -110, y: 130, scale: 0.42, pose: phase2 ? S.POSE.idle : (loop < 1 ? S.POSE.point : S.POSE.open), expr: phase2 ? S.EXPR.hurt : S.EXPR.angry, talk: !phase2 && u < tB - 0.5 });
-      mL.update(u, { x: 110, y: 130, scale: 0.42, flip: true, pose: phase2 ? S.POSE.chest : S.POSE.shrug, expr: phase2 ? S.EXPR.smile : S.EXPR.neutral, talk: phase2 });
+      mA.update(u, { x: -110, y: 130, scale: 0.42, pose: phase2 ? S.POSE.idle : (loop < 1 ? S.POSE.point : S.POSE.open), expr: phase2 ? S.EXPR.hurt : S.EXPR.angry, talk: !phase2 && u < tB - 0.5, turn: 0.5 });
+      mL.update(u, { x: 110, y: 130, scale: 0.42, flip: true, pose: phase2 ? S.POSE.chest : S.POSE.shrug, expr: phase2 ? S.EXPR.smile : { ...S.EXPR.neutral, mouth: -0.1 }, talk: phase2, turn: 0.5 });
       mA.root.setAttribute('opacity', phase2 ? ramp(u, sent('b02', 2, 0), sent('b02', 2, 0.8)) : 1);
       whisper.setAttribute('opacity', phase2 ? 1 - ramp(u, sent('b02', 2, -0.3), sent('b02', 2, 0.3)) : 0);
       listeners.forEach((f, i) => f.setAttribute('transform', `translate(${170 + i * 55},${130}) scale(${0.42})`));
@@ -227,24 +246,37 @@
 
   // =========================================================== 5. KING
   scene('king', ({ L, at, sent, D }) => {
-    const bg = L(0.4), mid = L(1), fg = L(1.3);
-    const H = S.palace([bg.g, mid.g]);
+    const bg = L(0.4), mid = L(1), fg = L(1.35);
+    const H = S.palace([bg.g, mid.g, fg.g]);
     const king = S.person(mid.g, CAST.king);
-    const guard = S.person(mid.g, { era: 'ancient', skin: '#a86c47', hair: 'wrap', hairColor: '#8e3b3b', robe: '#8e3b3b', sash: '#3b2a22', seed: 21 });
+    const guard = S.person(mid.g, CAST.guard), guard2 = S.person(mid.g, CAST.guard);
+    const wife = S.person(mid.g, CAST.wife), child = S.person(mid.g, CAST.child);
     const s1 = S.person(mid.g, CAST.s1);
     const led = S.ledger(fg.g, 0, 0, 1.0, '10,000 talents');
+    const t1 = sent('b10', 1), t2 = sent('b10', 2), t3 = sent('b10', 3);
+    const KX = [[0, { ...S.EXPR.stern, lookY: 3, lookX: -1 }], [t1 + 1.5, { ...S.EXPR.stern, lookX: 3, lookY: 1 }], [t2, { ...S.EXPR.stern, lookX: 4, lookY: 3, lidTilt: -3 }], [t3, { ...S.EXPR.angry, lookX: 3, lookY: 2 }]];
+    const KP = [[0, 'scroll'], [t1 + 1.5, { ...S.POSE.scroll, ls: -4, le: -50, rs: 8, re: 6, lh: 'hold' }], [t3, 'decree']];
+    const SX = [[0, S.EXPR.worried], [t2, { ...S.EXPR.hurt, lookX: 3, lookY: -3 }], [t3 + 1.2, { ...S.EXPR.tearful, lookX: -5, lookY: 0 }]];
     return (u) => {
-      S.camera([bg, mid, fg], kf(u, [[0, { x: -200, y: 40, z: 1.0 }], [D * 0.45, { x: 120, y: -20, z: 1.12 }], [D, { x: 200, y: -60, z: 1.25 }]]));
-      king.update(u, { x: 1400, y: 820, scale: 1.0, flip: true, pose: u < D * 0.5 ? S.POSE.scroll : S.POSE.point, expr: S.EXPR.stern, turn: 0.3 });
-      const walk = ramp(u, 0.3, 4.5, 'inOut');
-      guard.update(u, { x: 300 + walk * 520, y: 860 + Math.abs(Math.sin(u * 4.5)) * 6 * (1 - walk), scale: 1.0, pose: S.POSE.idle, expr: S.EXPR.stern });
-      const kneel = u > 5.2;
-      s1.update(u, { x: 430 + walk * 560, y: 870 + (kneel ? 0 : Math.abs(Math.sin(u * 4.5)) * 6 * (1 - walk)), scale: 1.0, kneel, pose: kneel ? S.POSE.beg : S.POSE.idle, expr: kneel ? S.EXPR.worried : S.EXPR.worried, turn: 0.4 });
+      H.flicker(u);
+      S.camera([bg, mid, fg], kf(u, [[0, { x: -220, y: 40, z: 1.0 }], [t2, { x: -40, y: 0, z: 1.12 }], [t3, { x: 60, y: -30, z: 1.2 }], [D, { x: 160, y: -70, z: 1.32 }]]));
+      king.update(u, { x: 1400, y: 820, scale: 1.0, flip: true, pose: S.poseAt(u, KP, 0.6), expr: S.exprAt(u, KX, 0.5), turn: 0.35, talk: u > t3 && u < t3 + 3.5, leanAdd: u > t3 ? -3 : 0, light: PAL_LIGHT });
+      const walk = ramp(u, 0.3, t2 - 0.6, 'inOut');
+      const step = (k, ph = 0) => Math.abs(Math.sin(u * 4.5 + ph)) * 7 * (k > 0 && k < 1 ? 1 : 0);
+      guard.update(u, { x: 260 + walk * 520, y: 860 - step(walk), scale: 1.0, pose: S.POSE.idle, expr: S.EXPR.stern, turn: 0.4, light: PAL_LIGHT });
+      const kneel = u > t2 + 0.3;
+      s1.update(u, { x: 400 + walk * 580, y: 870 - (kneel ? 0 : step(walk, 1)), scale: 1.0, kneel, pose: kneel ? (u > t3 + 1.2 ? S.POSE.plead : S.POSE.beg) : S.POSE.relaxed, expr: S.exprAt(u, SX, 0.6),
+        turn: u > t3 + 1.2 ? -0.4 : 0.45, flip: u > t3 + 1.2, talk: kneel && u < t3, light: PAL_LIGHT });
+      // family is brought in when the sale is ordered
+      const fam = ramp(u, t3 + 0.4, t3 + 3.4, 'out');
+      wife.update(u, { x: -120 + fam * 520, y: 875 - step(fam), scale: 0.92, pose: fam >= 1 ? S.POSE.cover : S.POSE.carry, expr: fam >= 1 ? S.EXPR.tearful : S.EXPR.worried, turn: 0.4, opacity: ramp(u, t3 + 0.4, t3 + 1), light: PAL_LIGHT });
+      child.update(u, { x: -40 + fam * 520, y: 880 - step(fam, 2), scale: 0.6, pose: S.POSE.reach, expr: S.EXPR.worried, turn: 0.5, opacity: ramp(u, t3 + 0.4, t3 + 1), light: PAL_LIGHT });
+      guard2.update(u, { x: -260 + fam * 480, y: 860 - step(fam, 1), scale: 1.0, pose: S.POSE.point, expr: S.EXPR.stern, turn: 0.4, opacity: ramp(u, t3 + 0.4, t3 + 1), light: PAL_LIGHT });
       const lo = ramp(u, sent('b10', 1, -0.6), sent('b10', 1, 0.3), 'back');
       led.g.setAttribute('transform', `translate(${1180},${380 + (1 - lo) * 60}) scale(${0.85 * lo + 0.001}) rotate(-4)`);
       led.g.setAttribute('opacity', lo);
     };
-  }, { card: { x: 960, y: 150, w: 900, size: 44 }, dim: 0 });
+  }, { card: { x: 960, y: 150, w: 900, size: 44 }, dim: 0, light: PAL_LIGHT });
 
   // =========================================================== 6. MATH
   scene('math', ({ L, at, sent, D }) => {
@@ -264,6 +296,9 @@
     const l3 = lineTxt(580, '10,000 talents', '60,000,000', 'days of wages');
     const l4 = lineTxt(800, 'working daily', '164,000+ years', 'to earn it');
     const big = g(mid.g); const mtn = g(big); S.coinMountain(mtn, 620, 520, 5);
+    // scale storytelling: one laborer at the foot of the debt, warm pool of light behind the pile
+    const glow = el('ellipse', { cx: 1590, cy: 700, rx: 520, ry: 420, fill: '#ffd27a', opacity: 0, filter: 'url(#blur6)' }, bg.g);
+    const wg = g(mid.g); const worker = S.person(wg, CAST.s1);
     const lab = S.label(mid.g, { text: 'unpayable', size: 40, bg: '#c8643b', fg: '#fbf3e4' });
     const c1 = at('b11') + 0.6, c2 = sent('b11', 2, 0), c3 = at('b12'), c4 = sent('b12', 1, 0), c5 = sent('b12', 3, 0);
     const counter = l3.tB, yrs = l4.tB;
@@ -276,6 +311,11 @@
       yrs.textContent = (y >= 164000 ? '164,000+' : y.toLocaleString('en-US')) + ' years';
       const m = ramp(u, c3, c5, 'out');
       mtn.setAttribute('transform', `translate(1590,${1100 - m * 220}) scale(${0.3 + 0.65 * m})`);
+      glow.setAttribute('opacity', 0.45 * m);
+      const wIn = ramp(u, c3 - 0.5, c3 + 1.5, 'out'), look = ramp(u, c4, c4 + 1.5);
+      worker.update(u, { x: 1230 + wIn * 120, y: 905, scale: 0.34, pose: look > 0.5 ? S.POSE.cover : S.POSE.idle, turn: 0.6 - look * 0.2,
+        expr: look > 0.3 ? { ...S.EXPR.hurt, lookX: 4, lookY: -6 } : { ...S.EXPR.worried, lookX: 5, lookY: -4 } });
+      wg.setAttribute('opacity', wIn);
       lab.update(u - c5, 1590, 470, 99); if (u < c5) lab.g.setAttribute('opacity', 0);
     };
   }, { card: { x: 1400, y: 880, w: 760, size: 40 }, cardFor: {}, dim: 0 });
@@ -283,7 +323,7 @@
   // =========================================================== 7. RELEASE
   scene('release', ({ L, at, sent, D }) => {
     const bg = L(0.4), mid = L(1), fg = L(1.3);
-    S.palace([bg.g, mid.g]);
+    const H = S.palace([bg.g, mid.g, fg.g]);
     const rays = S.rays(fg.g, 1200, -200, { n: 9, len: 1500, spread: 60, op: 0.0 });
     const king = S.person(mid.g, CAST.king), s1 = S.person(mid.g, CAST.s1);
     const left = S.ledger(fg.g, 0, 0, 1, '10,000'), right = S.ledger(fg.g, 0, 0, 1, 'talents');
@@ -293,42 +333,75 @@
     const leftW = g(fg.g), rightW = g(fg.g); leftW.appendChild(left.g); rightW.appendChild(right.g);
     left.text.textContent = '10,000 talents'; right.text.textContent = '10,000 talents';
     const bits = []; const rr = S.rand(77); for (let i = 0; i < 26; i++) bits.push([el('rect', { width: 14 + rr() * 16, height: 10 + rr() * 10, fill: '#f3e3bf' }, fg.g), rr(), rr()]);
-    const tTear = sent('b13', 3, 1.0), tFree = at('b14');
+    const tTear = sent('b13', 3, 1.0), tFree = at('b14'), tWalk = sent('b14', 2);
+    const tImp = sent('b13', 1), tPlan = sent('b13', 2), tComp = sent('b13', 3);
+    const KX = [[0, { ...S.EXPR.stern, lookX: 4, lookY: 4 }], [tImp, { ...S.EXPR.stern, browA: -6, lidTilt: -2, lookX: 4, lookY: 4 }], [tPlan, { ...S.EXPR.thinking, lookX: 4, lookY: 4 }],
+      [tComp, { ...S.EXPR.compassion, lookX: 4, lookY: 4 }], [tFree, { ...S.EXPR.smile, lookX: 4, lookY: 3 }]];
+    const KP = [[0, 'scroll'], [tComp, { ...S.POSE.offer, ls: 10, le: -30, rs: 10, re: -30 }], [tTear, 'open'], [tFree + 1, 'relaxed']];
+    const SX = [[0, { ...S.EXPR.tearful, lookX: 4, lookY: -4 }], [tImp, { ...S.EXPR.hurt, lookX: 4, lookY: -4 }], [tTear, { ...S.EXPR.surprised, lookX: 4, lookY: -5 }],
+      [tFree, { ...S.EXPR.joy, lookX: 4, lookY: -3, tear: 0.5 }], [tWalk, { ...S.EXPR.joy }]];
     return (u) => {
-      S.camera([bg, mid, fg], kf(u, [[0, { x: 60, y: 0, z: 1.15 }], [tTear, { x: 120, y: -20, z: 1.2 }], [tFree, { x: 0, y: 0, z: 1.05 }], [D, { x: -80, y: 20, z: 1.0 }]]));
+      H.flicker(u);
+      S.camera([bg, mid, fg], kf(u, [[0, { x: 20, y: -10, z: 1.25 }], [tComp, { x: 160, y: -40, z: 1.35 }], [tTear, { x: 120, y: -20, z: 1.2 }], [tFree, { x: 0, y: 0, z: 1.05 }], [D, { x: -80, y: 20, z: 1.0 }]]));
       const torn = ramp(u, tTear, tTear + 1.6, 'out');
-      king.update(u, { x: 1400, y: 820, scale: 1, flip: true, pose: u < tTear ? S.POSE.scroll : (u < tFree ? S.POSE.open : S.POSE.relaxed), expr: u < sent('b13', 3, 0) ? S.EXPR.stern : S.EXPR.compassion, turn: 0.3 });
-      const up = ramp(u, tFree, tFree + 1.2);
-      s1.update(u, { x: 990 - ramp(u, tFree + 1.8, D, 'in') * 900, y: 870, scale: 1, kneel: up < 0.5, pose: u < tFree ? S.POSE.beg : S.POSE.open, expr: u < tTear ? S.EXPR.worried : (u < tFree ? S.EXPR.surprised : S.EXPR.joy), turn: u > tFree + 1.8 ? -0.6 : 0.4, flip: u > tFree + 1.8 });
-      const lx = 1180, ly = 360;
-      leftW.setAttribute('transform', `translate(${lx - torn * 240},${ly + torn * 120}) rotate(${-4 - torn * 28}) scale(${0.85 * (1 - ramp(u, tFree, tFree + 1.4) * 0.999)})`);
-      rightW.setAttribute('transform', `translate(${lx + torn * 240},${ly + torn * 160}) rotate(${-4 + torn * 34}) scale(${0.85 * (1 - ramp(u, tFree, tFree + 1.4) * 0.999)})`);
+      const kStep = ramp(u, tComp + 0.5, tComp + 2.5, 'inOut');
+      king.update(u, { x: 1400 - kStep * 110, y: 820 + kStep * 30, scale: 1, flip: true, pose: S.poseAt(u, KP, 0.8), expr: S.exprAt(u, KX, 0.9), turn: 0.35, nod: u > tComp && u < tComp + 2 ? 0.6 : 0, light: PAL_LIGHT });
+      const up = ramp(u, tFree + 0.2, tFree + 1.2);
+      const out = ramp(u, tWalk, D, 'in');
+      s1.update(u, { x: 990 - out * 900, y: 870 - (out > 0 ? Math.abs(Math.sin(u * 5)) * 8 : 0), scale: 1, kneel: up < 0.5, pose: u < tFree ? S.POSE.plead : (u < tWalk ? S.POSE.open : S.POSE.wave),
+        expr: S.exprAt(u, SX, 0.6), talk: u < tImp - 0.3, turn: u > tWalk ? -0.6 : 0.45, flip: u > tWalk, leanAdd: u < tFree ? Math.sin(u * 1.3) * 2 : 0, light: PAL_LIGHT });
+      const lx = 1120, ly = 300;
+      const fadeL = 1 - ramp(u, tTear + 0.8, tTear + 1.8); leftW.setAttribute('opacity', fadeL); rightW.setAttribute('opacity', fadeL);
+      leftW.setAttribute('transform', `translate(${lx - torn * 300},${ly - torn * 60}) rotate(${-4 - torn * 28}) scale(${0.85 * (1 - ramp(u, tFree, tFree + 1.4) * 0.999)})`);
+      rightW.setAttribute('transform', `translate(${lx + torn * 300},${ly - torn * 40}) rotate(${-4 + torn * 34}) scale(${0.85 * (1 - ramp(u, tFree, tFree + 1.4) * 0.999)})`);
       bits.forEach(([b, a, c], i) => { const k = inv(tTear + 0.2, tTear + 5, u); set(b, { x: lx + (a - 0.5) * 600 * k, y: ly - k * (300 + c * 500) + Math.sin(u * 3 + i) * 20, opacity: k > 0 ? (1 - k) : 0, transform: `rotate(${k * 200 * (a - 0.5)},${lx},${ly})` }); });
       rays.update(u); rays.g.querySelectorAll('path').forEach(p => p.setAttribute('opacity', torn));
     };
-  }, { card: { x: 640, y: 210, w: 1000, size: 44 }, dim: 0.12 });
+  }, { card: { x: 640, y: 210, w: 1000, size: 44 }, dim: 0.12, light: PAL_LIGHT });
 
   // =========================================================== 8. CHOKE (the small debt)
   scene('choke', ({ L, at, sent, D }) => {
     const bg = L(0.3), mid = L(1), fg = L(1.4);
-    S.sky(bg.g, [[0, '#5b5a86'], [1, '#d88d6b']]);
-    // street
-    for (let i = -3; i < 10; i++) { const x = i * 300; S.rect(bg.g, x, 300 - (i % 3) * 60, 260, 800, ['#b98c6a', '#a9774f', '#c9a275'][(i + 9) % 3]); S.rect(bg.g, x + 90, 520, 70, 110, '#5a392b', { rx: 30 }); }
+    S.sky(bg.g, [[0, '#5b5a86'], [0.6, '#d88d6b'], [1, '#f2b483']]);
+    S.sun(bg.g, -80, 520, 110, '#ffd9a0');
+    // street: houses with doors, awnings, lit windows, hanging cloth
+    const ar = S.rand(55);
+    for (let i = -3; i < 10; i++) {
+      const x = i * 300, top = 300 - (i % 3) * 60, c = ['#b98c6a', '#a9774f', '#c9a275'][(i + 9) % 3];
+      S.rect(bg.g, x, top, 260, 800, c); S.rect(bg.g, x + 90, 520, 70, 110, '#5a392b', { rx: 30 });
+      S.rect(bg.g, x + 30, top + 60, 44, 44, ar() < 0.5 ? '#ffcf73' : '#5a392b', { rx: 6, opacity: 0.9 });
+      const aw = ['#a9503a', '#5e7d5a', '#d9a93a', '#6b4a6e'][Math.floor(ar() * 4)];
+      el('path', { d: `M${x + 60},${top + 200} L${x + 200},${top + 200} L${x + 220},${top + 250} L${x + 40},${top + 250}Z`, fill: aw, filter: 'url(#softShadow)' }, bg.g);
+      for (let k = 0; k < 5; k++) S.rect(bg.g, x + 44 + k * 36, top + 250, 18, 10, aw, { rx: 5 });
+    }
+    el('path', { d: 'M-600,330 C200,420 1200,380 2600,320', stroke: '#5b3a2e', 'stroke-width': 3, fill: 'none' }, bg.g);
+    for (let k = 0; k < 9; k++) el('path', { d: `M${-300 + k * 320},${380 + Math.sin(k) * 10} l30,60 l30,-60Z`, fill: ['#c8643b', '#8fae8b', '#e9a46a'][k % 3] }, bg.g);
     S.rect(mid.g, -800, 880, 3600, 500, '#8c6a4c');
+    for (let i = 0; i < 18; i++) S.rect(mid.g, -800 + i * 200, 900 + (i % 2) * 40, 120, 6, 'rgba(60,30,20,0.18)', { rx: 3 });
+    const pots = g(mid.g); [[160, 0.9], [1720, 1.1], [1820, 0.8]].forEach(([x, k]) => { const p = g(pots, { transform: `translate(${x},880) scale(${k})` }); el('path', { d: 'M-40,0 C-60,-60 -40,-110 0,-112 C40,-110 60,-60 40,0Z', fill: '#a9573a', filter: 'url(#softShadow)' }, p); S.rect(p, -22, -126, 44, 18, '#8e4a30', { rx: 6 }); });
     const s1 = S.person(mid.g, CAST.s1), s2 = S.person(mid.g, CAST.s2);
     const pouch = S.pouch(mid.g, 0, 0, 0.8); const pl = S.label(mid.g, { text: '100 denarii', size: 34 });
+    // foreground silhouettes for depth
+    el('path', { d: 'M-200,1200 L-200,250 C-120,200 -40,240 20,300 L40,1200Z', fill: '#2a1d24', opacity: 0.85, filter: 'url(#blur6)' }, fg.g);
     const bars = g(fg.g); for (let i = 0; i < 9; i++) S.rect(bars, 1050 + i * 70, -100, 22, 1300, '#2a2438', { rx: 10 });
     S.rect(bars, 1020, 220, 640, 24, '#2a2438', { rx: 10 });
-    const tGrab = sent('b15', 3, 0.5), tBeg = at('b16'), tJail = sent('b16', 2, 0.6);
+    const LT = { dir: -0.85, shade: 0.3, rim: 0.55, rimColor: 'rgba(255,200,140,0.6)' };
+    const tSpot = sent('b15', 0, 2.2), tGrab = sent('b15', 3, 0.5), tBeg = at('b16'), tRefuse = sent('b16', 2), tJail = sent('b16', 2, 0.6);
+    const AX = [[0, { ...S.EXPR.joy, lookX: 3 }], [tSpot, { ...S.EXPR.surprised, lookX: 5 }], [tSpot + 1.4, { ...S.EXPR.thinking, lookX: 5 }], [sent('b15', 2), { ...S.EXPR.stern, lookX: 5 }],
+      [tGrab - 0.6, { ...S.EXPR.angry, lookX: 5 }], [tRefuse, { ...S.EXPR.angry, lookX: 4, lookY: 4 }]];
+    const AP = [[0, 'relaxed'], [tSpot, 'idle'], [sent('b15', 2), 'fists'], [tGrab, 'grab'], [tBeg + 1, { ...S.POSE.fists, ls: 6, le: 14 }], [tRefuse, 'decree']];
+    const BX = [[0, { ...S.EXPR.neutral, lookX: -2 }], [tSpot, { ...S.EXPR.smile, lookX: 4 }], [sent('b15', 2), { ...S.EXPR.worried, lookX: 4 }], [tGrab, { ...S.EXPR.surprised, lookX: 4, lookY: -2 }],
+      [tBeg + 0.5, { ...S.EXPR.tearful, lookX: 4, lookY: -4 }]];
     return (u) => {
-      S.camera([bg, mid, fg], kf(u, [[0, { x: -300, y: 0, z: 1.0 }], [tGrab, { x: 0, y: -40, z: 1.2 }], [tBeg, { x: 80, y: -20, z: 1.1 }], [D, { x: 180, y: -30, z: 1.16 }]]));
-      const appr = ramp(u, 0.5, 4);
-      const grab = u > tGrab;
-      s1.update(u, { x: 300 + appr * 520 + (grab ? 50 : 0), y: 900 + Math.abs(Math.sin(u * 4.5)) * 6 * (1 - appr), scale: 1, pose: grab ? S.POSE.grab : S.POSE.relaxed, expr: grab ? S.EXPR.angry : S.EXPR.joy, talk: grab && u < tGrab + 1.6, turn: 0.5 });
+      S.camera([bg, mid, fg], kf(u, [[0, { x: -300, y: 0, z: 1.0 }], [tSpot, { x: -120, y: -20, z: 1.08 }], [tGrab - 0.4, { x: 40, y: -60, z: 1.22 }], [tGrab + 0.2, { x: 60, y: -70, z: 1.3 }, 'out'], [tBeg, { x: 80, y: -20, z: 1.12 }], [D, { x: 180, y: -30, z: 1.18 }]]));
+      const appr = ramp(u, 0.5, tSpot, 'inOut');
+      const lunge = ramp(u, tGrab - 0.4, tGrab + 0.2, 'out');
+      s1.update(u, { x: 300 + appr * 400 + ramp(u, sent('b15', 2, 1), tGrab - 0.4) * 120 + lunge * 170, y: 900 - (appr > 0 && appr < 1 ? Math.abs(Math.sin(u * 5)) * 8 : 0), scale: 1, pose: S.poseAt(u, AP, 0.35), expr: S.exprAt(u, AX, 0.5),
+        talk: (u > tGrab && u < tGrab + 2.4) || (u > tRefuse && u < tRefuse + 1.6), turn: 0.5, leanAdd: lunge * 10, light: LT });
       const kneel = u > tBeg + 0.5;
+      const recoil = ramp(u, tGrab, tGrab + 0.4, 'out') * (1 - ramp(u, tBeg, tBeg + 0.5));
+      s2.update(u, { x: 1260 + recoil * 20, y: 900, scale: 1, flip: true, kneel, pose: kneel ? S.POSE.plead : (u > tGrab ? S.POSE.beg : S.POSE.idle), expr: S.exprAt(u, BX, 0.4), talk: kneel && u < tBeg + 3.4, turn: 0.35, leanAdd: -recoil * 12, light: LT });
       const inJail = ramp(u, tJail, tJail + 1.2, 'out');
-      s2.update(u, { x: 1260, y: 900, scale: 1, flip: true, kneel, pose: kneel ? S.POSE.beg : S.POSE.idle, expr: grab ? S.EXPR.surprised : S.EXPR.neutral, turn: 0.3 });
-      if (kneel) s2.update(u, { x: 1260, y: 900, scale: 1, flip: true, kneel: true, pose: S.POSE.beg, expr: S.EXPR.worried, talk: u < tBeg + 3.2, turn: 0.3 });
       pouch.setAttribute('transform', `translate(1340,${880}) scale(0.7)`); pouch.setAttribute('opacity', ramp(u, sent('b15', 0, 2), sent('b15', 0, 3)));
       pl.update(u - sent('b15', 0, 2.5), 1340, 740, sent('b15', 3, 0) - sent('b15', 0, 2.5)); if (u < sent('b15', 0, 2.5)) pl.g.setAttribute('opacity', 0);
       bars.setAttribute('transform', `translate(0,${-1300 + inJail * 1300})`);

@@ -94,8 +94,28 @@
     el('path', { d: 'M480,-30 C410,120 400,300 450,470 L510,470 L510,-30Z', fill: '#7a3b4a', filter: 'url(#paperShadow)' }, win);
     // moonlight patch
     el('path', { d: 'M1200,580 L1640,580 L1900,1100 L1000,1100Z', fill: 'rgba(170,190,255,0.06)' }, bg);
+    // wall details: framed pictures, shelf with books, plant by the window
+    const wall = g(bg);
+    for (const [fx, fy, fw, fh, c] of [[120, 250, 150, 190, '#8fae8b'], [300, 300, 110, 130, '#c8643b'], [-120, 330, 130, 100, '#e9a46a']]) {
+      S.rect(wall, fx - 8, fy - 8, fw + 16, fh + 16, '#5b3a2e', { rx: 4, filter: 'url(#softShadow)' });
+      S.rect(wall, fx, fy, fw, fh, '#2e3a66');
+      el('path', { d: `M${fx},${fy + fh} L${fx + fw * 0.4},${fy + fh * 0.45} L${fx + fw * 0.65},${fy + fh * 0.7} L${fx + fw},${fy + fh * 0.35} L${fx + fw},${fy + fh}Z`, fill: c, opacity: 0.55 }, wall);
+    }
+    S.rect(wall, 1700, 470, 300, 16, '#5b3a2e', { filter: 'url(#softShadow)' });
+    [['#a9503a', 28, 90], ['#5e7d5a', 22, 78], ['#d9a93a', 30, 96], ['#6b4a6e', 20, 70], ['#7c8fb8', 26, 88]].forEach(([c, w, h], i, arr) => {
+      const x = 1720 + arr.slice(0, i).reduce((a, b) => a + b[1] + 4, 0); S.rect(wall, x, 470 - h, w, h, c, { rx: 3 }); });
+    const plant = g(bg, { transform: 'translate(1110,860)' });
+    S.rect(plant, -40, -90, 80, 90, '#8e5a3e', { rx: 10, filter: 'url(#softShadow)' });
+    for (let i = 0; i < 7; i++) el('path', { d: `M0,-80 C${-60 + i * 20},-170 ${-80 + i * 27},-230 ${-70 + i * 24},-260`, stroke: '#3f5a4a', 'stroke-width': 16, fill: 'none', 'stroke-linecap': 'round' }, plant);
     // floor
     S.rect(bg, -700, 860, 3300, 700, '#1c2546');
+    for (let i = 0; i < 14; i++) S.rect(bg, -700, 880 + i * 46, 3300, 3, 'rgba(255,255,255,0.025)');
+    el('ellipse', { cx: 880, cy: 990, rx: 640, ry: 70, fill: '#6b3b4a', opacity: 0.85 }, bg);
+    el('ellipse', { cx: 880, cy: 990, rx: 560, ry: 52, fill: 'none', stroke: '#d9a93a', 'stroke-width': 4, opacity: 0.35 }, bg);
+    // moonbeam (drawn over the room, screen-blended)
+    H.beam = g(fg || mid, { style: 'mix-blend-mode:screen', opacity: 0.9 });
+    el('path', { d: 'M1190,160 L1630,160 L1180,1100 L380,1100Z', fill: S.linGrad([[0, '#9fb6ff', 0.22], [1, '#9fb6ff', 0]], 0, 0, 0, 1), filter: 'url(#blur6)' }, H.beam);
+    H.beamMotes = S.motes(H.beam, 26, 17, '#dfe8ff', [700, 200, 1500, 1000]);
     // bed
     const bed = g(mid, { transform: 'translate(420,560)', filter: 'url(#paperShadow)' });
     S.rect(bed, -40, -170, 40, 470, '#5b3a2e', { rx: 12 });
@@ -119,7 +139,7 @@
 
   // ---------- ancient courtyard / palace ----------
   S.palace = function (layers) {
-    const [bg, mid] = layers; const H = {};
+    const [bg, mid, fg] = layers; const H = {};
     S.rect(bg, -700, -400, 3300, 1900, '#d8b98a');
     S.rect(bg, -700, 800, 3300, 800, '#a9774f');
     for (let i = -6; i < 30; i++) S.rect(bg, i * 160, 800, 4, 800, 'rgba(0,0,0,0.06)');
@@ -130,6 +150,17 @@
       el('path', { d: 'M80,800 L80,320 A110,110 0 0 1 300,320 L300,800Z', fill: S.linGrad([[0, '#f6c77f'], [1, '#e9a46a']]) }, a);
       S.rect(a, -20, 160, 60, 640, '#c9a275', { filter: 'url(#softShadow)' });
     }
+    // floor sheen + tiles, light shafts through the arches, hanging lamps
+    for (let i = 0; i < 6; i++) S.rect(bg, -700, 820 + i * 60, 3300, 2, 'rgba(255,240,210,0.08)');
+    el('ellipse', { cx: 1400, cy: 840, rx: 700, ry: 50, fill: 'rgba(255,230,170,0.18)', filter: 'url(#blur6)' }, bg);
+    const shafts = g(bg, { style: 'mix-blend-mode:screen' });
+    for (let i = -1; i < 6; i++) { const x = i * 380 + 230; el('path', { d: `M${x - 70},330 L${x + 70},330 L${x + 330},860 L${x + 60},860Z`, fill: S.linGrad([[0, '#fff1c2', 0.25], [1, '#fff1c2', 0]], 0, 0, 0, 1), filter: 'url(#blur6)' }, shafts); }
+    H.lamps = [];
+    for (const x of [520, 980, 1880]) { const lg = g(bg, { transform: `translate(${x},0)` });
+      el('line', { x1: 0, y1: -100, x2: 0, y2: 170, stroke: '#5b3a2e', 'stroke-width': 4 }, lg);
+      const glow = el('circle', { cx: 0, cy: 200, r: 140, fill: S.radGrad([[0, '#ffcf73', 0.55], [1, '#ffcf73', 0]]) }, lg);
+      el('path', { d: 'M-30,170 L30,170 L20,220 L-20,220Z', fill: '#b7832e' }, lg); el('ellipse', { cx: 0, cy: 222, rx: 22, ry: 6, fill: '#ffe2a0' }, lg);
+      H.lamps.push(glow); }
     // curtains / banners
     for (const x of [-120, 1950]) el('path', { d: `M${x},-100 C${x + 120},200 ${x + 90},600 ${x + 140},900 L${x - 60},900 L${x - 60},-100Z`, fill: '#6b4a6e', filter: 'url(#paperShadow)' }, mid);
     // throne
@@ -139,6 +170,10 @@
     S.rect(th, -160, -150, 320, 40, '#d9a93a', { rx: 12 });
     S.rect(th, -180, -10, 360, 30, '#7a3434', { rx: 8 });
     H.throne = th;
+    if (fg) { // foreground pillars, out of focus, for depth
+      for (const x of [-260, 2160]) { S.rect(fg, x - 90, -300, 180, 1700, '#5a3a2a', { filter: 'url(#blur6)' }); S.rect(fg, x - 120, 760, 240, 60, '#4a2e22', { filter: 'url(#blur6)' }); }
+    }
+    H.flicker = t => H.lamps.forEach((l, i) => l.setAttribute('opacity', 0.85 + 0.15 * Math.sin(t * 7 + i * 2) * Math.sin(t * 3.1 + i)));
     return H;
   };
 

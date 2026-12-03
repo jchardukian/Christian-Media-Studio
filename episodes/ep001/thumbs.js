@@ -13,7 +13,7 @@
     S.rect(root, 0, 0, 1920, 1080, S.linGrad([[0, '#1b2340'], [1, '#2e3c70']]));
     el('circle', { cx: 760, cy: 560, r: 620, fill: S.radGrad([[0, '#a8d4ff', 0.35], [1, '#a8d4ff', 0]]) }, root);
     const w = g(root, { transform: 'translate(520,1640) scale(2.8)' });
-    const a = S.person(w, anna); a.update(0.2, { pose: S.POSE.phone, expr: Object.assign({}, S.EXPR.hurt, { lookX: 3, lookY: 4 }), turn: 0.3, idle: 0, breath: 0 });
+    const a = S.person(w, anna); a.update(0.2, { pose: S.POSE.phone, expr: Object.assign({}, S.EXPR.tearful, { lookX: 3, lookY: 4 }), turn: 0.3, idle: 0, breath: 0, blink: false, light: { dir: 0.8, shade: 0.32, rim: 0.6, rimColor: 'rgba(185,205,255,0.65)' } });
     const ph = S.phoneScreen(root, 0, 0, 1, 'Leah'); ph.g.setAttribute('transform', 'translate(1420,800) rotate(8) scale(1.5)');
     big(root, ['NEVER', 'SAID SORRY?'], 1330, 200, 160, ['#fbf3e4', '#f2c14e'], 'middle');
     return () => {};
@@ -24,7 +24,7 @@
     S.rect(root, 0, 0, 1920, 1080, S.linGrad([[0, '#1b2340'], [1, '#2e3c70']]));
     el('circle', { cx: 760, cy: 560, r: 620, fill: S.radGrad([[0, '#a8d4ff', 0.35], [1, '#a8d4ff', 0]]) }, root);
     const w = g(root, { transform: 'translate(520,1640) scale(2.8)' });
-    const a = S.person(w, anna); a.update(0.2, { pose: S.POSE.phone, expr: Object.assign({}, S.EXPR.hurt, { lookX: 3, lookY: 4 }), turn: 0.3, idle: 0, breath: 0 });
+    const a = S.person(w, anna); a.update(0.2, { pose: S.POSE.phone, expr: Object.assign({}, S.EXPR.tearful, { lookX: 3, lookY: 4 }), turn: 0.3, idle: 0, breath: 0, blink: false, light: { dir: 0.8, shade: 0.32, rim: 0.6, rimColor: 'rgba(185,205,255,0.65)' } });
     const ph = S.phoneScreen(root, 0, 0, 1, 'Leah'); ph.g.setAttribute('transform', 'translate(1420,800) rotate(8) scale(1.5)');
     big(root, ['STILL', 'HURTING?'], 1330, 200, 170, ['#fbf3e4', '#f2c14e'], 'middle');
     return () => {};
@@ -49,8 +49,8 @@
     const sh = g(root, { transform: 'translate(1520,1300) scale(3.2)', opacity: 0.22 });
     const k = S.person(sh, { era: 'ancient', crown: true, robe: '#000', skin: '#000', hairColor: '#000', beard: '#000', back: true, sash: '#000', mantle: '#000' }); k.update(0, { pose: S.POSE.point, idle: 0, breath: 0 });
     const w = g(root, { transform: 'translate(0,140)' });
-    const a = S.person(w, s1); a.update(0, { x: 640, y: 1180, scale: 1.9, pose: S.POSE.grab, expr: S.EXPR.angry, turn: 0.5, idle: 0, breath: 0 });
-    const b = S.person(w, s2); b.update(0, { x: 1180, y: 1180, scale: 1.9, flip: true, pose: S.POSE.beg, expr: S.EXPR.surprised, turn: 0.3, idle: 0, breath: 0 });
+    const a = S.person(w, s1); a.update(0, { x: 640, y: 1180, scale: 1.9, pose: S.POSE.grab, expr: S.EXPR.angry, turn: 0.5, idle: 0, breath: 0, blink: false, leanAdd: 8, light: { dir: -0.8, shade: 0.3, rim: 0.55, rimColor: 'rgba(255,200,140,0.6)' } });
+    const b = S.person(w, s2); b.update(0, { x: 1180, y: 1180, scale: 1.9, flip: true, pose: S.POSE.plead, expr: S.EXPR.tearful, turn: 0.3, idle: 0, breath: 0, blink: false, light: { dir: -0.8, shade: 0.3, rim: 0.55, rimColor: 'rgba(255,200,140,0.6)' } });
     big(root, ['HE WAS', 'FORGIVEN', 'FIRST'], 90, 190, 128, ['#fbf3e4', '#f2c14e', '#fbf3e4']);
     return () => {};
   });
