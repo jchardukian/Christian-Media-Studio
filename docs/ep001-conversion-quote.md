@@ -82,3 +82,35 @@ The result is v6, shown side by side with v5. **No publishing** until the owner 
 
 ## Decision for the owner
 Reply **"Approve ep001 conversion, $19 cap"** to start, or adjust the cap or scope.
+
+## Revision after owner feedback (2026-12-04): pacing
+**Owner:** "the sample video seems super slow like almost a paused or slow motion animation... have movement to keep viewers attention."
+
+**Cause:** my edit, not the model. The test clips were slowed ×1.2–1.45 to fill the narration, then padded with slow-push holds.
+
+**Re-cut at $0:** `episodes/_lab/ai_test/new_storyboard_fast.mp4` and `compare_stacked_fast.mp4`, built by `recut_fast.py`.
+- clips at 1× speed
+- a cut every 1.5–2.6 s (10 cuts in 20 s, previously 4)
+- punch-in close-ups, such as the tear and the king's and servant's faces
+- faster camera moves on the stills
+
+It uses the same two clips, so no new spend.
+
+**What normal-speed, lively pacing costs:** more video and more cuts. Kling 2.5 Turbo **Standard** is now the workhorse at $0.21 per 5 s (fal page, 2026-12-04), with Pro ($0.35) kept for hero moments. Each 5 s clip gives about 2 cuts (wide and punch-in). Each still gives 1–2 cuts with motion layered on top: fast pushes and pans, parallax, particles, light.
+
+| Ep001 (10 min) tier | Video share of screen time | Clips (Std + Pro) | Images | Estimate | With reserve (cap) |
+|---|---|---|---|---|---|
+| **Lively** (like the re-cut) | ~50% | 56 + 6 | ~92 | ~$33.50 | **$39** |
+| Balanced | ~30% | 32 + 6 | ~75 | ~$22.50 | **$26** |
+| Original quote (too slow) | ~8% | 9 Pro | 55 | $15.71 | $19, superseded |
+
+All tiers include the Short. The retake factors are 1.4–1.5× for clips and 1.6× for images; the test measured 1.0× on images.
+
+**Monthly at 8 packages:**
+
+| 8 packages a month | Lively | Balanced |
+|---|---|---|
+| Mixed 4–12 min (about 8 min on average) | ~$250 | ~$170 |
+| About 4 min each | ~$125 | ~$85 |
+
+At about $100 a month, the Lively tier covers about 3 eight-minute or 6 four-minute packages. **The ~$100 target and 8 packages a month at lively pacing are not compatible.** One of the three has to give: budget, count or length. The owner's 10k-views condition for raising the budget is the natural trigger.
