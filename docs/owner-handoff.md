@@ -48,5 +48,24 @@ When 1 and 2 are settled, the launch steps below need your explicit go-ahead. Th
 
 **Any spending** (the voice or a music library) needs its own yes. Nothing is bought otherwise.
 
+## Doing this from a phone
+No laptop or API key is needed. Every step above works from a phone: production runs in Claude's cloud session, and the Claude app on your phone reaches it.
+
+The upload files are in the repo, so you can open them in the GitHub app or mobile browser and use **Download raw file**:
+- **Long-form:** `deliverables/review/videos/ep001_longform_v4_review.mp4`, 93 MB, 1080p. It is a re-encode of the master, and frame comparison against the master scores SSIM 0.991, close to visually identical. YouTube re-encodes every upload anyway.
+- **Short:** `deliverables/review/videos/ep001_short_v4.mp4`. It is byte-identical to the master.
+- **Thumbnail:** `deliverables/thumbnails/thumb_A2_still_hurting.jpg`.
+
+The full-bitrate long-form master (301 MB) is too big for GitHub's 100 MB file limit and lives only in the cloud session, which may be reclaimed while it is idle. It can be re-rendered for $0 if it's ever wanted.
+
+These steps can be done in the YouTube and YouTube Studio phone apps:
+- create the channel and handle
+- set the avatar, banner and description
+- upload with a custom thumbnail
+- schedule
+- set the Short's related video
+
+The custom thumbnail needs a phone-verified account (youtube.com/verify works in a mobile browser). If a setting such as the altered-content checkbox isn't shown in the app, open studio.youtube.com in the phone browser in desktop mode.
+
 ## After launch
 Ep002 (worry) starts only after your authorization. It is the first episode with the hero close-up approach, and it measures real production effort (model usage, compute, retries, your time) before the two-a-week cadence is committed.
