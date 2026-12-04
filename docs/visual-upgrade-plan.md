@@ -106,3 +106,12 @@ The key would be added through this session's secure credential form for fal's A
 Free alternatives were considered:
 - CPU-run SD1.5 was already rejected.
 - No free hosted model of the needed quality is available in this session.
+
+## Owner decisions (2026-12-04)
+- **Test approved:** "Approve $4 test". The hard cap of $4.00 and the stop rule above apply.
+- **One fal account, shared with Son of a Story.** The owner doesn't want separate accounts, and accepts reloading credit more often. To keep the channels apart:
+  - every generation for this channel is logged in `docs/spend-ledger.md`, with date, model, count, price and running total
+  - before each paid batch, the account balance is checked, and the batch is skipped if it would leave Son of a Story without credit it needs
+- **Episode length:** mixed between 4 and 12 minutes, to test whether length matters.
+- **Cadence and budget:** about 8 packages a month, aiming for about $100 a month. At the estimates above (route C: ~$10 for 4 minutes, ~$20 for 12 minutes, so ~$15 on average), 8 packages come to about $120. The test and the first episodes will measure the real figure.
+- **Owner's stated condition for raising the budget:** if videos start getting over 10k views. Any increase still needs the owner's explicit yes.
