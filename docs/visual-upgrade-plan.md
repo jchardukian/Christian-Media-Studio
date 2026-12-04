@@ -1,7 +1,7 @@
 # Visual upgrade plan (decision-ready)
 
 - **Written:** 2026-12-04, in response to the owner's direction and PR #1 comment 7398633934.
-- **Spend:** planning only, $0. Nothing has been bought or generated, and nothing is published.
+- **Spend:** the plan itself cost $0. The owner-approved $4 test then spent $1.72 (conservative; see the Test result section and `docs/spend-ledger.md`). Nothing is published.
 
 ## Why
 The owner finds V4 clearly weaker than Son of a Story and wants a real step up, not another tweak to the rig. Code-drawn characters top out at about 7–7.5/10 by my estimate (`docs/quality-limits-and-options.md`). The gap is the art itself, and more code won't close it.
@@ -12,7 +12,7 @@ The owner finds V4 clearly weaker than Son of a Story and wants a real step up, 
 - Hailuo 02 or Veo 3.1 Fast for difficult acting shots
 - ElevenLabs narration
 
-None of its credits are to be used here. This channel needs its own account or its own ledger.
+By owner decision, this channel uses the same fal account as Son of a Story, through its own API key ("The Bible, Lived") and its own ledger (`docs/spend-ledger.md`).
 
 ## Routes compared
 | | A. V4 (current) | B. AI-illustrated layered animation | C. B plus image-to-video clips at peak moments |
@@ -60,13 +60,23 @@ Prices are from fal's public pages as of 2026-12-04 and must be rechecked before
 The Short reuses the long-form's assets, plus about 5 vertical re-frames (~$1), which is included above. Reference packs are a one-off of about $1–2 per character.
 
 **Against the prospective $100/month target:**
-- At 8–9 packages a month averaging 8 minutes, the estimate is about $115–145 for route B and $140–165 for route C. **That's over target.**
-- It fits under $100 if any of these holds:
-  - the average length is about 5–6 minutes
-  - there are about 6 packages a month
-  - backgrounds use the cheaper image model (~$0.04)
-  - asset reuse cuts generations by 30% or more. That reuse is likely, because characters and locations recur.
-- The real figure is only known after measuring.
+The monthly figures come from the route C per-package estimates above, which already include 2× retakes:
+- **What's included:** a ~$2 contingency per package for failed jobs (like the test's two timeouts) and one new reference pack a month (~$2).
+- **Infrastructure:** $0, since rendering runs in this session and fal has no monthly fee.
+
+| 8 packages a month | Per package | Month |
+|---|---|---|
+| all ~4 min | ~$8 + $2 | ~$82 |
+| even mix of 4–12 min (about 8 min on average) | ~$16 + $2 | ~$146 |
+| all ~12 min | ~$22 + $2 | ~$194 |
+
+**At the owner's 4–12 minute mix, 8 packages come to about $145 a month.** That's over the ~$100 target. Options:
+- **Fewer packages:** at about $100, it's about 5–6 mixed-length packages a month. The owner has said quality comes first, so fewer packages is the default if the budget holds.
+- **Shorter episodes:** keep the mix nearer 4–8 minutes.
+- **Cheaper backgrounds:** use the cheaper image model (~$0.04).
+- **More reuse:** cut generations by 30% or more through asset reuse. That's likely, because characters and locations recur, but it isn't yet measured.
+
+The real figure is only known after measuring the first full episode.
 
 ## Effort at two long-forms a week
 This is an estimate, not demonstrated.
@@ -95,11 +105,11 @@ The run stops at the cap whatever the result.
 
 **Stop rule:** if test 1 fails, the AI route is dropped. The options then are launching V4, or the illustrator route (a one-off, needs quotes).
 
-**What the test needs from the owner:**
-- an explicit "approve the $4 test"
-- a fal.ai account or API key **separate from Son of a Story's**, with a small prepaid balance
+**What the test needed from the owner** (both done on 2026-12-04):
+- the explicit approval "Approve $4 test"
+- a fal API key. It was added through the session's secure credential form, for the hosts `fal.run` and `queue.fal.run`, and was never pasted into chat.
 
-The key would be added through this session's secure credential form for fal's API host. It is never pasted into chat.
+The plan first proposed a separate fal account. The owner chose one shared account with a dedicated key instead.
 
 **Licensing:** check at signup that the fal terms and each model's terms allow commercial use of the outputs. Claude has not verified this.
 
@@ -143,3 +153,10 @@ Free alternatives were considered:
 - **Images:** 4 accepted from 4 generations, so retakes were lower than the 2× assumed.
 - **Video:** the 2 clips that produced output were both usable on the first try. The 2 failures were a transport problem, now fixed.
 - **Caveat:** one test is too small to change the per-package estimates.
+
+**Billing reconciliation:** this session's key has API access only, not billing access, so it can't read fal's invoices. To confirm the real charge, including whether the two timed-out requests were billed, open fal's dashboard, go to Usage, and filter by the key "The Bible, Lived". The ledger will be corrected to match.
+
+**Next, only with owner approval:**
+- **Visual direction:** the owner decides first.
+- **If the new style is preferred:** I'll propose a shot-by-shot budget to convert ep001. It will reuse the reference sheets and frames already made, the scripture overlays from the existing engine, and native Short re-frames from the same assets.
+- **Until then:** no more paid calls and no full re-render. The remaining $2.28 of the test cap stays unspent.
