@@ -43,7 +43,8 @@ Play the long-form and the Short that Claude sent, or the repo copies in `delive
 - [ ] On your channel page on the phone, the name and tagline aren't cut off by the banner crop.
 - [ ] The upload copy `ep001_longform_v6_review.mp4` plays with sound and on-screen captions. Your playback is the audio check.
 - [ ] TikTok: create the account. When you post the Short there, turn on TikTok's **AI-generated content** label.
-- [ ] The thumbnail is `deliverables/thumbnails/thumb_A2_still_hurting.jpg`. The title is "How to Forgive Someone Who Never Said Sorry".
+- [ ] The thumbnail is `deliverables/thumbnails/v6/thumb_ep001.jpg` (painted, to match v6). Set it in the YouTube Studio app after the upload: Buffer can't set custom thumbnails.
+- [ ] Pin the poll comment from `episodes/ep001/publish.md`, then tell Claude which number wins. The title is "How to Forgive Someone Who Never Said Sorry".
 
 ## Reply with
 1. **Voice:** B2 (already chosen)

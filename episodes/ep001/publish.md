@@ -13,7 +13,12 @@ Status: pilot. No channel exists; nothing has been uploaded. Owner approval requ
 
 Rationale: pairs a high-felt-need "how to" (a category BibleFix performs well in) with a curiosity element (the parable's numbers). Avoids promise language ("God will heal you", "life-changing results").
 
-**Thumbnail options** (`deliverables/thumbnails/`)
+**Thumbnail for v6 (painted, matches the video):** `deliverables/thumbnails/v6/thumb_ep001.jpg` ("STILL HURTING?"). The 2D options below were for v5 and are superseded.
+
+**Viewer poll (v6 end card, "You pick the next story"):** 1 = worry, 2 = unanswered prayer, 3 = loneliness, 4 = doubt. Pin this comment:
+> Which story should we tell next? Reply with a number: 1 Can't stop worrying, 2 God, are you there?, 3 Completely alone, 4 Is doubt a sin? Or tell us what you're facing, and it might become a future story.
+
+**Thumbnail options, v5 2D (superseded)** (`deliverables/thumbnails/`)
 
 | File | Concept | Pairs best with title |
 |---|---|---|

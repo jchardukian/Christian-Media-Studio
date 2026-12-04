@@ -1331,6 +1331,96 @@
    "used_in": [
     "ep001-short"
    ]
+  },
+  "thumb_worry": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "worry"
+   ],
+   "characters": [],
+   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_worry.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_prayer": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "prayer"
+   ],
+   "characters": [],
+   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_prayer.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_alone": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "alone"
+   ],
+   "characters": [],
+   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_alone.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_doubt": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "doubt"
+   ],
+   "characters": [],
+   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_doubt.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_ep001": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_ep001.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
   }
  },
  "rules": {

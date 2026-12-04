@@ -23,4 +23,6 @@ Owner approval: "No I want the balanced…" (2026-12-04), for re-making ep001 in
 | 2026-12-04 | ep001 v6: reference sheets, long-form images, Short images and retakes (cr7, s3, v_free, v_grab) | nano-banana-2 and nano-banana-2/edit | 78 | $0.08 | $6.24 | $6.24 | owner: Balanced, $26 cap |
 | 2026-12-04 | ep001 v6: 5-second motion clips (30 long-form, 3 Short) | kling-video/v2.5-turbo/standard/image-to-video | 33 | $0.21 | $6.93 | $13.17 | owner: Balanced, $26 cap |
 
-**Total for ep001 v6: $13.17 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$14.89** on fal.
+| 2026-12-04 | ep001 v6: painted thumbnails (ep001 plus the 4 options for the end-card poll) | nano-banana-2 (+/edit for Anna) | 5 | $0.08 | $0.40 | $13.57 | owner: "add 4 thumbnails" for the poll; within the ep001 $26 cap |
+
+**Total for ep001 v6: $13.57 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$15.29** on fal.

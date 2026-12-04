@@ -1,6 +1,6 @@
 {
  "cap": 26.0,
- "total": 13.17,
+ "total": 13.57,
  "reserved": 0.0,
  "items": [
   {
@@ -1212,6 +1212,58 @@
    "request_id": "01a2413d-c239-75d0-a42e-43d78f3e9053",
    "cost": 0.21,
    "time": "2026-12-04T13:29:45Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "thumb_doubt.png",
+   "tag": "thumb_doubt",
+   "request_id": "01a242a2-232b-7d52-9e5b-3533a251aaed",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-04T19:57:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "thumb_alone.png",
+   "tag": "thumb_alone",
+   "request_id": "01a242a2-2337-77c2-80ce-5b03f4a5e63e",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-04T19:57:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "thumb_prayer.png",
+   "tag": "thumb_prayer",
+   "request_id": "01a242a2-234c-7a60-8038-ed4c76e5b255",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-04T19:57:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "thumb_ep001.png",
+   "tag": "thumb_ep001",
+   "request_id": "01a242a2-2371-7223-be09-45bb6322b8fc",
+   "refs": [
+    "R_anna.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-04T19:57:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "thumb_worry.png",
+   "tag": "thumb_worry",
+   "request_id": "01a242a2-233a-7c21-98fd-83e0a860f801",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-04T19:57:48Z"
   }
  ],
  "note": "ep001 v6 conversion, owner-approved Balanced tier, $26 hard cap (2026-12-04). Test spend ($1.72) is separate."
