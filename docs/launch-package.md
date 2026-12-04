@@ -74,7 +74,7 @@ The comma is styling only; the handle is @thebiblelived. The fallback is "Script
   - a dusk storybook horizon, with small silhouettes of the recurring cast walking along a path
   - left: the name
   - right: "Biblical wisdom for real-life struggles", with no schedule promise on the banner
-- **Status:** concept only. I can render both at $0 once a name is chosen.
+- **Status:** rendered at $0 on 2026-12-04 for "The Bible, Lived" (owner: "im fine with that name"). The files are `deliverables/brand/avatar_800.png` and `deliverables/brand/banner_2560x1440.png`; the source is `brand/brand.html` (re-render with `node brand/render.js`). The avatar was checked at 48 px, and the banner text is inside the safe area. The walking silhouettes show only on TV and desktop, which is intended. The handle @TheBibleLived is still to be confirmed in YouTube Studio.
 
 ## 4. Channel description (draft, ~560 characters)
 > Illustrated stories that bring the Bible to the struggles you actually have: forgiving someone who never apologized, worry that won't switch off, prayers that seem unanswered, loneliness, doubt, guilt.
