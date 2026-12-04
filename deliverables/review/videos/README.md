@@ -32,3 +32,10 @@ Still evidence for the same scenes:
 The stills are timestamped. Thumbnails: current versions in `deliverables/thumbnails/`, v2 in `deliverables/thumbnails/v2/`.
 
 **Note:** this repository is public, so these files can be viewed by anyone with the link. The owner chose this on 2026-12-03 so the reviewer can access them.
+
+## v5 (2026-12-04): Leah pronunciation fix
+- **What changed:** the long-form was re-narrated with the same B2 voice (Kokoro bm_george), and "Leah" now says "Lee-uh". An ASR check hears "Leah" in all 5 sentences. The picture is re-rendered from the same scenes, and captions are unchanged. The mix is −14.0 LUFS with a −1.4 dB peak. Runtime is 599.4 s.
+- `ep001_longform_v5_review.mp4`: the review and upload copy, SHA256 `e38064ac8e8b9efef245359948f9e3812281e7d919353d1e6bc20c5776303e5a`.
+- **Master:** `build/v5/longform.mp4` is gitignored, SHA256 `b71c9d8b2f735d28c321758f652cd9e956e8db88cdc623bb3c551b44136d1169`.
+- **v4 review copy:** removed from the tree; it remains in git history.
+- **The Short:** unchanged, since it never says "Leah". `ep001_short_v4.mp4` is still current.

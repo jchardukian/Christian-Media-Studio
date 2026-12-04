@@ -4,6 +4,12 @@
 - The channel **The Bible, Lived** was created with the handle **@TheBibleLived**.
 - The avatar and banner are applied.
 
+**Owner decisions (2026-12-04):**
+- Voice: **B2**.
+- "Leah" sounded like "Lee", so it was fixed in v5 (`ep001_longform_v5_review.mp4`).
+- The banner is approved.
+- **Publishing is on hold** pending the visual upgrade decision in `docs/visual-upgrade-plan.md`.
+
 Nothing is uploaded, published or bought. No more name or branding work is planned.
 
 Everything below can be done on a phone, with no laptop or API key. Reply to Claude with the three answers at the bottom.
@@ -31,7 +37,7 @@ Play the long-form and the Short that Claude sent, or the repo copies in `delive
 
 ## 3. Check the upload files and the banner (about 3 min)
 - [ ] On your channel page on the phone, the name and tagline aren't cut off by the banner crop.
-- [ ] The upload copy `ep001_longform_v4_review.mp4` plays with sound and on-screen captions. Its picture matches the master closely (SSIM 0.991), but that's a visual measure only. Your playback is the audio check.
+- [ ] The upload copy `ep001_longform_v5_review.mp4` plays with sound and on-screen captions. Its picture matches the master closely (SSIM 0.991), but that's a visual measure only. Your playback is the audio check.
 - [ ] The thumbnail is `deliverables/thumbnails/thumb_A2_still_hurting.jpg`. The title is "How to Forgive Someone Who Never Said Sorry".
 
 ## Reply with
