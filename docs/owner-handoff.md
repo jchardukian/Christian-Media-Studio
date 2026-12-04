@@ -56,6 +56,6 @@ Play the long-form and the Short that Claude sent, or the repo copies in `delive
 3. Schedule them for a Wednesday or Sunday.
 4. If a setting isn't in the app, open studio.youtube.com in the phone browser in desktop mode.
 
-The full-bitrate 301 MB master is in the Claude chat if you prefer it. It isn't in the repo because GitHub's file limit is 100 MB.
+The full-bitrate v6 master (339 MB) can be sent in the Claude chat if you prefer it. It isn't in the repo because GitHub's file limit is 100 MB.
 
 Ep002 (worry) starts only when you authorize it.
