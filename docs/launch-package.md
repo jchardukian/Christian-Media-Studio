@@ -24,7 +24,7 @@ Some episodes will be a single parable told straight, others a modern story with
 - different Christian traditions represented fairly
 - one strong "aha" per episode
 
-## 2. Channel name candidates (revised 2026-12-04)
+## 2. Channel name candidates (revised 2026-12-04 00:30 UTC, the evening of Dec 3 in US time zones)
 The owner challenged "Field Lily Tales" because it doesn't clearly signal a Christian channel, so it is **withdrawn**. The new criteria:
 - immediate Christian, Bible or Scripture recognition
 - an adult audience
@@ -60,7 +60,7 @@ The owner challenged "Field Lily Tales" because it doesn't clearly signal a Chri
 - "Bible" comes first, so it reads as Christian instantly.
 - "Lived" signals Scripture applied to adult life, not children's stories, and suits story-led episodes.
 - It's three words and easy to say.
-- It had the cleanest conflict screen of the 18. Both spellings of the domain and both handles are open; re-verified 2026-12-04.
+- It had the cleanest conflict screen of the 18. Both spellings of the domain and both handles are open; re-verified at about 00:30 UTC on 2026-12-04 (Dec 3, US time).
 
 The comma is styling only; the handle is @thebiblelived. The fallback is "Scripture Lived". Nothing is registered until the owner chooses.
 

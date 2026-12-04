@@ -5,7 +5,7 @@ ChatGPT approved the production approach for launch preparation, pending your pl
 ## 1. Name and handle
 **Recommendation: The Bible, Lived**, tagline *"Biblical wisdom for real-life struggles."* "Field Lily Tales" is withdrawn because it didn't signal a Christian channel. The screen of 18 names is in `docs/launch-package.md` §2.
 
-What was checked on 2026-12-04:
+What was checked at about 00:30 UTC on 2026-12-04 (Dec 3, US time):
 - thebiblelived.com and biblelived.com are unregistered
 - @thebiblelived and @biblelived have no channel
 - no exact-name channel was found
