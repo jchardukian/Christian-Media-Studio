@@ -1,5 +1,7 @@
 # Ep001 conversion quote: the AI-illustrated style
 
+> **CLOSED (2026-12-04).** The owner kept the current 2D style for budget reasons. The $19, $26 and $39 quotes are void, and the test spend of $1.72 stays in the ledger.
+
 - **Written:** 2026-12-04. This is planning at $0. **Nothing is generated until the owner approves this quote.**
 - **Prices:** checked on fal's model pages on 2026-12-04:
   - nano-banana-2 and nano-banana-2/edit: $0.08 per 1K image

@@ -34,7 +34,7 @@ Play the long-form and the Short that Claude sent, or the repo copies in `delive
 - [ ] The first 30 s hook you.
 - [ ] Captions and Scripture on screen are correct.
 - [ ] "Leah" sounds like "Lee-uh", not "Lee". If not, say so and Claude fixes it at $0.
-- [ ] Music: keep the original score and tick the synthetic-content disclosure, or swap in a YouTube Audio Library track.
+- [ ] Music: **recommended:** keep the original score (code-composed, owned outright, no copyright claims). At upload, answer **Yes** to YouTube's "altered or synthetic content" question, because the narration is synthetic. The alternative is a free YouTube Audio Library track, and there's no music subscription either way.
 
 ## 3. Check the upload files and the banner (about 3 min)
 - [ ] On your channel page on the phone, the name and tagline aren't cut off by the banner crop.
