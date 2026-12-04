@@ -17,8 +17,16 @@
     } });
   }
   const headline = (p, text, y, size = 84, color = '#fbf3e4') => S.title(p, { text, x: 540, y, size, maxW: 940, color });
-  scene('hook', ({ root }) => { const h = headline(root, 'A debt that would take 164,000 years to repay', 300, 92); return u => h.update(u - 0.9, 99, 0.12); }, 0.0);
-  scene('sfree', ({ root }) => { const h = S.title(root, { lines: ['FORGIVEN.', 'ALL OF IT.'], x: 540, y: 300, size: 110, color: '#fff2c8' }); return u => h.update(u - 0.1, 99, 0.1); });
+  // soft dark gradient behind top text, so headlines read on bright paintings
+  let gid = 0;
+  function scrim(p, h = 760, a = 0.62) {
+    const id = 'scrim' + (gid++); const defs = el('defs', {}, p); const lg = el('linearGradient', { id, x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+    el('stop', { offset: '0', 'stop-color': '#0b1022', 'stop-opacity': a }, lg); el('stop', { offset: '0.6', 'stop-color': '#0b1022', 'stop-opacity': a * 0.55 }, lg);
+    el('stop', { offset: '1', 'stop-color': '#0b1022', 'stop-opacity': 0 }, lg);
+    return el('rect', { x: -10, y: -10, width: 1100, height: h, fill: `url(#${id})` }, p);
+  }
+  scene('hook', ({ root }) => { scrim(root, 620, 0.45); const h = headline(root, 'A debt that would take 164,000 years to repay', 300, 92); return u => h.update(u - 0.9, 99, 0.12); }, 0.0);
+  scene('sfree', ({ root }) => { scrim(root, 620); const h = S.title(root, { lines: ['FORGIVEN.', 'ALL OF IT.'], x: 540, y: 300, size: 110, color: '#fff2c8' }); return u => h.update(u - 0.1, 99, 0.1); });
   scene('sgrab', ({ root, sent }) => { const lab = S.label(root, { text: '100 denarii', size: 44 }); const t = sent('h4', 0, 2.0); return u => { lab.update(u - t, 540, 300, 99); if (u < t) lab.g.setAttribute('opacity', 0); }; });
   scene('scontrast', ({ root, sent, D }) => {
     const la = S.label(root, { text: 'forgiven', size: 46, bg: '#f2c14e' }), lb = S.label(root, { text: 'demanded', size: 46 });
@@ -33,6 +41,7 @@
     };
   });
   scene('send', ({ root, sent }) => {
+    scrim(root, 940);
     const h = headline(root, 'Forgiveness starts with remembering how much you’ve been forgiven.', 420, 74);
     const cta = S.label(root, { text: '▶  Watch the full story', size: 48, bg: '#fbf3e4' });
     const tcta = sent('h6', 2, -0.2);
