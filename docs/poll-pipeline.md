@@ -7,8 +7,10 @@
    - At any time there are 4 upcoming episodes. Each has a topic, a passage, a modern lead character and a painted thumbnail.
    - The thumbnail costs about $0.08 and nothing else is made yet.
 2. **Every episode ends with the poll card** showing the current 4, numbered 1–4: "Comment 1, 2, 3 or 4 below."
-3. **The vote is counted before production of the next episode starts**, about 72 hours after the episode goes up. The owner reads the comments and replies with the winning number.
-4. **If there are no votes, or a tie,** use the default order below. Early on, with few viewers, that will be most of the time.
+3. **The next topic follows the default order below.** Owner, 2026-12-04: "you could probably just pick one of the options because no one is going to check back to see which got the most votes".
+   - The owner doesn't need to tally anything.
+   - If the comments ever show a clear favourite, the owner mentions it and that topic moves up. That's optional.
+4. **Honesty rule:** never say "you voted for this" unless viewers actually did. The poll's real value is comment engagement and showing what's coming next.
 5. **The winner gets made.** Its thumbnail becomes the real thumbnail, and its thumbnail character becomes the episode's lead.
 6. **Refill the empty slot** with the next idea from the topic list, `docs/launch-package.md` §7. That means one new thumbnail per episode, about $0.08. The other 3 options carry over, so they're never wasted.
 7. **Shorts point to the poll too.** A Short's end card can show the same 4 options, or the long-form it was cut from.
