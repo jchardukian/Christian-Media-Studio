@@ -115,3 +115,31 @@ Free alternatives were considered:
 - **Episode length:** mixed between 4 and 12 minutes, to test whether length matters.
 - **Cadence and budget:** about 8 packages a month, aiming for about $100 a month. At the estimates above (route C: ~$10 for 4 minutes, ~$20 for 12 minutes, so ~$15 on average), 8 packages come to about $120. The test and the first episodes will measure the real figure.
 - **Owner's stated condition for raising the budget:** if videos start getting over 10k views. Any increase still needs the owner's explicit yes.
+
+## Test result (2026-12-04)
+**Spend:** $1.72 of the $4.00 cap, logged in `docs/spend-ledger.md`. That figure includes $0.70 for two video attempts that failed and may still have been charged.
+- 4 images (reference sheets and scene frames) at $0.08
+- 2 clips with output (Kling 2.5 Turbo Pro, 5 s) at $0.35
+
+**Files** (`episodes/_lab/ai_test/`):
+- `compare_stacked.mp4`: a 19.8 s side-by-side for phone viewing. Top is the current v5 and bottom is the test, with the same v5 narration audio under both.
+- `new_storyboard.mp4`: the test on its own.
+- `anna_ref.png`, `cast_ref.png`: the reference sheets.
+- `anna_a_reading.png`, `king_a.png`: the key frames.
+- `anna_clip.mp4`, `king_clip.mp4`: the raw clips.
+- `build_compare.sh`: rebuilds both videos.
+
+**My checks (pass tests 2–5).** The owner's preference (test 1) is still to come.
+- **Consistency:** pass. The reference sheets carried through: Anna's face, hair and sweater, and the king's and servant's faces and costumes, all hold across their frames and clips.
+- **Artefacts at phone size:** none seen in the sampled frames. The scroll's "writing" is illegible squiggles, which is acceptable. A ref sheet came back with text labels; that's fine for a reference, but would be a reject in a shot.
+- **Visible acting:** pass.
+  - Anna's face falls, a tear forms and rolls, and her eyes close.
+  - The king softens, rises and unrolls the scroll toward the servant, who looks up.
+- **Opening seconds:** a judgement for the owner.
+
+**Not in the test yet:** the story overlays that V4 has, such as thought bubbles, the "10,000 talents" scroll and captions. In production, the existing engine would layer these on top. The clips also play slightly slowed (×1.2–1.45) to fit the narration, and the holds use a light push.
+
+**Measured against the cost estimates:**
+- **Images:** 4 accepted from 4 generations, so retakes were lower than the 2× assumed.
+- **Video:** the 2 clips that produced output were both usable on the first try. The 2 failures were a transport problem, now fixed.
+- **Caveat:** one test is too small to change the per-package estimates.
