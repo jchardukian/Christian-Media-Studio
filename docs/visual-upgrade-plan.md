@@ -169,3 +169,7 @@ Free alternatives were considered:
 - **Ep001 ships in the current style, v5:** B2 voice with the Leah fix.
 - **Lesson kept at $0:** pacing (cut frequency, punch-ins, normal-speed motion) matters to the owner. It can be applied in the code engine without spending.
 - **Revisit trigger:** the owner's own condition, videos passing 10k views.
+- **Pacing (owner, 2026-12-04):** "Some of the cuts and zooms look weird so might better keeping things simple and smooth movement. Doesn't mean I want zero movements... I just don't want a ton of forced cuts and zooms."
+  - The fast re-cut style is **not** a template.
+  - **House rule:** motion at normal speed, steady and purposeful (character acting, gentle camera drift, environmental life). Cuts and punch-ins only where the story calls for them.
+  - Ep001 v5 already follows this, so no pacing pass is planned. A specific odd moment gets fixed only if the owner flags it.
