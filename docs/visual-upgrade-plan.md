@@ -160,3 +160,12 @@ Free alternatives were considered:
 - **Visual direction:** the owner decides first.
 - **If the new style is preferred:** I'll propose a shot-by-shot budget to convert ep001. It will reuse the reference sheets and frames already made, the scripture overlays from the existing engine, and native Short re-frames from the same assets.
 - **Until then:** no more paid calls and no full re-render. The remaining $2.28 of the test cap stays unspent.
+
+## Owner decision (2026-12-04): keep the current 2D style
+**Owner:** "Nah I'm strapped on budget we may have to just keep it as is. Good stories and good narration can win viewers over and many channels have proven with 2D graphics."
+
+- The AI-illustrated route is **not adopted**. No conversion spend; the ep001 quote is closed.
+- **Test spend:** stays at $1.72, logged. The remaining cap is released, and the fal key is unused from here on.
+- **Ep001 ships in the current style, v5:** B2 voice with the Leah fix.
+- **Lesson kept at $0:** pacing (cut frequency, punch-ins, normal-speed motion) matters to the owner. It can be applied in the code engine without spending.
+- **Revisit trigger:** the owner's own condition, videos passing 10k views.

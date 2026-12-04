@@ -8,7 +8,8 @@
 - Voice: **B2**.
 - "Leah" sounded like "Lee", so it was fixed in v5 (`ep001_longform_v5_review.mp4`).
 - The banner is approved.
-- **Publishing is on hold** pending the visual upgrade decision in `docs/visual-upgrade-plan.md`.
+- **Visuals:** the owner chose to keep the current 2D style for budget reasons. The AI route is not adopted.
+- **Publishing:** still needs the owner's explicit "Approved to publish".
 
 Nothing is uploaded, published or bought. No more name or branding work is planned.
 
