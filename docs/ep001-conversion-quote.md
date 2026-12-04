@@ -1,6 +1,6 @@
 # Ep001 conversion quote: the AI-illustrated style
 
-> **CLOSED (2026-12-04).** The owner kept the current 2D style for budget reasons. The $19, $26 and $39 quotes are void, and the test spend of $1.72 stays in the ledger.
+> **REOPENED AND APPROVED (2026-12-04): Balanced tier, $26 hard cap.** The owner first kept the 2D style, then chose "the balanced" tier. Ep001 was re-made as v6, using Kling 2.5 Turbo **Standard** clips ($0.21 each) with smooth, gentle camera drift and no fast cuts. The actual spend was **$13.17**; see `docs/spend-ledger.md`. The shot list below is the original planning text; the production list is `episodes/ep001/ai/shots.py`.
 
 - **Written:** 2026-12-04. This is planning at $0. **Nothing is generated until the owner approves this quote.**
 - **Prices:** checked on fal's model pages on 2026-12-04:

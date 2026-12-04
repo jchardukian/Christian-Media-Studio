@@ -14,3 +14,13 @@ This channel shares one fal.ai account with Son of a Story, by owner choice. Onl
 | 2026-12-04 | $4 test: king_clip.mp4 | kling-video/v2.5-turbo/pro/image-to-video | 1 | $0.35 | $0.35 | $1.72 | owner: "Approve $4 test" |
 
 **Total for the $4 test: $1.72 of the $4.00 cap.** The two 502 rows are counted conservatively: the direct endpoint hit the proxy's 5-minute limit before the video finished, and fal may have charged for them. Video now goes through fal's queue. The machine-readable log is `episodes/_lab/ai_test/ledger.json`.
+
+## Ep001 v6 conversion (Balanced tier, $26 hard cap)
+Owner approval: "No I want the balanced…" (2026-12-04), for re-making ep001 in the AI-illustrated style with smooth movement. The cap is enforced in code: `episodes/ep001/ai/fal.py` reserves each call against $26 before sending it. Every call is listed with its fal request ID in `episodes/ep001/ai/ledger.json`.
+
+| Date | Purpose | Model | Count | Unit price | Cost | Running total | Authorization |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | ep001 v6: reference sheets, long-form images, Short images and retakes (cr7, s3, v_free, v_grab) | nano-banana-2 and nano-banana-2/edit | 78 | $0.08 | $6.24 | $6.24 | owner: Balanced, $26 cap |
+| 2026-12-04 | ep001 v6: 5-second motion clips (30 long-form, 3 Short) | kling-video/v2.5-turbo/standard/image-to-video | 33 | $0.21 | $6.93 | $13.17 | owner: Balanced, $26 cap |
+
+**Total for ep001 v6: $13.17 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$14.89** on fal.

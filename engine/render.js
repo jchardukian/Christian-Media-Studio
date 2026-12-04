@@ -8,7 +8,8 @@ const A = {}; process.argv.slice(2).forEach((a, i, arr) => { if (a.startsWith('-
 const fps = +(A.fps || 30), W = +(A.w || 1920), H = +(A.h || 1080), workers = +(A.workers || 4);
 const timings = JSON.parse(fs.readFileSync(A.timings, 'utf8'));
 const extra = A.extra ? JSON.parse(fs.readFileSync(A.extra, 'utf8')) : {};
-const stageUrl = 'file://' + path.resolve(__dirname, 'stage.html') + `?w=${W}&h=${H}`;
+const ALPHA = !!A.alpha;  // --alpha 1: transparent background, no vignette/grain; output must be .mov (qtrle with alpha)
+const stageUrl = 'file://' + path.resolve(__dirname, 'stage.html') + `?w=${W}&h=${H}` + (ALPHA ? '&alpha=1' : '');
 
 async function openPage(browser) {
   const page = await browser.newPage({ viewport: { width: W, height: H } });
@@ -21,13 +22,14 @@ async function openPage(browser) {
 
 async function renderRange(browser, from, to, file, idx) {
   const { page } = await openPage(browser);
-  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
-    '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', String(fps), file], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const enc = ALPHA ? ['-c:v', 'qtrle', '-pix_fmt', 'argb'] : ['-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p'];
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', ALPHA ? 'png' : 'mjpeg', '-i', '-',
+    ...enc, '-r', String(fps), file], { stdio: ['pipe', 'inherit', 'inherit'] });
   const f0 = Math.round(from * fps), f1 = Math.round(to * fps);
   const t0 = Date.now();
   for (let f = f0; f < f1; f++) {
     await page.evaluate(t => S.renderAt(t), f / fps);
-    const buf = await page.screenshot({ type: 'jpeg', quality: 94 });
+    const buf = ALPHA ? await page.screenshot({ type: 'png', omitBackground: true }) : await page.screenshot({ type: 'jpeg', quality: 94 });
     if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r));
     if ((f - f0) % (fps * 20) === 0) console.log(`[w${idx}] ${(f / fps).toFixed(1)}s  (${((f - f0) / Math.max(1, (Date.now() - t0) / 1000)).toFixed(1)} fps)`);
   }
@@ -41,7 +43,7 @@ async function renderRange(browser, from, to, file, idx) {
     fs.mkdirSync(A.stillDir, { recursive: true });
     for (const t of A.stills.split(',').map(Number)) {
       await page.evaluate(t => S.renderAt(t), t);
-      await page.screenshot({ path: path.join(A.stillDir, `still_${String(t).padStart(6, '0')}.png`) });
+      await page.screenshot({ path: path.join(A.stillDir, `still_${String(t).padStart(6, '0')}.png`), omitBackground: ALPHA });
     }
     console.log('stills done', info); await browser.close(); return;
   }
@@ -54,7 +56,7 @@ async function renderRange(browser, from, to, file, idx) {
   await Promise.all(Array.from({ length: n }, (_, i) => {
     const a = from + seg * i, b = i === n - 1 ? to : from + seg * (i + 1);
     const a2 = Math.round(a * fps) / fps, b2 = Math.round(b * fps) / fps;
-    const file = path.join(tmp, `p${i}.mp4`); parts.push(file);
+    const file = path.join(tmp, `p${i}.${ALPHA ? 'mov' : 'mp4'}`); parts.push(file);
     return renderRange(browser, a2, b2, file, i);
   }));
   fs.writeFileSync(path.join(tmp, 'list.txt'), parts.map(p => `file '${path.resolve(p)}'`).join('\n'));

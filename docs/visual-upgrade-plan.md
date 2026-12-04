@@ -173,3 +173,23 @@ Free alternatives were considered:
   - The fast re-cut style is **not** a template.
   - **House rule:** motion at normal speed, steady and purposeful (character acting, gentle camera drift, environmental life). Cuts and punch-ins only where the story calls for them.
   - Ep001 v5 already follows this, so no pacing pass is planned. A specific odd moment gets fixed only if the owner flags it.
+
+## Owner decision (2026-12-04, later): Balanced tier for ep001; this supersedes "keep the current 2D style"
+**Owner:** "No I want the balanced but I think maybe do 6-7 long form episodes around 5-7 min to cut costs and then should be able to create 12-14 shorts out of it per month?"
+
+- **Ep001 is re-made as v6** in the AI-illustrated style, at a $26 hard cap. Actual spend: **$13.17**.
+- **Shots:**
+  - 66 painted shots.
+  - 30 of them move, using Kling Standard 5-second clips played at 1× speed.
+  - The rest are stills with one slow, eased camera drift. There are no punch-ins.
+  - Scenes change with 0.5 s dissolves.
+- **Kept from v5:**
+  - the v5 engine frames for the three infographic scenes (the debt math, the "forgiveness is not" list, the steps overview)
+  - every scripture card, label and title as a transparent overlay
+  - the v5 audio mix, unchanged
+- **Jesus is shown from behind or at a distance only.** This is the house rule for depictions.
+- **Monthly plan (owner):**
+  - 6–7 long-form episodes at 5–7 min, plus 12–14 Shorts cut from them.
+  - A target of about $100/month.
+  - At ep001's real cost per minute (about $1.30/min for 10 min, including its Short), a 6-minute episode with 2 Shorts comes to about $9–11. Seven a month is about $65–80.
+- **Each new episode still needs the owner's go-ahead.** Nothing is published without "Approved to publish".

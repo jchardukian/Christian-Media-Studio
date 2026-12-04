@@ -28,6 +28,7 @@ window.loadEpisode = async function (scenesUrl, timings, extra) {
   await document.fonts.ready;
   await Promise.all([...document.fonts].map(f => f.load().catch(() => 0)));
   S.init();
+  if (q.get('alpha')) { document.documentElement.style.background = 'transparent'; document.body.style.background = 'transparent'; S.overlay.style.display = 'none'; }
   await new Promise((res, rej) => { const s = document.createElement('script'); s.src = scenesUrl; s.onload = res; s.onerror = rej; document.body.appendChild(s); });
   return { duration: window.EPISODE_DURATION || 0, scenes: S.scenes.length };
 };
