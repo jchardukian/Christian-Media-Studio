@@ -1341,7 +1341,7 @@
     "worry"
    ],
    "characters": [],
-   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "note": "reserved thumbnail and cover plate for the ep002 worry episode, whichever order the poll gives; the character becomes that episode's lead",
    "aspect": "16:9",
    "image": "episodes/ep001/ai/img/thumbs/thumb_worry.png",
    "clip": null,
@@ -1359,7 +1359,7 @@
     "prayer"
    ],
    "characters": [],
-   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "note": "reserved thumbnail and cover plate for the unanswered prayer episode, whichever order the poll gives; the character becomes that episode's lead",
    "aspect": "16:9",
    "image": "episodes/ep001/ai/img/thumbs/thumb_prayer.png",
    "clip": null,
@@ -1377,7 +1377,7 @@
     "alone"
    ],
    "characters": [],
-   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "note": "reserved thumbnail and cover plate for the loneliness episode, whichever order the poll gives; the character becomes that episode's lead",
    "aspect": "16:9",
    "image": "episodes/ep001/ai/img/thumbs/thumb_alone.png",
    "clip": null,
@@ -1395,7 +1395,7 @@
     "doubt"
    ],
    "characters": [],
-   "note": "poll option; becomes that episode's thumbnail/cover plate if chosen",
+   "note": "reserved thumbnail and cover plate for the doubt episode, whichever order the poll gives; the character becomes that episode's lead",
    "aspect": "16:9",
    "image": "episodes/ep001/ai/img/thumbs/thumb_doubt.png",
    "clip": null,
