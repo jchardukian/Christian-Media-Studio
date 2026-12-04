@@ -1,71 +1,50 @@
-# Owner handoff: ep001 launch decisions
+# Owner handoff: ep001 launch (phone checklist)
 
-ChatGPT approved the production approach for launch preparation, pending your playback (PR #1 comment 7391946562). Three decisions remain, all yours. Nothing is published, registered, bought or merged until you say so.
+**Done (owner-reported 2026-12-04):**
+- The channel **The Bible, Lived** was created with the handle **@TheBibleLived**.
+- The avatar and banner are applied.
 
-## 1. Name and handle
-**Recommendation: The Bible, Lived**, tagline *"Biblical wisdom for real-life struggles."* "Field Lily Tales" is withdrawn because it didn't signal a Christian channel. The screen of 18 names is in `docs/launch-package.md` §2.
+Nothing is uploaded, published or bought. No more name or branding work is planned.
 
-What was checked at about 00:30 UTC on 2026-12-04 (Dec 3, US time):
-- thebiblelived.com and biblelived.com are unregistered
-- @thebiblelived and @biblelived have no channel
-- no exact-name channel was found
-- no "bible lived" trademark was found
+Everything below can be done on a phone, with no laptop or API key. Reply to Claude with the three answers at the bottom.
 
-That was a screen, not legal clearance.
+## 1. Choose the voice (about 5 min)
+The three samples in `deliverables/voice-samples/` all read the same ep001 opening:
+- **B2:** the current UK male voice
+- **D:** a US female voice
+- **E:** a UK female voice
 
-**To confirm** (about 5 minutes, yours to do):
-1. In YouTube Studio, check that **@thebiblelived** is available when you create the channel.
-2. Optionally check the .com at a registrar and the Instagram and TikTok handles.
-3. Reply with "Name: The Bible, Lived", or the fallback "Scripture Lived", or ask for more options.
+To compare fairly:
+- Listen without looking at the file names. A friend can play them in random order.
+- Judge **warmth, clarity, sincerity, pronunciation, and how tiring it would be for 10 minutes**.
+- Pick the strongest voice, not a gender by default.
 
-## 2. v4 playback (voice and music decided here too)
-Watch `episodes/ep001/build/v4/longform.mp4` and `short.mp4` at normal speed: the full-quality files I sent you, or the repo review copies in `deliverables/review/videos/`.
+**If none is clearly better, keep B2.** Then nothing gets re-rendered. Choosing D or E means re-voicing ep001: about 1 h, $0, and the picture is unchanged. One narrator is then used on every episode.
 
-**Acceptance criteria:**
-- no material visual or audio defect
-- a clear hook in the first 30 s
-- a thumbnail that works at phone size
-- accurate captions and scripture
-- a final voice decision
+## 2. Watch v4 at normal speed (about 12 min)
+Play the long-form and the Short that Claude sent, or the repo copies in `deliverables/review/videos/`. Check:
+- [ ] There's no visual or audio glitch.
+- [ ] The first 30 s hook you.
+- [ ] Captions and Scripture on screen are correct.
+- [ ] "Leah" sounds like "Lee-uh", not "Lee". If not, say so and Claude fixes it at $0.
+- [ ] Music: keep the original score and tick the synthetic-content disclosure, or swap in a YouTube Audio Library track.
 
-Use the 10-point checklist in `docs/launch-package.md` §6. While you watch, also decide:
+## 3. Check the upload files and the banner (about 3 min)
+- [ ] On your channel page on the phone, the name and tagline aren't cut off by the banner crop.
+- [ ] The upload copy `ep001_longform_v4_review.mp4` plays with sound and on-screen captions. Its picture matches the master closely (SSIM 0.991), but that's a visual measure only. Your playback is the audio check.
+- [ ] The thumbnail is `deliverables/thumbnails/thumb_A2_still_hurting.jpg`. The title is "How to Forgive Someone Who Never Said Sorry".
 
-| Choice | Options |
-|---|---|
-| **Voice** | Keep **Kokoro** (free), or switch to **ElevenLabs** (~$22/month on a plan kept separate from Son of a Story). Samples: `deliverables/voice-samples/`. |
-| **"Leah"** | If it sounds like "Lee", say so. I re-narrate with the ready fix (~1 h, $0). Captions are unaffected. |
-| **Music** | Keep the original score and tick the synthetic-music disclosure, or swap in a permitted YouTube Audio Library track if one is clearly better. |
-| **Thumbnail and title** | A2 "STILL HURTING?" + "How to Forgive Someone Who Never Said Sorry" (provisionally approved), or say otherwise. |
+## Reply with
+1. **Voice:** B2, D or E
+2. **Playback:** OK, or the issues you found
+3. **Publish:** "Approved to publish", once 1 and 2 are settled. Any spending needs a separate yes.
 
-**Not needed:** another full render just to add the premium hero close-up. If v4 is compelling as is, launch it as is. The hero close-up approach starts with ep002.
+## After approval (yours to do in the YouTube app)
+1. Upload the long-form, using the metadata in `episodes/ep001/publish.md`.
+2. Upload the Short and set its related video to the long-form.
+3. Schedule them for a Wednesday or Sunday.
+4. If a setting isn't in the app, open studio.youtube.com in the phone browser in desktop mode.
 
-## 3. Publish authorization
-When 1 and 2 are settled, the launch steps below need your explicit go-ahead. They are yours to do; this session never publishes:
-1. Create the channel under the chosen name and handle.
-2. Add the avatar, banner and description (`docs/launch-package.md` §3–4; I'll render the avatar and banner at $0 once the name is final).
-3. Upload ep001 and the Short with the metadata in `episodes/ep001/publish.md`. Set the Short's related video to the long-form.
-4. Schedule for a Wednesday or Sunday slot.
+The full-bitrate 301 MB master is in the Claude chat if you prefer it. It isn't in the repo because GitHub's file limit is 100 MB.
 
-**Any spending** (the voice or a music library) needs its own yes. Nothing is bought otherwise.
-
-## Doing this from a phone
-No laptop or API key is needed. Every step above works from a phone: production runs in Claude's cloud session, and the Claude app on your phone reaches it.
-
-The upload files are in the repo, so you can open them in the GitHub app or mobile browser and use **Download raw file**:
-- **Long-form:** `deliverables/review/videos/ep001_longform_v4_review.mp4`, 93 MB, 1080p. It is a re-encode of the master, and frame comparison against the master scores SSIM 0.991, close to visually identical. YouTube re-encodes every upload anyway.
-- **Short:** `deliverables/review/videos/ep001_short_v4.mp4`. It is byte-identical to the master.
-- **Thumbnail:** `deliverables/thumbnails/thumb_A2_still_hurting.jpg`.
-
-The full-bitrate long-form master (301 MB) is too big for GitHub's 100 MB file limit and lives only in the cloud session, which may be reclaimed while it is idle. It can be re-rendered for $0 if it's ever wanted.
-
-These steps can be done in the YouTube and YouTube Studio phone apps:
-- create the channel and handle
-- set the avatar, banner and description
-- upload with a custom thumbnail
-- schedule
-- set the Short's related video
-
-The custom thumbnail needs a phone-verified account (youtube.com/verify works in a mobile browser). If a setting such as the altered-content checkbox isn't shown in the app, open studio.youtube.com in the phone browser in desktop mode.
-
-## After launch
-Ep002 (worry) starts only after your authorization. It is the first episode with the hero close-up approach, and it measures real production effort (model usage, compute, retries, your time) before the two-a-week cadence is committed.
+Ep002 (worry) starts only when you authorize it.
