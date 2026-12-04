@@ -8,6 +8,7 @@
 - Voice: **B2**.
 - "Leah" sounded like "Lee", so it was fixed in v5 (`ep001_longform_v5_review.mp4`).
 - The banner is approved.
+- **Music:** keep the original score (owner, 2026-12-04), answering Yes to the synthetic-content question.
 - **Visuals:** the owner chose to keep the current 2D style for budget reasons. The AI route is not adopted.
 - **Publishing:** still needs the owner's explicit "Approved to publish".
 
