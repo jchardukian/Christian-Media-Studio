@@ -1,0 +1,108 @@
+# Visual upgrade plan (decision-ready)
+
+- **Written:** 2026-12-04, in response to the owner's direction and PR #1 comment 7398633934.
+- **Spend:** planning only, $0. Nothing has been bought or generated, and nothing is published.
+
+## Why
+The owner finds V4 clearly weaker than Son of a Story and wants a real step up, not another tweak to the rig. Code-drawn characters top out at about 7–7.5/10 by my estimate (`docs/quality-limits-and-options.md`). The gap is the art itself, and more code won't close it.
+
+**Son of a Story's stack**, as the reviewer reports it from the other repository, which I could not open from this session:
+- fal.ai image and keyframe generation (nano-banana-2/edit)
+- Kling 2.5 Turbo for motion
+- Hailuo 02 or Veo 3.1 Fast for difficult acting shots
+- ElevenLabs narration
+
+None of its credits are to be used here. This channel needs its own account or its own ledger.
+
+## Routes compared
+| | A. V4 (current) | B. AI-illustrated layered animation | C. B plus image-to-video clips at peak moments |
+|---|---|---|---|
+| **Look** | Geometric code-drawn characters | Painted 2D storybook characters and scenes, from one fixed style and reference pack | Same as B |
+| **Motion** | Full rig acting | Characters and background are separate layers, so the camera moves with depth. Acting is done by swapping 2–4 expression and pose variants of the same character, plus light, particles, tears, cloth and breathing. | B, plus 1–3 short generated video clips per long-form for the pivotal actions (a tear falling, the king rising, the ledger torn) |
+| **Slideshow risk** | None | Medium. Mitigated by the motion rules below | Low |
+| **Cash per 8-min package** | $0 | ~$10–14 | ~$13–18 |
+
+**Rejected:** a single AI picture with a slow zoom. Every shot must show at least one visible change: an expression, a pose, light or an event.
+
+**Kept from the current pipeline:** the code for scripture cards, diagrams, captions, timing, effects, mix and editing.
+
+## Keeping characters consistent from shot to shot
+1. **Reference pack per recurring character:** front, three-quarter and profile views, plus one locked costume and palette. It's made once, about 6 images per character.
+2. **Every shot is generated as an edit from those references** (reference-guided editing), never as a fresh text-only image.
+3. **One fixed lighting description for each environment.** Backgrounds are generated empty, and characters separately, then cut out for free with a local background-removal tool.
+4. **QC reject list** for every image:
+   - the face differs from the reference
+   - the costume or colours have drifted
+   - extra or wrong fingers
+   - text or symbols in the image
+   - modern objects in a Bible-era scene
+   - anything that doesn't read at phone size
+
+   A rejected image is regenerated at most 2 times. After that, the shot is redrawn as a simpler composition.
+
+## Cost per package (one long-form plus one adapted Short)
+**Assumptions:**
+- one layered shot about every 8 s
+- about 1.6 accepted images per shot
+- about 2 generations per accepted image (retakes)
+- images at ~$0.08 each (nano-banana-2 edit, 1K, per fal's pages)
+- video clips at ~$0.35 per 5 s (Kling 2.5 Turbo Pro on fal); Standard is cheaper
+- narration is B2 (Kokoro), so $0
+
+Prices are from fal's public pages as of 2026-12-04 and must be rechecked before buying.
+
+| Long-form length | Accepted images | Route B | Route C (+ clips) |
+|---|---|---|---|
+| 3 min | ~35 | ~$6 | ~$8 |
+| 8 min | ~80 | ~$13 | ~$16 |
+| 13 min | ~125 | ~$20 | ~$24 |
+
+The Short reuses the long-form's assets, plus about 5 vertical re-frames (~$1), which is included above. Reference packs are a one-off of about $1–2 per character.
+
+**Against the prospective $100/month target:**
+- At 8–9 packages a month averaging 8 minutes, the estimate is about $115–145 for route B and $140–165 for route C. **That's over target.**
+- It fits under $100 if any of these holds:
+  - the average length is about 5–6 minutes
+  - there are about 6 packages a month
+  - backgrounds use the cheaper image model (~$0.04)
+  - asset reuse cuts generations by 30% or more. That reuse is likely, because characters and locations recur.
+- The real figure is only known after measuring.
+
+## Effort at two long-forms a week
+This is an estimate, not demonstrated.
+- **Claude:** about 4–6 h of session time per package, for generation, QC, layering and the render.
+- **Owner:** about 1–1.5 h per package, for one review pass and the listening check.
+
+Commit to two a week only after 2–3 packages are measured.
+
+## The bounded test (needs owner approval)
+**A 20-second side-by-side storyboard against V4:**
+1. **Anna, night, phone (~10 s).** A reference pack for Anna, an empty bedroom plate, and 3 expression variants (reading, face falling, tear). Layered parallax with phone glow, plus one 5 s image-to-video clip of the tear and her eyes closing.
+2. **Bible era: the king and the kneeling servant (~10 s).** A palace plate, references for the king and the servant, 2 pose variants each, and one 5 s clip of the king rising.
+
+**Hard cap: $4.00 total.**
+- at most 30 image generations, about $2.40
+- at most 4 video clips, about $1.40
+
+The run stops at the cap whatever the result.
+
+**Pass tests (all must pass):**
+1. The owner picks the new version over V4 in side-by-side playback, and would show it to a friend.
+2. Anna and the king are clearly the same people in every frame.
+3. No visible artefacts at phone size.
+4. Each 10 s shot has at least 3 visible acting or light changes.
+5. The first 2 s grab attention.
+
+**Stop rule:** if test 1 fails, the AI route is dropped. The options then are launching V4, or the illustrator route (a one-off, needs quotes).
+
+**What the test needs from the owner:**
+- an explicit "approve the $4 test"
+- a fal.ai account or API key **separate from Son of a Story's**, with a small prepaid balance
+
+The key would be added through this session's secure credential form for fal's API host. It is never pasted into chat.
+
+**Licensing:** check at signup that the fal terms and each model's terms allow commercial use of the outputs. Claude has not verified this.
+
+Free alternatives were considered:
+- CPU-run SD1.5 was already rejected.
+- No free hosted model of the needed quality is available in this session.
