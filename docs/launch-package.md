@@ -24,40 +24,49 @@ Some episodes will be a single parable told straight, others a modern story with
 - different Christian traditions represented fairly
 - one strong "aha" per episode
 
-## 2. Channel name candidates
-Checked on 2026-12-03, read-only:
-- .com availability via Verisign RDAP (404 means unregistered)
-- YouTube handle pages and channel search (a snapshot)
-- a USPTO live-wordmark quick screen (classes 9, 16 and 41)
+## 2. Channel name candidates (revised 2026-12-04)
+The owner challenged "Field Lily Tales" because it doesn't clearly signal a Christian channel, so it is **withdrawn**. The new criteria:
+- immediate Christian, Bible or Scripture recognition
+- an adult audience
+- practical biblical wisdom
+- memorable
 
-**This is a screen, not legal clearance.** Handles must be confirmed in YouTube Studio, and Instagram and TikTok were not checked.
+18 names were screened read-only:
+- .com via Verisign RDAP (404 means unregistered)
+- the YouTube handle (404 means no channel uses it) and similar-channel search
+- USPTO live wordmarks (classes 9, 16, 38 and 41)
 
-| Candidate | .com | YouTube | Trademark screen | Fit |
+**This is a screen, not legal clearance.** Handles must be confirmed in YouTube Studio, and domains at a registrar.
+
+**Shortlist** (no exact-name channel, and both the .com and the handle open):
+
+| Name | .com | YouTube | Trademark screen | Notes |
 |---|---|---|---|---|
-| **Parables for Monday** | parablesformonday.com and parablesformondays.com: unregistered | @parablesformonday: no channel; no same-name channel found | No PARABLES + MONDAY mark. A live **PARABLES** mark (serial 86776651, Olympusat, IC 038/041) covers faith programming, so get it checked before investing in branding. | Says exactly what we do: scripture for ordinary weekday struggles. Strong for search. |
-| **Field Lily Tales** | fieldlilytales.com: unregistered | @fieldlilytales: no channel; nearest is a different-name storybook music channel | No FIELD LILY or LILY + TALES mark found | Warm storybook tone. "Consider the lilies" (Matthew 6:28) fits worry, ep002. Less descriptive. |
-| **Sparrowsong Stories** | sparrowsongstories.com: unregistered | @sparrowsongstories: no channel. An unrelated "Sparrow Song Divination" channel (3.9K subs) exists, an unwanted association. | Only SPARROW SONG SOAP (IC 003) | Warm, and the sparrow passage (Matthew 10:29–31) fits loneliness and worth. |
+| **The Bible, Lived** | thebiblelived.com and biblelived.com: unregistered | @thebiblelived and @biblelived: no channel; no exact-name channel found | No "bible lived" mark. LIVED (SN 99708505) is in an unrelated field. | **Recommended** |
+| Scripture Lived | scripturelived.com: unregistered | @scripturelived: no channel | No "scripture lived" mark | **Fallback.** "Scripture Alive" channels are nearby. |
+| Scripture Wisdom Stories | unregistered | no channel | none | Clear, but longer and generic |
+| Bible Wisdom Animated | unregistered | no channel | none | Descriptive, a weak mark, and may read young. "Bible Wisdom" (121K subs) is nearby. |
+| Bible for Hard Seasons | unregistered | no channel | none | A 1.74K-subscriber channel uses the tagline "Bible Truth for Hard Seasons" |
 
-**Rejected, because an exact-name or established channel exists:**
-- Lamp & Path (a 2.85K-subscriber Christian channel)
-- Mustard Seed Stories (a 1.6K-subscriber channel in the same niche)
-- Still Waters Story
-- Kept Light
-- The Quiet Parable
-- Olive & Ink
-- Wellspring Tales
-- Hearth & Scripture
-- Lantern Verses
+**Rejected:**
 
-**Recommendation: "Field Lily Tales"**, with the tagline **"Biblical wisdom for real-life struggles."** The reviewer concurred in PR #1 comment 7390918694.
-- **Why:** it is clean on every check, avoids the adjacent PARABLES trademark and the weekday mismatch with the Wednesday/Sunday schedule, and has a warm storybook tone. "Consider the lilies" (Matthew 6:28) is about trust instead of worry.
-- **Trade-off:** it is less self-explanatory than "Parables for Monday". The tagline carries the meaning.
-- **Fallback:** "Parables for Monday", if the owner prefers descriptive over evocative and a check of the PARABLES mark clears.
-- **Nothing is registered** until the owner chooses.
+| Names | Reason |
+|---|---|
+| Scripture for Life, Faith Explained, Bible for Real Life, Everyday Scripture, Scripture Told, Scripture Lamp, Scripture for the Weary, Scripture for the Struggle | Exact-name channels exist. "Faith Explained" is used by at least 6 channels and doesn't say "Bible". |
+| Biblical Wisdom Studio | Three channels are named "Bible Wisdom Studio" |
+| Living Scripture Stories | The live LIVING SCRIPTURES mark (SN 73779995) belongs to an animated-scripture company |
+
+**Recommendation: "The Bible, Lived"**, tagline *"Biblical wisdom for real-life struggles."*
+- "Bible" comes first, so it reads as Christian instantly.
+- "Lived" signals Scripture applied to adult life, not children's stories, and suits story-led episodes.
+- It's three words and easy to say.
+- It had the cleanest conflict screen of the 18. Both spellings of the domain and both handles are open; re-verified 2026-12-04.
+
+The comma is styling only; the handle is @thebiblelived. The fallback is "Scripture Lived". Nothing is registered until the owner chooses.
 
 ## 3. Banner and avatar concept
 - **Avatar** (readable at 48 px):
-  - one emblem: an open storybook with a single lily or sparrow rising from the pages
+  - one emblem: an open book whose pages rise into a small path or sunrise (Scripture becoming life)
   - terracotta `#c8643b` on cream `#fbf3e4`
   - no text
   - drawn in the same code style, so it is original and exportable at any size
@@ -217,7 +226,7 @@ Short episodes earn fewer hours per view, so they should be chosen for story fit
 **Usage limits:** at two a week the binding constraint is likely subscription usage limits and owner time, not cash. Ep002 measures both before any commitment.
 
 ## 12. Owner decisions (one list)
-1. **Name:** "Field Lily Tales" (recommended) or "Parables for Monday". Nothing is registered until you choose.
+1. **Name:** "The Bible, Lived" (recommended) or "Scripture Lived". Nothing is registered until you choose.
 2. **Final playback and voice:** watch v4 with the checklist in section 6, and choose the Kokoro voice or ElevenLabs. Hearing "Leah" correctly is part of this check; the pronunciation fix is ready (see below).
 3. **Spending and publishing:** approve or decline any paid item in section 11 (voice ~$22/month; music library, only if the free library isn't usable), and authorize publishing when you're ready. Nothing is bought or published until you say so.
 

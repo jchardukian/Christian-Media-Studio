@@ -3,20 +3,20 @@
 ChatGPT approved the production approach for launch preparation, pending your playback (PR #1 comment 7391946562). Three decisions remain, all yours. Nothing is published, registered, bought or merged until you say so.
 
 ## 1. Name and handle
-**Recommendation: Field Lily Tales**, tagline *"Biblical wisdom for real-life struggles."* ChatGPT and Claude Code agree.
+**Recommendation: The Bible, Lived**, tagline *"Biblical wisdom for real-life struggles."* "Field Lily Tales" is withdrawn because it didn't signal a Christian channel. The screen of 18 names is in `docs/launch-package.md` §2.
 
-What was checked on 2026-12-03:
-- fieldlilytales.com is unregistered
-- youtube.com/@fieldlilytales has no channel
-- no same-name channel was found
-- the USPTO quick screen found no FIELD LILY mark
+What was checked on 2026-12-04:
+- thebiblelived.com and biblelived.com are unregistered
+- @thebiblelived and @biblelived have no channel
+- no exact-name channel was found
+- no "bible lived" trademark was found
 
-Details are in `docs/launch-package.md` §2. That was a quick screen, not legal clearance.
+That was a screen, not legal clearance.
 
 **To confirm** (about 5 minutes, yours to do):
-1. In YouTube Studio, check that the handle **@fieldlilytales** is available when you create the channel.
-2. Optionally check Instagram and TikTok for the same handle.
-3. Reply "Name: Field Lily Tales", or pick the fallback "Parables for Monday", or ask for more options.
+1. In YouTube Studio, check that **@thebiblelived** is available when you create the channel.
+2. Optionally check the .com at a registrar and the Instagram and TikTok handles.
+3. Reply with "Name: The Bible, Lived", or the fallback "Scripture Lived", or ask for more options.
 
 ## 2. v4 playback (voice and music decided here too)
 Watch `episodes/ep001/build/v4/longform.mp4` and `short.mp4` at normal speed: the full-quality files I sent you, or the repo review copies in `deliverables/review/videos/`.
