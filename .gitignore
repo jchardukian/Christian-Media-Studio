@@ -7,3 +7,4 @@ __pycache__/
 episodes/_lab/ai_test/tmp/
 episodes/*/ai/out/
 episodes/*/ai/img/raw/
+episodes/*/ai/*.log
