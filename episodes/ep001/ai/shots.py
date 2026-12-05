@@ -209,3 +209,40 @@ SHORT = [
   "Breeze moves her hair and the grass; the sunrise light slowly grows. Slow natural motion."),
 ]
 SHORT_END = 53.588
+
+# ---------------- Shorts 2 and 3 (owner 2026-12-05: "2 shorts minimum for every long form"; $4 approved for both)
+FBV = " Full-bleed painting filling the entire tall frame edge to edge; no borders, margins, panels or letterboxing."
+NOFACE_C = " Jesus stays seen from behind or far away; his face is never shown."
+SHORT2 = [  # "What forgiveness is NOT" (timings: build/short2_narration_timings.json)
+ ('q_awake', 0.0, 'clip', [R_ANNA], f"{VSTYLE}{MODERN} 2 a.m., a dark bedroom in deep blue moonlight: {ANNA} lies awake on her back in bed, eyes open, staring at the ceiling, jaw tight, troubled.{FBV}",
+  "She blinks slowly and exhales; moonlight shifts softly through the curtain. Natural speed."),
+ ('q_carry', 3.5, 'clip', [R_ANNA, R_LS2], f"{VSTYLE}{MODERN} A city sidewalk at dusk: {ANNA} trudges forward bent under a huge heavy burlap sack on her back, straining; far behind her, small and carefree, {LEAH} strolls the other way with empty hands, laughing on her phone.{FBV}",
+  "Anna takes slow heavy steps forward under the weight of the sack; in the background Leah keeps strolling away; street lights flicker on. Natural speed."),
+ ('v_owe', 9.3, 'reuse:v_owe', [], '', None),
+ ('v_free', 14.2, 'reuse:v_free', [], '', None),
+ ('q_okay', 18.7, 'clip', [R_ANNA], f"{VSTYLE}{MODERN} Daylight living room: {ANNA} stands, calm but firm, slowly shaking her head no with one hand raised, palm out, a serious steady expression.{FBV}",
+  "She slowly shakes her head once, keeping her hand raised calmly; curtains sway slightly. Natural speed."),
+ ('q_door', 21.9, 'clip', [R_ANNA], f"{VSTYLE}{MODERN} {ANNA} steps out of a dim apartment doorway into bright warm daylight, carrying a small bag, looking ahead with quiet resolve; the dark room is behind her.{FBV}",
+  "She walks out through the doorway into the sunlight and pulls the door closed behind her. Natural speed."),
+ ('q_photo', 26.2, 'clip', [R_ANNA, R_LS2], f"{VSTYLE}{MODERN} Close shot: {ANNA} sits by a window holding an old printed photo of herself and {LEAH} laughing together (photo seen at an angle), with a soft, sad but peaceful expression; warm light.{FBV}",
+  "She looks at the photo, breathes out slowly, and gently sets it down on the table; light shifts warmly. Natural speed."),
+ ('v_end', 32.6, 'reuse:v_end', [], '', None),
+]
+SHORT3 = [  # "What if they never apologize?" (timings: build/short3_narration_timings.json)
+ ('r_phone', 0.0, 'clip', [R_ANNA], f"{VSTYLE}{MODERN} Night, a dim kitchen: {ANNA} sits at the table staring at her phone, waiting, the screen glowing on her face (no legible text), hope fading.{FBV}",
+  "She looks at the phone, then slowly lowers it to the table and looks away; the lamp light flickers softly. Natural speed."),
+ ('r_crosses', 3.75, 'clip', [], f"{VSTYLE}{ANCIENT} One single continuous painting: three wooden crosses stand small and far away on a rocky hill against a dark stormy sky with a thin break of light; the figures on them are tiny dark silhouettes, no detail; nobody else is in the scene, only the empty hillside, olive trees and sky.{FBV}",
+  "Storm clouds roll slowly across the sky; the thin light breaks through and widens a little; grass bends in the wind. Natural speed." + NOFACE_C),
+ ('r_soldiers', 8.0, 'clip', [R_PJ], f"{VSTYLE}{ANCIENT} At the foot of a hill under a dark sky, Roman soldiers crouch seen from behind casting lots on the ground; high above and far away, the cross stands as a small dark silhouette against the clouds.{FBV}{NOFACE_C}",
+  "The soldiers shake and throw the lots; wind moves their cloaks; clouds drift slowly. Natural speed." + NOFACE_C),
+ ('r_scroll', 13.95, 'still', [], f"{VSTYLE}{ANCIENT} One single continuous painting that fills the whole tall frame, no panels: evenly lit by soft warm lamplight, no light beams, no bright bands or glare across the frame; a close, top-down view of a scholar's hands carefully unrolling a long old manuscript scroll that runs the full height of the frame on a wooden table, a leather codex and a candle beside it (no legible writing), warm light.{FBV}", None),
+ ('r_teach', 16.9, 'clip', [R_PJ], f"{VSTYLE}{ANCIENT} On a sunny Galilean hillside, {JESUS} sits teaching a small group of listeners, seen from behind and slightly to the side, the lake glowing below.{FBV}{NOFACE_C}",
+  "He gestures gently as he speaks; the listeners lean in; grass and robes stir in the breeze. Natural speed." + NOFACE_C),
+ ('r_pray', 24.4, 'still', [R_ANNA], f"{VSTYLE}{MODERN} {ANNA} sits alone on the edge of her bed in morning light, eyes closed, both hands open on her knees, palms up, praying quietly.{FBV}", None),
+ ('r_apart', 27.4, 'clip', [R_ANNA, R_LS2], f"{VSTYLE}{MODERN} A quiet tree-lined street seen from above: {ANNA} on one sidewalk and {LEAH} on the opposite sidewalk walk in different directions, each alone, autumn leaves between them.{FBV}",
+  "They keep walking slowly in opposite directions; a few leaves drift across the road. Natural speed."),
+ ('r_release', 32.5, 'clip', [R_ANNA], f"{VSTYLE}{MODERN} Outdoors on a breezy hill, {ANNA} tears a handwritten list on lined paper into pieces (no legible writing), the pieces starting to lift away on the wind, a calm, resolved expression.{FBV}",
+  "She tears the paper once more and opens her hands; the pieces flutter away on the wind. Natural speed."),
+ ('r_send', 37.9, 'clip', [R_ANNA], f"{VSTYLE}{MODERN} One single continuous painting that fills the whole tall frame, no panels or split scenes. Early morning: {ANNA} walks along a quiet path through tall grass toward a soft golden sunrise, seen from behind and slightly to the side, light and unhurried.{FBV}",
+  "She walks slowly forward toward the sunrise; her hair and the grass move in the breeze. Natural speed."),
+]

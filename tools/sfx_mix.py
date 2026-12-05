@@ -130,6 +130,13 @@ def short_events(T):
     return ev
 
 
+def shortn_events(T):
+    # generic Short: a soft whoosh into each beat after the first, a chime on each scripture card, a chime at the open
+    ev = [(b["start"] - 0.6, whoosh(0.8), 0.45) for b in T["beats"][1:]]
+    ev += [(t + 0.1, chime(880), 0.6) for t in card_times(T)] + [(0.3, chime(660), 0.5)]
+    return ev
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")

@@ -3,7 +3,7 @@
 0.5 s cross-dissolves between scenes, then the transparent overlay layer and the v5 audio mix.
 usage: build_track.py [--only SCENE ...] [--final]"""
 import json, math, pathlib, subprocess, sys
-from shots import SHOTS, SHORT
+from shots import SHOTS, SHORT, SHORT2, SHORT3
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
 B = ROOT / 'episodes/ep001/build'; V5 = B / 'v5/longform.mp4'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
 FPS, XF, W, H = 30, 0.5, 1920, 1080
@@ -19,7 +19,7 @@ A = {sc: start[sc] + (0.6 if sc in V5SC else 0.0) for sc in order}          # wh
 segend = {sc: (A[order[i + 1]] + XF if i < len(order) - 1 else END) for i, sc in enumerate(order)}
 
 # shots per scene, with resolved sources
-byid = {s[0]: s for s in SHOTS + SHORT}
+byid = {s[0]: s for s in SHOTS + SHORT + SHORT3 + [x for x in SHORT2 if not x[2].startswith('reuse:')]}
 def src(sid):
     s = byid[sid]; k = s[2]
     if k.startswith('reuse:'): return src(k.split(':')[1])

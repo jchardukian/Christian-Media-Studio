@@ -1717,6 +1717,282 @@
    "used_in": [
     "ep001"
    ]
+  },
+  "q_awake": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "sleepless",
+    "bed"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_awake.png",
+   "clip": "episodes/ep001/ai/clip/q_awake.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_carry": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "burden",
+    "carrying",
+    "sack"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_carry.png",
+   "clip": "episodes/ep001/ai/clip/q_carry.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_okay": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "boundary",
+    "hand",
+    "no"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_okay.png",
+   "clip": "episodes/ep001/ai/clip/q_okay.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_door": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "leaving",
+    "door",
+    "unsafe"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_door.png",
+   "clip": "episodes/ep001/ai/clip/q_door.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_photo": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "memory",
+    "photo",
+    "grief"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_photo.png",
+   "clip": "episodes/ep001/ai/clip/q_photo.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_phone": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "phone",
+    "waiting",
+    "kitchen"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_phone.png",
+   "clip": "episodes/ep001/ai/clip/r_phone.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_crosses": {
+   "class": "place",
+   "era": "ancient",
+   "tags": [
+    "golgotha",
+    "crosses",
+    "storm"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_crosses.png",
+   "clip": "episodes/ep001/ai/clip/r_crosses.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_soldiers": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "soldiers",
+    "crucifixion",
+    "dice"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_soldiers.png",
+   "clip": "episodes/ep001/ai/clip/r_soldiers.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_scroll": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "manuscript",
+    "scroll",
+    "hands"
+   ],
+   "characters": [],
+   "note": "cropped from the middle panel of a split generation (upscaled 2.6x, soft); fine for a 3 s still",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_scroll.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_teach": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "teaching",
+    "galilee",
+    "crowd"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_teach.png",
+   "clip": "episodes/ep001/ai/clip/r_teach.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_pray": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "bed",
+    "surrender"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_pray.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_apart": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "parting",
+    "autumn",
+    "path"
+   ],
+   "characters": [
+    "anna",
+    "leah"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_apart.png",
+   "clip": "episodes/ep001/ai/clip/r_apart.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_release": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "release",
+    "letting-go",
+    "paper"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_release.png",
+   "clip": "episodes/ep001/ai/clip/r_release.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_send": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "field",
+    "sunset",
+    "walking"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_send.png",
+   "clip": "episodes/ep001/ai/clip/r_send.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
   }
  },
  "rules": {

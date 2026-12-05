@@ -2,7 +2,8 @@
 """Short v6 assets (9:16). usage: produce_short.py images|clips"""
 import sys, pathlib, concurrent.futures as cf, json
 import fal
-from shots import SHORT
+from shots import SHORT, SHORT2, SHORT3
+SHORT = SHORT + SHORT2 + SHORT3
 IMG, CLIP = pathlib.Path('img'), pathlib.Path('clip')
 def ji(s):
     sid, t, k, refs, ip, cp = s; out = IMG / f'{sid}.png'

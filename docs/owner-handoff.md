@@ -16,9 +16,9 @@ Nothing is uploaded, published or bought. Publishing waits for the owner's expli
   - The full transcript is also in `episodes/ep001/publish/ep001_longform.en.srt`, for YouTube's closed captions.
 - **Poll end card:** "You pick the next story", with 4 painted thumbnails. Claude picks the next episode in the default order (worry, unanswered prayer, loneliness, doubt) unless a clear vote comes in. See `docs/poll-pipeline.md`.
 - **Spend:**
-  - ep001 v6 production: $19.90 of the $26 cap.
+  - ep001 v6 production: $23.86 of the $26 cap (includes Shorts 2 and 3, $3.96 of the $4 approved).
   - Model test (separate): $1.72.
-  - Channel total: **$21.62**.
+  - Channel total: **$25.58**.
   - The remaining cap is **not** permission to spend.
 
 ## The exact files (latest versions)
@@ -27,6 +27,8 @@ Nothing is uploaded, published or bought. Publishing waits for the owner's expli
 | Long-form, watch this | `deliverables/review/videos/ep001_longform_v6_review.mp4` (10:06, 93 MB review copy, 1.1 Mbps) | `4692d91dfc98` |
 | Long-form **upload master** | `episodes/ep001/build/v6/longform_poll.mp4` (344 MB, CRF 18, not in git: over GitHub's 100 MB limit) | `b6cc26220c19` |
 | Short (review copy = upload master) | `deliverables/review/videos/ep001_short_v6_review.mp4` (59.4 s, 1080×1920) | `1f9f1f0c84e6` |
+| Short 2, "What Forgiveness Is NOT" (review copy = master) | `deliverables/review/videos/ep001_short2_v6_review.mp4` (44.0 s) | `a658709ee8a1` |
+| Short 3, "What If They Never Apologize?" (review copy = master) | `deliverables/review/videos/ep001_short3_v6_review.mp4` (51.2 s) | `da0b572125de` |
 | Long-form thumbnail | `deliverables/thumbnails/v6/thumb_ep001.jpg` | |
 | Titles, descriptions, tags, poll comment | `episodes/ep001/publish.md` | |
 | Closed-caption file (long-form) | `episodes/ep001/publish/ep001_longform.en.srt` | |

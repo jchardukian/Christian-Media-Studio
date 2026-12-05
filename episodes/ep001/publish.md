@@ -102,3 +102,23 @@ Alt: 10,000 Talents vs 100 Denarii — Jesus' Forgiveness Math
 | Denarius ≈ a day's wage for a laborer | Matthew 20:2 (cited on screen) |
 | 10,000 talents ≈ 60,000,000 days ≈ 164,000 years | Arithmetic: 10,000 × 6,000 = 60,000,000; ÷ 365 = 164,384 |
 | "Many modern translations read seventy-seven times" | NIV, NRSV, ESV read "seventy-seven"; KJV/WEB read "seventy times seven" |
+
+## Shorts 2 and 3 (built 2026-12-05; awaiting the owner's review and publish approval)
+Proposed slots (same pattern as Short 1: YouTube 12:00 PM, TikTok 7:00 PM, America/Chicago): **Short 2 on Wed 2026-12-09, Short 3 on Fri 2026-12-11.** Nothing is uploaded or scheduled until the owner approves.
+
+**Short 2:** `build/v6/short2_poll.mp4` (= `deliverables/review/videos/ep001_short2_v6_review.mp4`), 44.0 s
+- Title: What Forgiveness Is NOT #shorts
+- Alt: Forgiving Them Doesn't Mean Trusting Them Again #shorts
+- Description:
+  > Forgiveness isn't pretending it didn't hurt, saying it was okay, trusting them again, or forgetting. It's a decision about the debt. (Matthew 18:21–35, World English Bible.)
+  > Full video: How to Forgive Someone Who Never Said Sorry → [link to the long-form]
+  > If you are in an unsafe situation, forgiveness does not require you to stay there.
+
+**Short 3:** `build/v6/short3_poll.mp4` (= `deliverables/review/videos/ep001_short3_v6_review.mp4`), 51.2 s
+- Title: What If They Never Apologize? #shorts
+- Alt: Jesus Forgave People Who Never Asked #shorts
+- Description:
+  > Jesus prayed "Father, forgive them" over people who never asked (Luke 23:34; some early manuscripts omit this verse). And in Mark 11:25 he says to forgive "if you have anything against anyone." Releasing the debt isn't the same as trusting them again. (World English Bible.)
+  > Full video: How to Forgive Someone Who Never Said Sorry → [link to the long-form]
+
+Both: YouTube Short, Education, not made for kids, AI-generated Yes; TikTok AI-generated label on. Set each Short's related video to the long-form.

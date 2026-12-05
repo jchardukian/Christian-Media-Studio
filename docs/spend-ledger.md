@@ -31,4 +31,6 @@ Owner approval: "No I want the balanced…" (2026-12-04), for re-making ep001 in
 | 2026-12-05 | ep001 long-form targeted motion pass: 12 clips plus 2 continuations, breaking up the longest still stretches | kling std | 14 | $0.21 | $2.94 | $18.33 | owner: "use your judgement … meet in the middle around $3" |
 | 2026-12-05 | ep001 long-form 5-second rule: 14 extra pictures, 3 retakes (2 borders, 1 duplicated Anna), 1 continuation clip for the ending | nano-banana-2 edit + kling std | 17 + 1 | $0.08 / $0.21 | $1.57 | $19.90 | owner: "never go more than like 5 seconds without some form of motion"; "either have more pictures … or animate" |
 
-**Total for ep001 v6: $19.90 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$21.62** on fal.
+| 2026-12-05 | ep001 Shorts 2 and 3: 14 vertical pictures (+2 retakes, r_send and r_crosses, +1 r_scroll retake that failed QC and was replaced by a free crop) and 12 motion clips | nano-banana-2 (+/edit), kling std | 17 images, 12 clips | $0.08 / $0.21 | $3.96 | $23.86 | owner: "Yes, make both shorts for $4" |
+
+**Total for ep001 v6: $23.86 of the $26.00 cap** (Shorts 2 and 3: $3.96 of the $4 approved). The $4 test is separate: $1.72. So far this channel has spent **$25.58** on fal.
