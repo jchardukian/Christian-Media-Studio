@@ -1,62 +1,61 @@
-# Owner handoff: ep001 launch (phone checklist)
+# Owner handoff: ep001 launch checklist (updated 2026-12-05)
 
-**Done (owner-reported 2026-12-04):**
-- The channel **The Bible, Lived** was created with the handle **@TheBibleLived**.
-- The avatar and banner are applied.
+Nothing is uploaded, published or bought. Publishing waits for the owner's explicit **"Approved to publish"**. Spending needs its own separate yes.
 
-**Owner decisions (2026-12-04):**
-- Voice: **B2**.
-- "Leah" sounded like "Lee", so it was fixed in v5 (`ep001_longform_v5_review.mp4`).
-- The banner is approved.
-- **Music:** keep the original score (owner, 2026-12-04), answering Yes to the synthetic-content question.
-- **Visuals:** the owner chose the **Balanced** AI-illustrated tier ($26 cap). Ep001 was re-made as **v6** (`ep001_longform_v6_review.mp4` and `ep001_short_v6_review.mp4`), with smooth movement and $13.17 spent. **Watch v6, not v5.** It is the version to approve.
-- **Publishing:** still needs the owner's explicit "Approved to publish".
+## Decisions already made
+- **Channel:** The Bible, Lived (@TheBibleLived), with its avatar and banner. TikTok is @thebiblelived.
+- **Voice:** B2 (UK male). "Leah" is pronounced "Lee-uh" (fixed in v5).
+- **Music:** the original score. At upload, answer **Yes** to YouTube's "altered or synthetic content" question.
+- **Visuals:** Balanced AI-illustrated tier, $26 cap.
+  - Movement is smooth and at normal speed.
+  - Jesus is shown only from behind or at a distance.
+  - The **5-second rule** applies: no still picture stays on screen for more than about 5 s.
+- **Poll end card:** "You pick the next story", with 4 painted thumbnails. Claude picks the next episode in the default order (worry, unanswered prayer, loneliness, doubt) unless a clear vote comes in. See `docs/poll-pipeline.md`.
+- **Spend:**
+  - ep001 v6 production: $19.90 of the $26 cap.
+  - Model test (separate): $1.72.
+  - Channel total: **$21.62**.
+  - The remaining cap is **not** permission to spend.
 
-Nothing is uploaded, published or bought. No more name or branding work is planned.
+## The exact files (latest versions)
+| Purpose | File | SHA256 (first 12) |
+|---|---|---|
+| Long-form, watch this | `deliverables/review/videos/ep001_longform_v6_review.mp4` (10:06, 93 MB review copy, 1.1 Mbps) | `72315d3e5e0c` |
+| Long-form **upload master** | `episodes/ep001/build/v6/longform_poll.mp4` (350 MB, CRF 18, not in git: over GitHub's 100 MB limit) | `b7954185a2b9` |
+| Short (review copy = upload master) | `deliverables/review/videos/ep001_short_v6_review.mp4` (59.4 s, 1080×1920) | `1f9f1f0c84e6` |
+| Long-form thumbnail | `deliverables/thumbnails/v6/thumb_ep001.jpg` | |
+| Titles, descriptions, tags, poll comment | `episodes/ep001/publish.md` | |
 
-Everything below can be done on a phone, with no laptop or API key. Reply to Claude with the three answers at the bottom.
+Full SHAs are in `deliverables/review/videos/README.md`. YouTube gets the full-quality master, never the review copy.
 
-## 1. Choose the voice (about 5 min)
-The three samples in `deliverables/voice-samples/` all read the same ep001 opening:
-- **B2:** the current UK male voice
-- **D:** a US female voice
-- **E:** a UK female voice
-
-To compare fairly:
-- Listen without looking at the file names. A friend can play them in random order.
-- Judge **warmth, clarity, sincerity, pronunciation, and how tiring it would be for 10 minutes**.
-- Pick the strongest voice, not a gender by default.
-
-**If none is clearly better, keep B2.** Then nothing gets re-rendered. Choosing D or E means re-voicing ep001: about 1 h, $0, and the picture is unchanged. One narrator is then used on every episode.
-
-## 2. Watch v6 at normal speed (about 12 min)
-Play the long-form and the Short that Claude sent, or the repo copies in `deliverables/review/videos/`. Check:
-- [ ] There's no visual or audio glitch.
-- [ ] Movement feels smooth and natural: no slow motion, no jarring cuts or zooms.
-- [ ] Characters look consistent from shot to shot, and Jesus is only shown from behind or at a distance.
+## 1. Watch at normal speed (about 12 min)
+- [ ] There's no visual or audio glitch, and no strange artifacts (extra people, warped hands, borders).
+- [ ] Something changes or moves about every 5 s, smoothly, without jarring cuts or zooms.
+- [ ] Characters look consistent, and Jesus is only shown from behind or at a distance.
+- [ ] Captions and Scripture on screen are legible and correct.
 - [ ] The first 30 s hook you.
-- [ ] Captions and Scripture on screen are correct.
-- [ ] "Leah" sounds like "Lee-uh", not "Lee". If not, say so and Claude fixes it at $0.
-- [ ] Music: **recommended:** keep the original score (code-composed, owned outright, no copyright claims). At upload, answer **Yes** to YouTube's "altered or synthetic content" question, because the narration is synthetic. The alternative is a free YouTube Audio Library track, and there's no music subscription either way.
+- [ ] The Short's opening reads at a glance, and it has its debt math.
 
-## 3. Check the upload files and the banner (about 3 min)
-- [ ] On your channel page on the phone, the name and tagline aren't cut off by the banner crop.
-- [ ] The upload copy `ep001_longform_v6_review.mp4` plays with sound and on-screen captions. Your playback is the audio check.
-- [ ] TikTok: create the account. When you post the Short there, turn on TikTok's **AI-generated content** label.
-- [ ] The thumbnail is `deliverables/thumbnails/v6/thumb_ep001.jpg` (painted, to match v6). Set it in the YouTube Studio app after the upload: Buffer can't set custom thumbnails.
-- [ ] Pin the poll comment from `episodes/ep001/publish.md`, then tell Claude which number wins. The title is "How to Forgive Someone Who Never Said Sorry".
+## 2. Reply to Claude
+1. **Playback:** OK, or the issues you found (with times).
+2. **Publish:** "Approved to publish", with the day and time for each. Suggested: long-form on a Wednesday or Sunday, and the Short a day before or after.
 
-## Reply with
-1. **Voice:** B2 (already chosen)
-2. **Playback:** OK, or the issues you found
-3. **Publish:** "Approved to publish", once 1 and 2 are settled. Any spending needs a separate yes.
+## 3. What happens after approval (the Buffer route)
+Claude schedules both posts in Buffer (organization "My organization", America/Chicago time):
+- **YouTube** (channel "The Bible Lived"):
+  - The long-form as a regular video, with the `publish.md` metadata.
+  - The Short as a YouTube Short.
+- **TikTok** (@thebiblelived): the Short, with TikTok's **AI-generated content** label on.
+- **Hosting:** Buffer needs a link to each video file. Claude hosts them temporarily and deletes them once Buffer has processed them.
+- **Records:** the post IDs and times go in `episodes/ep001/publish.md`.
 
-## After approval (yours to do in the YouTube app)
-1. Upload the long-form, using the metadata in `episodes/ep001/publish.md`.
-2. Upload the Short and set its related video to the long-form.
-3. Schedule them for a Wednesday or Sunday.
-4. If a setting isn't in the app, open studio.youtube.com in the phone browser in desktop mode.
+**Owner steps in the YouTube Studio app, once the long-form is live** (Buffer can't do these):
+- [ ] Set the custom thumbnail `thumb_ep001.jpg`.
+- [ ] Pin the poll comment from `publish.md`.
+- [ ] Set the Short's related video to the long-form.
+- [ ] Check that "altered or synthetic content" is set to Yes. If Buffer didn't set it, change it in Studio.
 
-The full-bitrate v6 master (339 MB) can be sent in the Claude chat if you prefer it. It isn't in the repo because GitHub's file limit is 100 MB.
-
-Ep002 (worry) starts only when you authorize it.
+## 4. After launch
+- Measure first-week retention (average view duration and the 30 s drop-off), subscribers gained, and Short views versus swipe-away rate. Then decide the cadence.
+- At ep001's pilot cost, about 5 packages a month fit in about $100. Six or seven need measured savings, from the asset library and cheaper picture-first motion.
+- **Ep002 (worry)** starts only when the owner authorizes it.
