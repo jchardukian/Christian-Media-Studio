@@ -193,3 +193,15 @@ Free alternatives were considered:
   - A target of about $100/month.
   - At ep001's real cost per minute (about $1.30/min for 10 min, including its Short), a 6-minute episode with 2 Shorts comes to about $9–11. Seven a month is about $65–80.
 - **Each new episode still needs the owner's go-ahead.** Nothing is published without "Approved to publish".
+
+## Motion balance house rule (owner, 2026-12-05)
+**Owner:** "use your judgement to add motion where needed or if there's extended periods of no movement … use this technique for future videos to have a balance for best quality and also be aware of costs".
+
+- **Shorts:** every shot moves. Shorts have about 6–7 shots, so this costs about $1.50–2.25 per Short.
+- **Long-form:**
+  - **Clips go to:** action and emotional beats, and any shot of about 8 s or longer.
+  - **Gentle drift stays on:** short shots under about 3 s, and quiet beats such as a scripture card on screen, prayer or reflection.
+- **No long gaps:** a stretch with no real movement should not run past about 15 s. Shots over about 10 s get a second, continuation clip.
+- **QC every clip** at mid-point and end, for stray figures, story contradictions, and Jesus's face (always seen from behind or at a distance). Trim with `CLIPMAX` instead of paying for a retake when the start of the clip works.
+- **Model:** Kling 2.5 Turbo Standard ($0.21). LTX was tested at half price and rejected for drifting from the style; MiniMax H3 Max Turbo ($0.20) is the backup. See `episodes/_lab/model_test/`.
+- **Ep001 result:** the 14-clip pass ($2.94) broke the cross section's 60 s without motion and the contrast section's 38 s into runs of about 14 s or less.
