@@ -13,7 +13,8 @@
 4. **Honesty rule:** never say "you voted for this" unless viewers actually did. The poll's real value is comment engagement and showing what's coming next.
 5. **The winner gets made.** Its thumbnail becomes the real thumbnail, and its thumbnail character becomes the episode's lead.
 6. **Refill the empty slot** with the next idea from the topic list, `docs/launch-package.md` §7. That means one new thumbnail per episode, about $0.08. The other 3 options carry over, so they're never wasted.
-7. **Shorts point to the poll too.** A Short's end card can show the same 4 options, or the long-form it was cut from.
+7. **Shorts per long-form** (owner, 2026-12-05): "2 shorts minimum for every long form we post. If there's more opportunity and makes sense we can do 3 per long form video." They post on separate days after the long-form and point back to it.
+8. **Shorts point to the poll too.** A Short's end card can show the same 4 options, or the long-form it was cut from.
 
 ## Current slots (from the ep001 end card)
 
