@@ -40,3 +40,11 @@
 - The ant: Proverbs 6:6–8.
 - Hours: 2 h × 7 × 52 = 728 h ≈ 30 days.
 - First-century Galilean listeners: standard background in Matthew commentaries, stated with "likely".
+
+## Draft 3 (2026-12-05): ChatGPT's approval with four narrow edits, applied
+- **b01:** the hook now leads with the 3 a.m. worries. The fictional disclosure ("Maya isn't a real person…") comes right after the concrete worries.
+- **b14:** clinical care is now separate from pastoral support: "a doctor or a licensed mental-health professional. A pastor or priest can offer spiritual support alongside that."
+- **b20:** no implied instant relief: "He invites us to bring that worry into prayer, even when the feeling remains. The worry may not disappear right away. But now it has somewhere to go."
+- **b25:** the patient concern went through workplace procedure: "she'd already flagged it to her charge nurse, the way her hospital asks."
+
+`tools/scripture.py`: 23 quotations still verified verbatim. Reviewer's production target: ~$12–15 shot budget (well under the $26 owner cap), plus the 5-second rule and mobile caption legibility.

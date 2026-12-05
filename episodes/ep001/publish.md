@@ -9,6 +9,8 @@
 
 **Long-form file:** the master (344 MB) was over the hosting API's upload limit, so it was re-encoded at CRF 19 to 312 MB. SSIM against the master is 0.993, which is visually identical. SHA256 `d06a5cda15ed…`.
 
+**Verified 2026-12-05 22:25 UTC (Buffer API, in response to the ChatGPT review):** all three posts have status `scheduled`, with these due times: long-form 2026-12-06 22:00 UTC (4:00 PM CST), YouTube Short 2026-12-07 18:00 UTC (12:00 PM), TikTok 2026-12-08 01:00 UTC (7:00 PM Dec 7). The metadata matches: regularVideo or short, category 27, not for kids, AI-generated true. Buffer reads the long-form as 606.467 s, matching the local file (h264 + AAC, burned-in captions). The hosted files' SHA256 match the local upload copies (`d06a5cda15ed`, `1f9f1f0c84e6`). The source files and the R2 bucket stay until each post shows as published.
+
 **Hosting:** the files are in a dedicated Cloudflare R2 bucket, `bible-lived-publish`, under an unguessable prefix. Delete the bucket once all three posts show as published.
 
 **Description change at release:** the credit line now reads "Illustrations and animation: AI-generated from our own prompts and edited by us. Music: original." (v6 uses AI illustrations.) Chapters were checked against the final timings, and "9:59 You pick the next story" was added.
