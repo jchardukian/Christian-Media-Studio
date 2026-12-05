@@ -6,7 +6,7 @@ GitHub limits files to 100 MB, so the long-forms are re-encoded at 1080p and 1.1
 
 | File | What | Duration | SHA256 |
 |---|---|---|---|
-| `ep001_longform_v6_review.mp4` | **Current (v6)**: AI-illustrated Balanced re-make (painted shots with smooth motion, the v5 audio, scripture overlays), plus the "You pick the next story" poll end card. Final motion pass (2026-12-05): 14 targeted clips plus the 5-second rule (14 extra pictures, centred clips), so no still picture is on screen for more than about 5 s | 10:06 | `72315d3e5e0c4b80040888de5537d6bad8139cb17680dbcba086461ec3064561` |
+| `ep001_longform_v6_review.mp4` | **Current (v6)**: AI-illustrated Balanced re-make (painted shots with smooth motion, the v5 audio, scripture overlays), plus the "You pick the next story" poll end card. Final motion pass (2026-12-05): 14 targeted clips plus the 5-second rule (14 extra pictures, centred clips), so no still picture is on screen for more than about 5 s. Burned-in captions in the Short's style (2026-12-05) | 10:06 | `4692d91dfc98559bd96119632823fb00c33b8c6071342fb03557ae2e962221ec` |
 | `ep001_short_v6_review.mp4` | **Current (v6)** Short (master): illustrated 1080×1920, every shot moving (painted debt-math replaces the 2D math), poll end card | 59.4 s | `1f9f1f0c84e681ccf29225e924c9b8dbebb3902a1c33899f4c6815097cb26d37` |
 | `ep001_longform_v4_review.mp4` | Earlier (v4), 2D: R1 visual pass, plus a fix for a grey jaw shadow that read as stubble on Anna | 9:59 | `28560040b09d549204a40e5bf65add54e4656389264b2cf6fd19d470c1932c4f` |
 | `ep001_longform_v2_review.mp4` | Before: round-3 script fixes, original rig | 9:59 | `2d16fdf581b2b38dd87d1f530e9fc9f8cb8e88fc5d0b0edb5374363e66135f6a` |
@@ -22,8 +22,8 @@ GitHub limits files to 100 MB, so the long-forms are re-encoded at 1080p and 1.1
 ## Full-quality long-form masters (not in git)
 | File | SHA256 |
 |---|---|
-| `build/v6/longform_poll.mp4` (350 MB, the upload master, with the poll card) | `b7954185a2b980615152b7cf93c4f3250ca3c7ff3b2557f3430c889894e19eb8` |
-| `build/v6/longform.mp4` (363 MB, CRF 18, without the poll card) | `f616122e177c37e2564751b23399ae009a16abc82fadf75a5bc264f17fc2473e` |
+| `build/v6/longform_poll.mp4` (344 MB, the upload master, with the poll card) | `b6cc26220c19895682986969120a61caee58953066f7ea7d693af919df36f94b` |
+| `build/v6/longform.mp4` (357 MB, CRF 18, without the poll card) | `e59886edd04edf9c3105fc60ccb05c969e8b4beb9e8417c75215f8311a5f9965` |
 | `build/v4/longform.mp4` (287 MB, CRF 20) | `5c121a408fbd58465fbf844e91f30d8c0e35b3cde0c4a8dee9d7445a17b2934e` |
 | `build/v3/longform.mp4` (299 MB, CRF 20) | `39d05200d33a08663552e1d6500deab436c49062bc248c5d68bf5ebbc8d15d91` |
 | `build/v2/longform.mp4` (195 MB, CRF 20) | `d334b9d7727d4e7b56e6ec42753cd6a725a913f068a7ed692dd8c299a7e9c676` |

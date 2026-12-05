@@ -24,8 +24,8 @@ Nothing is uploaded, published or bought. Publishing waits for the owner's expli
 ## The exact files (latest versions)
 | Purpose | File | SHA256 (first 12) |
 |---|---|---|
-| Long-form, watch this | `deliverables/review/videos/ep001_longform_v6_review.mp4` (10:06, 93 MB review copy, 1.1 Mbps) | `72315d3e5e0c` |
-| Long-form **upload master** | `episodes/ep001/build/v6/longform_poll.mp4` (350 MB, CRF 18, not in git: over GitHub's 100 MB limit) | `b7954185a2b9` |
+| Long-form, watch this | `deliverables/review/videos/ep001_longform_v6_review.mp4` (10:06, 93 MB review copy, 1.1 Mbps) | `4692d91dfc98` |
+| Long-form **upload master** | `episodes/ep001/build/v6/longform_poll.mp4` (344 MB, CRF 18, not in git: over GitHub's 100 MB limit) | `b6cc26220c19` |
 | Short (review copy = upload master) | `deliverables/review/videos/ep001_short_v6_review.mp4` (59.4 s, 1080×1920) | `1f9f1f0c84e6` |
 | Long-form thumbnail | `deliverables/thumbnails/v6/thumb_ep001.jpg` | |
 | Titles, descriptions, tags, poll comment | `episodes/ep001/publish.md` | |
