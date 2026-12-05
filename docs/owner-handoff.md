@@ -11,7 +11,7 @@ Nothing is uploaded, published or bought. Publishing waits for the owner's expli
   - Jesus is shown only from behind or at a distance.
   - The **5-second rule** applies: no still picture stays on screen for more than about 5 s.
 - **Subtitles** (owner, 2026-12-05):
-  - The long-form has burned-in subtitles at the bottom of the screen. They are left out while a Scripture card shows the same words.
+  - The long-form has burned-in captions in the same style as the Short (owner preferred it to a dark box): bold capitals, words light up as spoken, key words in gold. They are left out while a Scripture card shows the same words.
   - The Short keeps its word-by-word captions.
   - The full transcript is also in `episodes/ep001/publish/ep001_longform.en.srt`, for YouTube's closed captions.
 - **Poll end card:** "You pick the next story", with 4 painted thumbnails. Claude picks the next episode in the default order (worry, unanswered prayer, loneliness, doubt) unless a clear vote comes in. See `docs/poll-pipeline.md`.

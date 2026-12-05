@@ -61,12 +61,39 @@ def events(skip):
     return ev
 
 burn = events(hide); full = events(set())
+# burned-in captions in the Short's style: Nunito Black capitals, navy outline, words light up as spoken, key words gold
+HL = re.compile(r"(thousand|million|hundred|sixty|forgave|mountain|mercy|forgiven|forgive|throat|debt|years|denarii|talents|revenge|grace)", re.I)
+def groups(skip, maxc=24):
+    out, cur = [], []
+    for i, w in enumerate(W):
+        if i in skip:
+            if cur: out.append(cur); cur = []
+            continue
+        if cur:
+            ln = len(' '.join(x['w'] for x in cur)) + 1 + len(w['w'])
+            if ln > maxc or re.search(r'[.!?,;:—]["”’]?$', cur[-1]['w']) or w['s'] - cur[-1]['e'] > 0.35: out.append(cur); cur = []
+        cur.append(w)
+    if cur: out.append(cur)
+    return out
+G = groups(hide); ev = []
+for k, gr in enumerate(G):
+    s0 = gr[0]['s'] - 0.05; e0 = gr[-1]['e'] + 0.25
+    if k + 1 < len(G): e0 = min(e0, G[k + 1][0]['s'] - 0.06)
+    e0 = max(e0, s0 + 0.5)
+    t = r'{\fscx86\fscy86\t(0,130,\fscx100\fscy100)}' + '{\\k%d}' % max(0, round((gr[0]['s'] - 0.03 - s0) * 100))
+    for n, w in enumerate(gr):
+        nxt = gr[n + 1]['s'] - 0.03 if n + 1 < len(gr) else e0
+        word = w['w'].upper().replace('{', '').replace('}', '')
+        col = r'{\1c&H4EC1F2&}' if HL.search(w['w']) else ''
+        t += '{\\k%d}%s%s%s' % (max(1, round((nxt - (w['s'] - 0.03)) * 100)), col, word, r'{\1c&HFFFFFF&}' if col else '') + (' ' if n + 1 < len(gr) else '')
+    ev.append((s0, e0, t))
 ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080", "WrapStyle: 2", "",
        "[V4+ Styles]",
        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-       "Style: Sub,Inter,52,&H00FFFFFF,&H00FFFFFF,&H00101010,&H8C000000,-1,0,0,0,100,100,0,0,3,12,0,2,200,200,58,1", "",
+       "Style: Cap,Nunito Black,62,&H00FFFFFF,&H73FFFFFF,&H00331A14,&H80000000,0,0,0,0,100,100,0.5,0,1,6,2,2,160,160,78,1", "",
        "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-ass += [f"Dialogue: 0,{ts_ass(s)},{ts_ass(e)},Sub,,0,0,0,,{lines(t)}" for s, e, t in burn]
+ass += [f"Dialogue: 0,{ts_ass(s)},{ts_ass(e)},Cap,,0,0,0,,{t}" for s, e, t in ev]
+burn = ev
 (HERE / 'out/subs.ass').write_text('\n'.join(ass) + '\n')
 pub = HERE.parents[0] / 'publish'; pub.mkdir(exist_ok=True)
 (pub / 'ep001_longform.en.srt').write_text(''.join(f"{k + 1}\n{ts_srt(s)} --> {ts_srt(e)}\n{lines(t).replace(chr(92) + 'N', chr(10))}\n\n" for k, (s, e, t) in enumerate(full)))
