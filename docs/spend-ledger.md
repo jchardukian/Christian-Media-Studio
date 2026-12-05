@@ -25,4 +25,7 @@ Owner approval: "No I want the balanced…" (2026-12-04), for re-making ep001 in
 
 | 2026-12-04 | ep001 v6: painted thumbnails (ep001 plus the 4 options for the end-card poll) | nano-banana-2 (+/edit for Anna) | 5 | $0.08 | $0.40 | $13.57 | owner: "add 4 thumbnails" for the poll; within the ep001 $26 cap |
 
-**Total for ep001 v6: $13.57 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$15.29** on fal.
+| 2026-12-05 | ep001 Short fix: painted debt-math shots (v_owe, v_treasury) and motion for the stills | nano-banana-2/edit, kling std | 2 images, 6 clips | $0.08, $0.21 | $1.42 | $14.99 | owner: "Yes fix short" |
+| 2026-12-05 | Cheaper video model test: LTX (×2), MiniMax H3 Max Turbo (×1); see `episodes/_lab/model_test/README.md` | ltxv-13b-098-distilled, h3-max-turbo | 3 | $0.10 / $0.20 | $0.40 | $15.39 | owner: "open to seeing the cheaper option" |
+
+**Total for ep001 v6: $15.39 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$17.11** on fal.

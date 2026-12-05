@@ -26,6 +26,21 @@
     return el('rect', { x: -10, y: -10, width: 1100, height: h, fill: `url(#${id})` }, p);
   }
   scene('hook', ({ root }) => { scrim(root, 620, 0.45); const h = headline(root, 'A debt that would take 164,000 years to repay', 300, 92); return u => h.update(u - 0.9, 99, 0.12); }, 0.0);
+  // debt math over the painted king/treasury shots (replaces the plain v4 math frames)
+  scene('smath', ({ root }) => {
+    scrim(root, 1020, 0.7);
+    const T0 = range.smath.start, L = t => t - T0;
+    const owed = S.title(root, { text: '10,000 talents', x: 540, y: 330, size: 116, color: '#f2c14e' });
+    const l1 = S.title(root, { text: '1 talent ≈ 6,000 denarii', x: 540, y: 230, size: 60, maxW: 960, color: '#fbf3e4' });
+    const l2 = S.title(root, { text: '1 denarius ≈ 1 day’s wage', x: 540, y: 330, size: 60, maxW: 960, color: '#fbf3e4' });
+    const l3 = S.title(root, { text: '10,000 talents ≈ 60,000,000 days', x: 540, y: 450, size: 58, maxW: 980, color: '#f2c14e' });
+    const l4 = S.title(root, { text: '164,000+ years', x: 540, y: 640, size: 132, color: '#fff2c8' });
+    return u => {
+      owed.update(u - L(8.4), L(10.05) - L(8.4), 0.12);
+      l1.update(u - L(10.3), 99, 0.12); l2.update(u - L(13.4), 99, 0.12);
+      l3.update(u - L(16.3), 99, 0.12); l4.update(u - L(19.7), 99, 0.12);
+    };
+  });
   scene('sfree', ({ root }) => { scrim(root, 620); const h = S.title(root, { lines: ['FORGIVEN.', 'ALL OF IT.'], x: 540, y: 300, size: 110, color: '#fff2c8' }); return u => h.update(u - 0.1, 99, 0.1); });
   scene('sgrab', ({ root, sent }) => { const lab = S.label(root, { text: '100 denarii', size: 44 }); const t = sent('h4', 0, 2.0); return u => { lab.update(u - t, 540, 300, 99); if (u < t) lab.g.setAttribute('opacity', 0); }; });
   scene('scontrast', ({ root, sent, D }) => {
@@ -47,9 +62,9 @@
     const tcta = sent('h6', 2, -0.2);
     return u => { h.update(u - sent('h6', 1, -0.2), 99, 0.12); cta.update(u - tcta, 540, 760, 99); if (u < tcta) cta.g.setAttribute('opacity', 0); };
   }, 0.3);
-  // captions (hidden during the v4 math frames, which already carry their own, and under the card)
+  // captions (hidden under the scripture card)
   const capG = S.g(document.getElementById('stage'));
   const cap = S.captions(capG, WORDS, { x: 540, y: 1560, size: 68, maxChars: 16 });
   const m = range.smath;
-  S.overlays.push(t => { inMath = t >= m.start && t < m.end; capG.setAttribute('opacity', cardActive || inMath ? 0 : 1); cap.update(t); });
+  S.overlays.push(t => { inMath = t >= m.start && t < m.end; capG.setAttribute('opacity', cardActive ? 0 : 1); cap.update(t); });
 })();

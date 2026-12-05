@@ -34,7 +34,7 @@ for s in SHOTS:
 MOVES = [('in', 1.02, 1.07, .5, .5, .5, .5), ('panR', 1.07, 1.07, .45, .5, .55, .5), ('out', 1.07, 1.02, .5, .48, .5, .5),
          ('panL', 1.07, 1.07, .55, .5, .45, .5), ('rise', 1.06, 1.06, .5, .55, .5, .45)]
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)   # starts slightly in: hides edge artifacts
-CLIPMAX = {'st4b': 2.4}   # use only the first part of a clip (QC: she stands and leaves frame later)
+CLIPMAX = {'st4b': 2.4, 'v_contrast': 9.4}   # use only the first part of a clip (QC: she stands and leaves frame later)
 
 def shot_video(sid, i, d, out, W=W, H=H, moves=None):
     """Render one shot of length d: still hold (if needed) then clip at 1x, with one continuous smooth camera drift."""

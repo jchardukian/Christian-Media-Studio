@@ -7,7 +7,7 @@ GitHub limits files to 100 MB, so the long-forms are re-encoded at 1080p and 1.1
 | File | What | Duration | SHA256 |
 |---|---|---|---|
 | `ep001_longform_v6_review.mp4` | **Current (v6)**: AI-illustrated Balanced re-make (painted shots with smooth motion, the v5 audio, scripture overlays), plus the "You pick the next story" poll end card | 10:06 | `6dd2a95e318b502292df966cb1182110e07d0da0c6b4272ed9a2c854dfc0739a` |
-| `ep001_short_v6_review.mp4` | **Current (v6)** Short (master), illustrated, 1080×1920, with the poll end card | 59.4 s | `f49f4a7a52deffd97532ffecdae0e11680bb46eded7ae4004723a9375cdb2bc2` |
+| `ep001_short_v6_review.mp4` | **Current (v6)** Short (master): illustrated 1080×1920, every shot moving (painted debt-math replaces the 2D math), poll end card | 59.4 s | `1f9f1f0c84e681ccf29225e924c9b8dbebb3902a1c33899f4c6815097cb26d37` |
 | `ep001_longform_v4_review.mp4` | Earlier (v4), 2D: R1 visual pass, plus a fix for a grey jaw shadow that read as stubble on Anna | 9:59 | `28560040b09d549204a40e5bf65add54e4656389264b2cf6fd19d470c1932c4f` |
 | `ep001_longform_v2_review.mp4` | Before: round-3 script fixes, original rig | 9:59 | `2d16fdf581b2b38dd87d1f530e9fc9f8cb8e88fc5d0b0edb5374363e66135f6a` |
 | `ep001_short_v4.mp4` | Earlier (v4), 2D Short (master) | 53.6 s | `0fbd252dcc1e01b2456b0e04cb3bb001bcb522cc496ded224261a3f65c03675c` |

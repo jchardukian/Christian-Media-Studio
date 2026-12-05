@@ -1,6 +1,6 @@
 {
  "cap": 26.0,
- "total": 13.57,
+ "total": 15.39,
  "reserved": 0.0,
  "items": [
   {
@@ -1264,6 +1264,111 @@
    "refs": [],
    "cost": 0.08,
    "time": "2026-12-04T19:57:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "v_treasury.png",
+   "tag": "v_treasury",
+   "request_id": "01a246d2-3a26-77a1-a52a-4d97fdc48ae0",
+   "refs": [
+    "R_king_servant.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-05T15:28:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "v_owe.png",
+   "tag": "v_owe",
+   "request_id": "01a246d2-3a5d-7632-a650-93e80dbd1c33",
+   "refs": [
+    "R_king_servant.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-05T15:28:48Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "v_treasury.mp4",
+   "tag": "v_treasury",
+   "request_id": "01a246d2-9d18-7a22-954e-4a0221c4168a",
+   "cost": 0.21,
+   "time": "2026-12-05T15:30:02Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "v_free.mp4",
+   "tag": "v_free",
+   "request_id": "01a246d2-9df9-7b42-9790-69f7adb7f1a7",
+   "cost": 0.21,
+   "time": "2026-12-05T15:30:02Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "v_contrast.mp4",
+   "tag": "v_contrast",
+   "request_id": "01a246d2-9e2e-77b2-8fe1-23c6e71878e8",
+   "cost": 0.21,
+   "time": "2026-12-05T15:30:03Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "v_owe.mp4",
+   "tag": "v_owe",
+   "request_id": "01a246d2-9d18-7f80-a30a-510f368e2e79",
+   "cost": 0.21,
+   "time": "2026-12-05T15:30:18Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "v_treasury_b.mp4",
+   "tag": "v_treasury_b",
+   "request_id": "01a246d3-dd30-7c63-b06e-fb7c10af0b65",
+   "cost": 0.21,
+   "time": "2026-12-05T15:31:16Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "v_contrast_b.mp4",
+   "tag": "v_contrast_b",
+   "request_id": "01a246d4-bd55-79e1-aba4-8fda142c807f",
+   "cost": 0.21,
+   "time": "2026-12-05T15:32:06Z"
+  },
+  {
+   "kind": "test",
+   "endpoint": "fal-ai/ltxv-13b-098-distilled/image-to-video",
+   "out": "c4_ltx.mp4",
+   "request_id": "01a246db-c19a-73d1-8984-43a384362d0b",
+   "note": "cheaper-model test",
+   "cost": 0.1,
+   "time": "2026-12-05T15:39:21Z"
+  },
+  {
+   "kind": "test",
+   "endpoint": "minimax/h3-max-turbo/image-to-video",
+   "out": "c4_h3turbo.mp4",
+   "request_id": "01a246dc-2356-7103-ab59-cb0cd9f0cae5",
+   "note": "cheaper-model test",
+   "cost": 0.2,
+   "time": "2026-12-05T15:39:42Z"
+  },
+  {
+   "kind": "test",
+   "endpoint": "fal-ai/ltxv-13b-098-distilled/image-to-video",
+   "out": "st1_ltx.mp4",
+   "request_id": "01a246dc-cbbc-7681-bd16-18dcdc8680e7",
+   "note": "cheaper-model test (calm shot)",
+   "cost": 0.1,
+   "time": "2026-12-05T15:40:29Z"
   }
  ],
  "note": "ep001 v6 conversion, owner-approved Balanced tier, $26 hard cap (2026-12-04). Test spend ($1.72) is separate."
