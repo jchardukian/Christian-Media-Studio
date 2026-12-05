@@ -10,6 +10,10 @@ Nothing is uploaded, published or bought. Publishing waits for the owner's expli
   - Movement is smooth and at normal speed.
   - Jesus is shown only from behind or at a distance.
   - The **5-second rule** applies: no still picture stays on screen for more than about 5 s.
+- **Subtitles** (owner, 2026-12-05):
+  - The long-form has burned-in subtitles at the bottom of the screen. They are left out while a Scripture card shows the same words.
+  - The Short keeps its word-by-word captions.
+  - The full transcript is also in `episodes/ep001/publish/ep001_longform.en.srt`, for YouTube's closed captions.
 - **Poll end card:** "You pick the next story", with 4 painted thumbnails. Claude picks the next episode in the default order (worry, unanswered prayer, loneliness, doubt) unless a clear vote comes in. See `docs/poll-pipeline.md`.
 - **Spend:**
   - ep001 v6 production: $19.90 of the $26 cap.
@@ -25,6 +29,7 @@ Nothing is uploaded, published or bought. Publishing waits for the owner's expli
 | Short (review copy = upload master) | `deliverables/review/videos/ep001_short_v6_review.mp4` (59.4 s, 1080×1920) | `1f9f1f0c84e6` |
 | Long-form thumbnail | `deliverables/thumbnails/v6/thumb_ep001.jpg` | |
 | Titles, descriptions, tags, poll comment | `episodes/ep001/publish.md` | |
+| Closed-caption file (long-form) | `episodes/ep001/publish/ep001_longform.en.srt` | |
 
 Full SHAs are in `deliverables/review/videos/README.md`. YouTube gets the full-quality master, never the review copy.
 
@@ -32,7 +37,7 @@ Full SHAs are in `deliverables/review/videos/README.md`. YouTube gets the full-q
 - [ ] There's no visual or audio glitch, and no strange artifacts (extra people, warped hands, borders).
 - [ ] Something changes or moves about every 5 s, smoothly, without jarring cuts or zooms.
 - [ ] Characters look consistent, and Jesus is only shown from behind or at a distance.
-- [ ] Captions and Scripture on screen are legible and correct.
+- [ ] Subtitles, captions and Scripture on screen are legible, correct and in sync with the voice.
 - [ ] The first 30 s hook you.
 - [ ] The Short's opening reads at a glance, and it has its debt math.
 
@@ -52,6 +57,7 @@ Claude schedules both posts in Buffer (organization "My organization", America/C
 **Owner steps in the YouTube Studio app, once the long-form is live** (Buffer can't do these):
 - [ ] Set the custom thumbnail `thumb_ep001.jpg`.
 - [ ] Pin the poll comment from `publish.md`.
+- [ ] Subtitles → Add language English → Upload file → "With timing" → `ep001_longform.en.srt`. This replaces YouTube's auto-captions, which can mishear names. Claude can send the file in chat.
 - [ ] Set the Short's related video to the long-form.
 - [ ] Check that "altered or synthetic content" is set to Yes. If Buffer didn't set it, change it in Studio.
 
