@@ -89,7 +89,7 @@ def join(files, out):
     run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', '[vout]', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium', '-pix_fmt', 'yuv420p', out)
 
 if __name__ == '__main__':
-    only = sys.argv[sys.argv.index('--only') + 1:] if '--only' in sys.argv else None
+    only = [a for a in sys.argv[sys.argv.index('--only') + 1:] if not a.startswith('--')] if '--only' in sys.argv else None
     for sc in (only or order):
         print('scene', sc, f'{A[sc]:.2f}-{segend[sc]:.2f}', flush=True); scene_video(sc)
     if '--final' in sys.argv:
