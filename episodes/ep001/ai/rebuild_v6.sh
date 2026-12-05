@@ -1,7 +1,7 @@
 #!/bin/bash
 # Rebuild the long-form after the targeted motion pass: affected scenes, join, overlay, end card, review copy.
 set -e; cd "$(dirname "$0")"
-python3 build_track.py --only night title choke contrast handover step2 cross --final > track.log 2>&1
+python3 build_track.py --final > track.log 2>&1
 cd ..
 nice ffmpeg -v error -y -i ai/out/track.mp4 -i ai/out/overlay.mov -i build/mix.wav -filter_complex "[0:v][1:v]overlay=format=auto,format=yuv420p[v]" -map "[v]" -map 2:a -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -t 599.444 -movflags +faststart build/v6/longform.mp4
 source <(sed -n '/^fin(){/,/-movflags +faststart \$out; }/p' ai/finish_v6.sh)

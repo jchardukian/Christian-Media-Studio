@@ -201,7 +201,12 @@ Free alternatives were considered:
 - **Long-form:**
   - **Clips go to:** action and emotional beats, and any shot of about 8 s or longer.
   - **Gentle drift stays on:** short shots under about 3 s, and quiet beats such as a scripture card on screen, prayer or reflection.
-- **No long gaps:** a stretch with no real movement should not run past about 15 s. Shots over about 10 s get a second, continuation clip.
+- **No long gaps: the 5-second rule** (owner, 2026-12-05, replacing the earlier 15 s limit): "We should never go more than like 5 seconds without some form of motion or animation. That is likely to have people swiping away." Every still picture is on screen for 5 s at most before a cut to a new picture or a moving clip. The cheapest fix comes first:
+  - **Extra pictures** ($0.08) at a sentence break inside any still shot longer than 5 s.
+  - **Centred clips** (free): when a clip's shot is longer than the clip, `build_track.py` (`STILLMAX`) splits the still time around it instead of putting it all in front.
+  - **Continuation clips** ($0.21) only where a shot is still over 5 s after both.
+  - Planning check: about one new element every 5 s of painted footage. Diagram scenes are animated already.
 - **QC every clip** at mid-point and end, for stray figures, story contradictions, and Jesus's face (always seen from behind or at a distance). Trim with `CLIPMAX` instead of paying for a retake when the start of the clip works.
 - **Model:** Kling 2.5 Turbo Standard ($0.21). LTX was tested at half price and rejected for drifting from the style; MiniMax H3 Max Turbo ($0.20) is the backup. See `episodes/_lab/model_test/`.
-- **Ep001 result:** the 14-clip pass ($2.94) broke the cross section's 60 s without motion and the contrast section's 38 s into runs of about 14 s or less.
+- **Ep001 5-second pass:** 14 extra pictures plus 1 continuation clip (e1), and 3 picture retakes: $1.57. The longest still is now about 5.3 s.
+- **Ep001 result (first pass):** the 14-clip pass ($2.94) broke the cross section's 60 s without motion and the contrast section's 38 s into runs of about 14 s or less.

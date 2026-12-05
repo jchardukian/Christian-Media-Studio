@@ -1421,6 +1421,302 @@
    "used_in": [
     "ep001"
    ]
+  },
+  "n2x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "phone",
+    "insomnia",
+    "hesitation"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n4x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "cafe",
+    "friends",
+    "secret",
+    "confidence",
+    "betrayal"
+   ],
+   "characters": [
+    "anna",
+    "leah"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s3x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "kitchen",
+    "rumination",
+    "anger"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p3x": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "peter",
+    "counting",
+    "galilee",
+    "boats",
+    "disciple"
+   ],
+   "characters": [
+    "peter"
+   ],
+   "note": "Peter counting on his fingers",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p5x": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "counting",
+    "tally",
+    "erasing",
+    "letting go",
+    "limits"
+   ],
+   "characters": [],
+   "note": "hand wiping chalk tally marks",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p5x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r2x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "king",
+    "mercy",
+    "throne",
+    "kneeling"
+   ],
+   "characters": [
+    "king",
+    "servant"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c1x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "market",
+    "dusk",
+    "anger",
+    "confrontation"
+   ],
+   "characters": [
+    "servant",
+    "servant2"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c1x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x3x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "prison",
+    "cell",
+    "chains",
+    "despair"
+   ],
+   "characters": [
+    "servant"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr4x": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "scripture",
+    "manuscripts",
+    "scrolls",
+    "study",
+    "candle",
+    "scholar"
+   ],
+   "characters": [],
+   "note": "scholar comparing a scroll and a codex",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr8x": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "church",
+    "small group",
+    "bible study",
+    "discussion",
+    "community"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr8x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr10x": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "bridge",
+    "reconciliation",
+    "distance",
+    "river",
+    "two people"
+   ],
+   "characters": [],
+   "note": "two small figures at opposite ends of a footbridge",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr10x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "hands",
+    "paper",
+    "surrender"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2cx": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "relief",
+    "letting go",
+    "burden",
+    "home"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2cx.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs4x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "cafe",
+    "peace",
+    "alone",
+    "empty chair"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
   }
  },
  "rules": {

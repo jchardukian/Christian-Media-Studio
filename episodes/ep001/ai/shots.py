@@ -160,6 +160,29 @@ SHOTS = [
  ('e1', 578.55, 'clip', [R_ANNA], f"{STYLE}{MODERN} Sunrise from a grassy hilltop: {ANNA}, small in the lower part of the frame, stands with arms gently open facing a huge warm sunrise; the upper half of the frame is calm glowing sky (space for text). Wide shot.",
   "Breeze moves her hair and the grass; the sunrise light slowly grows. Slow natural motion."),
 ]
+
+# ---------------- 5-second rule (owner 2026-12-05: "never go more than like 5 seconds without some form of motion")
+# Extra pictures split every remaining still stretch over 5 s at a sentence break; clips with a long hold are centred (build_track).
+HEAD = " Leave the upper-left area calm for a heading."
+EXTRA = [
+ ('n2x', 11.6, 'still', [R_ANNA], f"{STYLE}{MODERN} Night, deep blue moonlit bedroom: close-up of {ANNA} lying in bed holding her phone above her face, the screen's cool glow on her face, thumb hovering, hesitating. Close shot.", None),
+ ('n4x', 24.3, 'still', [R_ANNA, R_LS2], f"{STYLE}{MODERN} The same warm sunny café, three years earlier, softer edges like a memory: {ANNA} leans across the small round table and quietly confides something to {LEAH}, who leans in close to listen. Medium close shot. Full-bleed painting that fills the entire frame edge to edge, no borders, no white margins, no vignette frame.", None),
+ ('s3x', 84.5, 'still', [R_ANNA], f"{STYLE}{MODERN} Night, a dim kitchen lit by one warm lamp: {ANNA} sits alone at the table gripping a mug with both hands, staring into space, lips pressed tight, replaying an argument in her head. Only one person in the scene. Medium shot.", None),
+ ('p3x', 111.0, 'still', [R_PJ], f"{STYLE}{ANCIENT} By the Sea of Galilee in warm morning light: {PETER} counts on his fingers, holding up both hands, earnest and a little proud, fishing boats and nets behind him. Medium shot.", None),
+ ('p5x', 125.2, 'still', [], f"{STYLE}{ANCIENT} Close-up of a hand brushing across a dark stone surface, smudging away rows of chalk tally marks into a soft cloud of dust, warm side light.", None),
+ ('r2x', 200.6, 'still', [R_KS], f"{STYLE}{ANCIENT} A golden throne room: {KING} raises one open hand in a gentle, calm gesture toward {SERV}, who kneels on the floor and looks up in stunned disbelief. Medium-wide shot.", None),
+ ('c1x', 219.3, 'still', [R_KS, R_LS2], f"{STYLE}{ANCIENT} A busy market street at dusk with awnings and lamps: {SERV}, his smile gone hard and cold, strides through the crowd toward {S2}, who has his back turned at a stall. Medium shot.", None),
+ ('x3x', 262.8, 'still', [R_KS], f"{STYLE}{ANCIENT} A dim stone prison cell: {SERV} sits alone on the straw-covered floor, head in his hands, iron chains at his ankles, one thin shaft of light from a high window. Medium shot. Full-bleed painting that fills the entire frame edge to edge, no borders, no white margins, no vignette frame.", None),
+ ('cr4x', 402.8, 'still', [], f"{STYLE}{ANCIENT} A scholar's hands carefully unroll an old scroll beside an open leather codex on a wooden table, comparing them by candlelight (no legible writing). Close shot.", None),
+ ('cr8x', 438.0, 'still', [], f"{STYLE}{MODERN} A small, diverse group of adults sit around a wooden table in a warm church hall with open Bibles (no legible writing) and coffee cups, earnestly but kindly discussing. Medium-wide shot.", None),
+ ('cr10x', 453.0, 'still', [], f"{STYLE}{MODERN} Two small figures stand at opposite ends of a long footbridge over a river in soft morning light; one has taken a step forward, the other has not moved yet. Wide shot.", None),
+ ('st2x', 494.3, 'still', [R_ANNA], f"{STYLE}{MODERN} Close-up of the hands of {ANNA}, folded in prayer around a folded sheet of paper, soft window light, oatmeal knit sleeves.{HEAD}", None),
+ ('st2cx', 509.1, 'still', [R_ANNA], f"{STYLE}{MODERN} By her front door in warm light, {ANNA} sets a heavy old canvas bag down on the floor and straightens up, shoulders lighter, a quiet breath of relief. Medium shot.{HEAD}", None),
+ ('rs4x', 564.8, 'still', [R_ANNA], f"{STYLE}{MODERN} A sunny café: {ANNA}, the ONLY person at her table, sits alone by the window looking out at the street, thoughtful but calm; the chair opposite her is clearly empty. Exactly one woman in the image, no reflections, no second copy of her. Medium shot.", None),
+]
+SHOTS += EXTRA
+SHOTS.sort(key=lambda s: s[1])
+
 SCENES = [('night', 0.0), ('title', 53.05), ('stones', 67.55), ('peter', 95.05), ('king', 135.65), ('math', 152.15),
           ('release', 191.95), ('choke', 215.95), ('contrast', 249.05), ('notlist', 310.05), ('handover', 346.65),
           ('cross', 384.25), ('steps', 465.95), ('step1', 477.85), ('step2', 491.65), ('step3', 512.85), ('step4', 527.65),

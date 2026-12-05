@@ -29,5 +29,6 @@ Owner approval: "No I want the balanced…" (2026-12-04), for re-making ep001 in
 | 2026-12-05 | Cheaper video model test: LTX (×2), MiniMax H3 Max Turbo (×1); see `episodes/_lab/model_test/README.md` | ltxv-13b-098-distilled, h3-max-turbo | 3 | $0.10 / $0.20 | $0.40 | $15.39 | owner: "open to seeing the cheaper option" |
 
 | 2026-12-05 | ep001 long-form targeted motion pass: 12 clips plus 2 continuations, breaking up the longest still stretches | kling std | 14 | $0.21 | $2.94 | $18.33 | owner: "use your judgement … meet in the middle around $3" |
+| 2026-12-05 | ep001 long-form 5-second rule: 14 extra pictures, 3 retakes (2 borders, 1 duplicated Anna), 1 continuation clip for the ending | nano-banana-2 edit + kling std | 17 + 1 | $0.08 / $0.21 | $1.57 | $19.90 | owner: "never go more than like 5 seconds without some form of motion"; "either have more pictures … or animate" |
 
-**Total for ep001 v6: $18.33 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$20.05** on fal.
+**Total for ep001 v6: $19.90 of the $26.00 cap.** The $4 test is separate: $1.72. So far this channel has spent **$21.62** on fal.

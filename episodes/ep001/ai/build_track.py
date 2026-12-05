@@ -34,6 +34,7 @@ for s in SHOTS:
 MOVES = [('in', 1.02, 1.07, .5, .5, .5, .5), ('panR', 1.07, 1.07, .45, .5, .55, .5), ('out', 1.07, 1.02, .5, .48, .5, .5),
          ('panL', 1.07, 1.07, .55, .5, .45, .5), ('rise', 1.06, 1.06, .5, .55, .5, .45)]
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)   # starts slightly in: hides edge artifacts
+STILLMAX = 5.0   # owner rule 2026-12-05: never more than ~5 s without motion
 CLIPMAX = {'st4b': 2.4, 'v_contrast': 9.4, 'cr9': 1.8}   # cr9: Leah crosses over after ~2 s, contradicting 'different directions'   # use only the first part of a clip (QC: she stands and leaves frame later)
 
 def shot_video(sid, i, d, out, W=W, H=H, moves=None):
@@ -45,9 +46,14 @@ def shot_video(sid, i, d, out, W=W, H=H, moves=None):
     big = f'scale={BW}:{BH}:force_original_aspect_ratio=increase:flags=lanczos,crop={BW}:{BH},setsar=1,fps=30'
     if clip is not None:
         cd = min(dur(clip), CLIPMAX.get(sid, 99), d); hold = max(0.0, d - cd)
+        # 5-second rule: a hold longer than STILLMAX is split around the clip (still, clip, then the clip's last frame)
+        tail = hold / 2 if hold > STILLMAX else 0.0; hold -= tail
         if hold > 0.04:
             run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', img, '-vf', big, '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_h.mp4'); parts.append(tmp / f'{sid}_h.mp4')
         run('ffmpeg', '-v', 'error', '-y', '-t', f'{cd:.3f}', '-i', clip, '-vf', big, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_c.mp4'); parts.append(tmp / f'{sid}_c.mp4')
+        if tail > 0.04:
+            run('ffmpeg', '-v', 'error', '-y', '-sseof', '-0.1', '-i', tmp / f'{sid}_c.mp4', '-frames:v', '1', '-update', '1', tmp / f'{sid}_last.png')
+            run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{tail:.3f}', '-i', tmp / f'{sid}_last.png', '-vf', 'fps=30,setsar=1', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_t.mp4'); parts.append(tmp / f'{sid}_t.mp4')
         mv = CLIPMOVE
     else:
         run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{d:.3f}', '-i', img, '-vf', big, '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_h.mp4'); parts.append(tmp / f'{sid}_h.mp4')
