@@ -1,6 +1,24 @@
-# ep001 — Publishing materials (DRAFT — not published)
+# ep001: publishing materials
 
-Status: pilot. No channel exists; nothing has been uploaded. Owner approval required before any publishing.
+## Release (owner: "Approved", 2026-12-05; slots chosen: long-form Sun, Short Mon)
+| Post | When (America/Chicago) | Buffer post ID | File |
+|---|---|---|---|
+| YouTube long-form, "How to Forgive Someone Who Never Said Sorry" (regularVideo, Education, not for kids, AI-generated Yes) | Sun 2026-12-06 4:00 PM | `6b1482e81c202fc1dc273481` | `build/v6/longform_upload.mp4` |
+| YouTube Short, "A Debt That Would Take 164,000 Years to Repay #shorts" | Mon 2026-12-07 12:00 PM | `6b147fa9b4760ec00e18e0e6` | `build/v6/short_poll.mp4` |
+| TikTok Short (AI-generated label on) | Mon 2026-12-07 7:00 PM | `6b147fab8f3fff7d728d6c0e` | same Short |
+
+**Long-form file:** the master (344 MB) was over the hosting API's upload limit, so it was re-encoded at CRF 19 to 312 MB. SSIM against the master is 0.993, which is visually identical. SHA256 `d06a5cda15ed…`.
+
+**Hosting:** the files are in a dedicated Cloudflare R2 bucket, `bible-lived-publish`, under an unguessable prefix. Delete the bucket once all three posts show as published.
+
+**Description change at release:** the credit line now reads "Illustrations and animation: AI-generated from our own prompts and edited by us. Music: original." (v6 uses AI illustrations.) Chapters were checked against the final timings, and "9:59 You pick the next story" was added.
+
+**Owner steps in YouTube Studio once the long-form is live:**
+- Set the thumbnail `deliverables/thumbnails/v6/thumb_ep001.jpg`.
+- Pin the poll comment (below).
+- Upload `publish/ep001_longform.en.srt` as English subtitles.
+- Add the tags (Buffer can't set them).
+- Set the Short's related video to the long-form.
 
 ## Long-form
 
