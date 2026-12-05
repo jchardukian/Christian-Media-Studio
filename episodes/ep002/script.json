@@ -1,71 +1,228 @@
 {
  "episode": "ep002",
- "working_title": "How to Stop Worrying About Tomorrow",
+ "working_title": "What Jesus Said About Worrying About Tomorrow",
  "translation": "World English Bible (engwebp edition, public domain)",
  "voice": "kokoro:bm_george",
- "status": "DRAFT 1 (2026-12-05): awaiting the independent contextual review, then the ChatGPT review on PR #1. Not narrated yet.",
+ "status": "DRAFT 2 (2026-12-05): independent contextual review applied (2 must-fix, 8 should-fix, 5 optional). Awaiting the ChatGPT review on PR #1. Not narrated yet.",
  "beats": [
-  {"id": "b01", "scene": "night", "kind": "commentary",
-   "text": "It's three in the morning, and Maya is wide awake. Maya isn't a real person, but you may know someone like her. She's a nurse. She finished a twelve-hour shift six hours ago, and her body is exhausted. Her mind isn't. It's running the list again. The rent went up. Her mom's test results come back Friday. And what if she missed something on shift today?"},
-  {"id": "b02", "scene": "night", "kind": "commentary",
-   "text": "None of these things can be fixed at three in the morning. But her mind keeps trying anyway."},
-  {"id": "b03", "scene": "title", "kind": "commentary",
-   "text": "Jesus spoke about this directly, to people who had far more reason to worry than most of us do. And what he said is more practical than you might expect."},
-  {"id": "b04", "scene": "loop", "kind": "commentary",
-   "text": "First, let's be honest about what worry does. Worry feels like responsibility. It feels like you're doing something. If you stop worrying, it can feel like you've stopped caring. But most of what worry does is rehearse a future that hasn't happened, again and again, without changing it."},
-  {"id": "b05", "scene": "crowd", "kind": "context",
-   "text": "In Matthew chapter six, Jesus is teaching a large crowd on a hillside, in what we now call the Sermon on the Mount. Many of the people listening lived close to the edge. Food came from this season's harvest. Clothing was valuable. A bad year could mean real hunger. When Jesus talks about food and clothes, he isn't talking about small things."},
-  {"id": "b06", "scene": "crowd", "kind": "scripture",
+  {
+   "id": "b01",
+   "scene": "night",
+   "kind": "commentary",
+   "text": "It's three in the morning, and Maya is wide awake. Maya isn't a real person, but you may know someone like her. She's a nurse. She finished a twelve-hour shift six hours ago, and her body is exhausted. Her mind isn't. It's running the list again. The rent went up. Her mom's test results come back Friday. And what if she missed something on shift today?"
+  },
+  {
+   "id": "b02",
+   "scene": "night",
+   "kind": "commentary",
+   "text": "None of these things can be fixed at three in the morning. But her mind keeps trying anyway."
+  },
+  {
+   "id": "b03",
+   "scene": "title",
+   "kind": "commentary",
+   "text": "Jesus spoke about this directly, to people whose worries were very real. And what he said is more practical than you might expect."
+  },
+  {
+   "id": "b04",
+   "scene": "loop",
+   "kind": "commentary",
+   "text": "First, let's be honest about what worry does. Worry feels like responsibility. It feels like you're doing something. If you stop worrying, it can feel like you've stopped caring. But most of what worry does is rehearse a future that hasn't happened, again and again, without changing it."
+  },
+  {
+   "id": "b05",
+   "scene": "crowd",
+   "kind": "context",
+   "text": "In Matthew chapter six, Jesus is teaching a large crowd on a hillside, in what we now call the Sermon on the Mount. Just before this, he has been talking about money and what we trust in. Most of his listeners were likely farmers, fishermen and laborers, living close to the edge. Food came from this season's harvest. Clothing was valuable. A bad year could mean real hunger. When Jesus talks about food and clothes, he isn't talking about small things."
+  },
+  {
+   "id": "b06",
+   "scene": "crowd",
+   "kind": "scripture",
    "text": "He says, [[MAT 6:25|Therefore I tell you, don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear.]]",
-   "cards": [{"ref": "MAT 6:25", "text": "don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear."}]},
-  {"id": "b07", "scene": "birds", "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 6:25",
+     "text": "don’t be anxious for your life: what you will eat, or what you will drink; nor yet for your body, what you will wear."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "scene": "birds",
+   "kind": "scripture",
    "text": "Then he points at something they could all see. [[MAT 6:26|See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they?]]",
-   "cards": [{"ref": "MAT 6:26", "text": "Your heavenly Father feeds them. Aren’t you of much more value than they?"}]},
-  {"id": "b08", "scene": "birds", "kind": "commentary",
-   "text": "Notice what he doesn't say. He doesn't say birds never go hungry, or that nothing hard will ever happen. Birds still work hard to find food. His point is about value. If God pays attention to a sparrow, he isn't ignoring you."},
-  {"id": "b09", "scene": "lilies", "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 6:26",
+     "text": "Your heavenly Father feeds them. Aren’t you of much more value than they?"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "scene": "birds",
+   "kind": "commentary",
+   "text": "Notice what he doesn't say. He doesn't say birds never go hungry, or that nothing hard will ever happen. Birds still have to search for food. His point is about value. If God feeds the birds, he isn't ignoring you."
+  },
+  {
+   "id": "b09",
+   "scene": "lilies",
+   "kind": "scripture",
    "text": "Then he points at the wildflowers. [[MAT 6:28|Consider the lilies of the field, how they grow. They don’t toil, neither do they spin,]] [[MAT 6:29|yet I tell you that even Solomon in all his glory was not dressed like one of these.]]",
-   "cards": [{"ref": "MAT 6:28-29", "text": "Consider the lilies of the field, how they grow. They don’t toil, neither do they spin, yet I tell you that even Solomon in all his glory was not dressed like one of these."}]},
-  {"id": "b10", "scene": "lilies", "kind": "context",
-   "text": "Solomon was the richest king in Israel's history. And Jesus says a wildflower that lasts a few days is dressed better than he was."},
-  {"id": "b11", "scene": "math", "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 6:28-29",
+     "text": "Consider the lilies of the field, how they grow. They don’t toil, neither do they spin, yet I tell you that even Solomon in all his glory was not dressed like one of these."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "scene": "lilies",
+   "kind": "context",
+   "text": "Scripture remembers Solomon as the richest, most splendid king Israel ever had. And Jesus says a wildflower that lasts a few days is dressed better than he was."
+  },
+  {
+   "id": "b11",
+   "scene": "math",
+   "kind": "scripture",
    "text": "And in the middle of all this, Jesus asks a question that is almost funny. [[MAT 6:27|Which of you by being anxious, can add one moment to his lifespan?]]",
-   "cards": [{"ref": "MAT 6:27", "text": "Which of you by being anxious, can add one moment to his lifespan?"}]},
-  {"id": "b12", "scene": "math", "kind": "commentary",
-   "text": "Think about the hours. If you lose two hours a night to worry, that's fourteen hours a week. Over a year, that's more than seven hundred hours. That's like a month of nights. And not one of those hours added a single moment to anyone's life."},
-  {"id": "b13", "scene": "notlist", "kind": "commentary",
-   "text": "So, what is Jesus not saying? He isn't saying don't plan. Elsewhere, Scripture praises planning ahead. He isn't saying don't care about your family, or your bills, or your work. And he isn't saying that if you feel anxious, you lack faith."},
-  {"id": "b14", "scene": "notlist", "kind": "commentary",
-   "text": "If worry has become constant, if it's affecting your sleep, your body, or your ability to function, that can be an anxiety condition, and it's worth talking to a doctor or a counselor. Getting help is not a failure of faith. Many deeply faithful people have needed it."},
-  {"id": "b15", "scene": "father", "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 6:27",
+     "text": "Which of you by being anxious, can add one moment to his lifespan?"
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "scene": "math",
+   "kind": "commentary",
+   "text": "Think about the hours. If you lose two hours a night to worry, that's fourteen hours a week. Over a year, that's more than seven hundred hours. That's about a whole month, around the clock. And not one of those hours added a single moment to anyone's life."
+  },
+  {
+   "id": "b13",
+   "scene": "notlist",
+   "kind": "commentary",
+   "text": "So, what is Jesus not saying? He isn't saying don't plan. Elsewhere, Proverbs praises the ant for storing up food in summer. He isn't saying don't care about your family, or your bills, or your work. Jesus does call his listeners, as he puts it, [[MAT 6:30|you of little faith]]. But he says it while reassuring them, not shaming them. Feeling anxious doesn't mean you've failed God.",
+   "cards": [
+    {
+     "ref": "MAT 6:30",
+     "text": "won’t he much more clothe you, you of little faith?"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "scene": "notlist",
+   "kind": "commentary",
+   "text": "If worry has become constant, if it's affecting your sleep, your body, or your ability to function, that can be an anxiety condition, and it's worth talking to a doctor, a counselor, or your pastor or priest. Getting help is not a failure of faith. Many deeply faithful people have needed it."
+  },
+  {
+   "id": "b15",
+   "scene": "father",
+   "kind": "scripture",
    "text": "What Jesus is saying comes next. [[MAT 6:32|for your heavenly Father knows that you need all these things.]] [[MAT 6:33|But seek first God’s Kingdom and his righteousness; and all these things will be given to you as well.]]",
-   "cards": [{"ref": "MAT 6:32-33", "text": "your heavenly Father knows that you need all these things. But seek first God’s Kingdom and his righteousness"}]},
-  {"id": "b16", "scene": "father", "kind": "commentary",
-   "text": "Worry assumes no one else is paying attention. Jesus says someone is. You are not the only one holding your life together."},
-  {"id": "b17", "scene": "tomorrow", "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 6:32-33",
+     "text": "your heavenly Father knows that you need all these things. But seek first God’s Kingdom and his righteousness"
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "scene": "father",
+   "kind": "commentary",
+   "text": "Worry assumes no one else is paying attention. Jesus says someone is. You are not the only one holding your life together. And all these things means daily needs, like food and clothes. It isn't a promise of an easy life. In the very next breath, Jesus says each day has trouble of its own."
+  },
+  {
+   "id": "b17",
+   "scene": "tomorrow",
+   "kind": "scripture",
    "text": "And then the line that may be the most practical of all. [[MAT 6:34|Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient.]]",
-   "cards": [{"ref": "MAT 6:34", "text": "don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient."}]},
-  {"id": "b18", "scene": "tomorrow", "kind": "commentary",
-   "text": "Jesus doesn't pretend there will be no trouble. He says each day has enough of its own. Worry takes tomorrow's trouble and makes you carry it today, on top of today's. You were given strength for one day at a time."},
-  {"id": "b19", "scene": "paul", "kind": "scripture",
-   "text": "Paul, writing from prison, puts it into practice. [[PHI 4:6|In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.]] [[PHI 4:7|And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.]]",
-   "cards": [{"ref": "PHI 4:6-7", "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God."}]},
-  {"id": "b20", "scene": "paul", "kind": "commentary",
-   "text": "Notice that Paul doesn't say, stop thinking about it. He says, turn it into a prayer. The worry doesn't disappear. It changes direction."},
-  {"id": "b21", "scene": "steps", "kind": "commentary",
-   "text": "So what does this look like at three in the morning? Here are three handles to hold onto."},
-  {"id": "b22", "scene": "step1", "kind": "commentary",
-   "text": "One. Split the list. Write down what you're worried about. Then mark each item: today, or tomorrow. Some things on the list need action today. Most belong to a day that hasn't come yet."},
-  {"id": "b23", "scene": "step2", "kind": "scripture",
-   "text": "Two. Turn each worry into a request. Name it to God, plainly, the way Paul describes. As Peter puts it, [[1PE 5:7|casting all your worries on him, because he cares for you.]]",
-   "cards": [{"ref": "1PE 5:7", "text": "casting all your worries on him, because he cares for you."}]},
-  {"id": "b24", "scene": "step3", "kind": "commentary",
-   "text": "Three. Do today's next thing. Not the whole future. Just the next small, faithful thing that belongs to today. And when tomorrow comes, it will come with its own strength."},
-  {"id": "b25", "scene": "resolution", "kind": "commentary",
-   "text": "Maya tried this. The first night, she wrote the list on the back of a receipt. Rent: tomorrow. Mom's results: Friday. The patient: she'd already called to check. Then she prayed through it, one line at a time. Some nights the list still comes back. But now she knows which day each worry belongs to."},
-  {"id": "b26", "scene": "ending", "kind": "scripture",
-   "text": "Worry asks you to live every day at once. Jesus invites you to live one. If something came to mind while you were watching, maybe take one minute today. Write it down, and give it to God. As Jesus said, [[MAT 6:34|tomorrow will be anxious for itself.]]",
-   "cards": [{"ref": "MAT 6:34", "text": "tomorrow will be anxious for itself."}]}
+   "cards": [
+    {
+     "ref": "MAT 6:34",
+     "text": "don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "scene": "tomorrow",
+   "kind": "commentary",
+   "text": "Jesus doesn't pretend there will be no trouble. He says each day has enough of its own. Worry takes tomorrow's trouble and makes you carry it today, on top of today's. Jesus asks you to carry one day at a time."
+  },
+  {
+   "id": "b19",
+   "scene": "paul",
+   "kind": "scripture",
+   "text": "Paul, writing from prison, says something similar. [[PHI 4:6|In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.]] [[PHI 4:7|And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.]]",
+   "cards": [
+    {
+     "ref": "PHI 4:6-7",
+     "text": "In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God."
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "scene": "paul",
+   "kind": "commentary",
+   "text": "Notice that Paul doesn't say, stop thinking about it. He says, turn it into a prayer. The worry doesn't disappear. It changes direction."
+  },
+  {
+   "id": "b21",
+   "scene": "steps",
+   "kind": "commentary",
+   "text": "So what does this look like at three in the morning? Here are three handles to hold onto."
+  },
+  {
+   "id": "b22",
+   "scene": "step1",
+   "kind": "commentary",
+   "text": "One. Split the list. Write down what you're worried about. Then mark each item: today, or tomorrow. Some things on the list need action today. Many belong to a day that hasn't come yet."
+  },
+  {
+   "id": "b23",
+   "scene": "step2",
+   "kind": "scripture",
+   "text": "Two. Turn each worry into a request. Name it to God, plainly, the way Paul describes, along with thanks for what you've already been given. As the first letter of Peter puts it, [[1PE 5:7|casting all your worries on him, because he cares for you.]]",
+   "cards": [
+    {
+     "ref": "1PE 5:7",
+     "text": "casting all your worries on him, because he cares for you."
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "scene": "step3",
+   "kind": "commentary",
+   "text": "Three. Do today's next thing. Not the whole future. Just the next small, faithful thing that belongs to today. And let tomorrow wait until it's today."
+  },
+  {
+   "id": "b25",
+   "scene": "resolution",
+   "kind": "commentary",
+   "text": "Maya tried this. The first night, she wrote the list on the back of a receipt. Rent: tomorrow. Mom's results: Friday. The patient: she'd already called to check. Then she prayed through it, one line at a time. Some nights the list still comes back. But now she knows which day each worry belongs to."
+  },
+  {
+   "id": "b26",
+   "scene": "ending",
+   "kind": "scripture",
+   "text": "Worry asks you to live every day at once. Jesus invites you to live one. If something came to mind while you were watching, maybe take one minute today. Write it down, and give it to God. As Jesus said, [[MAT 6:34|don’t be anxious for tomorrow]].",
+   "cards": [
+    {
+     "ref": "MAT 6:34",
+     "text": "don’t be anxious for tomorrow"
+    }
+   ]
+  }
  ],
- "review": {}
+ "review": {
+  "contextual_review": "independent reviewer pass, 2026-12-05; all must-fix and should-fix items applied, most optional items applied (see docs/editorial-review-ep002.md)."
+ }
 }
