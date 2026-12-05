@@ -1,0 +1,90 @@
+{
+ "cap": 4.0,
+ "total": 1.72,
+ "items": [
+  {
+   "time": "2026-12-04T03:03:50Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "anna_ref.png",
+   "refs": [],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich warm palette with cool night accents. Not photorealistic, not 3D render, no text, no logos. Character reference sheet on a plain cream background: Anna, a woman in her early thirties, warm light-brown skin, dark brown shoulder-length wavy hair, kind tired eyes, wearing a soft oatmeal knit sweater. Three views side by side: front, three-quarter, profile. Neutral expression, full head and shoulders.",
+   "cost": 0.08,
+   "secs": 12.7
+  },
+  {
+   "time": "2026-12-04T03:04:13Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "anna_a_reading.png",
+   "refs": [
+    "anna_ref.png"
+   ],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces. Not photorealistic, not 3D render, no text, no logos. Use the woman from the reference sheet exactly (same face, hair, oatmeal knit sweater). Cinematic medium close-up, 16:9: it is 2 a.m.; she sits up in bed against a wooden headboard, holding a phone in both hands, reading it. Her face is lit cool blue-white from below by the phone screen; the rest of the cosy bedroom is deep blue night, moonlight through a window with a sheer curtain behind her, a small shelf of books, rumpled duvet. Her expression: quietly focused, slightly tense. Leave some empty dark space on the right of frame.",
+   "cost": 0.08,
+   "secs": 13.2
+  },
+  {
+   "time": "2026-12-04",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "(HTTP 502, no output)",
+   "refs": [],
+   "prompt": "anna clip attempt 1",
+   "cost": 0.35,
+   "note": "counted conservatively: unknown whether fal charged"
+  },
+  {
+   "time": "2026-12-04",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "(HTTP 502 after 300 s, no output)",
+   "refs": [],
+   "prompt": "timing probe (prompt 'x')",
+   "cost": 0.35,
+   "note": "counted conservatively: the sync endpoint hit the proxy's 5-min limit; fal likely ran and charged it"
+  },
+  {
+   "time": "2026-12-04T03:21:03Z",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "anna_clip.mp4",
+   "refs": [],
+   "prompt": "Hand-painted storybook animation, keep the painterly 2D style. The woman reads her phone; her face slowly falls, her eyes well up and glisten, a single tear rolls down her cheek, she lowers her gaze and gently closes her eyes, shoulders sinking with a quiet breath. Phone light flickers softly on her face. Slow gentle camera push-in. Nothing else moves except a slight drift of the sheer curtain.",
+   "cost": 0.35,
+   "secs": 172.6
+  },
+  {
+   "time": "2026-12-04T03:21:27Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "cast_ref.png",
+   "refs": [],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich warm palette. Not photorealistic, not 3D render, no text, no logos. Character reference sheet on a plain cream background, two first-century Middle Eastern characters for a parable, each shown front and three-quarter view, full body: (1) THE KING: a dignified man about fifty, olive-brown skin, short greying black beard, deep crimson robe with gold embroidered border, simple gold circlet, stern but capable of mercy. (2) THE SERVANT: a thin man about thirty-five, tan skin, short dark beard, messy dark hair, plain undyed linen tunic with a brown rope belt and worn sandals, anxious eyes.",
+   "cost": 0.08,
+   "secs": 8.6
+  },
+  {
+   "time": "2026-12-04T03:21:39Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "king_a.png",
+   "refs": [
+    "cast_ref.png"
+   ],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich warm palette. Not photorealistic, not 3D render, no text, no logos. Use the king and the servant from the reference sheet exactly (same faces, beards, costumes). Cinematic wide-medium shot, 16:9: a first-century royal hall at golden hour, warm light shafts through tall arched windows, stone pillars, hanging bronze oil lamps, a raised dais with a carved wooden throne. The king sits on the throne holding an unrolled scroll ledger, looking down sternly. The servant kneels on the stone floor before the dais, hands clasped, pleading, face turned up. Leave clear space between them.",
+   "cost": 0.08,
+   "secs": 12.1
+  },
+  {
+   "time": "2026-12-04T03:26:00Z",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "king_clip.mp4",
+   "refs": [],
+   "prompt": "Hand-painted storybook animation, keep the painterly 2D style. The stern king looks at the kneeling servant; his face slowly softens into compassion, he rises from the throne and tears the scroll in two with both hands. The kneeling servant looks up in disbelief, hands still clasped. Dust motes drift in the warm light shafts, the oil lamp flames flicker. Slow gentle camera push-in. Faces stay consistent.",
+   "cost": 0.35,
+   "secs": 253.6
+  }
+ ]
+}

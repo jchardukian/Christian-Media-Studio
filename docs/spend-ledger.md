@@ -1,0 +1,36 @@
+# Spend ledger: Christian channel (The Bible, Lived)
+
+This channel shares one fal.ai account with Son of a Story, by owner choice. Only this channel's spend is logged here. Prices are from fal's pages at the time of use.
+
+| Date | Purpose | Model | Count | Unit price | Cost | Running total | Authorization |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | $4 test: anna_ref.png | nano-banana-2 | 1 | $0.08 | $0.08 | $0.08 | owner: "Approve $4 test" |
+| 2026-12-04 | $4 test: anna_a_reading.png | nano-banana-2/edit | 1 | $0.08 | $0.08 | $0.16 | owner: "Approve $4 test" |
+| 2026-12-04 | $4 test: (HTTP 502, no output) (counted conservatively: unknown whether fal charged) | kling-video/v2.5-turbo/pro/image-to-video | 1 | $0.35 | $0.35 | $0.51 | owner: "Approve $4 test" |
+| 2026-12-04 | $4 test: (HTTP 502 after 300 s, no output) (counted conservatively: the sync endpoint hit the proxy's 5-min limit; fal likely ran and charged it) | kling-video/v2.5-turbo/pro/image-to-video | 1 | $0.35 | $0.35 | $0.86 | owner: "Approve $4 test" |
+| 2026-12-04 | $4 test: anna_clip.mp4 | kling-video/v2.5-turbo/pro/image-to-video | 1 | $0.35 | $0.35 | $1.21 | owner: "Approve $4 test" |
+| 2026-12-04 | $4 test: cast_ref.png | nano-banana-2 | 1 | $0.08 | $0.08 | $1.29 | owner: "Approve $4 test" |
+| 2026-12-04 | $4 test: king_a.png | nano-banana-2/edit | 1 | $0.08 | $0.08 | $1.37 | owner: "Approve $4 test" |
+| 2026-12-04 | $4 test: king_clip.mp4 | kling-video/v2.5-turbo/pro/image-to-video | 1 | $0.35 | $0.35 | $1.72 | owner: "Approve $4 test" |
+
+**Total for the $4 test: $1.72 of the $4.00 cap.** The two 502 rows are counted conservatively: the direct endpoint hit the proxy's 5-minute limit before the video finished, and fal may have charged for them. Video now goes through fal's queue. The machine-readable log is `episodes/_lab/ai_test/ledger.json`.
+
+## Ep001 v6 conversion (Balanced tier, $26 hard cap)
+Owner approval: "No I want the balanced…" (2026-12-04), for re-making ep001 in the AI-illustrated style with smooth movement. The cap is enforced in code: `episodes/ep001/ai/fal.py` reserves each call against $26 before sending it. Every call is listed with its fal request ID in `episodes/ep001/ai/ledger.json`.
+
+| Date | Purpose | Model | Count | Unit price | Cost | Running total | Authorization |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | ep001 v6: reference sheets, long-form images, Short images and retakes (cr7, s3, v_free, v_grab) | nano-banana-2 and nano-banana-2/edit | 78 | $0.08 | $6.24 | $6.24 | owner: Balanced, $26 cap |
+| 2026-12-04 | ep001 v6: 5-second motion clips (30 long-form, 3 Short) | kling-video/v2.5-turbo/standard/image-to-video | 33 | $0.21 | $6.93 | $13.17 | owner: Balanced, $26 cap |
+
+| 2026-12-04 | ep001 v6: painted thumbnails (ep001 plus the 4 options for the end-card poll) | nano-banana-2 (+/edit for Anna) | 5 | $0.08 | $0.40 | $13.57 | owner: "add 4 thumbnails" for the poll; within the ep001 $26 cap |
+
+| 2026-12-05 | ep001 Short fix: painted debt-math shots (v_owe, v_treasury) and motion for the stills | nano-banana-2/edit, kling std | 2 images, 6 clips | $0.08, $0.21 | $1.42 | $14.99 | owner: "Yes fix short" |
+| 2026-12-05 | Cheaper video model test: LTX (×2), MiniMax H3 Max Turbo (×1); see `episodes/_lab/model_test/README.md` | ltxv-13b-098-distilled, h3-max-turbo | 3 | $0.10 / $0.20 | $0.40 | $15.39 | owner: "open to seeing the cheaper option" |
+
+| 2026-12-05 | ep001 long-form targeted motion pass: 12 clips plus 2 continuations, breaking up the longest still stretches | kling std | 14 | $0.21 | $2.94 | $18.33 | owner: "use your judgement … meet in the middle around $3" |
+| 2026-12-05 | ep001 long-form 5-second rule: 14 extra pictures, 3 retakes (2 borders, 1 duplicated Anna), 1 continuation clip for the ending | nano-banana-2 edit + kling std | 17 + 1 | $0.08 / $0.21 | $1.57 | $19.90 | owner: "never go more than like 5 seconds without some form of motion"; "either have more pictures … or animate" |
+
+| 2026-12-05 | ep001 Shorts 2 and 3: 14 vertical pictures (+2 retakes, r_send and r_crosses, +1 r_scroll retake that failed QC and was replaced by a free crop) and 12 motion clips | nano-banana-2 (+/edit), kling std | 17 images, 12 clips | $0.08 / $0.21 | $3.96 | $23.86 | owner: "Yes, make both shorts for $4" |
+
+**Total for ep001 v6: $23.86 of the $26.00 cap** (Shorts 2 and 3: $3.96 of the $4 approved). The $4 test is separate: $1.72. So far this channel has spent **$25.58** on fal.

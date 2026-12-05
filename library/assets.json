@@ -1,0 +1,2006 @@
+{
+ "assets": {
+  "R_anna": {
+   "class": "character",
+   "era": "modern",
+   "tags": [
+    "woman",
+    "protagonist"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "Anna: wavy dark-brown hair, oatmeal knit sweater",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_anna.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "R_king_servant": {
+   "class": "character",
+   "era": "ancient",
+   "tags": [
+    "king",
+    "servant"
+   ],
+   "characters": [
+    "king",
+    "servant"
+   ],
+   "note": "parable king (crimson/gold) and thin servant (linen tunic)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_king_servant.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "R_leah_s2": {
+   "class": "character",
+   "era": "both",
+   "tags": [
+    "woman",
+    "man"
+   ],
+   "characters": [
+    "leah",
+    "servant2"
+   ],
+   "note": "Leah (curly hair, blue blouse) and the bald bearded fellow servant",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_leah_s2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "R_peter_jesus": {
+   "class": "character",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "peter",
+    "disciple"
+   ],
+   "characters": [
+    "jesus",
+    "peter"
+   ],
+   "note": "Jesus is shown from behind or at a distance only",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_peter_jesus.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c4.png",
+   "clip": "episodes/ep001/ai/clip/c4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c5": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c5.png",
+   "clip": "episodes/ep001/ai/clip/c5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c6": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c6.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr10": {
+   "class": "ambient",
+   "era": "any",
+   "tags": [
+    "hands",
+    "reconciliation",
+    "reaching",
+    "connection"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr10.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr11": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "lake",
+    "dawn",
+    "peace",
+    "mist",
+    "rest"
+   ],
+   "characters": [],
+   "note": "clip; a couple on the dock is small in frame",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr11.png",
+   "clip": "episodes/ep001/ai/clip/cr11.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "cross",
+    "crucifixion",
+    "golgotha",
+    "storm",
+    "easter",
+    "sacrifice"
+   ],
+   "characters": [],
+   "note": "three crosses, distant (clip)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr2.png",
+   "clip": "episodes/ep001/ai/clip/cr2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "crucifixion",
+    "soldiers",
+    "roman",
+    "casting lots"
+   ],
+   "characters": [],
+   "note": "seen from behind at a distance",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr4": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "scripture",
+    "manuscripts",
+    "scrolls",
+    "study",
+    "candle"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr6.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr7": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "villagers",
+    "ordinary people",
+    "first century"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr7.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr8": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "church",
+    "denominations",
+    "unity",
+    "sunset"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr8.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr9.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "e1": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "sunrise",
+    "hope",
+    "freedom",
+    "hilltop",
+    "ending"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; small figure, wide",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/e1.png",
+   "clip": "episodes/ep001/ai/clip/e1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "paul",
+    "letter",
+    "epistle",
+    "writing",
+    "lamp",
+    "night"
+   ],
+   "characters": [
+    "paul"
+   ],
+   "note": "Paul writing a letter (clip); any epistle episode",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h1.png",
+   "clip": "episodes/ep001/ai/clip/h1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h5.png",
+   "clip": "episodes/ep001/ai/clip/h5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k4.png",
+   "clip": "episodes/ep001/ai/clip/k4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n1.png",
+   "clip": "episodes/ep001/ai/clip/n1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n10": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n10.png",
+   "clip": "episodes/ep001/ai/clip/n10.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "night",
+    "bedroom",
+    "lonely",
+    "grief",
+    "insomnia",
+    "empty chair"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n3.png",
+   "clip": "episodes/ep001/ai/clip/n3.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n6.png",
+   "clip": "episodes/ep001/ai/clip/n6.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n7.png",
+   "clip": "episodes/ep001/ai/clip/n7.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n8.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n9": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "church",
+    "prayer",
+    "afternoon light"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n9.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "peter",
+    "galilee",
+    "hillside",
+    "question",
+    "teaching"
+   ],
+   "characters": [
+    "jesus",
+    "peter"
+   ],
+   "note": "clip; Jesus from behind",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p1.png",
+   "clip": "episodes/ep001/ai/clip/p1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "peter",
+    "galilee",
+    "disciples",
+    "sea"
+   ],
+   "characters": [
+    "peter"
+   ],
+   "note": "clip",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p2.png",
+   "clip": "episodes/ep001/ai/clip/p2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p3": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "peter",
+    "close-up",
+    "thinking"
+   ],
+   "characters": [
+    "peter"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p4.png",
+   "clip": "episodes/ep001/ai/clip/p4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p5": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "counting",
+    "tally",
+    "limits",
+    "breaking"
+   ],
+   "characters": [],
+   "note": "clay tablet of tally marks cracking",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p6": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "disciples",
+    "teaching",
+    "hillside",
+    "golden hour"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "clip; Jesus teaching a group, generic",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p6.png",
+   "clip": "episodes/ep001/ai/clip/p6.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r1.png",
+   "clip": "episodes/ep001/ai/clip/r1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r3.png",
+   "clip": "episodes/ep001/ai/clip/r3.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r4": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "forgiveness",
+    "debt cancelled",
+    "release",
+    "freedom",
+    "light"
+   ],
+   "characters": [],
+   "note": "torn scroll falling through a sunbeam (clip)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r4.png",
+   "clip": "episodes/ep001/ai/clip/r4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r5": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r5.png",
+   "clip": "episodes/ep001/ai/clip/r5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs5.png",
+   "clip": "episodes/ep001/ai/clip/rs5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs6": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "walking",
+    "river path",
+    "peace",
+    "morning"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs6.png",
+   "clip": "episodes/ep001/ai/clip/rs6.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s1.png",
+   "clip": "episodes/ep001/ai/clip/s1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "burden",
+    "stones",
+    "grudge",
+    "night",
+    "hands"
+   ],
+   "characters": [],
+   "note": "clip; hands only, no face",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s2.png",
+   "clip": "episodes/ep001/ai/clip/s2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s4.png",
+   "clip": "episodes/ep001/ai/clip/s4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st1": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "journaling",
+    "writing",
+    "morning",
+    "kitchen",
+    "reflection"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; Anna journaling (generic)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st1.png",
+   "clip": "episodes/ep001/ai/clip/st1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2b": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "gethsemane",
+    "olive grove",
+    "prayer",
+    "night"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Jesus praying, from behind",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2b.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2c": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2c.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st3.png",
+   "clip": "episodes/ep001/ai/clip/st3.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st4.png",
+   "clip": "episodes/ep001/ai/clip/st4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st4b": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "stream",
+    "letting go",
+    "stone",
+    "woods"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; first 2.4 s only",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st4b.png",
+   "clip": "episodes/ep001/ai/clip/st4b.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "t1": {
+   "class": "place",
+   "era": "ancient",
+   "tags": [
+    "night",
+    "stars",
+    "galilee",
+    "hills",
+    "gold",
+    "wealth",
+    "debt"
+   ],
+   "characters": [],
+   "note": "title plate; coin mountain is debt-specific",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/t1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x2.png",
+   "clip": "episodes/ep001/ai/clip/x2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "hillside",
+    "evening",
+    "cross foreshadow"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Jesus at a distance",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x5": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "money",
+    "coins",
+    "small debt",
+    "wages"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x6": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "money",
+    "scale",
+    "comparison",
+    "debt",
+    "grace"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x6.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x7.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x8": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "bedroom",
+    "night",
+    "kneeling"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; Anna praying (generic)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x8.png",
+   "clip": "episodes/ep001/ai/clip/x8.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "v_hook": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "gold",
+    "wealth",
+    "debt",
+    "night",
+    "awe"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_hook.png",
+   "clip": "episodes/ep001/ai/clip/v_hook.mp4",
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_free": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "king",
+    "forgiveness",
+    "scroll"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_free.png",
+   "clip": null,
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_grab": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "conflict",
+    "market"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_grab.png",
+   "clip": "episodes/ep001/ai/clip/v_grab.mp4",
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_contrast": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "money",
+    "scale",
+    "comparison"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_contrast.png",
+   "clip": null,
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_end": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "sunrise",
+    "hope",
+    "freedom"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_end.png",
+   "clip": "episodes/ep001/ai/clip/v_end.mp4",
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "thumb_worry": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "worry"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the ep002 worry episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_worry.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_prayer": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "prayer"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the unanswered prayer episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_prayer.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_alone": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "alone"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the loneliness episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_alone.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_doubt": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "doubt"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the doubt episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_doubt.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_ep001": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_ep001.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n2x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "phone",
+    "insomnia",
+    "hesitation"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n4x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "cafe",
+    "friends",
+    "secret",
+    "confidence",
+    "betrayal"
+   ],
+   "characters": [
+    "anna",
+    "leah"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s3x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "kitchen",
+    "rumination",
+    "anger"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p3x": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "peter",
+    "counting",
+    "galilee",
+    "boats",
+    "disciple"
+   ],
+   "characters": [
+    "peter"
+   ],
+   "note": "Peter counting on his fingers",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p5x": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "counting",
+    "tally",
+    "erasing",
+    "letting go",
+    "limits"
+   ],
+   "characters": [],
+   "note": "hand wiping chalk tally marks",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p5x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r2x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "king",
+    "mercy",
+    "throne",
+    "kneeling"
+   ],
+   "characters": [
+    "king",
+    "servant"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c1x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "market",
+    "dusk",
+    "anger",
+    "confrontation"
+   ],
+   "characters": [
+    "servant",
+    "servant2"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c1x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x3x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "prison",
+    "cell",
+    "chains",
+    "despair"
+   ],
+   "characters": [
+    "servant"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr4x": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "scripture",
+    "manuscripts",
+    "scrolls",
+    "study",
+    "candle",
+    "scholar"
+   ],
+   "characters": [],
+   "note": "scholar comparing a scroll and a codex",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr8x": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "church",
+    "small group",
+    "bible study",
+    "discussion",
+    "community"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr8x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr10x": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "bridge",
+    "reconciliation",
+    "distance",
+    "river",
+    "two people"
+   ],
+   "characters": [],
+   "note": "two small figures at opposite ends of a footbridge",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr10x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "hands",
+    "paper",
+    "surrender"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2cx": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "relief",
+    "letting go",
+    "burden",
+    "home"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2cx.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs4x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "cafe",
+    "peace",
+    "alone",
+    "empty chair"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_awake": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "sleepless",
+    "bed"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_awake.png",
+   "clip": "episodes/ep001/ai/clip/q_awake.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_carry": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "burden",
+    "carrying",
+    "sack"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_carry.png",
+   "clip": "episodes/ep001/ai/clip/q_carry.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_okay": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "boundary",
+    "hand",
+    "no"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_okay.png",
+   "clip": "episodes/ep001/ai/clip/q_okay.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_door": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "leaving",
+    "door",
+    "unsafe"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_door.png",
+   "clip": "episodes/ep001/ai/clip/q_door.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_photo": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "memory",
+    "photo",
+    "grief"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_photo.png",
+   "clip": "episodes/ep001/ai/clip/q_photo.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_phone": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "phone",
+    "waiting",
+    "kitchen"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_phone.png",
+   "clip": "episodes/ep001/ai/clip/r_phone.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_crosses": {
+   "class": "place",
+   "era": "ancient",
+   "tags": [
+    "golgotha",
+    "crosses",
+    "storm"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_crosses.png",
+   "clip": "episodes/ep001/ai/clip/r_crosses.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_soldiers": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "soldiers",
+    "crucifixion",
+    "dice"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_soldiers.png",
+   "clip": "episodes/ep001/ai/clip/r_soldiers.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_scroll": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "manuscript",
+    "scroll",
+    "hands"
+   ],
+   "characters": [],
+   "note": "cropped from the middle panel of a split generation (upscaled 2.6x, soft); fine for a 3 s still",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_scroll.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_teach": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "teaching",
+    "galilee",
+    "crowd"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_teach.png",
+   "clip": "episodes/ep001/ai/clip/r_teach.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_pray": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "bed",
+    "surrender"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_pray.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_apart": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "parting",
+    "autumn",
+    "path"
+   ],
+   "characters": [
+    "anna",
+    "leah"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_apart.png",
+   "clip": "episodes/ep001/ai/clip/r_apart.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_release": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "release",
+    "letting-go",
+    "paper"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_release.png",
+   "clip": "episodes/ep001/ai/clip/r_release.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_send": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "field",
+    "sunset",
+    "walking"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_send.png",
+   "clip": "episodes/ep001/ai/clip/r_send.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  }
+ },
+ "rules": {
+  "cooldown_episodes": 4,
+  "max_reused_shots_per_episode": 6,
+  "never_reuse_classes": [
+   "story"
+  ],
+  "vary_on_reuse": "mirror, different crop/move, or a colour/time-of-day grade"
+ }
+}
