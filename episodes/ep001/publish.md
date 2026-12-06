@@ -105,8 +105,15 @@ Alt: 10,000 Talents vs 100 Denarii — Jesus' Forgiveness Math
 | 10,000 talents ≈ 60,000,000 days ≈ 164,000 years | Arithmetic: 10,000 × 6,000 = 60,000,000; ÷ 365 = 164,384 |
 | "Many modern translations read seventy-seven times" | NIV, NRSV, ESV read "seventy-seven"; KJV/WEB read "seventy times seven" |
 
-## Shorts 2 and 3 (built 2026-12-05; awaiting the owner's review and publish approval)
-Proposed slots (same pattern as Short 1: YouTube 12:00 PM, TikTok 7:00 PM, America/Chicago): **Short 2 on Wed 2026-12-09, Short 3 on Fri 2026-12-11.** Nothing is uploaded or scheduled until the owner approves.
+## Shorts 2 and 3 (owner: "Approved", 2026-12-05; scheduled in Buffer)
+| Post | When (America/Chicago) | Buffer post ID |
+|---|---|---|
+| YouTube Short 2, "What Forgiveness Is NOT #shorts" | Wed 2026-12-09 12:00 PM | `6b14bc958f3fff7d72aa690c` |
+| TikTok Short 2 (AI label on) | Wed 2026-12-09 7:00 PM | `6b14bc986f7991d6c5fffb53` |
+| YouTube Short 3, "What If They Never Apologize? #shorts" | Fri 2026-12-11 12:00 PM | `6b14bc9b6f7991d6c5fffbd8` |
+| TikTok Short 3 (AI label on) | Fri 2026-12-11 7:00 PM | `6b14bc9e8f3fff7d72aa6a54` |
+
+The files are hosted in the same R2 bucket as `ep001_short2.mp4` and `ep001_short3.mp4`, and their SHA256 matches the masters (`a658709ee8a1`, `da0b572125de`). Buffer reads them as 43.967 s and 51.233 s. Cleanup: the Dec 8 check-in now deletes only the long-form and Short 1 objects. A Dec 12 check-in deletes the bucket once all four posts show as published.
 
 **Short 2:** `build/v6/short2_poll.mp4` (= `deliverables/review/videos/ep001_short2_v6_review.mp4`), 44.0 s
 - Title: What Forgiveness Is NOT #shorts
