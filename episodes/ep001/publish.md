@@ -131,3 +131,8 @@ The files are hosted in the same R2 bucket as `ep001_short2.mp4` and `ep001_shor
   > Full video: How to Forgive Someone Who Never Said Sorry → [link to the long-form]
 
 Both: YouTube Short, Education, not made for kids, AI-generated Yes; TikTok AI-generated label on. Set each Short's related video to the long-form.
+
+## Live check 2026-12-06, 4:20 PM CT
+- **Status:** the long-form published at 4:01 PM CT: https://www.youtube.com/watch?v=KuD5yJNbcB8 (Buffer status `sent`).
+- **Thumbnail through vidIQ:** YouTube refused it (`youtube_custom_thumbnail_permission_denied`). The channel doesn't have custom thumbnails enabled yet. No vidIQ credits were charged; 40 remain. To fix it, the owner enables custom thumbnails under YouTube Studio > Settings > Channel > Feature eligibility (a phone verification). After that, the owner either uploads `thumb_ep001.jpg` in Studio or asks for a retry. The image is hosted at `<R2 prefix>/thumb_ep001.jpg`.
+- **To check:** Buffer's post record now shows `isAiGenerated: false` and `notifySubscribers: false`, but the post was created with AI-generated set to Yes. The owner should check "Altered or synthetic content" under the video's Details in YouTube Studio and set it to Yes if it isn't.
