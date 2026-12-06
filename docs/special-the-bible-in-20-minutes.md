@@ -27,3 +27,26 @@ Status: **idea, not authorized.** It needs the owner's go-ahead and a budget bef
 - **Shots:** 18 min at the 5-second rule is ~200 visual changes. Plan it **after ep003–ep004**, so the asset library already covers Galilee, crowds, scrolls, landscapes and many Bible scenes.
 - **Rough estimate:** new pictures plus key clips ~$15–20, with reuse covering the rest. Shorts cut from its chapters at ~$1–2 each. A firm quote comes before approval.
 - **Release:** the only long-form that week (7–10 days), plus 4–5 Shorts from its chapters across that window.
+
+## ChatGPT review (2026-12-06, on b1669e3): concept approved for the backlog only
+No production and no spend are authorized. The January slot (Sun Jan 3, 2027) is tentative, and the January demand is a hypothesis, not verified research.
+- **Title:** "The Bible Explained in 20 Minutes (For Beginners)".
+- **Length:** 18–20 min, a deliberate one-off exception to the regular 3–13 min format.
+- **Structure:**
+  - Open with the central story and why it matters in the first 20 s; explain the library and canon after that.
+  - Use a recurring timeline graphic and chapter transitions, not a list of names.
+- **Content to add:** covenant; the exile and return; the Christian understanding of Jesus' death and resurrection.
+- **Accuracy:**
+  - Distinguish Revelation from the letters.
+  - Note Orthodox canon variation as well as the Protestant/Catholic difference.
+  - Give no precise composition dates without sources.
+- **Ending:** a concrete **seven-day reading starting point** in addition to the poll.
+- **Acceptance:**
+  - Sourced claims and verified WEB quotes.
+  - Beginner language and a coherent narrative.
+  - Visual variety at normal speed, and no filler to reach the runtime.
+  - 4–5 standalone Shorts only if economical.
+- **Budget:**
+  - All-in estimate $19–30: the long-form $15–20 plus 4–5 Shorts at $1–2.
+  - Before owner approval, an all-in quote including retakes and the monthly ledger is required, within $100/month.
+- **Order:** finish ep002, then ep003–004. Then present one bounded script, shot plan and quote. Use launch analytics to inform the packaging.
