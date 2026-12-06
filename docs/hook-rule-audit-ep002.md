@@ -32,3 +32,21 @@ These clips would be made from pictures ep002 already has, so no new pictures ar
 - Short 2: a phone buzzing at 3 a.m.
 
 **Going forward:** a 6-minute long-form that fully meets the rule needs about 35–40 clips (about $8), plus its new pictures (about $4–5). That is roughly $12–14 per episode before reuse. Reusing clips from the library should bring this down month by month.
+
+## Reuse check before any spending (ChatGPT review, c413198)
+I looked through the library for existing animated clips that could stand in for any of the 38 new ones. Only one fits. Ep001's clip `p2`, Peter by the Sea of Galilee (mirrored), can replace ep002's c3 (a fisherman mending nets) without changing the story.
+
+Two other clips were also close: p1 (Jesus and Peter from behind) and s2 (hands holding stones). I can't use them for these reasons:
+- **The reuse cap:** the library rules allow at most 6 reused shots per episode, and ep002 already has 5.
+- **s2 doesn't fit:** it's about carrying a grudge, which isn't what the worry-to-prayer beat needs.
+
+Ep002's own 10 clips are already on screen once. Showing them a second time would be noticeable.
+
+**Revised plan:** 37 new clips (31 long-form, 3 per Short) plus the 1 reuse. That's 37 × $0.21 = $7.77, plus up to about $1.50 for a few 10-second clips where playing a clip backward looks wrong. The most it can cost is **$9.30**, which brings ep002 to **$19.54** at most, within the $26 cap. I'll set the cap in code to $19.60.
+
+**Acceptance check:**
+- The first 10 s are real animation in all three videos.
+- No still stretch is longer than 5 s afterward (zooms and pans over a still don't count).
+- Each video opens with a strong spoken line and a sound cue at 0:00.
+- I watch each video at normal speed for continuity and for reused shots being noticeable.
+- The audit is re-run and the ledger is updated with the all-in cost.
