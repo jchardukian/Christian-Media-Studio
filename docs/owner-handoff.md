@@ -67,3 +67,20 @@ Claude schedules both posts in Buffer (organization "My organization", America/C
 - Measure first-week retention (average view duration and the 30 s drop-off), subscribers gained, and Short views versus swipe-away rate. Then decide the cadence.
 - At ep001's pilot cost, about 5 packages a month fit in about $100. Six or seven need measured savings, from the asset library and cheaper picture-first motion.
 - **Ep002 (worry)** starts only when the owner authorizes it.
+
+## Status 2026-12-06: ep003 on hold
+The owner said: "I don't have any more credits available so hold off on episode 3."
+
+Posts already scheduled:
+- ep001 long-form: Dec 6.
+- ep001 Shorts: Dec 7, 9 and 11.
+- ep002 long-form: Dec 13.
+- ep002 Shorts: Dec 14 and 16.
+
+Nothing is scheduled after Dec 16. No ep003 work or spending will happen until the owner says to resume. The leading topic is unanswered prayer (`docs/vidiq-research.md`).
+
+These automated check-ins keep running:
+- **Dec 6, 4:20 PM CT:** set the ep001 thumbnail.
+- **Dec 12:** confirm the ep001 Shorts published, then delete the ep001 hosted files.
+- **Dec 13, 4:20 PM:** set the ep002 thumbnail.
+- **Dec 17:** confirm the ep002 posts published, then clean up the ep002 hosted files.
