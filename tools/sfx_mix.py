@@ -84,6 +84,37 @@ def chirp():
     return out * 0.08
 
 
+def tick(n=6, every=0.5):
+    # a quiet clock: alternating tick/tock clicks
+    out = np.zeros(int((n * every + 0.2) * SR))
+    for k in range(n):
+        m = int(0.03 * SR); t = np.arange(m) / SR; f = 2600 if k % 2 == 0 else 2100
+        c = (np.sin(2 * np.pi * f * t) + 0.4 * bp(rng.standard_normal(m), 1500, 6000)) * np.exp(-t / 0.006)
+        i = int(k * every * SR); out[i:i + m] += c
+    return out / np.abs(out).max() * 0.25
+
+
+def buzz(pulses=2):
+    # a phone vibrating on a nightstand: two 0.45 s rattles
+    out = np.zeros(int((pulses * 0.75 + 0.2) * SR))
+    for k in range(pulses):
+        m = int(0.45 * SR); t = np.arange(m) / SR
+        y = np.sign(np.sin(2 * np.pi * 165 * t)) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t)) * np.minimum(1, t / 0.02) * np.minimum(1, (0.45 - t) / 0.03)
+        y = lp(y, 1800) + 0.15 * bp(rng.standard_normal(m), 2000, 5000) * (0.6 + 0.4 * np.sin(2 * np.pi * 23 * t))
+        i = int(k * 0.75 * SR); out[i:i + m] += y
+    return out / np.abs(out).max() * 0.3
+
+
+HOOK = set()   # set by --hook: sound cue at 0:00 (owner rule 2026-12-06: the hook is audio and animation)
+
+
+def hook_events():
+    ev = []
+    if 'tick' in HOOK: ev.append((0.0, tick(8, 0.5), 0.55))
+    if 'buzz' in HOOK: ev.append((0.15 if 'tick' not in HOOK else 1.2, buzz(), 0.6))
+    return ev
+
+
 def norm(s):
     return re.sub(r"\s+", " ", re.sub(r"[“”‘’\"']", "", s)).lower()
 
@@ -155,12 +186,14 @@ def main():
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")
     ap.add_argument("--music", default="music.wav"); ap.add_argument("--out", default="mix.wav")
     ap.add_argument("--events", default="ep001"); ap.add_argument("--music_db", type=float, default=-17)
+    ap.add_argument("--hook", default="", help="tick, buzz or tick,buzz: a sound cue at 0:00")
     a = ap.parse_args()
     build = ROOT / a.episode / "build"
     T = json.loads((build / a.timings).read_text())
     n = int((T["duration"] + 1) * SR)
     sfx = np.zeros(n)
-    events = globals()[f"{a.events}_events"](T)
+    HOOK.update(a.hook.split(',') if a.hook else [])
+    events = globals()[f"{a.events}_events"](T) + hook_events()
     for t, clip, g in events:
         i = int(max(0, t) * SR); j = min(n, i + len(clip)); sfx[i:j] += clip[: j - i] * g
     stereo = np.stack([sfx, sfx], 1) * 0.9

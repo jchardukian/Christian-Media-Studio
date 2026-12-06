@@ -1,7 +1,7 @@
 """fal.ai client for ep002 with a hard cap and a ledger. Key is injected by the session proxy (hosts fal.run, queue.fal.run)."""
 import base64, json, pathlib, sys, threading, time, urllib.request
 HERE = pathlib.Path(__file__).resolve().parent
-LEDGER = HERE / 'ledger.json'; CAP = 12.00   # owner-approved ep002 ceiling is $26; target $8-10 (owner: "cut costs a little"); hard stop at $12
+LEDGER = HERE / 'ledger.json'; CAP = 19.60   # owner approved +$9.30 for the hook-rule clips (2026-12-06): $10.24 + $9.30 = $19.54
 PRICE = {'image': 0.08, 'std': 0.21, 'pro': 0.35}
 EP = {'t2i': 'fal-ai/nano-banana-2', 'edit': 'fal-ai/nano-banana-2/edit',
       'std': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'pro': 'fal-ai/kling-video/v2.5-turbo/pro/image-to-video'}

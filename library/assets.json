@@ -683,7 +683,8 @@
    "clip": "episodes/ep001/ai/clip/p2.mp4",
    "origin": "ep001",
    "used_in": [
-    "ep001"
+    "ep001",
+    "ep002"
    ]
   },
   "p3": {
@@ -2025,7 +2026,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/m2.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/m2.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2039,7 +2040,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/m3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/m3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2069,10 +2070,10 @@
    "characters": [
     "maya"
    ],
-   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "note": "clip; walking, do not reverse | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/m5.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/m5.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2088,7 +2089,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/m6.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/m6.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2134,7 +2135,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/l2.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/l2.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2192,7 +2193,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/c6.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/c6.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2236,7 +2237,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/b3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/b3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2250,7 +2251,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/b4.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/b4.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2308,7 +2309,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/f3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/f3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2324,7 +2325,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/h1.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/h1.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2354,7 +2355,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/h3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/h3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2386,7 +2387,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/h5.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/h5.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2419,7 +2420,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/n2.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/n2.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2451,7 +2452,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/n4.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/n4.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2467,7 +2468,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/n5.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/n5.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2499,7 +2500,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/n7.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/n7.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2515,7 +2516,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/n9.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/n9.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2543,7 +2544,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/p3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/p3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2559,7 +2560,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/p4.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/p4.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2575,7 +2576,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/p5.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/p5.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2605,7 +2606,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/w2.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/w2.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2618,10 +2619,10 @@
    "characters": [
     "maya"
    ],
-   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "note": "clip; 0–3.3 s only; do not reverse | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/w3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/w3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2637,7 +2638,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/w4.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/w4.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2681,7 +2682,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/a3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/a3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2694,7 +2695,7 @@
    "characters": [
     "maya"
    ],
-   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "note": "clip; use 0–2.3 s only (breath vapour after) | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/a5.png",
    "clip": "episodes/ep002/ai/clip/a5.mp4",
@@ -2729,7 +2730,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/a7.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/a7.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2745,7 +2746,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/s1.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/s1.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2789,7 +2790,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/s5.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/s5.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2805,7 +2806,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/s6.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/s6.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2853,7 +2854,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/s9.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/s9.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2883,7 +2884,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/r2.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/r2.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2899,7 +2900,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "16:9",
    "image": "episodes/ep002/ai/img/r3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/r3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -2991,7 +2992,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/q2.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/q2.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -3004,10 +3005,10 @@
    "characters": [
     "maya"
    ],
-   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "note": "clip; 0–2.3 s only | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/q3.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/q3.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -3037,7 +3038,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/q5.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/q5.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -3115,7 +3116,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/k2.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/k2.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -3159,7 +3160,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/k5.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/k5.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"
@@ -3223,7 +3224,7 @@
    "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/k9.png",
-   "clip": null,
+   "clip": "episodes/ep002/ai/clip/k9.mp4",
    "origin": "ep002",
    "used_in": [
     "ep002"

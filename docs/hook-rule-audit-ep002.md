@@ -50,3 +50,36 @@ Ep002's own 10 clips are already on screen once. Showing them a second time woul
 - Each video opens with a strong spoken line and a sound cue at 0:00.
 - I watch each video at normal speed for continuity and for reused shots being noticeable.
 - The audit is re-run and the ledger is updated with the all-in cost.
+
+## Done (2026-12-06, owner: "Yes approved")
+Spent: 37 clips = **$7.77**, which brings ep002 to **$18.01**. I didn't need any 10-second clips, so $1.29 of the approved $9.30 was left unspent.
+
+**Clip QC:** I checked every new clip at 4 points along its length, then at 3 frames a second where something looked off. Seven clips were trimmed before a flaw appeared:
+- **n2:** a large leaf crosses the faces. I used 1.2–4.3 s.
+- **h3:** the wall clock starts to glow. Cut at 3.3 s.
+- **q3 and r3:** breath vapour appears indoors. Cut at 2.3 s and 3.3 s.
+- **p5:** her face drifts. Cut at 3.5 s.
+- **w3:** her head leaves the frame. Cut at 3.3 s.
+
+**Re-checking the first 16 clips (from the first batch):** these clips now play for their full length, so I checked them at 2 frames a second. Two flaws turned up that were already in v1:
+- **k1** is Short 2's opening clip. From 4.5 s, Maya's leg morphs into a doubled limb, so it's cut at 4.3 s.
+- **a5:** breath vapour appears indoors from 2.5 s, so it's cut at 2.3 s.
+
+The other clips are clean.
+
+Shots of someone walking (m5, p5, w3, n9) are never played backward. Jesus only appears from behind (h1), and the p3 still life has no people in it.
+
+**Audit after the changes:**
+
+| Video | Real animation | Stills in first 10 s | Picture stretches over 5 s |
+|---|---|---|---|
+| Long-form | 260 s (73%) | none | 0 |
+| Short 1 | 23 s (75%) | none | 0 |
+| Short 2 | 27 s (69%) | none | 0 |
+
+**Hook audio** (`tools/sfx_mix.py --hook`):
+- **Long-form:** a clock ticks from 0:00, then a phone buzzes at 1.2 s under "It's three in the morning".
+- **Short 1:** a clock ticks.
+- **Short 2:** a phone buzzes.
+
+Loudness is still about −14 LUFS (−14.1 to −14.6).

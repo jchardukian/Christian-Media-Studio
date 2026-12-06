@@ -24,7 +24,8 @@ def src(sid):
     s = byid[sid]; k = s[2]
     if k.startswith('reuse:'):
         r = k.split(':')[1]
-        if r in byid: return src(r)
+        if r.startswith('ep001.'): r = r[6:]
+        elif r in byid: return src(r)
         c = LIB / 'clip' / f'{r}.mp4'
         return LIB / 'img' / f'{r}.png', (c if c.exists() else None)
     img = HERE / 'img' / f'{sid}.png'; clip = HERE / 'clip' / f'{sid}.mp4'
@@ -39,8 +40,11 @@ MOVES = [('in', 1.02, 1.07, .5, .5, .5, .5), ('panR', 1.07, 1.07, .45, .5, .55, 
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)   # starts slightly in: hides edge artifacts
 STILLMAX = 5.0
 PUNCH = {}   # optional per-shot punch-in centre (x, y) for still2, set after QC   # owner rule 2026-12-05: never more than ~5 s without motion
-CLIPMAX = {}
-CLIPFIRST = {'m1'}   # m1 is played reversed (she opens her eyes): start on the clip, then hold its last frame
+CLIPMAX = {'k1': 4.3, 'a5': 2.3, 'q3': 2.3, 'h3': 3.3, 'r3': 3.3, 'p5': 3.5, 'w3': 3.3, 'n2': 3.1}   # QC 2026-12-06: cut before a morphing doubled leg (k1), breath vapour (a5, q3, r3), glowing clock (h3), face drift (p5), head leaving frame (w3), leaf over faces (n2)
+CLIPSTART = {'n2': 1.2}
+CLIPFIRST = {'m1'}
+NOPP = {'m5', 'p5', 'w3', 'n9'}   # shots whose clip looks wrong played backward (walking, pouring): hold instead / use a 10 s clip
+# m1 is played reversed (she opens her eyes): start on the clip, then hold its last frame
 
 def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
     """Render one shot of length d: still hold (if needed) then clip at 1x, with one continuous smooth camera drift."""
@@ -58,13 +62,17 @@ def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
     BW, BH = 2 * W, 2 * H
     big = f'scale={BW}:{BH}:force_original_aspect_ratio=increase:flags=lanczos,crop={BW}:{BH},setsar=1,fps=30' + flip
     if clip is not None:
-        cd = min(dur(clip), CLIPMAX.get(sid, 99), d); hold = max(0.0, d - cd)
+        ss = CLIPSTART.get(sid, 0.0); cd0 = min(dur(clip) - ss, CLIPMAX.get(sid, 99)); pp = sid not in NOPP and d > cd0 + 0.04
+        cd = min(2 * cd0 if pp else cd0, d); hold = max(0.0, d - cd)
         # 5-second rule: a hold longer than STILLMAX is split around the clip (still, clip, then the clip's last frame)
         tail = hold / 2 if hold > STILLMAX else 0.0; hold -= tail
         if sid in CLIPFIRST: tail, hold = tail + hold, 0.0
         if hold > 0.04:
             run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', img, '-vf', big, '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_h.mp4'); parts.append(tmp / f'{sid}_h.mp4')
-        run('ffmpeg', '-v', 'error', '-y', '-t', f'{cd:.3f}', '-i', clip, '-vf', big, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_c.mp4'); parts.append(tmp / f'{sid}_c.mp4')
+        if pp:   # hook rule 2026-12-06: play the clip forward, then backward, instead of holding a still
+            run('ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{cd0:.3f}', '-i', clip, '-filter_complex', '[0:v]fps=30,split[f][r];[r]reverse,trim=start_frame=1[rv];[f][rv]concat=n=2:v=1[o]', '-map', '[o]', '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_pp.mp4')
+            clip, ss = tmp / f'{sid}_pp.mp4', 0.0
+        run('ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{cd:.3f}', '-i', clip, '-vf', big, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_c.mp4'); parts.append(tmp / f'{sid}_c.mp4')
         if tail > 0.04:
             run('ffmpeg', '-v', 'error', '-y', '-sseof', '-0.1', '-i', tmp / f'{sid}_c.mp4', '-frames:v', '1', '-update', '1', tmp / f'{sid}_last.png')
             run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{tail:.3f}', '-i', tmp / f'{sid}_last.png', '-vf', 'fps=30,setsar=1', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_t.mp4'); parts.append(tmp / f'{sid}_t.mp4')

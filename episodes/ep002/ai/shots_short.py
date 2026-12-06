@@ -34,3 +34,16 @@ SHORT2 = [
  S('k9', 31.3, 'still', ['n6.png', R_MAYA], RF('n6', f"{MAYA} sits on a sofa in a cosy counselling room talking; a counsellor with a notepad listens.")),
  S('k10', 35.6, 'reuse:q8', [], ''),
 ]
+
+# Hook rule (owner, 2026-12-06): first 10 s animated, no still over 5 s after. Existing pictures become 5 s clips.
+_CALM = " Gentle, natural motion at normal speed; the camera stays steady with only a slight slow push-in. Faces and hands stay stable."
+MOTION = {
+ 'q2': "Sand pours steadily through the hourglass; the candle flame flickers." + _CALM,
+ 'q3': "She leans her head back against the vending machine, eyes closed, and breathes out slowly; the machine's light flickers." + _CALM,
+ 'q5': "The sparrows hop and turn their heads, one flutters its wings; grass sways in a light breeze." + _CALM,
+ 'k2': "She rubs her forehead with her hands and breathes out slowly, shoulders rising and falling; the curtain stirs." + _CALM,
+ 'k5': "She prays quietly, head bowed, the receipt held in her folded hands; lamp light flickers softly." + _CALM,
+ 'k9': "Maya talks and gestures gently; the counsellor nods and writes a note." + _CALM,
+}
+SHORT1 = [(s[0], s[1], 'clip', s[3], s[4], MOTION[s[0]]) if s[0] in MOTION else s for s in SHORT1]
+SHORT2 = [(s[0], s[1], 'clip', s[3], s[4], MOTION[s[0]]) if s[0] in MOTION else s for s in SHORT2]

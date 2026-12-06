@@ -3,13 +3,13 @@
 ## Files
 | Item | File | Length | Loudness |
 |---|---|---|---|
-| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | 6:01.8 | −14.1 LUFS |
+| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | 6:01.8 | −14.2 LUFS |
 | Short 1 | `build/v1/short1_poll.mp4` | 36.9 s | −14.1 LUFS |
-| Short 2 | `build/v1/short2_poll.mp4` | 45.2 s | −14.2 LUFS |
+| Short 2 | `build/v1/short2_poll.mp4` | 45.2 s | −14.6 LUFS |
 | English subtitles (long-form) | `publish/ep002_longform.en.srt` | | |
 | Thumbnail | `deliverables/thumbnails/v6/thumb_worry.jpg` ("CAN'T STOP WORRYING?") | | |
 
-QC: 0 decode errors on all three; no frozen stretch over 3 s anywhere (freezedetect), so the 5-second rule holds including the end card; Jesus is only ever seen from behind or at a distance; 21 scripture quotations verified against the WEB.
+QC (v2, after the owner's 2026-12-06 hook rule): `ai/audit_motion.py` passes on all three: the first 10 s are real animation, there is no still stretch over 5 s after that, and 69–75% of each video is real animation. Every clip was checked frame by frame and 9 were trimmed before a flaw appeared (see `docs/hook-rule-audit-ep002.md`). Each video opens with a sound cue at 0:00. There are 0 decode errors, and the only frozen frames are the last 3–4 s of the end card; Jesus is only ever seen from behind or at a distance; 21 scripture quotations verified against the WEB.
 
 ## Proposed schedule (America/Chicago)
 | Post | When |

@@ -48,7 +48,7 @@ SHOTS = [
  S('c1', 51.5, 'clip', [R_J], f"{STYLE}{ANCIENT} A wide green hillside above the Sea of Galilee: a large crowd of ordinary men, women and children sit on the grass; {JESUS} stands at a distance teaching. Golden afternoon light.",
    "A soft breeze moves the grass and garments; people in the crowd shift and listen; slow gentle pan. Calm, natural, normal speed."),
  S('c2', 56.8, 'still', [], f"{STYLE}{ANCIENT} A first-century farmer stands in a dry, patchy barley field, worried, shading his eyes as he looks at a cloudless sky."),
- S('c3', 60.6, 'still2', [], f"{STYLE}{ANCIENT} A weathered fisherman mends torn nets beside an empty wooden boat on the shore of Galilee, early morning."),
+ S('c3', 60.6, 'reuse:ep001.p2', [], f"{STYLE}{ANCIENT} A weathered fisherman mends torn nets beside an empty wooden boat on the shore of Galilee, early morning."),
  S('c5', 69.8, 'reuse:cr7', [], ''),
  S('c6', 73.8, 'still2', [], f"{STYLE}{ANCIENT} Close group of listeners in the crowd on the hillside, mixed ages, faces turned toward someone speaking off-frame, intent and hopeful; an old man holds a small coin pouch."),
  # BIRDS 79.4-108.7
@@ -126,3 +126,41 @@ SHOTS = [
    "She walks out into the sunrise, breathing in the morning air; gentle camera follow. Calm, natural, normal speed."),
  S('e3', 350.6, 'still', [], f"{STYLE}{ANCIENT} Wild red anemones on a Galilean hillside in warm sunlight, the lake beyond."),
 ]
+
+# Hook rule (owner, 2026-12-06): first 10 s animated, no still over 5 s after. These stills become 5 s Kling clips made
+# from the existing pictures (no new images); clips longer than the shot hold are played forward then backward (build_track).
+CALM = " Gentle, natural motion at normal speed; the camera stays steady with only a slight slow push-in. Faces and hands stay stable."
+MOTION = {
+ 'm2': "She blinks slowly, her eyes move toward the window and back; a slow worried breath; moonlight shifts softly." + CALM,
+ 'm3': "The microwave clock glow flickers faintly; the lanyard sways very slightly; shadows shift as a car's headlights pass outside." + CALM,
+ 'm5': "She keeps walking slowly away down the corridor; a fluorescent light flickers once." + CALM,
+ 'm6': "She rubs her forehead with her hands and lets out a long breath, shoulders rising and falling; the curtain stirs." + CALM,
+ 'l2': "She paces slowly in a circle around the rug; lamp light steady; seen from above." + CALM,
+ 'c6': "The listeners lean in slightly, a breeze moves their hair and garments, the old man tightens his grip on the pouch." + CALM,
+ 'b3': "The sparrows hop and turn their heads, one flutters its wings; grass sways in a light breeze." + CALM,
+ 'b4': "The sparrow hops forward and pecks at the ground, finds a seed; dry grass sways." + CALM,
+ 'f3': "Torchlight flickers across the gold, the king's embroidered robe catches the light; the king stays facing away; courtiers move quietly." + CALM,
+ 'h1': "Jesus keeps facing away from the camera and gestures gently as he speaks; the man and woman's smiles grow; grass sways." + CALM,
+ 'h3': "She turns her head on the pillow toward the clock; the curtain moves slightly in moonlight." + CALM,
+ 'h5': "Sunlight slowly brightens through the window; she rubs her eyes and sighs." + CALM,
+ 'n2': "They hold the hug and sway slightly; autumn leaves drift down past the porch." + CALM,
+ 'n4': "She takes a slow deep breath, shoulders rising and falling, eyes closed; morning light brightens a little." + CALM,
+ 'n5': "The doctor nods and speaks kindly; Maya listens and nods; small natural hand gestures." + CALM,
+ 'n7': "The pastor speaks gently and gestures with one hand; Maya listens and nods slowly; dust motes drift in the window light." + CALM,
+ 'n9': "She steps forward out of the doorway into the light, lifts her face slightly and breathes in." + CALM,
+ 'p3': "Steam rises gently from the grilled fish; window light flickers softly over the bread; nothing else moves; no people appear." + CALM,
+ 'p4': "Stars twinkle; a light breeze moves her hair and the blanket; she pulls the blanket a little closer." + CALM,
+ 'p5': "She keeps climbing the steps at an easy pace with the grocery bag." + CALM,
+ 'w2': "Morning mist drifts slowly over the hills, the sun rises a little higher, grass sways along the road." + CALM,
+ 'w3': "She heaves the heavy bags up one more step, straining, breathing hard." + CALM,
+ 'w4': "She straightens up and rolls her shoulders with relief, breathing out." + CALM,
+ 'a3': "The torch flame flickers and throws moving light on the stone; the soldier shifts his weight and stays on guard." + CALM,
+ 'a7': "Dawn light slowly spreads over the city and across her face; she breathes out calmly." + CALM,
+ 's1': "She reaches over and switches on the lamp; warm light fills the room." + CALM,
+ 's5': "The hands tighten gently around the receipt in prayer; lamp light flickers softly." + CALM,
+ 's6': "She slowly lifts her head from prayer and her face relaxes into gentle relief." + CALM,
+ 's9': "She hands over the cup of water; the patient takes it and smiles warmly." + CALM,
+ 'r2': "The charge nurse nods and taps the chart; Maya listens and nods; staff walk past softly in the background." + CALM,
+ 'r3': "She prays quietly, lips moving slightly, then breathes out peacefully; the lamp glows." + CALM,
+}
+SHOTS = [(s[0], s[1], 'clip', s[3], s[4], MOTION[s[0]]) if s[0] in MOTION else s for s in SHOTS]

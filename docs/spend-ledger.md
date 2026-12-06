@@ -43,4 +43,6 @@ Owner: "try a 5-6 min video … and also cut costs a little" (2026-12-06), withi
 | 2026-12-06 | ep002 long-form + 2 Shorts: reference sheets, pictures and retakes (3 rejected for showing Jesus' face or extra figures; 1 failed call counted conservatively) | nano-banana-2 (+/edit) | 86 | $0.08 | $6.88 | $6.88 | owner: ep002 at the same $26 cap |
 | 2026-12-06 | ep002 motion clips (10 long-form, 6 Shorts) | kling std image-to-video | 16 | $0.21 | $3.36 | $10.24 | same |
 
-**Total for ep002: $10.24** (vs $23.86 for ep001). Savings came from reusing 5 ep001 shots (mirrored), free crops, "still2" punch-ins and a reversed clip instead of new generations. Channel total on fal: **$35.82**.
+| 2026-12-06 | ep002 hook rule: 37 motion clips from existing pictures (31 long-form, 3 per Short); no new pictures | kling std image-to-video | 37 | $0.21 | $7.77 | $18.01 | owner: "Yes approved" (up to $9.30; code cap raised to $19.60) |
+
+**Total for ep002: $18.01** (vs $23.86 for ep001). Before the hook-rule pass it was $10.24; savings came from reusing ep001 shots (mirrored), free crops and a reversed clip. The hook-rule pass used one more ep001 clip (p2) instead of paying for c3, played clips forward then backward to cover longer shots, and trimmed flawed clip endings instead of paying for retakes; $1.29 of the approved $9.30 was not needed. Channel total on fal: **$43.59**.
