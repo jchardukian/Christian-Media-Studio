@@ -31,3 +31,10 @@ The title should include the phrase "unanswered prayer(s)". It should also follo
 A new channel may have to verify a phone number (youtube.com/verify) before YouTube allows custom thumbnails.
 
 Credits: 20 used on research. 10 are reserved for this week's two thumbnails, which leaves about 30.
+
+**Credit rule (owner, 2026-12-06): "Don't use them all up."**
+- Thumbnails come first, at 5 credits per long-form.
+- No more research before the Jan 6 refill unless the owner asks for it.
+- Each research call after that is decided one call at a time, and its cost is stated first.
+
+Until Jan 6 the plan is 10 credits for this week's thumbnails, plus 5 for the Dec 20 long-form and 5 for the Dec 27 long-form if those happen. That leaves at least 20 credits in reserve.
