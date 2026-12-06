@@ -1,4 +1,27 @@
-# ep002: publishing materials (DRAFT — nothing is scheduled until the owner says "Approved")
+# ep002: publishing materials
+
+## Release (owner: "Approved all", 2026-12-06)
+| Post | When (America/Chicago) | Buffer post ID | File |
+|---|---|---|---|
+| YouTube long-form "What Jesus Said About Worrying About Tomorrow" (regularVideo, Education, not for kids, AI-generated) | Sun 2026-12-13 4:00 PM | `6b159d3453f3e69d92d51d22` | `build/v1/longform_poll.mp4` |
+| YouTube Short 1 "You Lose a Month a Year to Worry #shorts" | Mon 2026-12-14 12:00 PM | `6b159d42d2f760b7338c42e6` | `build/v1/short1_poll.mp4` |
+| TikTok Short 1 (AI label on) | Mon 2026-12-14 7:00 PM | `6b159d471c3199c0f2b780c1` | same |
+| YouTube Short 2 "3 Things to Do When Worry Wakes You at 3 a.m. #shorts" | Wed 2026-12-16 12:00 PM | `6b159d490b3f568c37c48894` | `build/v1/short2_poll.mp4` |
+| TikTok Short 2 (AI label on) | Wed 2026-12-16 7:00 PM | `6b159d4d53f3e69d92d52fe1` | same |
+
+All five posts are `scheduled` in Buffer. Buffer reads the lengths as 361.833 s, 36.9 s and 45.2 s, which match the files. The files are hosted in R2 at `bible-lived-publish/<prefix>/ep002_*`. Each hosted file's SHA256 matches its master (`75b32ab5…`, `161b1c3b…`, `32732011…`).
+
+The Dec 12 check-in now deletes only the ep001 files. A new check-in on Dec 17 at 9:07 AM CT will verify the ep002 posts and then remove the ep002 files.
+
+**Owner steps in YouTube Studio once the long-form is live (Dec 13):**
+- Set the thumbnail `deliverables/thumbnails/v6/thumb_worry.jpg`.
+- Pin the poll comment below.
+- Upload `publish/ep002_longform.en.srt` as English subtitles.
+- Add the tags.
+- Set each Short's related video to the long-form.
+
+Buffer can't set the thumbnail or tags. vidIQ could set thumbnails if the channel is connected there; right now no channel is connected.
+
 
 ## Files
 | Item | File | Length | Loudness |
