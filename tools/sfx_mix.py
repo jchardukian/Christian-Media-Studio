@@ -137,6 +137,19 @@ def shortn_events(T):
     return ev
 
 
+def ep002_events(T):
+    # quieter than ep001: a soft whoosh into each scene, a chime on each scripture card, birdsong in the birds scene
+    B = {b["id"]: b for b in T["beats"]}
+    ev, prev = [], None
+    for b in T["beats"]:
+        if prev is not None and b["scene"] != prev:
+            ev.append((b["start"] - 0.95, whoosh(), 0.45))
+        prev = b["scene"]
+    ev += [(t + 0.1, chime(rng.choice([784, 880, 988])), 0.55) for t in card_times(T)]
+    ev += [(B["b07"]["start"] + 0.4 + k * 3.1, chirp(), 0.5) for k in range(5)]
+    return ev
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")

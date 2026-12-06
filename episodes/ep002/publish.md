@@ -1,0 +1,67 @@
+# ep002: publishing materials (DRAFT — nothing is scheduled until the owner says "Approved")
+
+## Files
+| Item | File | Length | Loudness |
+|---|---|---|---|
+| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | 6:01.8 | −14.1 LUFS |
+| Short 1 | `build/v1/short1_poll.mp4` | 36.9 s | −14.1 LUFS |
+| Short 2 | `build/v1/short2_poll.mp4` | 45.2 s | −14.2 LUFS |
+| English subtitles (long-form) | `publish/ep002_longform.en.srt` | | |
+| Thumbnail | `deliverables/thumbnails/v6/thumb_worry.jpg` ("CAN'T STOP WORRYING?") | | |
+
+QC: 0 decode errors on all three; no frozen stretch over 3 s anywhere (freezedetect), so the 5-second rule holds including the end card; Jesus is only ever seen from behind or at a distance; 21 scripture quotations verified against the WEB.
+
+## Proposed schedule (America/Chicago)
+| Post | When |
+|---|---|
+| YouTube long-form | Sun Dec 13, 4:00 PM |
+| YouTube Short 1 | Mon Dec 14, 12:00 PM; TikTok 7:00 PM |
+| YouTube Short 2 | Wed Dec 16, 12:00 PM; TikTok 7:00 PM |
+
+## Long-form
+**Title:** What Jesus Said About Worrying About Tomorrow
+A/B alternatives: "Can't Stop Worrying? What Jesus Actually Said (Matthew 6)"; "3 a.m. Worry: What Jesus Said About Tomorrow"
+
+**Description**
+> It's 3 a.m. and your mind won't stop running through tomorrow. In Matthew 6, Jesus speaks directly to worry: the birds, the lilies, and a question about adding a single moment to your life. In this video we walk through what Jesus is saying (and what he is not saying), what Paul wrote from prison, and three simple handles for the next time worry wakes you up.
+>
+> 0:00 3 a.m. and wide awake
+> 0:30 Jesus spoke about this directly
+> 0:37 Why worry feels like responsibility
+> 0:51 The Sermon on the Mount
+> 1:19 Look at the birds
+> 1:48 Consider the lilies
+> 2:03 Can worry add a single hour?
+> 2:28 What Jesus is NOT saying
+> 3:07 Your Father knows what you need
+> 3:34 Don't worry about tomorrow
+> 3:58 Paul, writing from prison
+> 4:32 3 handles for 3 a.m.
+> 5:16 Maya's story
+> 5:41 One day at a time
+> 5:54 You pick the next story
+>
+> Scripture quotations are from the World English Bible (public domain).
+> Maya is an illustrative story, not a real person.
+> This channel is not a church or a pastor. Worry that won't let up can be anxiety, which is real and treatable: please talk to a doctor or licensed counselor, and a pastor or priest. If you are in crisis, call or text 988 (US) or contact local emergency services.
+>
+> Scriptures referenced: Matthew 6:25–34, Philippians 4:6–7, 1 Peter 5:7.
+>
+> Narration: synthetic voice. Illustrations and animation: AI-generated from our own prompts and edited by us. Music: original.
+
+**Tags:** worry, anxiety bible, what jesus said about worry, do not worry about tomorrow, matthew 6, sermon on the mount, consider the lilies, christian anxiety, bible study, can't sleep worry
+
+**Pinned poll comment:**
+> Which story should we tell next? Reply with a number: 1 Same habit again?, 2 God, are you there?, 3 Completely alone, 4 Is doubt a sin? Or tell us what you're facing, and it might become a future story.
+
+## Short 1
+**Title:** You Lose a Month a Year to Worry #shorts
+**Description:** 2 hours a night of worry adds up to about a month a year. Jesus asked a question about that (Matthew 6:27). Full story on the channel. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** You lose about a month a year to worry. Jesus asked a question about that. #bible #jesus #worry #anxiety #faith #christiantiktok
+
+## Short 2
+**Title:** 3 Things to Do When Worry Wakes You at 3 a.m. #shorts
+**Description:** Three handles for 3 a.m.: split the list, turn each worry into a request (1 Peter 5:7), do today's next thing. If worry is constant, talk to a doctor or counselor too. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** 3 things to try when worry wakes you at 3 a.m. #bible #jesus #anxiety #faith #prayer #christiantiktok
+
+All posts: YouTube category Education (27), not made for kids, AI-generated/altered content: Yes. TikTok AI-generated label on.

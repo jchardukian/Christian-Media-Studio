@@ -200,7 +200,8 @@
    "clip": "episodes/ep001/ai/clip/cr11.mp4",
    "origin": "ep001",
    "used_in": [
-    "ep001"
+    "ep001",
+    "ep002"
    ]
   },
   "cr2": {
@@ -292,7 +293,8 @@
    "clip": null,
    "origin": "ep001",
    "used_in": [
-    "ep001"
+    "ep001",
+    "ep002"
    ]
   },
   "cr8": {
@@ -370,7 +372,8 @@
    "clip": "episodes/ep001/ai/clip/h1.mp4",
    "origin": "ep001",
    "used_in": [
-    "ep001"
+    "ep001",
+    "ep002"
    ]
   },
   "h2": {
@@ -755,7 +758,8 @@
    "clip": "episodes/ep001/ai/clip/p6.mp4",
    "origin": "ep001",
    "used_in": [
-    "ep001"
+    "ep001",
+    "ep002"
    ]
   },
   "r1": {
@@ -1632,7 +1636,8 @@
    "clip": null,
    "origin": "ep001",
    "used_in": [
-    "ep001"
+    "ep001",
+    "ep002"
    ]
   },
   "cr10x": {
@@ -1993,14 +1998,1283 @@
    "used_in": [
     "ep001"
    ]
+  },
+  "m1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m1.png",
+   "clip": "episodes/ep002/ai/clip/m1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m3": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya",
+    "maya_mother"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m7": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m7.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "l1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/l1.png",
+   "clip": "episodes/ep002/ai/clip/l1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "l2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/l2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_c1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c1.png",
+   "clip": "episodes/ep002/ai/clip/c1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_c2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "c3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_c6": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b1.png",
+   "clip": "episodes/ep002/ai/clip/b1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b4": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "f1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/f1.png",
+   "clip": "episodes/ep002/ai/clip/f1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "f2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/f2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "f3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/f3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya",
+    "maya_mother"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n7.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n9.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a5.png",
+   "clip": "episodes/ep002/ai/clip/a5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a7.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s2.png",
+   "clip": "episodes/ep002/ai/clip/s2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s5": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s7.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s8.png",
+   "clip": "episodes/ep002/ai/clip/s8.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s9.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r1": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r5.png",
+   "clip": "episodes/ep002/ai/clip/r5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_e1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/e1.png",
+   "clip": "episodes/ep002/ai/clip/e1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "e3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/e3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q1.png",
+   "clip": "episodes/ep002/ai/clip/q1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q4": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q4.png",
+   "clip": "episodes/ep002/ai/clip/q4.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q5": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q6": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q7.png",
+   "clip": "episodes/ep002/ai/clip/q7.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q8.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k1.png",
+   "clip": "episodes/ep002/ai/clip/k1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k3": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k3.png",
+   "clip": "episodes/ep002/ai/clip/k3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k4": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k7.png",
+   "clip": "episodes/ep002/ai/clip/k7.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k8.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k9.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_R_maya": {
+   "class": "character",
+   "era": "mixed",
+   "tags": [
+    "reference"
+   ],
+   "characters": [
+    "maya",
+    "maya_mother"
+   ],
+   "note": "reference sheet",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/R_maya.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_R_peter_jesus": {
+   "class": "character",
+   "era": "mixed",
+   "tags": [
+    "reference"
+   ],
+   "characters": [
+    "peter",
+    "jesus"
+   ],
+   "note": "reference sheet",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/R_peter_jesus.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
   }
  },
  "rules": {
-  "cooldown_episodes": 4,
+  "cooldown_episodes": 0,
   "max_reused_shots_per_episode": 6,
   "never_reuse_classes": [
    "story"
   ],
-  "vary_on_reuse": "mirror, different crop/move, or a colour/time-of-day grade"
+  "vary_on_reuse": "mirror, different crop/move, or a colour/time-of-day grade",
+  "note": "2026-12-06: cooldown lowered from 4 to 0 for generic shots (ambient, place, figure) per owner direction to reuse animated library shots and cut costs. Still: story moments never reused on screen; at most 6 reused shots per episode; every reuse varied (mirror, different crop/move, or grade)."
  }
 }

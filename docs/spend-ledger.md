@@ -34,3 +34,13 @@ Owner approval: "No I want the balanced…" (2026-12-04), for re-making ep001 in
 | 2026-12-05 | ep001 Shorts 2 and 3: 14 vertical pictures (+2 retakes, r_send and r_crosses, +1 r_scroll retake that failed QC and was replaced by a free crop) and 12 motion clips | nano-banana-2 (+/edit), kling std | 17 images, 12 clips | $0.08 / $0.21 | $3.96 | $23.86 | owner: "Yes, make both shorts for $4" |
 
 **Total for ep001 v6: $23.86 of the $26.00 cap** (Shorts 2 and 3: $3.96 of the $4 approved). The $4 test is separate: $1.72. So far this channel has spent **$25.58** on fal.
+
+## Ep002 "What Jesus Said About Worrying About Tomorrow" ($26 cap authorized; self-imposed $8–10 target, $12 hard cap in code)
+Owner: "try a 5-6 min video … and also cut costs a little" (2026-12-06), within the same $26 cap. `episodes/ep002/ai/fal.py` enforces $12; every call is in `episodes/ep002/ai/ledger.json`.
+
+| Date | Purpose | Model | Count | Unit price | Cost | Running total | Authorization |
+|---|---|---|---|---|---|---|---|
+| 2026-12-06 | ep002 long-form + 2 Shorts: reference sheets, pictures and retakes (3 rejected for showing Jesus' face or extra figures; 1 failed call counted conservatively) | nano-banana-2 (+/edit) | 86 | $0.08 | $6.88 | $6.88 | owner: ep002 at the same $26 cap |
+| 2026-12-06 | ep002 motion clips (10 long-form, 6 Shorts) | kling std image-to-video | 16 | $0.21 | $3.36 | $10.24 | same |
+
+**Total for ep002: $10.24** (vs $23.86 for ep001). Savings came from reusing 5 ep001 shots (mirrored), free crops, "still2" punch-ins and a reversed clip instead of new generations. Channel total on fal: **$35.82**.
