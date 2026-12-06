@@ -48,3 +48,17 @@
 - **b25:** the patient concern went through workplace procedure: "she'd already flagged it to her charge nurse, the way her hospital asks."
 
 `tools/scripture.py`: 23 quotations still verified verbatim. Reviewer's production target: ~$12–15 shot budget (well under the $26 owner cap), plus the 5-second rule and mobile caption legibility.
+
+## Draft 4 (2026-12-05): cut to about 6 minutes, owner's direction
+Owner: "Why don't we try a 5-6 min video … try different lengths and also cut costs a little." This draft only removes and tightens text. It adds no new claims, and ChatGPT's four draft-3 edits stand unchanged (b01 hook first, b14 clinical vs pastoral support, b20 "even when the feeling remains", b25 charge nurse).
+- **Narration:** 7.28 → **5.91 min**, about 6:05 with the end card. The full draft 3 is kept at `episodes/ep002/script_draft3_full.json`.
+- **Removed:**
+  - b10, the Solomon background line. The lilies quote itself still names Solomon.
+  - The Sermon on the Mount and "money" context in b05.
+  - The Proverbs ant line in b13.
+  - "Many deeply faithful people have needed it" in b14.
+  - "Each day has trouble of its own" restated in b16. b17 still quotes Matthew 6:34.
+  - The closing repeat of Matthew 6:34 in b26.
+- **Tightened:** b01–b04, b08, b12 (the hours arithmetic stays: 2 h × 365 = 730 h ≈ 30 days), b18, b22–b25.
+- **Check:** `tools/scripture.py` reports 22 quotations verified verbatim (the dropped one was the repeat).
+- **Production target:** about $8–10 for the long-form plus its Shorts (below ChatGPT's $12–15 estimate), through more library reuse and picture-first motion.
