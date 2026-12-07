@@ -3021,13 +3021,14 @@
    "characters": [
     "jesus"
    ],
-   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "note": "Jesus seen from behind teaching a hillside crowd (clip). Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/q4.png",
    "clip": "episodes/ep002/ai/clip/q4.mp4",
    "origin": "ep002",
    "used_in": [
-    "ep002"
+    "ep002",
+    "verse-v002"
    ]
   },
   "q5": {
@@ -3266,6 +3267,205 @@
    "origin": "ep002",
    "used_in": [
     "ep002"
+   ]
+  },
+  "vs_a1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "exile",
+    "babylon",
+    "gate",
+    "journey",
+    "dusk"
+   ],
+   "characters": [],
+   "note": "clip; Judean exiles at Babylon's blue gate; walking, never reverse",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/a1.png",
+   "clip": "episodes/verse/ai/clip/a1.mp4",
+   "origin": "verse-v001",
+   "used_in": [
+    "verse-v001"
+   ]
+  },
+  "vs_a2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "exile",
+    "garden",
+    "planting",
+    "father",
+    "son"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/a2.png",
+   "clip": "episodes/verse/ai/clip/a2.mp4",
+   "origin": "verse-v001",
+   "used_in": [
+    "verse-v001"
+   ]
+  },
+  "vs_a3": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "exile",
+    "river",
+    "community",
+    "crowd",
+    "sunrise",
+    "people"
+   ],
+   "characters": [],
+   "note": "clip; crowd from behind by a river at dawn",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/a3.png",
+   "clip": "episodes/verse/ai/clip/a3.mp4",
+   "origin": "verse-v001",
+   "used_in": [
+    "verse-v001"
+   ]
+  },
+  "vs_b2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "carpenter",
+    "beam",
+    "splinter",
+    "workshop"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b2.png",
+   "clip": "episodes/verse/ai/clip/b2.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
+   ]
+  },
+  "vs_b3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "fig",
+    "tree",
+    "fruit",
+    "orchard",
+    "galilee"
+   ],
+   "characters": [],
+   "note": "clip; no people",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b3.png",
+   "clip": "episodes/verse/ai/clip/b3.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
+   ]
+  },
+  "vs_b4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "friend",
+    "comfort",
+    "help",
+    "village",
+    "golden-hour"
+   ],
+   "characters": [],
+   "note": "clip; two men on a wall, one comforting the other",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b4.png",
+   "clip": "episodes/verse/ai/clip/b4.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
+   ]
+  },
+  "vs_c1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "athlete",
+    "football",
+    "prayer",
+    "stadium",
+    "night"
+   ],
+   "characters": [],
+   "note": "plain jersey, no logos",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c1.png",
+   "clip": "episodes/verse/ai/clip/c1.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
+   ]
+  },
+  "vs_c2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "paul",
+    "prison",
+    "chains",
+    "letter",
+    "lamp",
+    "night"
+   ],
+   "characters": [],
+   "note": "clip; Paul in chains with a letter (prison epistles)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c2.png",
+   "clip": "episodes/verse/ai/clip/c2.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
+   ]
+  },
+  "vs_c3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "bread",
+    "bowl",
+    "lamp",
+    "contentment",
+    "table"
+   ],
+   "characters": [],
+   "note": "clip; still life, no people",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c3.png",
+   "clip": "episodes/verse/ai/clip/c3.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
+   ]
+  },
+  "vs_c4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "athlete",
+    "locker-room",
+    "calm"
+   ],
+   "characters": [],
+   "note": "QC: bottom 2.6% paper wash, crop in",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c4.png",
+   "clip": "episodes/verse/ai/clip/c4.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
    ]
   }
  },

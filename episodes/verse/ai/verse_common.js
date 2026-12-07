@@ -59,7 +59,10 @@
     const dim = el('rect', { x: -10, y: -10, width: 1100, height: 1940, fill: NAVY, opacity: 0 }, dimL);
     const cards = cfg.cards.map(c => {
       const t0 = c.t0(wordAt, beat), t1 = c.t1(wordAt, beat);
-      const card = S.scriptureCard(cardL, { text: c.text, pretty: c.ref, x: 540, y: c.y || 900, w: 960, size: c.size || 58 });
+      const size = c.size || 58, font = `italic 500 ${size}px "EB Garamond"`, q = '“' + c.text + '”';
+      const nl = w => S.wrapPx(q, font, w - 140).length; let cw = 960;   // narrowest card with the same line count: no orphan word
+      while (cw > 560 && nl(cw - 10) === nl(960)) cw -= 10;
+      const card = S.scriptureCard(cardL, { text: c.text, pretty: c.ref, x: 540, y: c.y || 900, w: Math.max(cw + 20, 620), size });
       if (c.main) {                                              // gold "THE VERSE" label on the card's top edge
         const lab = g(card.g.firstChild, { transform: `translate(0,${-card.h / 2})` });
         const lw = S.measure('THE VERSE', '900 30px Nunito') + 9 * 7 + 56;   // + letter-spacing

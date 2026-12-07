@@ -2,6 +2,8 @@
 
 **Status:** APPROVED by the owner on 2026-12-07 ("approve the verse Shorts"), with spend of about $3–3.50 for all three. This is draft 2, with the review applied. The independent contextual review (`docs/editorial-review-verse-001-003.md`) found no must-fix items; all 7 should-fix items are applied (see the "Applied" note at the end of that review). Scripts only: nothing narrated, generated or spent.
 
+**Produced 2026-12-07 (v1, awaiting the owner's review):** v001–v003 built at $2.98 of the $3.50 cap. Pipeline in `ai/` (shot list `ai/shots.py`, overlay `ai/verse_common.js`), publish pack and QC in `publish.md`, review copies in `deliverables/review/videos/verse_v00N_v1_review.mp4`, contact sheets in `deliverables/review/verse_v00N_contact.png`.
+
 ## Concept
 The owner's idea (2026-12-07): a Shorts series that explains one well-known Bible verse or phrase per video, to build subscribers before long-forms have an audience. Each Short takes a verse people already search for and quote, and shows what it meant in its setting, fairly and briefly.
 

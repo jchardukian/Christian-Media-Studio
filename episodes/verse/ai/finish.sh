@@ -1,0 +1,21 @@
+#!/bin/bash
+# Verse Shorts: overlay render (--alpha) -> track + overlay + mix -> dissolve into the end card at the last beat ("Follow for
+# more verses in context"), which the narration speaks over the card. usage: finish.sh [1] [2] [3]   (run from anywhere)
+set -e; cd "$(dirname "$0")/.."; R=../..
+REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13")
+for n in ${@:-1 2 3}; do
+ v=v00$n
+ cat ai/verse_common.js ai/${v}_overlay.js > ai/out/_${v}_scenes.js
+ [ -n "$KEEP_OVERLAY" ] && [ -f ai/out/${v}_overlay.mov ] || (cd $R && node engine/render.js --scenes ../episodes/verse/ai/out/_${v}_scenes.js --timings episodes/verse/build/${v}_narration_timings.json \
+   --extra episodes/verse/build/${v}_extra.json --w 1080 --h 1920 --alpha 1 --workers 4 --out episodes/verse/ai/out/${v}_overlay.mov) > ai/${v}_overlay.log 2>&1
+ L=$(ffprobe -v error -show_entries format=duration -of csv=p=0 build/${v}_mix.wav)
+ OFF=$(python3 -c "import json;print(round(json.load(open('build/${v}_narration_timings.json'))['beats'][-1]['start']-0.35,3))")
+ ED=$(python3 -c "print(round($L-$OFF+0.3,3))")
+ nice ffmpeg -v error -y -i ai/out/v${n}_track.mp4 -i ai/out/${v}_overlay.mov -filter_complex "[0:v][1:v]overlay=format=auto,format=yuv420p[v]" -map "[v]" -c:v libx264 -crf 15 -preset medium -t $L ai/out/${v}_main.mp4
+ ffmpeg -v error -y -ss $OFF -i ai/out/v${n}_track.mp4 -frames:v 1 -update 1 ai/out/end_bg_${v}.png
+ node ai/endcard.js $n "${REFS[$n]}" $ED > /dev/null
+ nice ffmpeg -v error -y -i ai/out/${v}_main.mp4 -i ai/out/endcard_${v}.mp4 -i build/${v}_mix.wav -filter_complex \
+   "[0:v]settb=AVTB,fps=30[a];[1:v]settb=AVTB,fps=30[b];[a][b]xfade=transition=fade:duration=0.5:offset=$OFF,format=yuv420p[v]" \
+   -map "[v]" -map 2:a -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -t $L -movflags +faststart build/${v}.mp4
+ echo "$v $(ffprobe -v error -show_entries format=duration -of csv=p=0 build/${v}.mp4) $(ffmpeg -i build/${v}.mp4 -af ebur128 -f null - 2>&1 | grep -A1 Integrated | tail -1)"
+done
