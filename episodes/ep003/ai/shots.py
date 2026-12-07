@@ -170,5 +170,5 @@ SHOTS = [
  # ENDING
  C('z1', 'b23.0', E, f"{STYLE}{M} Dawn: {ELENA} stands on her front porch holding a coffee mug, looking down the quiet street, a gentle hope in her face.{CARDI}",
    "She sips her coffee and looks down the street as the sunrise brightens; a bird flies past."),
- P('z2', 'b23.2', [], f"{STYLE}{M} Sunrise over a quiet tree-lined suburban street, golden light, long shadows. Empty room or place: no people, no figures, no animals anywhere in the image."),
+ P('z2', 'b23.2+2.0', [], f"{STYLE}{M} Sunrise over a quiet tree-lined suburban street, golden light, long shadows. Empty room or place: no people, no figures, no animals anywhere in the image."),
 ]

@@ -46,3 +46,13 @@ Owner: "try a 5-6 min video … and also cut costs a little" (2026-12-06), withi
 | 2026-12-06 | ep002 hook rule: 37 motion clips from existing pictures (31 long-form, 3 per Short); no new pictures | kling std image-to-video | 37 | $0.21 | $7.77 | $18.01 | owner: "Yes approved" (up to $9.30; code cap raised to $19.60) |
 
 **Total for ep002: $18.01** (vs $23.86 for ep001). Before the hook-rule pass it was $10.24; savings came from reusing ep001 shots (mirrored), free crops and a reversed clip. The hook-rule pass used one more ep001 clip (p2) instead of paying for c3, played clips forward then backward to cover longer shots, and trimmed flawed clip endings instead of paying for retakes; $1.29 of the approved $9.30 was not needed. Channel total on fal: **$43.59**.
+
+## Ep003 "What the Bible Says About Unanswered Prayer" ($20 cap)
+Owner: "Go $20 cap" (2026-12-07). `episodes/ep003/ai/fal.py` enforces $20.00; every call is in `episodes/ep003/ai/ledger.json`.
+
+| Date | Purpose | Model | Count | Unit price | Cost | Running total | Authorization |
+|---|---|---|---|---|---|---|---|
+| 2026-12-07 | ep003 long-form + 3 Shorts: 2 reference sheets, pictures, vertical re-frames and QC retakes (borders, stray figures, Elena's age in flashbacks, letterboxed Shorts frames) | nano-banana-2 (+/edit) | 94 | $0.08 | $7.52 | $7.52 | owner: "Go $20 cap" |
+| 2026-12-07 | ep003 motion clips (38 long-form, 13 Shorts) | kling std image-to-video | 51 | $0.21 | $10.71 | $18.23 | same |
+
+**Total for ep003: $18.23 of the $20 cap.** 3 shots reuse ep001 clips. 4 Shorts clips were dropped to stay under the cap. 3 flawed clips (d6, m1, w3) were trimmed rather than retaken. Channel total on fal: **$61.82**.

@@ -1,8 +1,8 @@
 #!/bin/bash
-# ep002: composite track + overlay + burned captions + mix, append poll end card; Shorts the same without ASS. usage: finish.sh [long] [1] [2]
+# ep003: composite track + overlay + burned captions + mix, append poll end card; Shorts the same without ASS. usage: finish.sh [long] [1] [2] [3]
 set -e; cd "$(dirname "$0")/.."
 source <(sed -n '/^fin(){/,/-movflags +faststart \$out; }/p' ../ep001/ai/finish_v6.sh)
-for w in ${@:-long 1 2}; do
+for w in ${@:-long 1 2 3}; do
  if [ $w = long ]; then
   L=$(python3 -c "import json;print(json.load(open('build/narration_timings.json'))['duration'])")
   nice ffmpeg -v error -y -i ai/out/track.mp4 -i ai/out/overlay.mov -i build/mix.wav -filter_complex "[0:v][1:v]overlay=format=auto,ass=ai/out/subs.ass:fontsdir=../../assets/fonts,format=yuv420p[v]" -map "[v]" -map 2:a -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -t $L -movflags +faststart build/v1/longform.mp4

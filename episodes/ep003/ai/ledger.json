@@ -1,7 +1,7 @@
 {
  "cap": 20.0,
- "total": 12.14,
- "reserved": 2.1,
+ "total": 18.23,
+ "reserved": 0.0,
  "items": [
   {
    "kind": "image",
@@ -1284,6 +1284,267 @@
    "request_id": "01a25056-12aa-7e21-8d01-5c6329d63152",
    "cost": 0.21,
    "time": "2026-12-07T11:50:20Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "w1.mp4",
+   "tag": "w1",
+   "request_id": "01a25056-4fd2-7cd2-982c-33b259595636",
+   "cost": 0.21,
+   "time": "2026-12-07T11:50:36Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "f7.mp4",
+   "tag": "f7",
+   "request_id": "01a25056-4efa-7e83-bb05-1c8c286d3ba5",
+   "cost": 0.21,
+   "time": "2026-12-07T11:50:52Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "w3.mp4",
+   "tag": "w3",
+   "request_id": "01a25056-d01d-7972-aade-e85444f7761b",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:09Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "s1.mp4",
+   "tag": "s1",
+   "request_id": "01a25056-f234-79b0-a398-ad3c3e122da4",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:17Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "q1.mp4",
+   "tag": "q1",
+   "request_id": "01a25057-1314-7202-8e86-d4a4415ce65a",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:18Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "q6.mp4",
+   "tag": "q6",
+   "request_id": "01a25057-1408-7142-9112-168090f861b0",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:19Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "q5.mp4",
+   "tag": "q5",
+   "request_id": "01a25057-1407-7c01-80ac-27efa57cdf48",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:26Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "q4.mp4",
+   "tag": "q4",
+   "request_id": "01a25057-1425-7d00-9dab-e01364586bb1",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:34Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "s3.mp4",
+   "tag": "s3",
+   "request_id": "01a25057-2fab-7a21-9720-3ec64ac39803",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:41Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "q3.mp4",
+   "tag": "q3",
+   "request_id": "01a25057-12fe-79a2-9cba-84f1388803c0",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:42Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "x1.mp4",
+   "tag": "x1",
+   "request_id": "01a25057-6d36-7400-8263-77ceb10addf2",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:49Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "x3.mp4",
+   "tag": "x3",
+   "request_id": "01a25057-aa34-7803-a789-d4d5cbefcc91",
+   "cost": 0.21,
+   "time": "2026-12-07T11:51:57Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "x5.mp4",
+   "tag": "x5",
+   "request_id": "01a25057-edb8-70e0-844d-cb8c02e4f35b",
+   "cost": 0.21,
+   "time": "2026-12-07T11:52:30Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "x7.mp4",
+   "tag": "x7",
+   "request_id": "01a25058-1016-7e42-a276-f48313fdb0d0",
+   "cost": 0.21,
+   "time": "2026-12-07T11:52:31Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "k2.mp4",
+   "tag": "k2",
+   "request_id": "01a25058-1321-7d13-b03f-8381dffe3a46",
+   "cost": 0.21,
+   "time": "2026-12-07T11:52:47Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "k1.mp4",
+   "tag": "k1",
+   "request_id": "01a25058-11df-7ea0-9e40-73e402094b98",
+   "cost": 0.21,
+   "time": "2026-12-07T11:52:48Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "k3.mp4",
+   "tag": "k3",
+   "request_id": "01a25058-3104-72f0-84c9-4083264f7d34",
+   "cost": 0.21,
+   "time": "2026-12-07T11:52:55Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "j1.mp4",
+   "tag": "j1",
+   "request_id": "01a25058-6fe6-7251-b5fe-88fefc3f47bd",
+   "cost": 0.21,
+   "time": "2026-12-07T11:53:11Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "k5.mp4",
+   "tag": "k5",
+   "request_id": "01a25058-5030-7552-abaf-c0dc1d2ecb4e",
+   "cost": 0.21,
+   "time": "2026-12-07T11:53:12Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "x10.mp4",
+   "tag": "x10",
+   "request_id": "01a25058-8982-7c81-9126-4e96890642f6",
+   "cost": 0.21,
+   "time": "2026-12-07T11:53:18Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "x12.mp4",
+   "tag": "x12",
+   "request_id": "01a25058-a8cc-7dd3-9aff-02293d276fe9",
+   "cost": 0.21,
+   "time": "2026-12-07T11:53:18Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "x8.mp4",
+   "tag": "x8",
+   "request_id": "01a25058-6ca4-7733-8951-204e08bc81bf",
+   "cost": 0.21,
+   "time": "2026-12-07T11:53:19Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "r3.mp4",
+   "tag": "r3",
+   "request_id": "01a25059-2cd5-7321-9471-fe4bd04d9e01",
+   "cost": 0.21,
+   "time": "2026-12-07T11:54:08Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "j3.mp4",
+   "tag": "j3",
+   "request_id": "01a25059-6ded-7b30-af03-20b6afb75dce",
+   "cost": 0.21,
+   "time": "2026-12-07T11:54:08Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "j6.mp4",
+   "tag": "j6",
+   "request_id": "01a25059-8beb-7431-a30a-c69417f393a7",
+   "cost": 0.21,
+   "time": "2026-12-07T11:54:24Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "r5.mp4",
+   "tag": "r5",
+   "request_id": "01a25059-e577-74c2-863f-8a1274ec1d91",
+   "cost": 0.21,
+   "time": "2026-12-07T11:54:31Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z1.mp4",
+   "tag": "z1",
+   "request_id": "01a25059-e67a-7e50-9101-f7ee740ebcc8",
+   "cost": 0.21,
+   "time": "2026-12-07T11:54:31Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "r1.mp4",
+   "tag": "r1",
+   "request_id": "01a25059-2aa8-73f3-ad5a-4cf19c222b8d",
+   "cost": 0.21,
+   "time": "2026-12-07T11:54:33Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "j5.mp4",
+   "tag": "j5",
+   "request_id": "01a25059-6ebf-7e72-9944-83d9898a9eec",
+   "cost": 0.21,
+   "time": "2026-12-07T11:54:33Z"
   }
  ]
 }

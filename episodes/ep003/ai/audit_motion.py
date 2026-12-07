@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Audit a shot plan against the owner's hook rule (2026-12-06): first 10 s animated clips only; after that a still picture
-is on screen at most 5 s before the next animation. usage: audit_motion.py [long|1|2]"""
+is on screen at most 5 s before the next animation. usage: audit_motion.py [long|1|2|3]"""
 import json, sys
 import build_track as bt
-from shots_short import SHORT1, SHORT2
+from shots_short import SHORT1, SHORT2, SHORT3
 HOOK, MAXRUN = 10.0, 5.0
 
 def segs_for(sid, d):
@@ -24,7 +24,7 @@ def timeline(which):
         segend = {sc: (A[order[i + 1]] + 0.4 if i < len(order) - 1 else T['duration']) for i, sc in enumerate(order)}
         sc_of = lambda t: max((sc for sc in order if A[sc] <= t + 0.2), key=lambda sc: A[sc])
         plan = {sc: [] for sc in order}
-        for s in (SHORT1 if which == '1' else SHORT2): plan[sc_of(s[1])].append(s)
+        for s in {'1': SHORT1, '2': SHORT2, '3': SHORT3}[which]: plan[sc_of(s[1])].append(s)
     out = []
     for sc in order:
         sh = plan[sc]
@@ -35,7 +35,7 @@ def timeline(which):
     return out
 
 if __name__ == '__main__':
-    for w in (sys.argv[1:] or ['long', '1', '2']):
+    for w in (sys.argv[1:] or ['long', '1', '2', '3']):
         tl = timeline(w); bad = []
         hook = [(a, min(b, HOOK), lab) for a, b, k, lab in tl if k == 'still' and a < HOOK]
         run = None

@@ -40,9 +40,9 @@ MOVES = [('in', 1.02, 1.07, .5, .5, .5, .5), ('panR', 1.07, 1.07, .45, .5, .55, 
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)   # starts slightly in: hides edge artifacts
 STILLMAX = 5.0
 PUNCH = {}   # optional per-shot punch-in centre (x, y) for still2, set after QC   # owner rule 2026-12-05: never more than ~5 s without motion
-CLIPMAX = {}   # QC trims (sid: seconds) go here
+CLIPMAX = {'d6': 1.70, 'm1': 3.00, 'w3': 3.80}   # QC 2026-12-07: d6 breath vapour from 1.8 s, m1 smoke-like puff from 3.2 s, w3 widow leaves frame after 4 s
 CLIPSTART = {}
-CLIPFIRST = set()
+CLIPFIRST = {'d6', 'w3'}   # play the clip before any hold, so no still run tops 5 s
 NOPP = {'g1', 'w1', 'w3', 'x1', 'x8'}   # walking/pouring/knocking: never played backward
 # m1 is played reversed (she opens her eyes): start on the clip, then hold its last frame
 
