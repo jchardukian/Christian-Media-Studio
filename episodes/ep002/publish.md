@@ -14,13 +14,15 @@ All five posts are `scheduled` in Buffer. Buffer reads the lengths as 361.833 s,
 The Dec 12 check-in now deletes only the ep001 files. A new check-in on Dec 17 at 9:07 AM CT will verify the ep002 posts and then remove the ep002 files.
 
 **Owner steps in YouTube Studio once the long-form is live (Dec 13):**
-- Set the thumbnail `deliverables/thumbnails/v6/thumb_worry.jpg`.
+- Thumbnail: custom thumbnails are blocked (the channel can't be phone-verified), so in the Studio app pick the best of YouTube's 3 auto frames (ideally Maya's close-up).
 - Pin the poll comment below.
 - Upload `publish/ep002_longform.en.srt` as English subtitles.
 - Add the tags.
 - Set each Short's related video to the long-form.
 
-Buffer can't set the thumbnail or tags. vidIQ could set thumbnails if the channel is connected there; right now no channel is connected.
+Buffer can't set a custom thumbnail or tags. vidIQ is connected, but YouTube refused its thumbnail upload (`youtube_custom_thumbnail_permission_denied`) because custom thumbnails aren't enabled on the channel.
+
+2026-12-07: Buffer's thumbnail frame on the long-form post `6b159d3453f3e69d92d51d22` is set to 7.5 s (`thumbnailOffset: 7500`): Maya's worried close-up at 3 a.m., with no caption on screen. The schedule is unchanged (Dec 13, 4 PM CT). Buffer documents this frame setting for Instagram, TikTok and Pinterest only, so YouTube will probably still pick its own frames. Check after Dec 13.
 
 
 ## Files
