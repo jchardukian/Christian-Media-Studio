@@ -1,0 +1,589 @@
+{
+ "cap": 20.0,
+ "total": 4.08,
+ "reserved": 0.4,
+ "items": [
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "R_marcus.png",
+   "tag": "R_marcus.png",
+   "request_id": "01a25193-6632-7163-b352-0cd0c79ec08c",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:00Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m3.png",
+   "tag": "m3",
+   "request_id": "01a25193-ca8e-7132-9518-bacfb7f84a89",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:26Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m4.png",
+   "tag": "m4",
+   "request_id": "01a25193-ca90-7b52-8824-c475af0cd0fd",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:26Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "m5.png",
+   "tag": "m5",
+   "request_id": "01a25193-ca79-7492-ae0b-ccc2a35a1b10",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:26Z"
+  },
+  {
+   "kind": "image",
+   "out": "t2.png",
+   "tag": "t2",
+   "error": "[Errno 2] No such file or directory: 'img/../../ep003/ai/img/p3.png'",
+   "note": "counted conservatively",
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:26Z"
+  },
+  {
+   "kind": "image",
+   "out": "a2.png",
+   "tag": "a2",
+   "error": "[Errno 2] No such file or directory: 'img/../../ep003/ai/img/p3.png'",
+   "note": "counted conservatively",
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:26Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m1.png",
+   "tag": "m1",
+   "request_id": "01a25193-ca86-74e2-a87d-53ba570b4f66",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:26Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m2.png",
+   "tag": "m2",
+   "request_id": "01a25193-c957-7091-a7d3-4bfb3a1ce42e",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:34Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m6.png",
+   "tag": "m6",
+   "request_id": "01a25194-0ac7-7af1-93df-57dadaa3f3ca",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:42Z"
+  },
+  {
+   "kind": "image",
+   "out": "a6.png",
+   "tag": "a6",
+   "error": "[Errno 2] No such file or directory: 'img/../../ep003/ai/img/p3.png'",
+   "note": "counted conservatively",
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:42Z"
+  },
+  {
+   "kind": "image",
+   "out": "a7.png",
+   "tag": "a7",
+   "error": "[Errno 2] No such file or directory: 'img/../../ep003/ai/img/p3.png'",
+   "note": "counted conservatively",
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "a3.png",
+   "tag": "a3",
+   "request_id": "01a25194-0af0-7521-bb0b-7bcfca0e7191",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "t1.png",
+   "tag": "t1",
+   "request_id": "01a25194-0aba-7ae0-970d-0c61620140b8",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "a4.png",
+   "tag": "a4",
+   "request_id": "01a25194-0bb5-7f71-a9aa-f5e0e8722b32",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:43Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "a5.png",
+   "tag": "a5",
+   "request_id": "01a25194-29eb-7620-b895-2417bd6e0a16",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:50Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "s2.png",
+   "tag": "s2",
+   "request_id": "01a25194-4bb6-7a40-8344-efe1a40d149f",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:36:59Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "s1.png",
+   "tag": "s1",
+   "request_id": "01a25194-4b9d-72d1-9a75-8a19412529f5",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:07Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "s4.png",
+   "tag": "s4",
+   "request_id": "01a25194-4c47-79a2-b5f5-ff155c053849",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:07Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "s3.png",
+   "tag": "s3",
+   "request_id": "01a25194-4bf1-7752-8746-ac79b0acdfa4",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:07Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "s5.png",
+   "tag": "s5",
+   "request_id": "01a25194-6ac5-7442-a30a-6beec14dafb9",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:15Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "s6.png",
+   "tag": "s6",
+   "request_id": "01a25194-8bff-74f0-97a4-dd3d9af7adae",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:15Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "c1.png",
+   "tag": "c1",
+   "request_id": "01a25194-aba8-75c3-874f-8820652744ec",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:24Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "c2.png",
+   "tag": "c2",
+   "request_id": "01a25194-ac1b-7931-9dea-7f937f033fec",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:24Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "c3.png",
+   "tag": "c3",
+   "request_id": "01a25194-ac63-7662-b748-4dae08d16e50",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:24Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "c4.png",
+   "tag": "c4",
+   "request_id": "01a25194-cbf4-7292-b902-dc6d5c4f2e73",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:32Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "c5.png",
+   "tag": "c5",
+   "request_id": "01a25194-cd11-7623-b4e9-d6894017f4db",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:32Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "c6.png",
+   "tag": "c6",
+   "request_id": "01a25194-ecbd-7ad2-8521-4d44c495dff4",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:40Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "h2.png",
+   "tag": "h2",
+   "request_id": "01a25194-edd3-7292-be78-51b0731fe45c",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:40Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "h1.png",
+   "tag": "h1",
+   "request_id": "01a25194-ed37-7b62-82bf-a745d820f47f",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:40Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "h3.png",
+   "tag": "h3",
+   "request_id": "01a25195-0c80-77a3-96c0-c0df368deb82",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "h4.png",
+   "tag": "h4",
+   "request_id": "01a25195-0f7c-7882-9755-c598be4bab8e",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "h5.png",
+   "tag": "h5",
+   "request_id": "01a25195-2d35-75d3-83a6-0f753db18d21",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:57Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "h6.png",
+   "tag": "h6",
+   "request_id": "01a25195-2e11-7bc3-a381-8acd6a810546",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:57Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "n1.png",
+   "tag": "n1",
+   "request_id": "01a25195-2ea9-7241-9188-7405118ef856",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:37:57Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "n4.png",
+   "tag": "n4",
+   "request_id": "01a25195-4d4f-7d83-9641-5017e24ecb20",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:05Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "n5.png",
+   "tag": "n5",
+   "request_id": "01a25195-5059-7e00-8591-e67a0a78eaa2",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "r1.png",
+   "tag": "r1",
+   "request_id": "01a25195-6d78-71b1-99d9-094865278294",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:14Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "r2.png",
+   "tag": "r2",
+   "request_id": "01a25195-6f79-78f1-a89f-de52e54b9d62",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:14Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "r3.png",
+   "tag": "r3",
+   "request_id": "01a25195-7050-7592-937f-329cbe54dd5f",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:14Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "r4.png",
+   "tag": "r4",
+   "request_id": "01a25195-8efa-75f2-b08d-ff600a4f1227",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:22Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "x1.png",
+   "tag": "x1",
+   "request_id": "01a25195-9084-7fe2-8dd3-a10d7eb1979d",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:22Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y1.png",
+   "tag": "y1",
+   "request_id": "01a25195-b04c-7b00-b28a-5ffa58b0d2e0",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:30Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "x2.png",
+   "tag": "x2",
+   "request_id": "01a25195-afb9-7600-8880-aa52ab90d6b4",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:30Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y2.png",
+   "tag": "y2",
+   "request_id": "01a25195-b138-78c0-9856-94021eef55be",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:30Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y3.png",
+   "tag": "y3",
+   "request_id": "01a25195-cfda-7210-93db-b89f110e5f50",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "y4.png",
+   "tag": "y4",
+   "request_id": "01a25195-d0ca-7c00-ab80-6a958db42434",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:39Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "v1.png",
+   "tag": "v1",
+   "request_id": "01a25195-f1f8-7401-8350-a6053e6ac3bd",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y5.png",
+   "tag": "y5",
+   "request_id": "01a25195-f1ac-7101-9c28-71ffe5a2d374",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "v2.png",
+   "tag": "v2",
+   "request_id": "01a25195-f205-7983-9dbc-dfef5e850b5e",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "v3.png",
+   "tag": "v3",
+   "request_id": "01a25196-1110-7cd1-af62-807bb5ce8adc",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:56Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "v4.png",
+   "tag": "v4",
+   "request_id": "01a25196-12b8-7d43-85dc-0428837679b4",
+   "refs": [
+    "R_marcus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-07T17:38:57Z"
+  }
+ ]
+}
