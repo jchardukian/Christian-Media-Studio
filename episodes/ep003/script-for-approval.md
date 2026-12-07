@@ -18,7 +18,7 @@ Status: an independent contextual review was applied (`docs/editorial-review-ep0
 
 **b05** (psalm): That's a prayer. It's in the Bible. God's people were given words for exactly this feeling. Telling God he feels far away isn't a lack of faith. It's talking to him honestly.
 
-**b06** (psalm): And notice where the psalm goes. It never tells us what changed. But it turns to this: "But I trust in your loving kindness."
+**b06** (psalm): And notice where the psalm goes. It never tells us what changed. Then it turns to this: "But I trust in your loving kindness."
 
 **b07** (garden): Even Jesus asked for his suffering to pass, while yielding to his Father's will. On the night before he died, he went to a garden called Gethsemane, and Mark says he "began to be greatly troubled and distressed."
 

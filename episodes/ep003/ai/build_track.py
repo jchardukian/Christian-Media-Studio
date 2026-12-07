@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Assemble the ep002 picture: illustrated shots (smooth drift; clips at 1x; still2 = wide then punch-in), library reuse
+"""Assemble the ep003 picture: illustrated shots (smooth drift; clips at 1x; still2 = wide then punch-in), library reuse
 (mirrored), 0.5 s cross-dissolves between scenes. usage: build_track.py [--only SCENE ...] [--final]"""
 import json, math, pathlib, subprocess, sys
 from shots import SHOTS
 from shots_short import SHORT1, SHORT2
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
-B = ROOT / 'episodes/ep002/build'; LIB = ROOT / 'episodes/ep001/ai'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
+B = ROOT / 'episodes/ep003/build'; LIB = ROOT / 'episodes/ep001/ai'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
 FPS, XF, W, H = 30, 0.5, 1920, 1080
 def run(*a): subprocess.run([str(x) for x in a], check=True)
 def dur(p): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)]))
@@ -40,10 +40,10 @@ MOVES = [('in', 1.02, 1.07, .5, .5, .5, .5), ('panR', 1.07, 1.07, .45, .5, .55, 
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)   # starts slightly in: hides edge artifacts
 STILLMAX = 5.0
 PUNCH = {}   # optional per-shot punch-in centre (x, y) for still2, set after QC   # owner rule 2026-12-05: never more than ~5 s without motion
-CLIPMAX = {'k1': 4.3, 'a5': 2.3, 'q3': 2.3, 'h3': 3.3, 'r3': 3.3, 'p5': 3.5, 'w3': 3.3, 'n2': 3.1}   # QC 2026-12-06: cut before a morphing doubled leg (k1), breath vapour (a5, q3, r3), glowing clock (h3), face drift (p5), head leaving frame (w3), leaf over faces (n2)
-CLIPSTART = {'n2': 1.2}
-CLIPFIRST = {'m1'}
-NOPP = {'m5', 'p5', 'w3', 'n9'}   # shots whose clip looks wrong played backward (walking, pouring): hold instead / use a 10 s clip
+CLIPMAX = {}   # QC trims (sid: seconds) go here
+CLIPSTART = {}
+CLIPFIRST = set()
+NOPP = {'g1', 'w1', 'w3', 'x1', 'x8'}   # walking/pouring/knocking: never played backward
 # m1 is played reversed (she opens her eyes): start on the clip, then hold its last frame
 
 def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
