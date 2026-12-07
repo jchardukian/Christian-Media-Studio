@@ -62,7 +62,7 @@ A/B alternatives: "Failing at the Same Sin Again? What the Bible Says"; "Same Fa
 **Tags:** keep failing, same sin again, romans 7, what i hate that i do, peter denied jesus, new every morning, lamentations 3, christian encouragement, bible study, breaking bad habits
 
 **Pinned poll comment:**
-> Which story should we tell next? Reply 1 or 2: 1 Is doubt a sin?, 2 Completely alone. Or tell us what you're struggling with, and it might become a future story.
+> Which story should we tell next? Reply 1 or 2: 1 Is doubt a sin?, 2 Completely alone. Or suggest a Bible topic you'd like us to cover next.
 
 ## Short 1
 **Title:** Peter Failed Jesus 3 Times. Here's What Jesus Did Next #shorts
@@ -83,4 +83,4 @@ A/B alternatives: "Failing at the Same Sin Again? What the Bible Says"; "Same Fa
 
 All posts: YouTube category Education (27), not made for kids, AI-generated/altered content: Yes. TikTok AI-generated label on.
 
-**Owner steps in YouTube Studio once the long-form is live:** pick the best auto thumbnail frame, pin the poll comment, upload the SRT, add tags, and set each Short's related video to the long-form.
+**Owner steps in YouTube Studio once the long-form is live:** pick the auto thumbnail frame that shows the emotional problem best (for example Marcus at the fridge note or Peter weeping), not a scripture card, pin the poll comment, upload the SRT, add tags, and set each Short's related video to the long-form.

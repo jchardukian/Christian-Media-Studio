@@ -58,7 +58,7 @@ Owner: "Go $20 cap" (2026-12-07). `episodes/ep003/ai/fal.py` enforces $20.00; ev
 **Total for ep003: $18.23 of the $20 cap.** 3 shots reuse ep001 clips. 4 Shorts clips were dropped to stay under the cap. 3 flawed clips (d6, m1, w3) were trimmed rather than retaken. Channel total on fal: **$61.82**.
 
 ## Ep004 "What the Bible Says When You Keep Failing at the Same Thing" ($20 cap)
-Owner: "Approved" (2026-12-07, in reply to "Can I go ahead with a $20 cap?"). `episodes/ep004/ai/fal.py` enforces $20.00; every call is in `episodes/ep004/ai/ledger.json`.
+Owner: "Approved" (2026-12-07, in chat, replying directly to "Can I go ahead with a $20 cap?"; a separate message from the script's "Approved"). The earlier "not yet authorized" line was written before that reply. `episodes/ep004/ai/fal.py` enforces $20.00; every call is in `episodes/ep004/ai/ledger.json`.
 
 | Date | What | Model | Calls | Unit | Cost | Running | Authorization |
 |---|---|---|---|---|---|---|---|
