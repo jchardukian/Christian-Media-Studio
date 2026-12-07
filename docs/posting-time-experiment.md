@@ -10,7 +10,7 @@ For each platform, which time slot (and, for the long-form, which day) gets the 
 |---|---|---|---|
 | ep001 | Sun 4 PM | 12 PM | 7 PM |
 | ep002 | Sun 4 PM | 12 PM | 7 PM |
-| ep003 | Sun 4 PM | 12 PM | 7 PM |
+| ep003 | Fri 4 PM (moved for cadence) | 12 PM | 7 PM |
 
 ## Slots to test (America/Chicago)
 Each platform rotates through its slots on its own, so the same Short posts at different times on YouTube and on TikTok.
@@ -19,7 +19,8 @@ Each platform rotates through its slots on its own, so the same Short posts at d
 |---|---|---|
 | YouTube Shorts | **A** 7:30 AM · **B** 12 PM (baseline) · **C** 5:30 PM · **D** 8:30 PM | morning commute, lunch, after work, evening wind-down |
 | TikTok | **A** 6:30 AM · **B** 12 PM · **C** 4 PM · **D** 7 PM (baseline) · **E** 9:30 PM | TikTok audiences skew later; the 9:30 PM slot tests late-night scrolling, which fits this channel's "3 a.m." themes |
-| YouTube long-form | **Sun 4 PM** (baseline) · **Wed 6:30 PM** | only two slots at first, because one long-form per episode gives few data points; a third slot is added only if the owner chooses one |
+| YouTube long-form | **4 PM** (baseline) · **6:30 PM** | two clock times; since 2026-12-07 the day follows the every-other-day cadence instead of a fixed Sun/Wed, so the day is logged but not tested |
+| TikTok long-form (from ep002, 2026-12-07) | TikTok slots above | long-forms are also posted to TikTok so TikTok keeps the every-other-day cadence |
 
 Minutes are kept off the hour (:30) on purpose: posts on the hour queue up with everyone else's.
 
@@ -50,6 +51,6 @@ If an episode's Shorts are noticeably stronger or weaker as content (hook, topic
 - **Long-form data:** with ~1 long-form per episode, each long-form slot gets only 1–2 tries. That read will be weak unless the test runs longer.
 - **Holidays:** late December is atypical (Christmas week). Those posts are flagged in the log and weighted lower.
 - **Confounds:** topic and hook strength vary by episode. The rotation spreads them out, but it can't remove them. Timing results are correlations, not proof that a time causes better performance.
-- **Cadence:** the test never changes the weekly long-form quality or rhythm; it only changes the clock time.
+- **Cadence:** owner rule 2026-12-07: post every day or every other day, never two empty days in a row, on each platform. Dates follow that rule; the test only changes the clock time.
 
 _Revised 2026-12-07 after review: the long-form test is narrowed to Sun vs Wed, the rolling baseline is declared up front, raw numbers are always logged, retention and subscribers are tracked, and stricter rules apply before any slot is dropped._

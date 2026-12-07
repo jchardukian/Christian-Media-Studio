@@ -1,15 +1,16 @@
 # ep003: publishing materials
 
-## Release (owner: "Approved", 2026-12-07)
+## Release (owner: "Approved", 2026-12-07; dates moved 2026-12-07, owner: "Yes for all", to keep posting every other day)
 | Post | When (America/Chicago) | Buffer post ID | File |
 |---|---|---|---|
-| YouTube long-form "What the Bible Says About Unanswered Prayer" (regularVideo, Education, not for kids, AI-generated) | Sun 2026-12-20 4:00 PM | `6b16d106d4e0b52ed9974833` | `build/v1/longform_poll.mp4` |
-| YouTube Short 1 "Even Jesus Asked God to Take It Away #shorts" | Mon 2026-12-21 12:00 PM | `6b16d11347b9bc0d1dd322ed` | `build/v1/short1_poll.mp4` |
-| TikTok Short 1 (AI label on) | Mon 2026-12-21 7:00 PM | `6b16d145d4e0b52ed9977f30` | same |
-| YouTube Short 2 "A Prayer for When God Feels Silent #shorts" | Wed 2026-12-23 12:00 PM | `6b16d13b61e966098b09f8b8` | `build/v1/short2_poll.mp4` |
-| TikTok Short 2 (AI label on) | Wed 2026-12-23 7:00 PM | `6b16d14b35ee36147d1af448` | same |
-| YouTube Short 3 "3 Things to Do When God Seems Silent #shorts" | Sat 2026-12-26 12:00 PM | `6b16d13fd4e0b52ed9977b98` | `build/v1/short3_poll.mp4` |
-| TikTok Short 3 (AI label on) | Sat 2026-12-26 7:00 PM | `6b16d14f1aabade460dad89c` | same |
+| YouTube long-form "What the Bible Says About Unanswered Prayer" (regularVideo, Education, not for kids, AI-generated) | **Fri 2026-12-18 4:00 PM** | `6b16d106d4e0b52ed9974833` | `build/v1/longform_poll.mp4` |
+| TikTok long-form (AI label on; added 2026-12-07) | **Fri 2026-12-18 7:00 PM** | `6b1711d7ba6b7cd97f678692` | same |
+| YouTube Short 1 "Even Jesus Asked God to Take It Away #shorts" | **Sun 2026-12-20 12:00 PM** | `6b16d11347b9bc0d1dd322ed` | `build/v1/short1_poll.mp4` |
+| TikTok Short 1 (AI label on) | **Sun 2026-12-20 7:00 PM** | `6b16d145d4e0b52ed9977f30` | same |
+| YouTube Short 2 "A Prayer for When God Feels Silent #shorts" | **Tue 2026-12-22 12:00 PM** | `6b16d13b61e966098b09f8b8` | `build/v1/short2_poll.mp4` |
+| TikTok Short 2 (AI label on) | **Tue 2026-12-22 7:00 PM** | `6b16d14b35ee36147d1af448` | same |
+| YouTube Short 3 "3 Things to Do When God Seems Silent #shorts" | **Thu 2026-12-24 12:00 PM** | `6b16d13fd4e0b52ed9977b98` | `build/v1/short3_poll.mp4` |
+| TikTok Short 3 (AI label on) | **Thu 2026-12-24 7:00 PM** | `6b16d14f1aabade460dad89c` | same |
 
 - **Buffer:** all seven posts are `scheduled`. Buffer reads the lengths as 348.867 s, 37.2 s, 31.033 s and 30.733 s, which match the files.
 - **Hosting:** the files are in R2 at `bible-lived-publish/<prefix>/ep003_*`. Each hosted file's SHA256 matches its master (`717c7ddf…`, `10384338…`, `b6cddac7…`, `2706cb8b…`).
@@ -108,3 +109,6 @@ All posts: YouTube category Education (27), not made for kids, AI-generated/alte
 - **Buffer:** all 7 posts were switched to the v2 files. They are still `scheduled` at the same times with the same text, and Buffer reads the same durations.
 - **Corrected ID:** the long-form Buffer post ID in the table above had a typo (`…9977833`); the real ID is `6b16d106d4e0b52ed9974833`. Both scheduled check-ins (Dec 20, Dec 28) were updated to the right ID. The Dec 28 cleanup removes both the original and the v2 files.
 - The old files stay hosted until the Dec 28 cleanup. Nothing points to them any more.
+
+## 2026-12-07: release moved earlier (owner cadence rule)
+Owner: never two days in a row without a post ("either every day or every other day"); approved the new calendar with "Yes for all". All 7 posts were moved 2 days earlier (Shorts every other day from Dec 20), and the long-form was also added to TikTok (Dec 18, 7 PM). Times are unchanged. The Dec 18 live check (4:23 PM) and the cleanup check (now Dec 27, 9:13 AM) were updated to the new dates and the 8th post.

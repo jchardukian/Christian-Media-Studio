@@ -1,16 +1,22 @@
 # ep004: publishing materials
 
-**Status:** v1 is built and waiting for the owner's "Approved". Nothing is scheduled or hosted yet.
+**Status:** approved ("Yes for all", 2026-12-07) and scheduled in Buffer.
 
-## Proposed schedule (America/Chicago, posting-time test, see `docs/posting-time-experiment.md`)
-The Shorts end with "full video", so the long-form goes first.
+## Release (owner: "Yes for all", 2026-12-07; America/Chicago, posting-time test slots)
+| Post | When | Buffer post ID |
+|---|---|---|
+| YouTube long-form (regularVideo, Education, not for kids, AI-generated) | Sat 2026-12-26 6:30 PM | `6b1711debd1ba5eea6f3b49f` |
+| TikTok long-form (AI label on) | Sat 2026-12-26 12:00 PM (slot B) | `6b1711e1fc17b7cf80cbc3b4` |
+| YouTube Short 1 (Peter) | Mon 2026-12-28 7:30 AM (A) | `6b1711e59a556b6460c2c1ec` |
+| TikTok Short 1 | Mon 2026-12-28 9:30 PM (E) | `6b1711edbd1ba5eea6f3c58e` |
+| YouTube Short 2 (Paul) | Wed 2026-12-30 5:30 PM (C) | `6b1711f19a556b6460c2d2f1` |
+| TikTok Short 2 | Wed 2026-12-30 6:30 AM (A) | `6b1711f69b6489a2147d1973` |
+| YouTube Short 3 (3 things) | Fri 2027-01-01 8:30 PM (D), holiday | `6b1712059a556b6460c2e31d` |
+| TikTok Short 3 | Fri 2027-01-01 4:00 PM (C), holiday | `6b17120cfc17b7cf80cbec0d` |
 
-| Post | When |
-|---|---|
-| YouTube long-form | Wed Dec 30, 6:30 PM |
-| Short 1 (Peter) | Fri Jan 1: YouTube 7:30 AM, TikTok 9:30 PM (holiday post) |
-| Short 2 (Paul) | Mon Jan 4: YouTube 5:30 PM, TikTok 6:30 AM |
-| Short 3 (3 things) | Thu Jan 7: YouTube 8:30 PM, TikTok 4:00 PM |
+- **Hosting:** `<prefix>/ep004_{longform,short1,short2,short3}_poll.mp4` on R2. SHA256 of each hosted file matches its master (`ea3440e19e3e…`, `6ccb2e9f7284…`, `41f5ba63276a…`, `eba818f6cd9f…`). Buffer reads 340.233 s, 39.968 s, 36.0 s and 42.867 s, matching the files.
+- **Check-ins:** Dec 26 6:53 PM (long-form live, Studio steps); Jan 3 9:13 AM (all 8 published, metrics, delete ep004 files, cadence check).
+- Dates follow the owner's every-other-day rule (no two empty days in a row); the posting-time slots stay as planned.
 
 ## Files
 | Item | File | Length | Loudness |
