@@ -1,0 +1,27 @@
+{
+ "cap": 20.0,
+ "total": 0.16,
+ "reserved": 0.0,
+ "items": [
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "R_elena.png",
+   "tag": "R_elena.png",
+   "request_id": "01a25049-9038-7fb2-b14f-e7b46f6594f5",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T11:35:44Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "R_friends.png",
+   "tag": "R_friends.png",
+   "request_id": "01a25049-900c-7df0-81ae-ebf6f1d9f91f",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-07T11:35:44Z"
+  }
+ ]
+}
