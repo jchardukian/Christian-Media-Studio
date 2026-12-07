@@ -23,6 +23,8 @@ CUES = [  # scene where cue begins -> mood
     ("contrast", "reflect"), ("handover", "story"), ("cross", "reflect"), ("steps", "warm"), ("resolution", "warm"),
     # ep003 (unanswered prayer)
     ("psalm", "reflect"), ("garden", "tense"), ("meaning", "reflect"), ("widow", "story"), ("spirit", "reflect"),
+    # ep005 (doubt); scene names not used by other episodes
+    ("phone", "night"), ("thomas", "story"), ("upperroom", "warm"), ("healed", "warm"),
     # Short
     ("hook", "night"), ("smath", "story"), ("sfree", "warm"), ("sgrab", "tense"), ("scontrast", "reflect"), ("send", "warm"),
 ]

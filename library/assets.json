@@ -3269,6 +3269,93 @@
     "ep002"
    ]
   },
+  "ep003_s3": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "window",
+    "curtain",
+    "night",
+    "dawn",
+    "bedroom",
+    "empty"
+   ],
+   "characters": [],
+   "note": "sheer curtain at a bedroom window, moonlight to dawn (clip); no people",
+   "aspect": "16:9",
+   "image": "episodes/ep003/ai/img/s3.png",
+   "clip": "episodes/ep003/ai/clip/s3.mp4",
+   "origin": "ep003",
+   "used_in": [
+    "ep003",
+    "ep005"
+   ]
+  },
+  "ep003_t1": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "bible",
+    "table",
+    "night",
+    "lamp",
+    "tea",
+    "study"
+   ],
+   "characters": [],
+   "note": "open Bible on a kitchen table at night (clip); use the first 2.0 s only (a page lifts and smears after 2.1 s)",
+   "aspect": "16:9",
+   "image": "episodes/ep003/ai/img/t1.png",
+   "clip": "episodes/ep003/ai/clip/t1.mp4",
+   "origin": "ep003",
+   "used_in": [
+    "ep003",
+    "ep005"
+   ]
+  },
+  "ep004_r3": {
+   "class": "ambient",
+   "era": "any",
+   "tags": [
+    "light",
+    "hills",
+    "sunrise",
+    "hope",
+    "clouds",
+    "rays"
+   ],
+   "characters": [],
+   "note": "golden rays through parting clouds over hills (clip); no people",
+   "aspect": "16:9",
+   "image": "episodes/ep004/ai/img/r3.png",
+   "clip": "episodes/ep004/ai/clip/r3.mp4",
+   "origin": "ep004",
+   "used_in": [
+    "ep004",
+    "ep005"
+   ]
+  },
+  "ep004_w7": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "kitchen",
+    "sunrise",
+    "morning",
+    "winter",
+    "empty"
+   ],
+   "characters": [],
+   "note": "quiet kitchen at sunrise, curtain stirring (clip); no people",
+   "aspect": "16:9",
+   "image": "episodes/ep004/ai/img/w7.png",
+   "clip": "episodes/ep004/ai/clip/w7.mp4",
+   "origin": "ep004",
+   "used_in": [
+    "ep004",
+    "ep005"
+   ]
+  },
   "vs_a1": {
    "class": "figure",
    "era": "ancient",

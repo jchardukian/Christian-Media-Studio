@@ -1,4 +1,4 @@
-// ep004 "You pick the next story" end card: 2 thumbnails with numbers (habits was ep004; doubt vs feeling alone remain). node endcard.js long|short
+// ep005 "You pick the next story" end card: 2 thumbnails with numbers (1 Completely alone?, 2 Still waiting on God?; approval doc poll). node endcard.js long|short
 const { chromium } = require(require('path').join(require('child_process').execSync('npm root -g').toString().trim(), 'playwright'));
 const { spawn } = require('child_process'); const path = require('path'), fs = require('fs');
 const R = path.resolve(__dirname, '../../..'); const mode = process.argv[2];
@@ -6,7 +6,7 @@ const [W, H, DUR] = mode === 'long' ? [1920, 1080, 7.6] : [1080, 1920, 6.4];
 const tw = mode === 'long' ? 640 : 680, gap = mode === 'long' ? 40 : 34, th = tw * 9 / 16;
 const top = mode === 'long' ? 330 : 560, headY = mode === 'long' ? 110 : 330, footY = mode === 'long' ? top + th + 110 : top + 2 * th + gap + 80;
 const F = n => 'file://' + path.join(R, 'assets/fonts', n);
-const thumbs = ['thumb_doubt', 'thumb_alone'].map(t => 'file://' + path.join(R, 'deliverables/thumbnails/v6', t + '.jpg'));
+const thumbs = ['thumb_alone', 'thumb_waiting'].map(t => 'file://' + path.join(R, 'deliverables/thumbnails/v6', t + '.jpg'));
 const html = `<html><head><style>
 @font-face{font-family:N;src:url("${F('Nunito[wght].ttf')}")} @font-face{font-family:Fr;src:url("${F('Fraunces[SOFT,WONK,opsz,wght].ttf')}")}
 body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:#0b1022}

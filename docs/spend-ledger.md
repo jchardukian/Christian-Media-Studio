@@ -74,10 +74,14 @@ Owner: "Approved, yes to $20, and approve the verse Shorts" (2026-12-07, in chat
 |---|---|---|---|---|---|---|---|
 
 ## Verse in Context Shorts v001–v003 (about $3–3.50 total)
-Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan of about $0.87–0.95 per Short, ~$3.50 with one retake each. The verse pipeline's `fal.py` will enforce a $3.50 cap.
+Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan of about $0.87–0.95 per Short, ~$3.50 with one retake each. `episodes/verse/ai/fal.py` enforces a $3.50 cap; every call is in `episodes/verse/ai/ledger.json`.
 
 | Date | What | Model | Calls | Unit | Cost | Running | Authorization |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07 | v001–v003 pictures (9 planned, 1 re-frame of the carpenter shot, 1 second athlete shot) | nano-banana-2 | 11 | $0.08 | $0.88 | $0.88 | owner: "approve the verse Shorts" |
+| 2026-12-07 | v001–v003 motion clips (no retakes; 1 ep002 clip reused) | kling std image-to-video | 10 | $0.21 | $2.10 | $2.98 | same |
+
+**Total for verse Shorts v001–v003: $2.98 of the $3.50 cap.** December stands at $83.60 before ep005.
 
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |

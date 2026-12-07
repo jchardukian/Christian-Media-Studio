@@ -1,5 +1,5 @@
 #!/bin/bash
-# ep004: composite track + overlay + burned captions + mix, append poll end card; Shorts the same without ASS. usage: finish.sh [long] [1] [2] [3]
+# ep005: composite track + overlay + burned captions + mix, append poll end card; Shorts the same without ASS. usage: finish.sh [long] [1] [2] [3]
 set -e; cd "$(dirname "$0")/.."
 source <(sed -n '/^fin(){/,/-movflags +faststart \$out; }/p' ../ep001/ai/finish_v6.sh)
 for w in ${@:-long 1 2 3}; do

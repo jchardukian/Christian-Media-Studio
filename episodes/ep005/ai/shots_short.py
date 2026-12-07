@@ -14,7 +14,7 @@ SHORT1 = [   # They called him "Doubting Thomas"
    "Thomas slowly shakes his head, his jaw tight; the lamp flame flickers."),
  Q('q2', 5.02, 'th1', [R_A], f"Evening in a lamp-lit upper room: {THOMAS} stands apart by an oil lamp, arms folded, sceptical; behind him several disciples talk excitedly.",
    "The disciples behind him gesture excitedly; Thomas slowly shakes his head; the lamp flickers."),
- Q('q3', 14.64, 'u2', [R_A, R_J], f"In the lamp-lit upper room, {JESUS}, in the foreground with his back to the camera, holds his open hands out toward {THOMAS}, who faces him, stunned. No wounds detailed.",
+ Q('q3', 14.64, 'u2', [R_A, R_J], f"In the lamp-lit upper room, {JESUS}, in the foreground with his back to the camera, holds his open hands out toward {THOMAS}, who faces him, stunned. Exactly one Thomas and exactly one Jesus in the image; the other disciples stand far back. No wounds detailed.",
    "Jesus slowly holds out his open hands; Thomas stares, then his face softens; Jesus keeps his back to the camera."),
  Q('q4', 22.99, 'u5', [R_A], f"Close view of {THOMAS} kneeling in warm lamplight, looking up with tears of awe and joy, his hand on his heart.",
    "Thomas looks up in awe, his lips moving; his hand presses on his heart; the lamplight flickers."),
@@ -25,6 +25,7 @@ SHORT2 = [   # "I believe. Help my unbelief!"
    "The father pleads with his clasped hands; Jesus stays still with his back to the camera; dust drifts."),
  Q('k2', 4.08, 'f1', [R_A, R_J], f"A Galilean village square: {FATHER} walks forward with his arm around {SON}, who leans on him, weak but calm; a crowd at a distance.",
    "The father walks slowly forward with his arm around his son; dust drifts."),
+ R('k2b', 9.12, 'f2'),   # long-form f2 centre-cropped: the father kneels and pleads (k2 walks, so it is never played backward)
  Q('k3', 12.4, 'f3', [R_A, R_J], f"{JESUS}, seen from behind over his shoulder, speaks to {FATHER}, who kneels and looks up at him, hopeful and afraid.",
    "The father looks up and listens, his lips trembling; Jesus stays still with his back to the camera."),
  Q('k4', 17.52, 'f4', [R_A], f"Close view of {FATHER} kneeling, crying out with tears in his eyes, one hand pressed to his chest.",

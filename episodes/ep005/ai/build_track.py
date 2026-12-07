@@ -40,11 +40,15 @@ MOVES = [('in', 1.02, 1.07, .5, .5, .5, .5), ('panR', 1.07, 1.07, .45, .5, .55, 
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)   # starts slightly in: hides edge artifacts
 STILLMAX = 5.0
 PUNCH = {}   # optional per-shot punch-in centre (x, y) for still2, set after QC   # owner rule 2026-12-05: never more than ~5 s without motion
-PPLOOP = set()   # ping-pong played twice (trimmed clip too short for its slot)
-CLIPMAX = {}   # QC trims (seconds of the raw clip kept), set after frame-by-frame QC
+PPLOOP = {'n7', 'x1', 'q3'}   # ping-pong played twice (trimmed clip too short for its slot)
+CLIPMAX = {'n7': 1.35, 'e6': 2.1, 'x1': 2.0, 'q3': 3.0, 'g1': 2.03}   # QC trims (seconds of the raw clip kept): n7 and e6 breath vapour indoors (from 1.4 s and 2.2 s); x1 (ep003 t1) page lifts and smears from 2.1 s; q3 hands start to merge after 3 s; g1 string lights grow on the window frame after 2 s
 CLIPSTART = {}
-CLIPFIRST = {'f1', 'n6'}   # play the clip before any hold, so no still run tops 5 s
-NOPP = {'u3', 'f1', 'j4', 'j5', 'x4', 'e6', 'r5', 'e1'}   # kneeling/walking/opening/closing/flame steadying: never played backward
+CLIPFIRST = {'f1', 'n6', 'e6'}   # play the clip before any hold, so no still run tops 5 s
+NOPP = {'u3', 'f1', 'j4', 'j5', 'x4', 'e6', 'r5', 'e1', 'k2'}   # kneeling/walking/opening/closing/flame steadying: never played backward
+# minor-character safeguard (approval doc): Sophie's bedroom shots are framed from the chest up: a fixed crop (zoom, centre x, y)
+ZOOM = {'p1': (1.3, .5, .22), 'p4': (1.35, .45, .2), 'y1': (1.4, .55, .25), 'r5': (1.3, .45, .25), 'g1': (1.35, .5, .45), 'g2': (1.35, .5, .42),
+        'g3': (1.25, .5, .35), 'g5': (1.2, .5, .3),
+        'k6': (1.3, .5, 0.0), 'k2b': (1.2, .98, .5)}   # g3: crops a text-like rug fringe; g5: crops a white blur at the bottom; k6: moves Sophie's face below the Short's headline and send pill; k2b: keeps Jesus's turned-away head (lost profile, enlarged in 9:16) out of the Short's frame
 ASSUME = 5.04   # planning only: length of a Kling clip not generated yet (audit_motion.py --plan)
 
 def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
@@ -61,7 +65,9 @@ def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
     n = round(d * FPS); parts = []
     tmp = OUT / 'tmp'; tmp.mkdir(exist_ok=True)
     BW, BH = 2 * W, 2 * H
-    big = f'scale={BW}:{BH}:force_original_aspect_ratio=increase:flags=lanczos,crop={BW}:{BH},setsar=1,fps=30' + flip
+    zc = ''
+    if sid in ZOOM: z, zx, zy = ZOOM[sid]; zc = f'crop=iw/{z}:ih/{z}:(iw-iw/{z})*{zx}:(ih-ih/{z})*{zy},'
+    big = zc + f'scale={BW}:{BH}:force_original_aspect_ratio=increase:flags=lanczos,crop={BW}:{BH},setsar=1,fps=30' + flip
     if clip is not None:
         ss = CLIPSTART.get(sid, 0.0); cd0 = min(dur(clip) - ss, CLIPMAX.get(sid, 99)); pp = sid not in NOPP and d > cd0 + 0.04
         cd = min((4 if sid in PPLOOP else 2) * cd0 if pp else cd0, d); hold = max(0.0, d - cd)

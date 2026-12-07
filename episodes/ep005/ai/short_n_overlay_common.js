@@ -1,6 +1,6 @@
 // Shared helpers for the Shorts (1080x1920, rendered with --alpha over the vertical track).
 (function () {
-  const { el, g, ramp } = S;
+  const { el, g, ramp } = S;  // ep005
   const T = window.TIMINGS, beats = T.beats, WORDS = (window.EXTRA && window.EXTRA.words) || [];
   window.EPISODE_DURATION = T.duration;
   const order = []; beats.forEach(b => { if (!order.includes(b.scene)) order.push(b.scene); });
@@ -24,15 +24,22 @@
     } });
   }
   const headline = (p, text, y, size = 84, color = '#fbf3e4') => S.title(p, { text, x: 540, y, size, maxW: 940, color });
-  function card(root, bid, pretty, t0, D) {
+  // scripture cards of one scene (a beat may hold several): each shows from just before its words until the next starts
+  function cards(root, sent, list, D) {
     const dim = el('rect', { x: -10, y: -10, width: 1100, height: 1940, fill: '#0b1022', opacity: 0 }, root);
-    const c = S.scriptureCard(root, { text: beats.find(b => b.id === bid).cards[0].text, pretty, x: 540, y: 900, w: 960, size: 58 });
-    return u => { st.cardActive = u > t0 && u < D - 0.2; if (u > t0) c.update(u - t0, D - t0 + 0.3); else c.g.setAttribute('opacity', 0); dim.setAttribute('opacity', 0.55 * ramp(u, t0, t0 + 0.5)); };
+    const len = (bid, si) => { const x = beats.find(b => b.id === bid).sentences[si]; return x.end - x.start; };
+    const cs = list.map(([bid, k, pretty, si, off], i) => ({ t0: sent(bid, si, off || -0.25), e: sent(bid, si, len(bid, si) + 1.0), c: S.scriptureCard(root, { text: beats.find(b => b.id === bid).cards[k].text, pretty, x: 540, y: 900, w: 960, size: 58 }) }));
+    cs.forEach((x, i) => { x.t1 = Math.min(x.e, i + 1 < cs.length ? cs[i + 1].t0 - 0.05 : D - 0.15, D - 0.15); });
+    return u => {
+      let on = false;
+      for (const x of cs) { if (u > x.t0 && u < x.t1) { x.c.update(u - x.t0, x.t1 - x.t0 + 0.3); on = true; } else x.c.g.setAttribute('opacity', 0); }
+      st.cardActive = on; dim.setAttribute('opacity', on ? 0.55 : Math.max(0, +dim.getAttribute('opacity') - 0.08));
+    };
   }
   function captions() {
     const capG = S.g(document.getElementById('stage'));
     const cap = S.captions(capG, WORDS, { x: 540, y: 1560, size: 68, maxChars: 16 });
     S.overlays.push(t => { capG.setAttribute('opacity', st.cardActive ? 0 : 1); cap.update(t); });
   }
-  window.SN = { scene, scrim, headline, card, captions, st, range };
+  window.SN = { scene, scrim, headline, cards, captions, st, range };
 })();
