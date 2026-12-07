@@ -19,34 +19,37 @@ Each platform rotates through its slots on its own, so the same Short posts at d
 |---|---|---|
 | YouTube Shorts | **A** 7:30 AM · **B** 12 PM (baseline) · **C** 5:30 PM · **D** 8:30 PM | morning commute, lunch, after work, evening wind-down |
 | TikTok | **A** 6:30 AM · **B** 12 PM · **C** 4 PM · **D** 7 PM (baseline) · **E** 9:30 PM | TikTok audiences skew later; the 9:30 PM slot tests late-night scrolling, which fits this channel's "3 a.m." themes |
-| YouTube long-form | **Sat 10 AM** · **Sun 9 AM** · **Sun 4 PM** (baseline) · **Sun 7 PM** | one long-form per episode, so there will be few data points (see Limits) |
+| YouTube long-form | **Sun 4 PM** (baseline) · **Wed 6:30 PM** | only two slots at first, because one long-form per episode gives few data points; a third slot is added only if the owner chooses one |
 
 Minutes are kept off the hour (:30) on purpose: posts on the hour queue up with everyone else's.
 
 ### Rotation
-- **Shorts:** each new Short takes the next slot in order (ep004 S1 = A, S2 = B, S3 = C; ep005 S1 = D, and so on). Over ~4 episodes (~12 Shorts) each YouTube slot gets about 3 posts and each TikTok slot 2–3.
+- **Shorts:** slots rotate so that each slot meets different weekdays and different positions in the episode (1st, 2nd or 3rd Short), and no slot always gets the strongest Short. Over ~4 episodes (~12 Shorts), each YouTube slot gets about 3 posts and each TikTok slot 2–3.
 - **Days:** Shorts days are kept spread out (for example Mon / Wed / Sat) so that each Short gets a clean 48 h window.
-- **Long-form:** each episode takes the next day/time in the list.
+- **Long-form:** episodes alternate between the two slots.
 
 If an episode's Shorts are noticeably stronger or weaker as content (hook, topic), that is noted in the log, so the slot doesn't get credit for the content.
 
 ## What is measured (free only: Buffer `get_post` with `includeMetrics`; no vidIQ credits)
-- **Primary:** views at **48 h** after posting (Shorts) and at **7 days** (long-form).
-- **Secondary:** likes, comments and shares per 100 views, plus average watch time where Buffer reports it.
+- **Primary:** raw views at **48 h** after posting (Shorts) and at **7 days** (long-form), always logged as raw numbers.
+- **Secondary, wherever a free source reports it:** average watch time, retention, subscribers gained, and likes, comments and shares per 100 views. These matter for monetization as well as views. No paid analytics.
 - **Fixed age:** comparisons are made at the same age, because a post seen at 5 days isn't comparable to one seen at 2.
-- **Normalization:** each post's number is divided by the channel's median for that platform at the time, since the channel is growing and later posts would otherwise win just by being later.
+- **Baseline (declared now):** the comparable baseline is the median of the previous 6 posts of the same type on the same platform (Shorts with Shorts, long-form with long-form), measured at the same age. If fewer than 3 such posts exist, or the median is 0, no ratio is computed: only raw numbers are logged, so nothing is divided by zero or by a tiny base.
 
 ## Log
-| Post | Platform | Episode / Short | Slot | Day | Posted (CT) | 48 h / 7 d views | ÷ median | Eng./100 | Notes |
-|---|---|---|---|---|---|---|---|---|---|
-| | | | | | | | | | |
+| Post | Platform | Episode / Short # | Slot | Day | Posted (CT) | Raw views 48 h / 7 d | Rolling median (n) | Ratio | Avg watch / retention | Subs gained | Eng./100 | Holiday? | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | | | | | | |
 
 ## Read-outs
-- **~4 weeks (mid-Jan):** a directional read per platform. Any slot clearly behind (under 0.5× median twice) is dropped and its turns go to the leaders.
+- **~4 weeks (mid-Jan):** a directional read per platform. No slot is dropped on two weak posts alone. A slot is only cut after at least 3 non-holiday posts that are consistently at the bottom, and the owner agrees.
 - **~8 weeks (mid-Feb):** a recommendation of 1–2 default slots per platform plus the long-form day/time, which the owner decides.
 
 ## Limits (stated honestly)
 - **Small samples:** a few posts per slot, and a new channel's numbers are noisy. Treat results as directional, not proof.
 - **Long-form data:** with ~1 long-form per episode, each long-form slot gets only 1–2 tries. That read will be weak unless the test runs longer.
 - **Holidays:** late December is atypical (Christmas week). Those posts are flagged in the log and weighted lower.
-- **Confounds:** topic and hook strength vary by episode. The rotation spreads them out, but it can't remove them.
+- **Confounds:** topic and hook strength vary by episode. The rotation spreads them out, but it can't remove them. Timing results are correlations, not proof that a time causes better performance.
+- **Cadence:** the test never changes the weekly long-form quality or rhythm; it only changes the clock time.
+
+_Revised 2026-12-07 after review: the long-form test is narrowed to Sun vs Wed, the rolling baseline is declared up front, raw numbers are always logged, retention and subscribers are tracked, and stricter rules apply before any slot is dropped._
