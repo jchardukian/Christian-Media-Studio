@@ -4,7 +4,7 @@ from shots import STYLE, ELENA, FRIENDS, JESUS, R_E, R_F, R_J, CARDI, ROBE
 V = STYLE.replace('Cinematic composition, 16:9, full-bleed,', 'Tall vertical 9:16 composition, full-bleed,')
 RF = lambda extra: (f"{V} Re-frame the scene in the first reference picture as a tall vertical picture: same place, same lighting, "
                     f"same people and clothing, same painting style; main subject centred in the middle third, simple uncluttered "
-                    f"top and bottom areas (room for on-screen text). {extra}")
+                    f"top and bottom areas (room for on-screen text). {extra} The painting fills the whole tall frame edge to edge: extend the scene upward and downward (ceiling, sky, floor); no blank bands, no padding, no inset picture, no repeated panels.")
 CALM = " Gentle, natural motion at normal speed; the camera stays steady with only a slight slow push-in. Faces and hands stay stable."
 Q = lambda sid, t, src, refs, ip, cp: (sid, t, 'clip', [src + '.png'] + refs, RF(ip), cp + CALM)
 SHORT1 = [   # Even Jesus asked God to take his suffering away
@@ -47,3 +47,14 @@ SHORT3 = [   # 3 things to do when God seems silent
  Q('j6', 21.59, 'r5', [R_E, R_F], f"Thursday evening: {ELENA} and {FRIENDS} sit around a kitchen table holding hands, heads bowed in prayer, warm pendant light.{CARDI}",
    "They hold hands and pray quietly; Ruth squeezes Elena's hand; the pendant light glows."),
 ]
+# q5: the re-frame of g9 came back letterboxed, then with a visible seam; draw it fresh as a tall picture from the sheet.
+SHORT1 = [(s[0], s[1], s[2], [R_E], f"{V} Close view of {ELENA} standing at her dark bedroom window at night, one hand on the glass, moonlight on her face, eyes glistening; the dark room behind her.{ROBE}", s[5]) if s[0] == 'q5' else s for s in SHORT1]
+
+# Budget (owner cap $20): four Short shots are dropped and the clip before/after covers their time (played forward then
+# back), so the three Shorts need 13 clips instead of 17. Their pictures stay in img/ unused ($0.32).
+def _drop(lst, gone, move=None):
+    out = [s for s in lst if s[0] not in gone]
+    return [(s[0], move[s[0]], *s[2:]) if move and s[0] in move else s for s in out]
+SHORT1 = _drop(SHORT1, {'q2'}, {'q3': 3.99})
+SHORT2 = _drop(SHORT2, {'k4'}, {'k5': 16.77})
+SHORT3 = _drop(SHORT3, {'j2', 'j4'})

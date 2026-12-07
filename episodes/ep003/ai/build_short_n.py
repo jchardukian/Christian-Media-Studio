@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble an ep002 Short picture (usage: build_short_n.py N, N = 1 or 2) (1080x1920): vertical shots with smooth drift and clips, 0.4 s dissolves."""
+"""Assemble an ep003 Short picture (usage: build_short_n.py N, N = 1, 2 or 3) (1080x1920): vertical shots with smooth drift and clips, 0.4 s dissolves."""
 import json
 from build_track import shot_video, run, dur, OUT, B, FPS
 import sys, shots_short

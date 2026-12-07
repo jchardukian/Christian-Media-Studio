@@ -3,7 +3,7 @@
 (mirrored), 0.5 s cross-dissolves between scenes. usage: build_track.py [--only SCENE ...] [--final]"""
 import json, math, pathlib, subprocess, sys
 from shots import SHOTS
-from shots_short import SHORT1, SHORT2
+from shots_short import SHORT1, SHORT2, SHORT3
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
 B = ROOT / 'episodes/ep003/build'; LIB = ROOT / 'episodes/ep001/ai'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
 FPS, XF, W, H = 30, 0.5, 1920, 1080
@@ -19,7 +19,7 @@ A = {sc: start[sc] + (0.6 if sc in V5SC else 0.0) for sc in order}          # wh
 segend = {sc: (A[order[i + 1]] + XF if i < len(order) - 1 else END) for i, sc in enumerate(order)}
 
 # shots per scene, with resolved sources
-byid = {s[0]: s for s in SHOTS + SHORT1 + SHORT2}
+byid = {s[0]: s for s in SHOTS + SHORT1 + SHORT2 + SHORT3}
 def src(sid):
     s = byid[sid]; k = s[2]
     if k.startswith('reuse:'):

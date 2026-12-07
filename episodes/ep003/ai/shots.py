@@ -136,7 +136,7 @@ SHOTS = [
  C('s1', 'b17.0', E, f"{STYLE}{M} Night: {ELENA} sits on the bedroom floor leaning against the side of her bed, knees drawn up, head bowed, too tired for words.{ROBE}",
    "She sits still, breathing slowly; the moonlight shifts softly across the floor."),
  P('s2', 'b17.1', E, f"{STYLE}{M} A soft warm glow of morning light begins to fill the dark bedroom where {ELENA} sits on the floor against the bed, eyes closed.{ROBE}"),
- C('s3', 'b17.1+2.8', [], f"{STYLE}{M} A sheer white curtain at a bedroom window, moonlight giving way to the first pale dawn.",
+ C('s3', 'b17.1+2.8', [], f"{STYLE}{M} A sheer white curtain at a bedroom window, moonlight giving way to the first pale dawn. Empty room or place: no people, no figures, no animals anywhere in the image.",
    "The sheer curtain lifts gently in a soft breeze; the pale light grows."),
  # STEPS
  C('x1', 'b18.0', E, f"{STYLE}{M} Evening: {ELENA} pours hot water into a mug in her warm kitchen, calm.{CARDI}",
@@ -161,7 +161,7 @@ SHOTS = [
  # RESOLUTION
  C('r1', 'b22.0', E, f"{STYLE}{M} Night: {ELENA} kneels at her bed in lamp light with an open Bible, praying, from a low side angle.{ROBE}",
    "She bows her head and her lips move softly in prayer; the lamp glows."),
- P('r2', 'b22.2', [], f"{STYLE}{M} An open Bible on a quilt beside a bedside lamp at night, a reading ribbon across the page; no readable text."),
+ P('r2', 'b22.2', [], f"{STYLE}{M} An open Bible on a quilt beside a bedside lamp at night, a reading ribbon across the page; no readable text. Empty room or place: no people, no figures, no animals anywhere in the image."),
  C('r3', 'b22.4', E, f"{STYLE}{M} Close-up of {ELENA}'s face in warm lamp light, eyes closed, a quiet peace.{ROBE}",
    "She breathes out slowly and her face relaxes into peace."),
  P('r4', 'b22.5', [], f"{STYLE}{M} A phone resting face-down on a nightstand beside a lamp and a small wooden cross, night."),
@@ -170,5 +170,5 @@ SHOTS = [
  # ENDING
  C('z1', 'b23.0', E, f"{STYLE}{M} Dawn: {ELENA} stands on her front porch holding a coffee mug, looking down the quiet street, a gentle hope in her face.{CARDI}",
    "She sips her coffee and looks down the street as the sunrise brightens; a bird flies past."),
- P('z2', 'b23.2', [], f"{STYLE}{M} Sunrise over a quiet tree-lined suburban street, golden light, long shadows."),
+ P('z2', 'b23.2', [], f"{STYLE}{M} Sunrise over a quiet tree-lined suburban street, golden light, long shadows. Empty room or place: no people, no figures, no animals anywhere in the image."),
 ]

@@ -181,6 +181,17 @@ def ep002_events(T):
     return ev
 
 
+def ep003_events(T):
+    # like ep002: a soft whoosh into each scene and a chime on each scripture card; no other effects (a quiet, prayerful episode)
+    ev, prev = [], None
+    for b in T["beats"]:
+        if prev is not None and b["scene"] != prev:
+            ev.append((b["start"] - 0.95, whoosh(), 0.4))
+        prev = b["scene"]
+    ev += [(t + 0.1, chime(rng.choice([784, 880, 988])), 0.5) for t in card_times(T)]
+    return ev
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")

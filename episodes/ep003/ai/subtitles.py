@@ -3,7 +3,7 @@
 Words come from tools/align_words.py (script spelling, Whisper timing). Phrases: at most 2 lines of ~38 chars,
 broken at punctuation. While a scripture card shows the same words on screen, those words are left out of the
 burned-in captions (the .srt keeps everything).
-usage: subtitles.py  ->  out/subs.ass, ../publish/ep002_longform.en.srt"""
+usage: subtitles.py  ->  out/subs.ass, ../publish/ep003_longform.en.srt"""
 import json, pathlib, re, difflib
 HERE = pathlib.Path(__file__).resolve().parent; B = HERE.parents[0] / 'build'
 W = json.load(open(B / 'long_words.json')); T = json.load(open(B / 'narration_timings.json'))
@@ -62,7 +62,7 @@ def events(skip):
 
 burn = events(hide); full = events(set())
 # burned-in captions in the Short's style: Nunito Black capitals, navy outline, words light up as spoken, key words gold
-HL = re.compile(r"(worry|worried|worrying|anxious|tomorrow|today|prayer|pray|father|kingdom|birds|lilies|hundred|month|peace|cares)", re.I)
+HL = re.compile(r"(prayer|prayed|praying|pray|silence|listening|honest|honestly|trust|grace|father|alone|faith|caring|record)", re.I)
 def groups(skip, maxc=24):
     out, cur = [], []
     for i, w in enumerate(W):
@@ -96,5 +96,5 @@ ass += [f"Dialogue: 0,{ts_ass(s)},{ts_ass(e)},Cap,,0,0,0,,{t}" for s, e, t in ev
 burn = ev
 (HERE / 'out/subs.ass').write_text('\n'.join(ass) + '\n')
 pub = HERE.parents[0] / 'publish'; pub.mkdir(exist_ok=True)
-(pub / 'ep002_longform.en.srt').write_text(''.join(f"{k + 1}\n{ts_srt(s)} --> {ts_srt(e)}\n{lines(t).replace(chr(92) + 'N', chr(10))}\n\n" for k, (s, e, t) in enumerate(full)))
+(pub / 'ep003_longform.en.srt').write_text(''.join(f"{k + 1}\n{ts_srt(s)} --> {ts_srt(e)}\n{lines(t).replace(chr(92) + 'N', chr(10))}\n\n" for k, (s, e, t) in enumerate(full)))
 print(len(burn), 'burned captions,', len(full), 'srt cues,', len(hide), 'words left to scripture cards')

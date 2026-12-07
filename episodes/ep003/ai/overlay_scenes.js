@@ -1,5 +1,5 @@
-// ep002 overlay layer (rendered with --alpha over the illustrated track): scripture cards, title, the worry-hours math,
-// the not-list, step headers and the ending lines. Captions are burned in separately (subtitles.py).
+// ep003 overlay layer (rendered with --alpha over the illustrated track): scripture cards, title, the not-list,
+// step headers, help labels and the ending lines. Captions are burned in separately (subtitles.py).
 (function () {
   const { el, g, kf, ramp, inv } = S;
   const T = window.TIMINGS, beats = T.beats;
@@ -23,7 +23,7 @@
     out.forEach(o => { o.t1 = Math.min(o.t1, range[sc].end - 0.1); });
     return out;
   }
-  const PRETTY = r => { const m = { MAT: 'Matthew', MAR: 'Mark', LUK: 'Luke', ROM: 'Romans', EPH: 'Ephesians', COL: 'Colossians', '1PE': '1 Peter', PHI: 'Philippians' }; const [b, cv] = r.split(' '); return `${m[b] || b} ${cv}`; };
+  const PRETTY = r => { const m = { PSA: 'Psalm', '2CO': '2 Corinthians', MAT: 'Matthew', MAR: 'Mark', LUK: 'Luke', ROM: 'Romans', EPH: 'Ephesians', COL: 'Colossians', '1PE': '1 Peter', PHI: 'Philippians' }; const [b, cv] = r.split(' '); return `${m[b] || b} ${cv}`; };
   const sentAbs = (bid, i) => beats.find(x => x.id === bid).sentences[i].start;
 
   function scene(id, build, opt = {}) {
@@ -68,44 +68,41 @@
     return el('rect', { x: -10, y: -10, width: 1940, height: h, fill: `url(#${id})` }, p);
   }
   // a line of text that appears at an absolute time and stays until t1
-  function line(root, rel, o, t0, t1) { const t = S.title(root, Object.assign({ x: 960, weight: 700 }, o)); return u => { if (u < rel(t0)) { t.g.setAttribute('opacity', 0); return; } t.update(u - rel(t0), rel(t1) - rel(t0), 0.12); }; }
+  function line(root, rel, o, t0, t1) { const t = S.title(root, Object.assign({ x: 960, weight: 700 }, o)); return u => { if (u < rel(t0)) { t.g.setAttribute('opacity', 0); return; } t.g.setAttribute('opacity', 1); t.update(u - rel(t0), rel(t1) - rel(t0), 0.12); }; }
 
   scene('night');
   scene('title', ({ root, D }) => {
     scrimTop(root, 520, 0.5);
-    const t1 = S.title(root, { text: 'What Jesus Said About', x: 960, y: 200, size: 76, weight: 600, color: '#fbf3e4' });
-    const t2 = S.title(root, { text: 'Worrying About Tomorrow', x: 960, y: 310, size: 112, weight: 800, color: '#f2c14e' });
-    const t3 = S.title(root, { text: 'MATTHEW 6:25–34', x: 960, y: 400, size: 28, weight: 700, font: 'Nunito', color: 'rgba(251,243,228,0.85)', spacing: 4 });
+    const t1 = S.title(root, { text: 'What the Bible Says About', x: 960, y: 200, size: 76, weight: 600, color: '#fbf3e4' });
+    const t2 = S.title(root, { text: 'Unanswered Prayer', x: 960, y: 315, size: 120, weight: 800, color: '#f2c14e' });
+    const t3 = S.title(root, { text: 'PSALM 13 · MARK 14 · 2 CORINTHIANS 12', x: 960, y: 405, size: 28, weight: 700, font: 'Nunito', color: 'rgba(251,243,228,0.85)', spacing: 4 });
     return u => { t1.update(u - 0.4, D); t2.update(u - 0.9, D); t3.update(u - 1.6, D); };
   });
-  scene('loop'); scene('crowd'); scene('birds'); scene('lilies');
-  scene('math', ({ root, rel }) => {
-    scrimTop(root, 560, 0.6);
-    const s = i => sentAbs('b12', i), end = range.math.end - 0.3;
-    const a = line(root, rel, { text: '2 hours a night', y: 170, size: 74, color: '#fbf3e4' }, s(1) - 0.1, end);
-    const b = line(root, rel, { text: '× 365 nights = 730 hours', y: 270, size: 64, color: '#fbf3e4' }, s(1) + 2.4, end);
-    const c = line(root, rel, { text: '≈ a whole month, around the clock', y: 380, size: 66, color: '#f2c14e' }, s(2) - 0.1, end);
-    return u => { a(u); b(u); c(u); };
-  });
+  scene('psalm'); scene('garden'); scene('paul'); scene('meaning');
   scene('notlist', ({ root, rel }) => {
-    const s = i => sentAbs('b13', i), e = sentAbs('b13', 2) - 0.2;
-    scrimTop(root, 520, 0.55);
-    const h = line(root, rel, { text: 'Jesus is NOT saying…', y: 150, size: 70, color: '#fff2c8' }, s(0), e);
-    const a = line(root, rel, { text: '✕  don’t plan', y: 250, size: 58, color: '#f2c14e', weight: 600 }, s(1) + 0.4, e);
-    const b = line(root, rel, { text: '✕  don’t care about your family, bills or work', y: 340, size: 58, color: '#f2c14e', weight: 600 }, s(1) + 2.0, e);
-    const help = timedLabel(root, rel, 'Doctor or licensed counselor  +  pastor or priest', 960, 150, sentAbs('b14', 0) + 4.6, sentAbs('b14', 2) + 2.6, { size: 40 });
-    return u => { h(u); a(u); b(u); help(u); };
+    const s = i => sentAbs('b13', i), e = range.notlist.end - 0.3;
+    scrimTop(root, 560, 0.58);
+    const h = line(root, rel, { text: 'Unanswered prayer doesn’t have to mean…', y: 150, size: 66, color: '#fff2c8' }, s(0), e);
+    const a = line(root, rel, { text: '✕  you did something wrong', y: 250, size: 58, color: '#f2c14e', weight: 600 }, s(2) + 0.3, e);
+    const b = line(root, rel, { text: '✕  your faith was too small', y: 340, size: 58, color: '#f2c14e', weight: 600 }, s(3), e);
+    const c = line(root, rel, { text: '✕  God stopped caring', y: 430, size: 58, color: '#f2c14e', weight: 600 }, s(4), e);
+    return u => { h(u); a(u); b(u); c(u); };
   });
-  scene('father'); scene('tomorrow'); scene('paul');
-  scene('steps', ({ root, rel, D }) => { scrimTop(root, 420, 0.5); const t = S.title(root, { text: '3 handles for 3 a.m.', x: 960, y: 210, size: 92, weight: 800, color: '#fff2c8' }); return u => t.update(u - rel(sentAbs('b21', 1)) + 0.2, D); });
-  scene('step1', ({ root }) => stepHeader(root, 1, 'Split the list: today or tomorrow', '#c8643b'));
-  scene('step2', ({ root }) => stepHeader(root, 2, 'Turn each worry into a request', '#e9a46a'), { card: { x: 960, y: 560, w: 1120, size: 54 } });
-  scene('step3', ({ root }) => stepHeader(root, 3, 'Do today’s next thing', '#8fae8b'));
+  scene('father'); scene('widow'); scene('spirit');
+  scene('steps', ({ root, rel, D }) => { scrimTop(root, 420, 0.5); const t = S.title(root, { text: '3 things to try while you wait', x: 960, y: 210, size: 88, weight: 800, color: '#fff2c8' }); return u => t.update(u - rel(sentAbs('b18', 1)) + 0.2, D); });
+  scene('step1', ({ root }) => stepHeader(root, 1, 'Pray honestly', '#c8643b'));
+  scene('step2', ({ root }) => stepHeader(root, 2, 'Keep praying, and keep a record', '#e9a46a'));
+  scene('step3', ({ root, rel }) => {
+    const hd = stepHeader(root, 3, 'Don’t wait alone', '#8fae8b');
+    const help = timedLabel(root, rel, 'Doctor or licensed counselor  +  pastor or priest', 960, 300, sentAbs('b21', 3) + 0.3, sentAbs('b21', 4) - 0.2, { size: 40 });
+    const cr = timedLabel(root, rel, 'In crisis?  US: call or text 988  ·  elsewhere: local emergency services', 960, 300, sentAbs('b21', 4), range.step3.end - 0.3, { size: 38 });
+    return u => { hd(u); help(u); cr(u); };
+  });
   scene('resolution');
   scene('ending', ({ root, rel }) => {
     scrimTop(root, 420, 0.5);
-    const l1 = line(root, rel, { text: 'Worry asks you to live every day at once.', y: 180, size: 62 }, sentAbs('b26', 0) - 0.2, range.ending.end - 0.3);
-    const l2 = line(root, rel, { text: 'Jesus invites you to live one.', y: 275, size: 66, color: '#fff2c8' }, sentAbs('b26', 1) - 0.2, range.ending.end - 0.3);
+    const l1 = line(root, rel, { text: 'Unanswered prayer isn’t the end of the conversation.', y: 180, size: 58 }, sentAbs('b23', 0) - 0.2, range.ending.end - 0.3);
+    const l2 = line(root, rel, { text: 'Sometimes it’s where the most honest part begins.', y: 270, size: 60, color: '#fff2c8' }, sentAbs('b23', 1) - 0.2, range.ending.end - 0.3);
     return u => { l1(u); l2(u); };
   });
 })();

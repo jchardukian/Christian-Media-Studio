@@ -21,6 +21,8 @@ PROG = {
 CUES = [  # scene where cue begins -> mood
     ("night", "night"), ("king", "story"), ("release", "warm"), ("choke", "tense"),
     ("contrast", "reflect"), ("handover", "story"), ("cross", "reflect"), ("steps", "warm"), ("resolution", "warm"),
+    # ep003 (unanswered prayer)
+    ("psalm", "reflect"), ("garden", "tense"), ("meaning", "reflect"), ("widow", "story"), ("spirit", "reflect"),
     # Short
     ("hook", "night"), ("smath", "story"), ("sfree", "warm"), ("sgrab", "tense"), ("scontrast", "reflect"), ("send", "warm"),
 ]
@@ -36,7 +38,7 @@ def main():
     for b in T["beats"]:
         starts.setdefault(b["scene"], b["start"])
     total = T["duration"] + 4
-    cues = [(starts[s] - 1.0 if i else 0.0, m) for i, (s, m) in enumerate(CUES) if s in starts]
+    cues = sorted((starts[s] - 1.0 if i else 0.0, m) for i, (s, m) in enumerate(CUES) if s in starts)
     beat = 60 / BPM
     mid = mido.MidiFile(ticks_per_beat=480)
     tracks = {n: mido.MidiTrack() for n in ("piano", "pad", "bass")}

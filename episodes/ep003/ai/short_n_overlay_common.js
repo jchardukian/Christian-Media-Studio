@@ -1,4 +1,4 @@
-// Shared helpers for ep001 Shorts 2 and 3 (1080x1920, rendered with --alpha over the vertical track).
+// Shared helpers for the Shorts (1080x1920, rendered with --alpha over the vertical track).
 (function () {
   const { el, g, ramp } = S;
   const T = window.TIMINGS, beats = T.beats, WORDS = (window.EXTRA && window.EXTRA.words) || [];

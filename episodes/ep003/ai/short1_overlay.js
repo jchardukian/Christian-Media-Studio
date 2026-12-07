@@ -1,17 +1,12 @@
-// ep002 Short 1, "You lose a month a year to worry"
+// ep003 Short 1, "Even Jesus asked God to take his suffering away"
 (function () {
   const { scene, scrim, headline, card, captions } = SN;
-  scene('hook', ({ root }) => { scrim(root, 640, 0.5); const h = headline(root, 'You lose a month a year to worry?', 300, 96); return u => h.update(u - 0.3, 99, 0.12); }, 0.0);
-  scene('month', ({ root }) => {
-    scrim(root, 760, 0.6);
-    const a = headline(root, '2 hours a night × 365', 250, 76, '#fbf3e4'), b = headline(root, '= 730 hours', 370, 96, '#f2c14e'), c = headline(root, '≈ a whole month', 490, 84, '#fff2c8');
-    return u => { a.update(u - 0.1, 99, 0.12); b.update(u - 0.9, 99, 0.12); c.update(u - 2.0, 99, 0.12); };
-  });
-  scene('question', ({ root, word, D }) => card(root, 'w3', 'Matthew 6:27', word(/^Which/, -0.2), D));
-  scene('point', ({ root, sent }) => { scrim(root, 700); const h = headline(root, 'Your Father knows what you need.', 330, 84, '#fff2c8'); return u => h.update(u - sent('w4', 2, -0.1), 99, 0.12); });
+  scene('hook', ({ root }) => { scrim(root, 640, 0.5); const h = S.title(root, { text: 'Even Jesus asked God to take it away', lines: ['Even Jesus asked', 'God to take it away'], x: 540, y: 300, size: 92, maxW: 960, color: '#fbf3e4' }); return u => h.update(u - 0.2, 99, 0.12); }, 0.0);
+  scene('garden', ({ root, word, D }) => card(root, 'w2', 'Mark 14:36', word(/^Please/, -0.3), D));
+  scene('point', ({ root, sent }) => { scrim(root, 700); const h = headline(root, 'Jesus has been there.', 330, 88, '#fff2c8'); return u => h.update(u - sent('w3', 3, -0.1), 99, 0.12); });
   scene('send', ({ root }) => {
     scrim(root, 900);
-    const cta = S.label(root, { text: '▶  Watch the full story', size: 48, bg: '#fbf3e4' });
+    const cta = S.label(root, { text: '▶  Watch the full video', size: 48, bg: '#fbf3e4' });
     return u => { cta.update(u - 0.2, 540, 420, 99); };
   }, 0.3);
   captions();
