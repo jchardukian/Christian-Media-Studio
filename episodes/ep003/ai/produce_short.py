@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""ep002 Short assets (9:16). usage: produce_short.py images|clips"""
+"""ep003 Short assets (9:16). usage: produce_short.py images|clips"""
 import sys, pathlib, concurrent.futures as cf, json
 import fal
-from shots_short import SHORT1, SHORT2
+from shots_short import SHORT1, SHORT2, SHORT3
 IMG, CLIP = pathlib.Path('img'), pathlib.Path('clip')
 def ji(s):
     sid, t, k, refs, ip, cp = s; out = IMG / f'{sid}.png'
@@ -13,7 +13,7 @@ def jc(s):
     if out.exists(): return 'skip ' + sid
     fal.video(str(out), str(IMG / f'{sid}.png'), cp, 'std', tag=sid); return 'clip ' + sid
 fn = ji if sys.argv[1] == 'images' else jc
-items = [s for s in SHORT1 + SHORT2 if s[2] in (('still', 'clip') if sys.argv[1] == 'images' else ('clip',))]
+items = [s for s in SHORT1 + SHORT2 + SHORT3 if s[2] in (('still', 'clip') if sys.argv[1] == 'images' else ('clip',))]
 with cf.ThreadPoolExecutor(5) as ex:
     for f in cf.as_completed([ex.submit(fn, s) for s in items]):
         try: print(f.result(), flush=True)
