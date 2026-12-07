@@ -6,7 +6,7 @@ RF = lambda extra: (f"{V} Re-frame the scene in the first reference picture as a
                     f"same people and clothing, same painting style; main subject centred in the middle third, simple uncluttered "
                     f"top and bottom areas (room for on-screen text). {extra} The painting fills the whole tall frame edge to edge: extend the scene upward and downward (ceiling, sky, floor); no blank bands, no padding, no inset picture, no repeated panels.")
 CALM = " Gentle, natural motion at normal speed; the camera stays steady with only a slight slow push-in. Faces and hands stay stable."
-Q = lambda sid, t, src, refs, ip, cp: (sid, t, 'clip', [src if '/' in src else src + '.png'] + refs, RF(ip), cp + CALM)
+Q = lambda sid, t, src, refs, ip, cp: (sid, t, 'clip', [src if src.endswith('.png') else src + '.png'] + refs, RF(ip), cp + CALM)
 SHORT1 = [   # Peter failed Jesus 3 times
  Q('q1', 0.0, 'c1', [R_PJ], f"Night in a stone courtyard: {PETER} warms his hands at a small charcoal fire; a servant girl across the fire points at him.",
    "The fire crackles and sparks rise; Peter turns his face away, shaking his head."),
@@ -24,7 +24,7 @@ SHORT2 = [   # Paul wrote: "What I hate, that I do"
    "He lifts his hands higher and his lips move in a cry of prayer; the lamp flame trembles."),
  Q('k2', 4.99, 'a2', [R_PA], f"{PAUL} stands in a small lamp-lit room, one hand pressed to his forehead, eyes closed, troubled.",
    "He presses his hand to his forehead and slowly lowers his head; the lamp flame flickers."),
- Q('k3', 10.15, '../../ep003/ai/img/p3.png', [], f"{PAUL} sits in a lamp-lit room with an unrolled letter on his knees, a quiet peace on his face.",
+ Q('k3', 10.15, 'R_paul.png', [], f"{PAUL} sits in a lamp-lit room with an unrolled letter on his knees, a quiet peace on his face.",
    "He looks up from the letter and his face softens into calm; the lamp flame glows warmer."),
  Q('k4', 20.48, 'a4', [R_M], f"Night: {MARCUS} reads an open Bible at his kitchen table under a pendant lamp, his finger on a line.{HOODIE} No readable text.",
    "His finger moves slowly along the line; he stops, closes his eyes and nods slightly."),

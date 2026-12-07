@@ -23,7 +23,7 @@ PAUL = ("the apostle Paul (the man in the reference picture: a bald older man wi
 PETER = "Peter (from the reference sheet: curly greying hair and beard, olive-green mantle over a brown tunic)"
 JESUS = ("Jesus (from the reference sheet: long dark hair, cream robe, terracotta mantle), shown reverently from behind or "
          "at a distance with his face not visible")
-R_M, R_PJ, R_PA = 'R_marcus.png', 'R_peter_jesus.png', '../../ep003/ai/img/p3.png'
+R_M, R_PJ, R_PA = 'R_marcus.png', 'R_peter_jesus.png', 'R_paul.png'   # R_paul.png = ep003 picture p3
 SHEET = STYLE.replace('Cinematic composition, 16:9, full-bleed, one single continuous painting, no borders, no panels. ', '')
 REFS = {
  R_M: (SHEET + " Character reference sheet on a plain cream background, present-day characters, head-to-knee, front and "
@@ -49,7 +49,7 @@ SHOTS = [
  # FRIDGE (hook: all clips for the first 10 s)
  C('m1', 0.0, M_, f"{STYLE}{M} New Year's morning in a cosy kitchen, pale winter sun: {MARCUS} leans on the counter writing on a small yellow sticky note with a pen, determined.{HENLEY} Medium shot.",
    "He writes carefully on the sticky note, pauses, and underlines it; steam rises from a coffee mug beside him."),
- C('m2', 'b01.1+1.47', M_, f"{STYLE}{M} {MARCUS} presses a small yellow sticky note onto the door of a fridge covered in children's crayon drawings and magnets; the note has only faint illegible marks.{HENLEY}",
+ C('m2', 'b01.1+1.47', M_, f"{STYLE}{M} {MARCUS} presses a small yellow sticky note onto the door of a fridge covered in children's crayon drawings held by plain round magnets (no letter magnets, no alphabet, no words); the note has only faint illegible marks.{HENLEY}",
    "He presses the note onto the fridge door and smooths it with his thumb, then steps back and nods to himself."),
  P('m3', 'b01.3', M_, f"{STYLE}{M} Evening: {MARCUS} stands alone in the kitchen doorway, one hand on the frame, his face heavy with regret, looking toward the living room where {KIDS} sit quietly on the couch, far away and soft.{HOODIE}"),
  C('m4', 'b01.4', M_, f"{STYLE}{M} Night: {MARCUS} sits alone on the back steps of his house in the cold, elbows on his knees, head bowed into his hands, porch light above.{HOODIE}",
@@ -83,7 +83,7 @@ SHOTS = [
  C('s4', 'b07.3', PJ, f"{STYLE}{A} At the lamp-lit supper table {PETER} rises to his feet, one hand on his chest, earnest and determined, declaring his loyalty; {JESUS} seated in the foreground seen from behind.",
    "Peter rises to his feet with his hand on his chest, speaking earnestly; the other disciples look up at him."),
  P('s5', 'b07.4', [], f"{STYLE}{A} A rooster stands silhouetted on a stone wall under a starry night sky over the rooftops of ancient Jerusalem. No people."),
- C('s6', 'b07.4+3.6', PJ, f"{STYLE}{A} Close view of {PETER} at the lamp-lit supper table, his determined face falling into stunned silence.",
+ C('s6', 'b07.4+3.6', PJ, f"{STYLE}{A} Close view of {PETER} at the lamp-lit supper table, his determined face falling into stunned silence. Only Peter and two other disciples are in the frame; Jesus is not in the image.",
    "His face slowly falls; he looks down at the table; the lamp flame dims slightly."),
  # COURTYARD
  C('c1', 'b08.0-0.45', PJ, f"{STYLE}{A} Night in a stone courtyard: {PETER} warms his hands at a small charcoal fire among a few servants and guards; a servant girl across the fire looks at him and points.",
@@ -122,7 +122,7 @@ SHOTS = [
  C('r4', 'b14.2+4.7', M_, f"{STYLE}{M} Night: {MARCUS} kneels by his bed in a lamp-lit bedroom, hands folded on the quilt, head bowed in prayer.{HOODIE}",
    "He stays kneeling in prayer, his shoulders rising with a slow breath; the lamp glows."),
  # STEPS
- C('x1', 'b15.0-0.45', [], f"{STYLE}{M} Morning: a new paper wall calendar on a kitchen wall beside a window, a winter sunrise outside; the calendar has only blank squares and no readable words or numbers.",
+ C('x1', 'b15.0-0.45', [], f"{STYLE}{M} Morning: a new paper wall calendar on a kitchen wall beside a window, a winter sunrise outside; the calendar has only blank squares and no readable words or numbers. Empty room: no people, no animals anywhere in the image.",
    "Sunlight slowly moves across the calendar and the wall; a curtain stirs."),
  P('x2', 'b15.1', M_, f"{STYLE}{M} {MARCUS} stands at the kitchen window holding a coffee mug, looking out at a snowy morning yard, thoughtful.{HENLEY}"),
  # STEP 1
@@ -143,7 +143,7 @@ SHOTS = [
  P('v4', 'b17.4', M_, f"{STYLE}{M} Evening: {MARCUS} steps out onto the back porch for a moment, breathing in the cold air, eyes closed, the warm kitchen glowing behind him.{HOODIE}"),
  C('v5', 'b17.5', M_, f"{STYLE}{M} Late at night: {MARCUS}, tired, sits on the couch in a dim living room lit by a lamp, rubbing his eyes.{HOODIE}",
    "He rubs his tired eyes and leans his head back on the couch; the lamp glows."),
- P('v6', 'b17.8', M_, f"{STYLE}{M} {MARCUS} smiles and sets a board game box on the living-room rug where {KIDS} wait, cosy lamplight.{HOODIE}"),
+ P('v6', 'b17.8', M_, f"{STYLE}{M} {MARCUS} smiles and sets a board game box on the living-room rug where {KIDS} wait; exactly two children, one girl and one boy; cosy lamplight.{HOODIE}"),
  # STEP 3
  C('w1', 'b18.0-0.45', [R_M], f"{STYLE}{M} Morning in a cosy diner booth: {MARCUS} talks honestly with {DAVE} over coffee; Dave listens kindly.{HENLEY}",
    "Marcus talks and gestures a little; Dave nods and listens; steam rises from the coffee cups."),
