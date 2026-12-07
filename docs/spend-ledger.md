@@ -57,9 +57,19 @@ Owner: "Go $20 cap" (2026-12-07). `episodes/ep003/ai/fal.py` enforces $20.00; ev
 
 **Total for ep003: $18.23 of the $20 cap.** 3 shots reuse ep001 clips. 4 Shorts clips were dropped to stay under the cap. 3 flawed clips (d6, m1, w3) were trimmed rather than retaken. Channel total on fal: **$61.82**.
 
+## Ep004 "What the Bible Says When You Keep Failing at the Same Thing" ($20 cap)
+Owner: "Approved" (2026-12-07, in reply to "Can I go ahead with a $20 cap?"). `episodes/ep004/ai/fal.py` enforces $20.00; every call is in `episodes/ep004/ai/ledger.json`.
+
+| Date | What | Model | Calls | Unit | Cost | Running | Authorization |
+|---|---|---|---|---|---|---|---|
+| 2026-12-07 | ep004 long-form + 3 Shorts: 3 reference sheets, pictures, vertical re-frames and 4 QC retakes (garbled magnets, a face at the frame edge, a stray figure, a third child) | nano-banana-2 (+/edit) | 88 | $0.08 | $7.04 | $7.04 | owner: "Approved" ($20 cap) |
+| 2026-12-07 | ep004 motion clips (42 long-form, 14 Shorts) | kling std image-to-video | 56 | $0.21 | $11.76 | $18.80 | same |
+
+**Total for ep004: $18.80 of the $20 cap.** 4 shots reuse ep003 pictures/clips. 3 flawed clips (n1, j2, q1) were trimmed rather than retaken. 4 charges that the ledger first counted for a local file error (nothing sent, nothing billed) were removed. Channel total on fal: **$80.62**.
+
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
-| Dec 2026 (to Dec 7) | **$61.82** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23) | about $100 |
+| Dec 2026 (to Dec 7) | **$80.62** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80) | about $100 |
 
-Proposed next: ep004 at a **$20 cap**, not yet authorized. If it is approved and fully used, December reaches $81.82, still under the target.
+ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.

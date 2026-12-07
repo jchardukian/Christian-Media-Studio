@@ -1,0 +1,86 @@
+# ep004: publishing materials
+
+**Status:** v1 is built and waiting for the owner's "Approved". Nothing is scheduled or hosted yet.
+
+## Proposed schedule (America/Chicago, posting-time test, see `docs/posting-time-experiment.md`)
+The Shorts end with "full video", so the long-form goes first.
+
+| Post | When |
+|---|---|
+| YouTube long-form | Wed Dec 30, 6:30 PM |
+| Short 1 (Peter) | Fri Jan 1: YouTube 7:30 AM, TikTok 9:30 PM (holiday post) |
+| Short 2 (Paul) | Mon Jan 4: YouTube 5:30 PM, TikTok 6:30 AM |
+| Short 3 (3 things) | Thu Jan 7: YouTube 8:30 PM, TikTok 4:00 PM |
+
+## Files
+| Item | File | Length | Loudness |
+|---|---|---|---|
+| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | LONG_LEN | LONG_LUFS |
+| Short 1 (Peter) | `build/v1/short1_poll.mp4` | S1_LEN | S1_LUFS |
+| Short 2 (Paul) | `build/v1/short2_poll.mp4` | S2_LEN | S2_LUFS |
+| Short 3 (3 things) | `build/v1/short3_poll.mp4` | S3_LEN | S3_LUFS |
+| English subtitles (long-form) | `publish/ep004_longform.en.srt` | | |
+
+Review copies: `deliverables/review/videos/ep004_*_v1_review.mp4` (the long-form copy is 720p).
+
+## QC (v1, 2026-12-07)
+- `ai/audit_motion.py` passes on all four videos: the first 10 s are animated clips only, and no still stays on screen over 5 s after that. Animation share: long-form 67%; Shorts 100%, 99% and 100%.
+- Every image and clip was checked frame by frame. Four images were retaken before animation (m2 garbled fridge magnets, s6 a face at the edge of frame, x1 a stray figure, v6 three children instead of two) and three were cropped for white borders. Three clips were trimmed before a flaw appeared: n1 (a smoke-like breath puff in the car), j2 (breath vapour indoors; played forward and back twice) and q1 (a figure walks into the foreground). No paid clip retakes.
+- QC_LINE
+- Narration matches the script. `tools/scripture.py` verifies all quotations verbatim against the WEB (engwebp).
+- Jesus is only seen from behind or at a distance. Marcus's anger is never shown; the children are seen from behind or softly.
+- End card: 2 choices ("Is doubt a sin?", "Completely alone?"), voice line says "these two" / "Comment 1 or 2" (`tools/end_audio.py`).
+- Helplines checked 2026-12-07: SAMHSA 1-800-662-4357 (samhsa.gov), Childhelp 1-800-422-4453 (childhelp.org), NSPCC 0808 800 5000 (nspcc.org.uk; weekday hours), 988.
+
+## Long-form
+**Title:** What the Bible Says When You Keep Failing at the Same Thing
+A/B alternatives: "Failing at the Same Sin Again? What the Bible Says"; "Same Failure, Again? Romans 7, Peter, and New Mercies"
+
+**Description**
+> It's the first of January. Marcus writes a promise on the fridge, and by the ninth he has broken it twice. If you keep failing at the same thing, the Bible has more to say than you might expect. We look at Paul's words in Romans 7, Peter's worst night and his breakfast on the shore, what failing again doesn't have to mean, and three things to try this year.
+>
+> 0:00 Same promise, same failure
+> 0:27 What the Bible says
+> 0:38 Paul: "What I hate, that I do"
+> 1:14 Peter at the Last Supper
+> 1:39 The courtyard
+> 2:04 Breakfast on the shore
+> 2:30 What failing again doesn't mean
+> 2:57 Jesus isn't watching from far away
+> 3:16 3 things to try this year
+> 4:52 Marcus in February
+> 5:10 New every morning
+>
+> Scripture quotations are from the World English Bible (public domain). Romans 8:1: the WEB continues "who don't walk according to the flesh…"; most modern translations, following older manuscripts, end the verse at "in Christ Jesus".
+> Marcus is illustrative, not a real person. If anger at home has turned into hitting, threats or fear, please get help now. Forgiveness never means staying unsafe.
+> This channel is not a church or a pastor. For an addiction, or anger that's hurting your family, please talk to a doctor or counselor as well as a pastor or priest. If anyone is in danger, contact local emergency services (US 911). US helplines: SAMHSA National Helpline 1-800-662-4357 (addiction, free, 24/7) · Childhelp 1-800-422-4453 (also for parents worried about their own anger) · 988 Suicide & Crisis Lifeline. UK: NSPCC 0808 800 5000. Elsewhere: findahelpline.com
+>
+> Scriptures referenced: Romans 7:15–25, Romans 8:1, Luke 22:32–34, 22:54–62, John 21:15–17, Hebrews 4:15–16, 1 John 1:9, 1 Corinthians 10:13, James 5:16, Lamentations 3:22–23.
+>
+> Narration: synthetic voice. Illustrations and animation: AI-generated from our own prompts and edited by us. Music: original.
+
+**Tags:** keep failing, same sin again, romans 7, what i hate that i do, peter denied jesus, new every morning, lamentations 3, christian encouragement, bible study, breaking bad habits
+
+**Pinned poll comment:**
+> Which story should we tell next? Reply 1 or 2: 1 Is doubt a sin?, 2 Completely alone. Or tell us what you're struggling with, and it might become a future story.
+
+## Short 1
+**Title:** Peter Failed Jesus 3 Times. Here's What Jesus Did Next #shorts
+**Description:** "I prayed for you, that your faith wouldn't fail" (Luke 22:32). Peter's worst night wasn't the end of his story (John 21:17). Full video on the channel. If you're struggling with an addiction, or anger that's hurting your family, please talk to a doctor or counselor as well as a pastor or priest. If anyone is in danger, contact local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** Peter failed Jesus three times. Here's what Jesus did next. #bible #jesus #peter #faith #christiantiktok
+
+## Short 2
+**Title:** Paul Wrote: "What I Hate, That I Do" #shorts
+**Description:** Romans 7:15, 7:25 and 8:1. Scholars debate whose experience Paul describes in Romans 7, but millions of Christians see themselves in it. If you're struggling with an addiction, or anger that's hurting your family, please talk to a doctor or counselor as well as a pastor or priest. If anyone is in danger, contact local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** Paul wrote: "What I hate, that I do." #bible #romans7 #faith #christiantiktok
+
+## Short 3
+**Title:** 3 Things to Do When You Keep Failing at the Same Thing #shorts
+**Description:** Confess it honestly (1 John 1:9), plan your way out, and don't fight it alone. For an addiction, get a doctor or counselor involved too. If anyone is in danger, contact local emergency services. US: SAMHSA 1-800-662-4357 · Childhelp 1-800-422-4453 · 988. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** 3 things to do when you keep failing at the same thing. #bible #faith #habits #christiantiktok
+
+**Pinned comment (Shorts 1–3):** If you're struggling with an addiction, or anger that's hurting your family, please talk to a doctor or counselor as well as a pastor or priest. If anyone is in danger, contact your local emergency services. You don't have to fight it alone.
+
+All posts: YouTube category Education (27), not made for kids, AI-generated/altered content: Yes. TikTok AI-generated label on.
+
+**Owner steps in YouTube Studio once the long-form is live:** pick the best auto thumbnail frame, pin the poll comment, upload the SRT, add tags, and set each Short's related video to the long-form.

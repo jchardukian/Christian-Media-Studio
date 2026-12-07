@@ -10,7 +10,7 @@ def segs_for(sid, d):
     img, clip = bt.src(sid); kind = bt.byid[sid][2]
     if clip is None: return [('still', d, sid)]
     cd0 = min(bt.dur(clip) - bt.CLIPSTART.get(sid, 0.0), bt.CLIPMAX.get(sid, 99)); pp = sid not in bt.NOPP and d > cd0 + 0.04
-    cd = min(2 * cd0 if pp else cd0, d); hold = max(0.0, d - cd); tail = hold / 2 if hold > bt.STILLMAX else 0.0; hold -= tail
+    cd = min((4 if sid in bt.PPLOOP else 2) * cd0 if pp else cd0, d); hold = max(0.0, d - cd); tail = hold / 2 if hold > bt.STILLMAX else 0.0; hold -= tail
     if sid in bt.CLIPFIRST: tail, hold = tail + hold, 0.0
     return [x for x in (('still', hold, sid), ('anim', cd, sid), ('still', tail, sid + '(last frame)')) if x[1] > 0.04]
 

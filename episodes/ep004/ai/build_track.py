@@ -40,7 +40,8 @@ MOVES = [('in', 1.02, 1.07, .5, .5, .5, .5), ('panR', 1.07, 1.07, .45, .5, .55, 
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)   # starts slightly in: hides edge artifacts
 STILLMAX = 5.0
 PUNCH = {}   # optional per-shot punch-in centre (x, y) for still2, set after QC   # owner rule 2026-12-05: never more than ~5 s without motion
-CLIPMAX = {}   # per-shot clip trims, set after QC
+PPLOOP = {'j2'}   # ping-pong played twice (trimmed clip too short for its slot)
+CLIPMAX = {'n1': 3.0, 'j2': 2.5, 'q1': 3.4}   # QC trims: n1 breath puff in the car, j2 breath vapour indoors, q1 a figure walks into the foreground
 CLIPSTART = {}
 CLIPFIRST = {'m2', 'z4'}   # play the clip before any hold, so no still run tops 5 s
 NOPP = {'m2', 'c3', 'y3', 'h4', 'v4', 'z4', 'e5', 's4', 'q3', 'q5'}   # walking/writing/standing up: never played backward
@@ -62,7 +63,7 @@ def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
     big = f'scale={BW}:{BH}:force_original_aspect_ratio=increase:flags=lanczos,crop={BW}:{BH},setsar=1,fps=30' + flip
     if clip is not None:
         ss = CLIPSTART.get(sid, 0.0); cd0 = min(dur(clip) - ss, CLIPMAX.get(sid, 99)); pp = sid not in NOPP and d > cd0 + 0.04
-        cd = min(2 * cd0 if pp else cd0, d); hold = max(0.0, d - cd)
+        cd = min((4 if sid in PPLOOP else 2) * cd0 if pp else cd0, d); hold = max(0.0, d - cd)
         # 5-second rule: a hold longer than STILLMAX is split around the clip (still, clip, then the clip's last frame)
         tail = hold / 2 if hold > STILLMAX else 0.0; hold -= tail
         if sid in CLIPFIRST: tail, hold = tail + hold, 0.0
@@ -71,6 +72,9 @@ def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
         if pp:   # hook rule 2026-12-06: play the clip forward, then backward, instead of holding a still
             run('ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{cd0:.3f}', '-i', clip, '-filter_complex', '[0:v]fps=30,split[f][r];[r]reverse,trim=start_frame=1[rv];[f][rv]concat=n=2:v=1[o]', '-map', '[o]', '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_pp.mp4')
             clip, ss = tmp / f'{sid}_pp.mp4', 0.0
+            if sid in PPLOOP:
+                (tmp / f'{sid}_pp2.txt').write_text(f"file '{sid}_pp.mp4'\nfile '{sid}_pp.mp4'\n")
+                run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'{sid}_pp2.txt', '-c', 'copy', tmp / f'{sid}_pp2.mp4'); clip = tmp / f'{sid}_pp2.mp4'
         run('ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{cd:.3f}', '-i', clip, '-vf', big, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_c.mp4'); parts.append(tmp / f'{sid}_c.mp4')
         if tail > 0.04:
             run('ffmpeg', '-v', 'error', '-y', '-sseof', '-0.1', '-i', tmp / f'{sid}_c.mp4', '-frames:v', '1', '-update', '1', tmp / f'{sid}_last.png')
