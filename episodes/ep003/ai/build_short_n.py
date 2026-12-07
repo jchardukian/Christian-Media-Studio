@@ -13,6 +13,9 @@ VMOVES = [('in', 1.00, 1.05, .5, .5, .5, .5), ('rise', 1.06, 1.06, .5, .54, .5, 
 def scene_of(t): return max((sc for sc in order if start[sc] <= t + 0.2), key=lambda sc: start[sc])
 plan = {sc: [] for sc in order}
 for s in SHORT: plan[scene_of(s[1])].append(s)
+# a scene with no shot of its own (shots dropped for budget) is covered by the previous shot running on
+order = [sc for sc in order if plan[sc]]
+segend = {sc: (start[order[i + 1]] + XF if i < len(order) - 1 else END) for i, sc in enumerate(order)}
 files = []; k = 0
 for sc in order:
     shots = plan[sc]; parts = []

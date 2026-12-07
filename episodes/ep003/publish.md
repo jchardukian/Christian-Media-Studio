@@ -15,15 +15,23 @@ The Shorts end with "the full video is on our channel", so the long-form goes fi
 Alternative: start the Shorts on Fri Dec 18 to fill the gap after ep002's last Short (Dec 16). The CTA would then point at a video that isn't up yet for 2 days.
 
 ## Files
-| Item | File |
-|---|---|
-| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` |
-| Short 1 | `build/v1/short1_poll.mp4` |
-| Short 2 | `build/v1/short2_poll.mp4` |
-| Short 3 | `build/v1/short3_poll.mp4` |
-| English subtitles (long-form) | `publish/ep003_longform.en.srt` |
+| Item | File | Length | Loudness |
+|---|---|---|---|
+| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | 5:48.9 | −14.1 LUFS |
+| Short 1 (Gethsemane) | `build/v1/short1_poll.mp4` | 37.2 s | −14.2 LUFS |
+| Short 2 (Psalm 13) | `build/v1/short2_poll.mp4` | 31.0 s | −14.2 LUFS |
+| Short 3 (3 things) | `build/v1/short3_poll.mp4` | 30.7 s | −14.2 LUFS |
+| English subtitles (long-form) | `publish/ep003_longform.en.srt` | | |
 
-Lengths, loudness and QC results: see "QC" below.
+Review copies: `deliverables/review/videos/ep003_*_v1_review.mp4` (the long-form copy is 720p, to stay under GitHub's file limit).
+
+## QC (v1, 2026-12-07)
+- `ai/audit_motion.py` passes on all four videos. The first 10 s are animated clips only, and no still stays on screen over 5 s after that. Animation share: long-form 69%; Shorts 100%.
+- Every clip was checked frame by frame. 3 were trimmed before a flaw appeared: d6 (breath vapour on the glass), m1 (a smoke-like puff) and w3 (the widow walks out of frame). There were no paid retakes after the clips were made.
+- Final videos: 0 decode errors. The only frozen frames are the last 3 s of the end card.
+- Full contact sheets were reviewed: cards, captions, step titles, the crisis line and the end card all show correctly. Jesus is only seen from behind or at a distance.
+- Narration matches the script (ASR 98.9% on the long-form, 100% on the Shorts). There are 26 scripture quotations, verified against the WEB.
+- Fixed in this episode: an overlay bug that kept lines such as the "doesn't have to mean" list hidden. The same bug affects ep002's scheduled long-form: the owner will be asked about it.
 
 ## Long-form
 **Title:** What the Bible Says About Unanswered Prayer
