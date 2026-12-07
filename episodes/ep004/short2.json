@@ -1,0 +1,52 @@
+{
+ "episode": "ep004-short2",
+ "working_title": "Even Paul Kept Doing What He Hated",
+ "beats": [
+  {
+   "id": "r1",
+   "scene": "hook",
+   "text": "Even the apostle Paul kept doing what he hated.",
+   "kind": "commentary"
+  },
+  {
+   "id": "r2",
+   "scene": "paul",
+   "text": "He wrote, [[ROM 7:15|For I don’t practice what I desire to do; but what I hate, that I do.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 7:15",
+     "text": "For I don’t practice what I desire to do; but what I hate, that I do."
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "paul",
+   "text": "But he didn't stop there. [[ROM 7:25|I thank God through Jesus Christ, our Lord!]] And right after, [[ROM 8:1|There is therefore now no condemnation to those who are in Christ Jesus]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 7:25",
+     "text": "I thank God through Jesus Christ, our Lord!"
+    },
+    {
+     "ref": "ROM 8:1",
+     "text": "There is therefore now no condemnation to those who are in Christ Jesus"
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "scene": "point",
+   "text": "Failing again doesn't mean God has given up on you. Keep fighting it, as someone who is loved.",
+   "kind": "commentary"
+  },
+  {
+   "id": "r5",
+   "scene": "send",
+   "text": "More in our full video.",
+   "kind": "commentary"
+  }
+ ]
+}

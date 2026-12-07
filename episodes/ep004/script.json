@@ -1,0 +1,211 @@
+{
+ "episode": "ep004",
+ "working_title": "What the Bible Says When You Keep Failing at the Same Thing",
+ "translation": "World English Bible (engwebp edition, public domain)",
+ "voice": "kokoro:bm_george",
+ "status": "DRAFT 1 (2026-12-07): awaiting independent contextual review and owner approval. Not narrated yet. Nothing spent.",
+ "beats": [
+  {
+   "id": "b01",
+   "scene": "fridge",
+   "text": "It's the first of January. Marcus writes a promise on a sticky note and puts it on the fridge: No more yelling. By the ninth, he has already snapped at his kids twice. Marcus isn't a real person. But maybe you know the feeling. Same promise. Same failure. Again.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b02",
+   "scene": "fridge",
+   "text": "And somewhere in there, a quieter question shows up. Is God getting tired of me?",
+   "kind": "commentary"
+  },
+  {
+   "id": "b03",
+   "scene": "title",
+   "text": "If you've asked that, the Bible has more to say than you might expect. Starting with one of its greatest writers, describing this exact struggle.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b04",
+   "scene": "paul",
+   "text": "The apostle Paul wrote, [[ROM 7:15|For I don’t understand what I am doing. For I don’t practice what I desire to do; but what I hate, that I do.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 7:15",
+     "text": "For I don’t understand what I am doing. For I don’t practice what I desire to do; but what I hate, that I do."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "scene": "paul",
+   "text": "Scholars debate exactly whose experience Paul is describing here. But for centuries, Christians have recognized themselves in it. Doing the thing you hate. Again.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b06",
+   "scene": "paul",
+   "text": "And the passage doesn't end in despair. Paul cries out, [[ROM 7:24|What a wretched man I am! Who will deliver me out of the body of this death?]] Then he answers his own question. [[ROM 7:25|I thank God through Jesus Christ, our Lord!]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 7:24",
+     "text": "What a wretched man I am! Who will deliver me out of the body of this death?"
+    },
+    {
+     "ref": "ROM 7:25",
+     "text": "I thank God through Jesus Christ, our Lord!"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "scene": "supper",
+   "text": "Peter knew failure too. On the night before the cross, Jesus told him, [[LUK 22:32|I prayed for you, that your faith wouldn’t fail. You, when once you have turned again, establish your brothers.]] Peter answered, [[LUK 22:33|Lord, I am ready to go with you both to prison and to death!]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 22:32",
+     "text": "I prayed for you, that your faith wouldn’t fail. You, when once you have turned again, establish your brothers."
+    },
+    {
+     "ref": "LUK 22:33",
+     "text": "Lord, I am ready to go with you both to prison and to death!"
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "scene": "courtyard",
+   "text": "A few hours later, in a courtyard, Peter said three times that he didn't know Jesus. Luke writes, [[LUK 22:61|The Lord turned and looked at Peter.]] And Peter [[LUK 22:62|went out, and wept bitterly.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 22:61",
+     "text": "The Lord turned and looked at Peter."
+    },
+    {
+     "ref": "LUK 22:62",
+     "text": "went out, and wept bitterly."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "scene": "courtyard",
+   "text": "But notice what Jesus said before any of it happened. When once you have turned again. Jesus spoke about Peter's way back before Peter had even fallen.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b10",
+   "scene": "shore",
+   "text": "After the resurrection, by a fire on the shore, Jesus asked Peter three times whether he loved him. Many readers notice it. Three denials, three questions. And each time, Jesus gave him something to do. [[JOH 21:17|Feed my sheep.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JOH 21:17",
+     "text": "Feed my sheep."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "scene": "shore",
+   "text": "Peter's story didn't end on his worst night. He became one of the leaders of the early church. Jesus didn't give up on him.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b12",
+   "scene": "notlist",
+   "text": "So here's what failing again doesn't mean. It doesn't mean your faith is fake. And it doesn't mean God's patience has run out. Right after his own struggle, Paul wrote, [[ROM 8:1|There is therefore now no condemnation to those who are in Christ Jesus]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:1",
+     "text": "There is therefore now no condemnation to those who are in Christ Jesus"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "scene": "notlist",
+   "text": "That doesn't mean the habit doesn't matter. Paul wanted to be free of it. It means you fight it as someone who is loved, not condemned.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b14",
+   "scene": "throne",
+   "text": "And Jesus isn't watching from far away. Hebrews says he [[HEB 4:15|has been in all points tempted like we are, yet without sin.]] So the next verse says, [[HEB 4:16|Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "HEB 4:15",
+     "text": "has been in all points tempted like we are, yet without sin."
+    },
+    {
+     "ref": "HEB 4:16",
+     "text": "Let’s therefore draw near with boldness to the throne of grace, that we may receive mercy"
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "scene": "steps",
+   "text": "So what can you do this year, when the same habit comes back? Here are three things to try.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b16",
+   "scene": "step1",
+   "text": "One. Confess it honestly, and soon. Don't wait until you feel you've earned your way back. [[1JO 1:9|If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1JO 1:9",
+     "text": "If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "scene": "step2",
+   "text": "Two. Plan your way out before the moment comes. Paul writes, [[1CO 10:13|God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape]]. Notice when it usually happens. Tired? Late at night? Decide now what you'll do instead.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1CO 10:13",
+     "text": "God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "scene": "step3",
+   "text": "Three. Don't fight it alone. James writes, [[JAM 5:16|Confess your sins to one another and pray for one another, that you may be healed.]] Tell one trusted friend, a pastor or a priest. And if it's an addiction, or anything that is hurting you or someone else, please talk to a doctor, a counselor or a support group too. Getting help is not a lack of faith. If anyone is in danger, contact your local emergency services. There are more helplines in the description.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JAM 5:16",
+     "text": "Confess your sins to one another and pray for one another, that you may be healed."
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "scene": "resolution",
+   "text": "Marcus snapped again in February. But this time, he went back that same night and told his kids he was sorry. He told a friend from church, who now checks in with him every week. And he added a second line to the note on the fridge. Start again tomorrow.",
+   "kind": "commentary"
+  },
+  {
+   "id": "b20",
+   "scene": "ending",
+   "text": "Because the Bible says [[LAM 3:22-23|his mercies don’t fail. They are new every morning. Great is your faithfulness.]] Not new every year. New every morning. If you failed again yesterday, today is a new morning.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LAM 3:22-23",
+     "text": "his mercies don’t fail. They are new every morning. Great is your faithfulness."
+    }
+   ]
+  }
+ ]
+}
