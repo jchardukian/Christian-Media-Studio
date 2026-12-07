@@ -1,0 +1,58 @@
+{
+ "episode": "ep005-short1",
+ "working_title": "They Called Him 'Doubting Thomas.' Here's What Jesus Did",
+ "beats": [
+  {
+   "id": "t1",
+   "scene": "hook",
+   "text": "For centuries he's been called Doubting Thomas. See what Jesus did.",
+   "kind": "commentary"
+  },
+  {
+   "id": "t2",
+   "scene": "thomas",
+   "text": "Thomas said, [[JOH 20:25|Unless I see in his hands the print of the nails, put my finger into the print of the nails, and put my hand into his side, I will not believe.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JOH 20:25",
+     "text": "Unless I see in his hands the print of the nails, put my finger into the print of the nails, and put my hand into his side, I will not believe."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "scene": "upperroom",
+   "text": "Eight days later, Jesus came and told him, [[JOH 20:27|Reach here your finger, and see my hands.]] And, [[JOH 20:27|Don’t be unbelieving, but believing.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JOH 20:27",
+     "text": "Reach here your finger, and see my hands."
+    },
+    {
+     "ref": "JOH 20:27",
+     "text": "Don’t be unbelieving, but believing."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "scene": "upperroom",
+   "text": "Jesus called him to believe. But first he came to him. And Thomas answered, [[JOH 20:28|My Lord and my God!]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JOH 20:28",
+     "text": "My Lord and my God!"
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "scene": "send",
+   "text": "Is doubt a sin? Our full video looks at what the Bible says.",
+   "kind": "commentary"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "episode": "ep005-short2",
+ "working_title": "'I Believe. Help My Unbelief!' The Most Honest Prayer in the Bible?",
+ "beats": [
+  {
+   "id": "f1",
+   "scene": "hook",
+   "text": "One of the most honest prayers in the Bible fits in a single breath.",
+   "kind": "commentary"
+  },
+  {
+   "id": "f2",
+   "scene": "father",
+   "text": "In Mark's Gospel, a father brings his suffering son to Jesus. Jesus tells him, [[MAR 9:23|all things are possible to him who believes.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAR 9:23",
+     "text": "all things are possible to him who believes."
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "scene": "father",
+   "text": "And the father cries out, [[MAR 9:24|I believe. Help my unbelief!]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAR 9:24",
+     "text": "I believe. Help my unbelief!"
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "scene": "healed",
+   "text": "Belief and unbelief at the same time. And Jesus didn't send him away. He healed the boy. If that's your prayer tonight, you're not the first to pray it.",
+   "kind": "commentary"
+  },
+  {
+   "id": "f5",
+   "scene": "send",
+   "text": "Is doubt a sin? Watch our full video.",
+   "kind": "commentary"
+  }
+ ]
+}

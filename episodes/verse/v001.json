@@ -1,0 +1,64 @@
+{
+ "episode": "verse-v001",
+ "working_title": "Jeremiah 29:11 Was First Written to Exiles. Here's Why That Matters",
+ "beats": [
+  {
+   "id": "j1",
+   "scene": "hook",
+   "text": "Jeremiah 29:11 is one of the Bible's most-quoted verses. But it was first written to exiles.",
+   "kind": "commentary"
+  },
+  {
+   "id": "j2",
+   "scene": "exiles",
+   "text": "Jeremiah wrote to Israelites carried off to Babylon. [[JER 29:5|Build houses and dwell in them.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JER 29:5",
+     "text": "Build houses and dwell in them."
+    }
+   ]
+  },
+  {
+   "id": "j3",
+   "scene": "exiles",
+   "text": "But not soon. [[JER 29:10|After seventy years are accomplished for Babylon, I will visit you]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JER 29:10",
+     "text": "After seventy years are accomplished for Babylon, I will visit you"
+    }
+   ]
+  },
+  {
+   "id": "j4",
+   "scene": "verse",
+   "text": "Then, [[JER 29:11|For I know the thoughts that I think toward you]] [[JER 29:11|thoughts of peace, and not of evil, to give you hope and a future.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JER 29:11",
+     "text": "For I know the thoughts that I think toward you"
+    },
+    {
+     "ref": "JER 29:11",
+     "text": "thoughts of peace, and not of evil, to give you hope and a future."
+    }
+   ]
+  },
+  {
+   "id": "j5",
+   "scene": "point",
+   "text": "The hope was real. So was the wait. Many Christians read it as a window into God's heart, not a promise that this week's plans will work.",
+   "kind": "commentary"
+  },
+  {
+   "id": "j6",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ]
+}
