@@ -1,4 +1,4 @@
-# Episode 4 script for owner approval (draft 2, 2026-12-07)
+# Episode 4 script: APPROVED by the owner 2026-12-07 (draft 2)
 
 Topic: keeping the same habit and failing at it again, framed for the New Year. This is the angle you approved ("Go ahead with that"). The format matches ep003: an illustrative character, two Bible stories, three practical steps and a hopeful ending.
 
