@@ -3,7 +3,7 @@
 ## Release (owner: "Approved", 2026-12-07)
 | Post | When (America/Chicago) | Buffer post ID | File |
 |---|---|---|---|
-| YouTube long-form "What the Bible Says About Unanswered Prayer" (regularVideo, Education, not for kids, AI-generated) | Sun 2026-12-20 4:00 PM | `6b16d106d4e0b52ed9977833` | `build/v1/longform_poll.mp4` |
+| YouTube long-form "What the Bible Says About Unanswered Prayer" (regularVideo, Education, not for kids, AI-generated) | Sun 2026-12-20 4:00 PM | `6b16d106d4e0b52ed9974833` | `build/v1/longform_poll.mp4` |
 | YouTube Short 1 "Even Jesus Asked God to Take It Away #shorts" | Mon 2026-12-21 12:00 PM | `6b16d11347b9bc0d1dd322ed` | `build/v1/short1_poll.mp4` |
 | TikTok Short 1 (AI label on) | Mon 2026-12-21 7:00 PM | `6b16d145d4e0b52ed9977f30` | same |
 | YouTube Short 2 "A Prayer for When God Feels Silent #shorts" | Wed 2026-12-23 12:00 PM | `6b16d13b61e966098b09f8b8` | `build/v1/short2_poll.mp4` |
@@ -100,3 +100,11 @@ A/B alternatives: "When God Is Silent: What the Bible Says About Unanswered Pray
 All posts: YouTube category Education (27), not made for kids, AI-generated/altered content: Yes. TikTok AI-generated label on.
 
 **Owner steps in YouTube Studio once the long-form is live:** pick the best auto thumbnail frame (custom thumbnails are still blocked), pin the poll comment, upload the SRT, add tags, and set each Short's related video to the long-form.
+
+## 2026-12-07: end-card voice line corrected (owner rule: fix cheap flaws, even in scheduled videos)
+- **Flaw:** the end card shows 3 next-story choices, but the voice line (carried over from ep001/ep002, which had 4) said "Pick one of these **four**" (long-form) and "Comment 1, 2, 3 **or 4**" (Shorts).
+- **Fix:** a new voice line from `tools/end_audio.py` (local Kokoro, $0): "…Pick one of these three…" and "Comment 1, 2 or 3." All 4 videos were rebuilt with `ai/finish.sh`. Durations and loudness are unchanged: 348.867 s at −14.1 LUFS; Shorts 37.2, 31.033 and 30.733 s at −14.2 to −14.3 LUFS. 0 decode errors. Speech recognition on the last 8 s of each video confirms "three" / "one, two, or three".
+- **Hosting:** `<prefix>/ep003_{longform,short1,short2,short3}_poll_v2.mp4`. SHA256 matches each master: `9586a925c3e9…`, `7a73af0e6919…`, `76f2b065fdc4…`, `6217c31deb9b…`.
+- **Buffer:** all 7 posts were switched to the v2 files. They are still `scheduled` at the same times with the same text, and Buffer reads the same durations.
+- **Corrected ID:** the long-form Buffer post ID in the table above had a typo (`…9977833`); the real ID is `6b16d106d4e0b52ed9974833`. Both scheduled check-ins (Dec 20, Dec 28) were updated to the right ID. The Dec 28 cleanup removes both the original and the v2 files.
+- The old files stay hosted until the Dec 28 cleanup. Nothing points to them any more.
