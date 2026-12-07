@@ -1,11 +1,11 @@
 {
  "episode": "ep004-short2",
- "working_title": "Even Paul Kept Doing What He Hated",
+ "working_title": "Paul Wrote: 'What I Hate, That I Do'",
  "beats": [
   {
    "id": "r1",
    "scene": "hook",
-   "text": "Even the apostle Paul kept doing what he hated.",
+   "text": "The apostle Paul wrote words that millions of Christians see themselves in.",
    "kind": "commentary"
   },
   {
@@ -39,7 +39,7 @@
   {
    "id": "r4",
    "scene": "point",
-   "text": "Failing again doesn't mean God has given up on you. Keep fighting it, as someone who is loved.",
+   "text": "Paul didn't treat failing again as the end of the story. Keep fighting it, as someone who is loved.",
    "kind": "commentary"
   },
   {

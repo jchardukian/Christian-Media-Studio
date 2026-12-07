@@ -56,3 +56,10 @@ Owner: "Go $20 cap" (2026-12-07). `episodes/ep003/ai/fal.py` enforces $20.00; ev
 | 2026-12-07 | ep003 motion clips (38 long-form, 13 Shorts) | kling std image-to-video | 51 | $0.21 | $10.71 | $18.23 | same |
 
 **Total for ep003: $18.23 of the $20 cap.** 3 shots reuse ep001 clips. 4 Shorts clips were dropped to stay under the cap. 3 flawed clips (d6, m1, w3) were trimmed rather than retaken. Channel total on fal: **$61.82**.
+
+## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
+| Month | Spent | What | Owner's monthly target |
+|---|---|---|---|
+| Dec 2026 (to Dec 7) | **$61.82** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23) | about $100 |
+
+Proposed next: ep004 at a **$20 cap**, not yet authorized. If it is approved and fully used, December reaches $81.82, still under the target.
