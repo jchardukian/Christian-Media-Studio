@@ -3,7 +3,7 @@
  "working_title": "Is Doubt a Sin? What the Bible Actually Says",
  "translation": "World English Bible (engwebp edition, public domain)",
  "voice": "kokoro:bm_george",
- "status": "DRAFT 1, awaiting owner approval. Independent contextual review not yet run. Nothing narrated, generated or spent.",
+ "status": "DRAFT 2 (independent review applied: docs/editorial-review-ep005.md), awaiting owner approval. Nothing narrated, generated or spent.",
  "beats": [
   {
    "id": "b01",
@@ -38,7 +38,7 @@
   {
    "id": "b05",
    "scene": "upperroom",
-   "text": "John writes that eight days later, [[JOH 20:26|again his disciples were inside and Thomas was with them.]] Jesus came and said to Thomas, [[JOH 20:27|Reach here your finger, and see my hands. Reach here your hand, and put it into my side. Don’t be unbelieving, but believing.]]",
+   "text": "The Gospel of John says that eight days later, [[JOH 20:26|again his disciples were inside and Thomas was with them.]] Jesus came and said to Thomas, [[JOH 20:27|Reach here your finger, and see my hands. Reach here your hand, and put it into my side. Don’t be unbelieving, but believing.]]",
    "kind": "scripture",
    "cards": [
     {
@@ -54,21 +54,29 @@
   {
    "id": "b06",
    "scene": "upperroom",
-   "text": "Jesus didn't pretend the doubt didn't matter. He called Thomas to believe. But first he came to him, and offered exactly what Thomas had asked for. And Thomas answered, [[JOH 20:28|My Lord and my God!]]",
+   "text": "Jesus didn't pretend the doubt didn't matter. He called Thomas to believe. But first he came to him, and offered exactly what Thomas had asked for. And Thomas answered, [[JOH 20:28|My Lord and my God!]] Then Jesus said, [[JOH 20:29|Blessed are those who have not seen and have believed.]]",
    "kind": "scripture",
    "cards": [
     {
      "ref": "JOH 20:28",
      "text": "My Lord and my God!"
+    },
+    {
+     "ref": "JOH 20:29",
+     "text": "Blessed are those who have not seen and have believed."
     }
    ]
   },
   {
    "id": "b07",
    "scene": "father",
-   "text": "Thomas isn't the only one. In Mark's Gospel, a desperate father brings his suffering son to Jesus. Jesus tells him, [[MAR 9:23|If you can believe, all things are possible to him who believes.]] And the father cries out, [[MAR 9:24|I believe. Help my unbelief!]]",
+   "text": "Thomas isn't the only one. In Mark's Gospel, a desperate father brings his suffering son to Jesus and pleads, [[MAR 9:22|if you can do anything, have compassion on us and help us.]] Jesus answers, [[MAR 9:23|If you can believe, all things are possible to him who believes.]] And the father cries out, [[MAR 9:24|I believe. Help my unbelief!]]",
    "kind": "scripture",
    "cards": [
+    {
+     "ref": "MAR 9:22",
+     "text": "if you can do anything, have compassion on us and help us."
+    },
     {
      "ref": "MAR 9:23",
      "text": "If you can believe, all things are possible to him who believes."
@@ -82,13 +90,13 @@
   {
    "id": "b08",
    "scene": "father",
-   "text": "Belief and unbelief in the same breath. And Jesus didn't send him away. He healed the boy.",
+   "text": "Jesus was frustrated with the unbelief around him that day. But he didn't send this father away, mixed faith and all. And he healed the boy.",
    "kind": "commentary"
   },
   {
    "id": "b09",
    "scene": "prison",
-   "text": "Even John the Baptist had questions. From prison, he sent his disciples to ask Jesus, [[MAT 11:3|Are you he who comes, or should we look for another?]]",
+   "text": "Even John the Baptist sent Jesus a question. From prison, he sent his disciples to ask, [[MAT 11:3|Are you he who comes, or should we look for another?]]",
    "kind": "scripture",
    "cards": [
     {
@@ -100,7 +108,7 @@
   {
    "id": "b10",
    "scene": "prison",
-   "text": "Some readers think John asked mainly for his disciples' sake. Many take it as his own honest question. Either way, Jesus didn't scold him. He sent back what they had seen: [[MAT 11:5|the blind receive their sight, the lame walk]] And as they left, Jesus told the crowd, [[MAT 11:11|among those who are born of women there has not arisen anyone greater than John the Baptizer]]",
+   "text": "Some readers think John asked mainly for his disciples' sake. Many take it as his own honest question. Either way, Jesus didn't scold him. He told them to report what they had heard and seen: [[MAT 11:5|the blind receive their sight, the lame walk]]. And as they left, Jesus told the crowd, [[MAT 11:11|among those who are born of women there has not arisen anyone greater than John the Baptizer]].",
    "kind": "scripture",
    "cards": [
     {
@@ -116,12 +124,12 @@
   {
    "id": "b11",
    "scene": "psalm",
-   "text": "The Psalms even give us prayers for nights like Sophie's. One begins, [[PSA 13:1|How long, LORD? Will you forget me forever?]] A few lines later, the same psalm says, [[PSA 13:5|But I trust in your loving kindness.]]",
+   "text": "The Psalms even give us prayers for nights when God feels far away. One begins, [[PSA 13:1|How long, LORD? Will you forget me forever? How long will you hide your face from me?]] Later, the same psalm says, [[PSA 13:5|But I trust in your loving kindness.]]",
    "kind": "scripture",
    "cards": [
     {
      "ref": "PSA 13:1",
-     "text": "How long, LORD? Will you forget me forever?"
+     "text": "How long, LORD? Will you forget me forever? How long will you hide your face from me?"
     },
     {
      "ref": "PSA 13:5",
@@ -148,7 +156,7 @@
   {
    "id": "b13",
    "scene": "notlist",
-   "text": "Christian traditions, Catholic, Orthodox and Protestant, often draw a line between doubt you struggle with and unbelief you choose. They don't all draw it in the same place. But in these stories, the people who brought their questions to Jesus were met, not turned away. Having questions doesn't, on its own, prove your faith is fake.",
+   "text": "Christian traditions, Catholic, Orthodox and Protestant, often draw a line between doubt you struggle with and unbelief you choose. They don't all draw it in the same place. But in these stories, people with questions were met, not turned away. Having questions doesn't, on its own, prove your faith is fake.",
    "kind": "commentary"
   },
   {
@@ -166,12 +174,12 @@
   {
    "id": "b16",
    "scene": "step2",
-   "text": "Two. Don't doubt alone. Talk to someone you trust, a pastor, a priest, a youth leader or a friend. The letter of Jude tells the church, [[JUD 1:22|On some have compassion, making a distinction]] Many modern translations render that line as a call to show mercy to those who doubt.",
+   "text": "Two. Don't doubt alone. Talk to someone you trust, a pastor, a priest, a youth leader or a friend. Paul tells the churches of Galatia, [[GAL 6:2|Bear one another’s burdens, and so fulfill the law of Christ.]] Doubt can be one of those burdens.",
    "kind": "scripture",
    "cards": [
     {
-     "ref": "JUD 1:22",
-     "text": "On some have compassion, making a distinction"
+     "ref": "GAL 6:2",
+     "text": "Bear one another’s burdens, and so fulfill the law of Christ."
     }
    ]
   },
@@ -184,7 +192,7 @@
   {
    "id": "b18",
    "scene": "step3",
-   "text": "Three. Keep looking, and keep showing up. John says he wrote his Gospel [[JOH 20:31|that you may believe that Jesus is the Christ, the Son of God]] So read it slowly, questions and all. And remember where Thomas was when Jesus came. [[JOH 20:26|Thomas was with them.]] He hadn't walked away.",
+   "text": "Three. Keep looking, and keep showing up. The Gospel of John says it was written [[JOH 20:31|that you may believe that Jesus is the Christ, the Son of God]]. So read it slowly, questions and all. And remember where Thomas was when Jesus came. [[JOH 20:26|Thomas was with them.]] He hadn't walked away.",
    "kind": "scripture",
    "cards": [
     {
@@ -200,13 +208,13 @@
   {
    "id": "b19",
    "scene": "resolution",
-   "text": "Sophie didn't get every answer that week. But she told her youth leader about the question at two in the morning. Her leader didn't flinch. She said she'd had questions too, and gave Sophie a Gospel of John to read. They meet for coffee every Sunday now. And most nights, Sophie prays the father's prayer.",
+   "text": "Sophie didn't get every answer that week. But she told her youth leader about the question at two in the morning. Her leader didn't flinch. She said she'd had questions too. Later, Sophie told her mom. Now, after church most Sundays, a few of them read a chapter of John together. And most nights, Sophie prays the father's prayer.",
    "kind": "commentary"
   },
   {
    "id": "b20",
    "scene": "ending",
-   "text": "The prophet Isaiah describes God's servant this way, and Matthew's Gospel applies the words to Jesus: [[ISA 42:3|He won’t break a bruised reed. He won’t quench a dimly burning wick.]] If your faith feels like a flickering wick tonight, you're in good company. Thomas, a desperate father, and John the Baptist were there too. Sometimes an honest question is where faith begins to grow.",
+   "text": "The prophet Isaiah describes God's servant this way, and Matthew's Gospel applies the words to Jesus: [[ISA 42:3|He won’t break a bruised reed. He won’t quench a dimly burning wick.]] If your faith feels like a flickering wick tonight, you're in good company. Thomas was there. A desperate father was there. Even a psalm-writer asked, 'How long?' Sometimes an honest question is where faith begins to grow.",
    "kind": "scripture",
    "cards": [
     {

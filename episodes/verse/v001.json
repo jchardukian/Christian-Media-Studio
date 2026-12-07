@@ -5,25 +5,25 @@
   {
    "id": "j1",
    "scene": "hook",
-   "text": "Jeremiah 29:11 is one of the Bible's most-quoted verses. But it was first written to exiles.",
+   "text": "Jeremiah 29:11 is one of the most-quoted verses. But it was first written to exiles.",
    "kind": "commentary"
   },
   {
    "id": "j2",
    "scene": "exiles",
-   "text": "Jeremiah wrote to Israelites carried off to Babylon. [[JER 29:5|Build houses and dwell in them.]]",
+   "text": "Through Jeremiah, God wrote to exiles from Jerusalem in Babylon, [[JER 29:5|Plant gardens and eat their fruit.]]",
    "kind": "scripture",
    "cards": [
     {
      "ref": "JER 29:5",
-     "text": "Build houses and dwell in them."
+     "text": "Plant gardens and eat their fruit."
     }
    ]
   },
   {
    "id": "j3",
    "scene": "exiles",
-   "text": "But not soon. [[JER 29:10|After seventy years are accomplished for Babylon, I will visit you]]",
+   "text": "The wait would be long. God says, [[JER 29:10|After seventy years are accomplished for Babylon, I will visit you]].",
    "kind": "scripture",
    "cards": [
     {
@@ -35,7 +35,7 @@
   {
    "id": "j4",
    "scene": "verse",
-   "text": "Then, [[JER 29:11|For I know the thoughts that I think toward you]] [[JER 29:11|thoughts of peace, and not of evil, to give you hope and a future.]]",
+   "text": "And then, [[JER 29:11|For I know the thoughts that I think toward you]] [[JER 29:11|thoughts of peace, and not of evil, to give you hope and a future.]]",
    "kind": "scripture",
    "cards": [
     {
@@ -51,7 +51,7 @@
   {
    "id": "j5",
    "scene": "point",
-   "text": "The hope was real. So was the wait. Many Christians read it as a window into God's heart, not a promise that this week's plans will work.",
+   "text": "And 'you' here is plural: a whole people. Many Christians see in it God's heart for his people, not a promise that every plan works out.",
    "kind": "commentary"
   },
   {

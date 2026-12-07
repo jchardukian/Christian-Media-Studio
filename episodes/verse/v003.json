@@ -1,11 +1,11 @@
 {
  "episode": "verse-v003",
- "working_title": "Philippians 4:13 Isn't About Winning the Game",
+ "working_title": "Philippians 4:13 Was Written From Prison",
  "beats": [
   {
    "id": "p1",
    "scene": "hook",
-   "text": "[[PHI 4:13|I can do all things through Christ]]. It's on gym shirts and game-day eye black. But Paul meant something else.",
+   "text": "[[PHI 4:13|I can do all things through Christ]]. It's on gym shirts and game-day eye black. But Paul first wrote it about something harder.",
    "kind": "scripture",
    "cards": [
     {
@@ -45,7 +45,7 @@
   {
    "id": "p4",
    "scene": "point",
-   "text": "In context, the all things are about contentment, in plenty and in need. It can still steady you before a big game. But first, it's strength to be content, whatever you face.",
+   "text": "Here, 'all things' means contentment, in plenty and in need. Plenty of believers still pray it before a big game. But first, it's strength to be content, whatever you face.",
    "kind": "commentary"
   },
   {

@@ -5,18 +5,22 @@
   {
    "id": "f1",
    "scene": "hook",
-   "text": "One of the most honest prayers in the Bible fits in a single breath.",
+   "text": "One of the Bible's most honest prayers fits in a single breath.",
    "kind": "commentary"
   },
   {
    "id": "f2",
    "scene": "father",
-   "text": "In Mark's Gospel, a father brings his suffering son to Jesus. Jesus tells him, [[MAR 9:23|all things are possible to him who believes.]]",
+   "text": "In Mark's Gospel, a father brings his suffering son to Jesus and pleads, [[MAR 9:22|if you can do anything, have compassion on us and help us.]] Jesus answers, [[MAR 9:23|If you can believe, all things are possible to him who believes.]]",
    "kind": "scripture",
    "cards": [
     {
+     "ref": "MAR 9:22",
+     "text": "if you can do anything, have compassion on us and help us."
+    },
+    {
      "ref": "MAR 9:23",
-     "text": "all things are possible to him who believes."
+     "text": "If you can believe, all things are possible to him who believes."
     }
    ]
   },
@@ -35,7 +39,7 @@
   {
    "id": "f4",
    "scene": "healed",
-   "text": "Belief and unbelief at the same time. And Jesus didn't send him away. He healed the boy. If that's your prayer tonight, you're not the first to pray it.",
+   "text": "His faith wasn't strong. It was mixed, and he said so out loud. And Jesus didn't send him away. If 'help my unbelief' is your prayer tonight, you're not the first to pray it.",
    "kind": "commentary"
   },
   {

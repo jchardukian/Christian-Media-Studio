@@ -62,3 +62,24 @@
 - Isaiah 42:1–4, applied to Jesus in Matthew 12:17–21.
 - The doubt/unbelief distinction: Catechism of the Catholic Church §2088 (voluntary vs. involuntary doubt). Similar pastoral distinctions are common in Orthodox and Protestant teaching.
 - Helplines: see the should-fix row above. The voice is synthetic. Sophie is illustrative. Point viewers to a pastor, priest or counselor (framework).
+
+## Applied (2026-12-07, draft 2)
+All must-fix and should-fix items are applied to `episodes/ep005/script.json`, `short2.json` and `script-for-approval.md` (`short1.json` and `short3.json` needed no change). `tools/scripture.py` now reports 38 + 8 + 6 + 2 quotations verified verbatim.
+
+- **Must-fix b20/b09 (John the Baptist):** b20 now reads "Thomas was there. A desperate father was there. Even a psalm-writer asked, 'How long?'"; b09 now opens "Even John the Baptist sent Jesus a question." Applied as proposed.
+- **Must-fix short2 f2/f4 (healing promise):** f2 adds MAR 9:22 and the full MAR 9:23; f4 drops "He healed the boy" and ends on "If 'help my unbelief' is your prayer tonight…". Cards updated. Deviation: f4's opening "Belief and unbelief at the same time." is cut, and the hook is tightened to "One of the Bible's most honest prayers fits in a single breath.", to keep the Short at about 40 s (103 words).
+- **Must-fix b19 + scenes (safeguarding):** b19 now has Sophie tell her mom, and the ending is a small group reading John after church most Sundays; "resolution" scene is a small group with her mom nearby, "step2" is a visibly public café. Deviations for length: "and gave Sophie a Gospel of John to read" and "questions and all" (which repeats b18) are cut, and "Sophie told her mom, too" became "Later, Sophie told her mom" to avoid a double "too".
+- **Should-fix b06 (John 20:29):** added "Then Jesus said, 'Blessed are those who have not seen and have believed.'" Deviation: the follow-up line "That blessing is for everyone who came after Thomas." is left out for length (the verse speaks for itself).
+- **Should-fix b07/b08 (Mark 9:22, 9:19):** b07 adds the father's plea (MAR 9:22); b08 now names Jesus' frustration, "mixed faith and all", and keeps the healing. Deviation: b08's first sentence ("Belief and unbelief in the same breath.") is cut, as the review allows, for length.
+- **Should-fix b10 (MAT 11:4 lead-in):** "He told them to report what they had heard and seen: … the lame walk." with full stops added after both excerpts. Optional fuller MAT 11:5 card not used.
+- **Should-fix b11 (Psalm 13 framing):** "prayers for nights when God feels far away" with the longer PSA 13:1 excerpt. "A few lines later" shortened to "Later" for length.
+- **Should-fix b16 (Jude 22):** Option A applied: Galatians 6:2 with "Doubt can be one of those burdens."; `"GAL": "Galatians"` added to `BOOK_NAMES` in `tools/scripture.py`.
+- **Should-fix b05/b18 (two Johns):** "The Gospel of John says that eight days later…" and "The Gospel of John says it was written…". Applied as proposed.
+- **Should-fix publish.md Sources (Jude note):** ep005 has no publish.md yet; the Sources in `script-for-approval.md` now cite Galatians 6:1–2 instead of the Jude note, plus the review's Sources list (Mark 9:19/9:22, Chrysostom, etc.).
+- **Should-fix helplines:** the full youth list (988 with chat, Crisis Text Line, UK Childline, Kids Help Phone, Ireland Childline, Australia Kids Helpline and Lifeline) is in the descriptions plan, Samaritans kept, all marked "verified before publishing"; same help paragraph on all three Shorts.
+- **Should-fix scene list safeguards:** phone-screen text limited, Sophie fully dressed and framed mid-chest up, no tears or self-harm imagery, adult/teen scenes only in public with others visible, no contact beyond a handshake or shared book.
+- **Optional b13:** applied ("in these stories, people with questions were met, not turned away").
+- **Optional b05 ("Peace be to you"), b18 (20:24 contrast), b10 (MAT 11:6):** not applied, for length.
+- **Optional short1 (John 20:29):** not applied: it would take the Short to about 43 s, past the 40 s ceiling.
+- **Optional short2 alternative title:** not applied; offered to the owner in `script-for-approval.md`.
+- **Length note:** the long-form is 903 words (about 5¾ min at 2.6 words/s), about 35 words over the 870 target. The suggested next cut, if the owner wants it, is b10's Matthew 11:11 line (24 words).

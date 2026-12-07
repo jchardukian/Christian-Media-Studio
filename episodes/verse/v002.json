@@ -1,11 +1,11 @@
 {
  "episode": "verse-v002",
- "working_title": "'Judge Not' Doesn't Mean What Most People Think",
+ "working_title": "'Judge Not': What Jesus Said Next",
  "beats": [
   {
    "id": "m1",
    "scene": "hook",
-   "text": "[[MAT 7:1|Don’t judge]]. Maybe the most-quoted thing Jesus ever said. But keep reading.",
+   "text": "[[MAT 7:1|Don’t judge]]. One of the most-quoted things Jesus ever said. But keep reading.",
    "kind": "scripture",
    "cards": [
     {
@@ -17,7 +17,7 @@
   {
    "id": "m2",
    "scene": "verse",
-   "text": "The full line is, [[MAT 7:1|Don’t judge, so that you won’t be judged.]] Then he pictures a beam in your own eye, and a speck in someone else's.",
+   "text": "The full line is, [[MAT 7:1|Don’t judge, so that you won’t be judged.]]",
    "kind": "scripture",
    "cards": [
     {
@@ -29,19 +29,19 @@
   {
    "id": "m3",
    "scene": "beam",
-   "text": "And, [[MAT 7:5|First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye.]]",
+   "text": "Then he says, [[MAT 7:5|You hypocrite! First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye.]]",
    "kind": "scripture",
    "cards": [
     {
      "ref": "MAT 7:5",
-     "text": "First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye."
+     "text": "You hypocrite! First remove the beam out of your own eye, and then you can see clearly to remove the speck out of your brother’s eye."
     }
    ]
   },
   {
    "id": "m4",
    "scene": "point",
-   "text": "Later, about false prophets, he says, [[MAT 7:16|By their fruits you will know them.]] Most readers take it as a warning against harsh, hypocritical judging, not a ban on telling right from wrong. Beam first. Then help, humbly.",
+   "text": "Later, about false prophets, he says, [[MAT 7:16|By their fruits you will know them.]] So most readers take it this way: a real warning against harsh, hypocritical judging, though not a ban on telling right from wrong. Beam first. Then help, humbly.",
    "kind": "scripture",
    "cards": [
     {

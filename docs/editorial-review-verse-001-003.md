@@ -44,3 +44,18 @@ None.
 - v002: Matthew 7:1–6, 7:15–20; Luke 6:37–42.
 - v003: Philippians 4:10–19; Paul's imprisonment, 1:7, 1:13. The place of writing is debated.
 - Each description states that the voice is synthetic and points viewers to a pastor, priest or counselor (framework).
+
+## Applied (2026-12-07, draft 2)
+All seven should-fix items are applied to `episodes/verse/v001.json`, `v002.json`, `v003.json` and `README.md`. `tools/scripture.py` reports 8 + 8 + 8 quotations verified verbatim. Applying the proposals as written put v001 at about 142 words (55 s), so some wording is tightened to keep each Short near 40 s; deviations are noted.
+
+- **v001 j2 (Israelites, lead-in, gardens):** now "Through Jeremiah, God wrote to exiles from Jerusalem in Babylon, 'Plant gardens and eat their fruit.'" Deviation: "Build houses and dwell in them." is dropped and the lead-in is shorter than proposed, for length; the people of Jerusalem, God as speaker and the garden line are all kept.
+- **v001 j3/j4 (speaker):** j3 is "The wait would be long. God says, 'After seventy years…, I will visit you'."; j4 opens "And then,". Deviation: "Settle in, because" is shortened to "The wait would be long." If the voice test makes j4 sound like the narrator, use "And then he says,".
+- **v001 j5 (caricature, plural "you"):** now "And 'you' here is plural: a whole people. Many Christians see in it God's heart for his people, not a promise that every plan works out." Deviation: "The hope was real. So was the wait." and "hope for the long haul" are cut for length. j1 also drops "the Bible's" (2 words).
+- **v002 title and m1:** title "'Judge Not': What Jesus Said Next"; m1 "One of the most-quoted things Jesus ever said." Applied as proposed.
+- **v002 m3 ("You hypocrite!"):** "Then he says, 'You hypocrite! First remove the beam…'" with the card updated. Applied as proposed. To make room, m2's paraphrase ("Then he pictures a beam in your own eye…") is removed, since m3 now quotes it.
+- **v002 m4 (warning first):** applied as proposed.
+- **v003 title, p1, p4:** title "Philippians 4:13 Was Written From Prison"; p1 "But Paul first wrote it about something harder."; p4 "'all things' means contentment… Plenty of believers still pray it before a big game. But first, it's strength to be content, whatever you face." Small deviation: p4 opens "Here," instead of "In context," and says "it's strength" (not "it's about strength") to save 2 words.
+- **Optional v001 j3 (return), v002 m2 (MAT 7:2), v003 p2 (fuller 4:12):** not applied, for length.
+- **Optional v001 hook source, v003 Majority Text note:** added to the description notes in `README.md`.
+- **Optional README honesty rule:** applied to "Fairness rules".
+- **Word counts:** v001 106, v002 101, v003 107 (about 39–41 s at 2.6 words/s). Re-time after narration against the 40 s ceiling.
