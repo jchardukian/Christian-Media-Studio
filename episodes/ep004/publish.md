@@ -15,10 +15,10 @@ The Shorts end with "full video", so the long-form goes first.
 ## Files
 | Item | File | Length | Loudness |
 |---|---|---|---|
-| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | LONG_LEN | LONG_LUFS |
-| Short 1 (Peter) | `build/v1/short1_poll.mp4` | S1_LEN | S1_LUFS |
-| Short 2 (Paul) | `build/v1/short2_poll.mp4` | S2_LEN | S2_LUFS |
-| Short 3 (3 things) | `build/v1/short3_poll.mp4` | S3_LEN | S3_LUFS |
+| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | 5:40.2 | −14.1 LUFS |
+| Short 1 (Peter) | `build/v1/short1_poll.mp4` | 40.0 s | −14.2 LUFS |
+| Short 2 (Paul) | `build/v1/short2_poll.mp4` | 36.0 s | −14.1 LUFS |
+| Short 3 (3 things) | `build/v1/short3_poll.mp4` | 42.9 s | −14.2 LUFS |
 | English subtitles (long-form) | `publish/ep004_longform.en.srt` | | |
 
 Review copies: `deliverables/review/videos/ep004_*_v1_review.mp4` (the long-form copy is 720p).
@@ -26,7 +26,7 @@ Review copies: `deliverables/review/videos/ep004_*_v1_review.mp4` (the long-form
 ## QC (v1, 2026-12-07)
 - `ai/audit_motion.py` passes on all four videos: the first 10 s are animated clips only, and no still stays on screen over 5 s after that. Animation share: long-form 67%; Shorts 100%, 99% and 100%.
 - Every image and clip was checked frame by frame. Four images were retaken before animation (m2 garbled fridge magnets, s6 a face at the edge of frame, x1 a stray figure, v6 three children instead of two) and three were cropped for white borders. Three clips were trimmed before a flaw appeared: n1 (a smoke-like breath puff in the car), j2 (breath vapour indoors; played forward and back twice) and q1 (a figure walks into the foreground). No paid clip retakes.
-- QC_LINE
+- Final videos: 0 decode errors; the only frozen frames are the last ~3 s of the end card. Full contact sheets reviewed (long-form every 4 s, Shorts every 2 s): title, scripture cards, the "not" list, step headers, helpline/danger lines, captions and the end card all show correctly. Speech recognition on the end-card audio confirms "these two" / "one or two". Master SHA256 prefixes: long-form `ea3440e19e3e`, Short 1 `6ccb2e9f7284`, Short 2 `41f5ba63276a`, Short 3 `eba818f6cd9f`.
 - Narration matches the script. `tools/scripture.py` verifies all quotations verbatim against the WEB (engwebp).
 - Jesus is only seen from behind or at a distance. Marcus's anger is never shown; the children are seen from behind or softly.
 - End card: 2 choices ("Is doubt a sin?", "Completely alone?"), voice line says "these two" / "Comment 1 or 2" (`tools/end_audio.py`).
