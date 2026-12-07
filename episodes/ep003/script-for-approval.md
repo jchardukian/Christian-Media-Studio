@@ -1,4 +1,4 @@
-# Episode 3 script for owner approval (draft 2, 2026-12-07)
+# Episode 3 script for owner approval (draft 2.1, 2026-12-07; ChatGPT's wording notes applied)
 
 Topic: unanswered prayer. The search research picked it: about 27,000 searches a month, low competition, growing.
 
@@ -20,7 +20,7 @@ Status: an independent contextual review was applied (`docs/editorial-review-ep0
 
 **b06** (psalm): And notice where the psalm goes. It never tells us what changed. But it turns to this: "But I trust in your loving kindness."
 
-**b07** (garden): Even Jesus prayed a prayer that wasn't granted the way he asked. On the night before he died, he went to a garden called Gethsemane, and Mark says he "began to be greatly troubled and distressed."
+**b07** (garden): Even Jesus asked for his suffering to pass, while yielding to his Father's will. On the night before he died, he went to a garden called Gethsemane, and Mark says he "began to be greatly troubled and distressed."
 
 **b08** (garden): Then he prayed, "Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire."
 
@@ -36,7 +36,7 @@ Status: an independent contextual review was applied (`docs/editorial-review-ep0
 
 **b14** (father): Jesus did say, "Ask, and it will be given you." And he went on, "who is there among you who, if his son asks him for bread, will give him a stone?" "how much more will your Father who is in heaven give good things to those who ask him!"
 
-**b15** (father): Christians have long wrestled with how that fits with prayers like Elena's. Jesus promises a good Father who gives good things. Not every request exactly as we asked it. Even Jesus prayed, "not what I desire, but what you desire."
+**b15** (father): Christians have long wrestled with how that fits with prayers like Elena's. A common Christian way to understand it is this. Jesus promises a good Father who gives good things, though not every request exactly as we asked it. Even Jesus prayed, "not what I desire, but what you desire."
 
 **b16** (widow): Jesus also told a story about a widow who kept coming back to an unjust judge until he finally helped her. Luke says Jesus told it to show "that they must always pray and not give up," and Jesus contrasts God with that judge.
 
@@ -56,7 +56,7 @@ Status: an independent contextual review was applied (`docs/editorial-review-ep0
 
 ## Short 1: "Even Jesus Prayed 'Please Remove This Cup'"
 
-Even Jesus prayed a prayer that wasn't granted the way he asked. The night before the cross, in Gethsemane, he prayed, "Please remove this cup from me. However, not what I desire, but what you desire." The next morning, he was crucified. Christians believe God was doing something far bigger. So if your prayer hasn't been answered the way you hoped, it doesn't mean God stopped listening. Jesus has been there. What the Bible says about unanswered prayer is in our full video.
+Even Jesus asked God to take his suffering away. The night before the cross, in Gethsemane, he prayed, "Please remove this cup from me. However, not what I desire, but what you desire." The next morning, he was crucified. Christians believe God was doing something far bigger. So if your prayer hasn't been answered the way you hoped, it doesn't mean God stopped listening. Jesus has been there. What the Bible says about unanswered prayer is in our full video.
 
 ## Short 2: "The Bible Has a Prayer for When God Feels Silent"
 

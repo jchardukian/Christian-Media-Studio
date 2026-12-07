@@ -3,7 +3,7 @@
  "working_title": "What the Bible Says About Unanswered Prayer",
  "translation": "World English Bible (engwebp edition, public domain)",
  "voice": "kokoro:bm_george",
- "status": "DRAFT 2 (2026-12-07): independent contextual review applied (2 must-fix, all should-fix, most optional; see docs/editorial-review-ep003.md). Awaiting owner approval. Not narrated yet.",
+ "status": "DRAFT 2.1 (2026-12-07): independent contextual review applied (2 must-fix, all should-fix, most optional; see docs/editorial-review-ep003.md). ChatGPT wording notes applied (b07, b15). Awaiting owner approval. Not narrated yet.",
  "beats": [
   {
    "id": "b01",
@@ -57,7 +57,7 @@
    "id": "b07",
    "scene": "garden",
    "kind": "scripture",
-   "text": "Even Jesus prayed a prayer that wasn't granted the way he asked. On the night before he died, he went to a garden called Gethsemane, and Mark says he [[MAR 14:33|began to be greatly troubled and distressed.]]",
+   "text": "Even Jesus asked for his suffering to pass, while yielding to his Father's will. On the night before he died, he went to a garden called Gethsemane, and Mark says he [[MAR 14:33|began to be greatly troubled and distressed.]]",
    "cards": [
     {
      "ref": "MAR 14:33",
@@ -139,7 +139,7 @@
    "id": "b15",
    "scene": "father",
    "kind": "commentary",
-   "text": "Christians have long wrestled with how that fits with prayers like Elena's. Jesus promises a good Father who gives good things. Not every request exactly as we asked it. Even Jesus prayed, [[MAR 14:36|not what I desire, but what you desire.]]"
+   "text": "Christians have long wrestled with how that fits with prayers like Elena's. A common Christian way to understand it is this. Jesus promises a good Father who gives good things, though not every request exactly as we asked it. Even Jesus prayed, [[MAR 14:36|not what I desire, but what you desire.]]"
   },
   {
    "id": "b16",
