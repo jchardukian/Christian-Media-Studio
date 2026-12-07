@@ -1,8 +1,8 @@
-# Episode 5 script: DRAFT 2, awaiting owner approval
+# Episode 5 script: APPROVED (draft 2)
 
 Topic: "Is Doubt a Sin?", the next topic from the end-card poll. The format matches ep004: an illustrative character, three Bible figures who had questions (Thomas, the father in Mark 9, John the Baptist), a lament psalm, what doubt is and isn't, three practical steps and a hopeful ending. The lead, Sophie (about 16), matches the doubt thumbnail already made for the poll (`thumb_doubt.jpg`, teen girl in a mustard hoodie).
 
-Status: DRAFT 2 (independent review applied: docs/editorial-review-ep005.md), awaiting owner approval. All 3 must-fix and 9 should-fix items from the independent contextual review are applied (see the "Applied" note at the end of that review). All Scripture quotes match the World English Bible word for word (`tools/scripture.py`: 38 checks in the long-form, 8 + 6 + 2 in the Shorts). Nothing has been narrated or generated, and nothing has been spent.
+Status: **APPROVED** by the owner on 2026-12-07 ("Approved, yes to $20, and approve the verse Shorts"), with a $20 production cap. This is draft 2, with the independent review applied (docs/editorial-review-ep005.md). All 3 must-fix and 9 should-fix items from the independent contextual review are applied (see the "Applied" note at the end of that review). All Scripture quotes match the World English Bible word for word (`tools/scripture.py`: 38 checks in the long-form, 8 + 6 + 2 in the Shorts). Nothing has been narrated or generated, and nothing has been spent.
 
 **What changed from draft 1:** the closing line no longer lists John the Baptist among doubters (his question is debated); Short 2 no longer ends on "He healed the boy" (no implied healing promise); Sophie's story now ends with her telling her mom and a small group reading John together after church, not a standing one-to-one coffee with an adult; John 20:29 and Mark 9:22 are added for context; Jude 22 is replaced by Galatians 6:2; "the Gospel of John says" replaces "John writes/says"; Psalm 13 is framed as a prayer for when God feels far away; youth helplines and shot-list safeguards for a minor are added.
 

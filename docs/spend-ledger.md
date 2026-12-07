@@ -67,6 +67,18 @@ Owner: "Approved" (2026-12-07, in chat, replying directly to "Can I go ahead wit
 
 **Total for ep004: $18.80 of the $20 cap.** 4 shots reuse ep003 pictures/clips. 3 flawed clips (n1, j2, q1) were trimmed rather than retaken. 4 charges that the ledger first counted for a local file error (nothing sent, nothing billed) were removed. Channel total on fal: **$80.62**.
 
+## Ep005 "Is Doubt a Sin?" ($20 cap)
+Owner: "Approved, yes to $20, and approve the verse Shorts" (2026-12-07, in chat, replying to the request for "Approved" on draft 2 and a yes to a $20 cap). `episodes/ep005/ai/fal.py` will enforce $20.00; every call goes in `episodes/ep005/ai/ledger.json`.
+
+| Date | What | Model | Calls | Unit | Cost | Running | Authorization |
+|---|---|---|---|---|---|---|---|
+
+## Verse in Context Shorts v001–v003 (about $3–3.50 total)
+Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan of about $0.87–0.95 per Short, ~$3.50 with one retake each. The verse pipeline's `fal.py` will enforce a $3.50 cap.
+
+| Date | What | Model | Calls | Unit | Cost | Running | Authorization |
+|---|---|---|---|---|---|---|---|
+
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|

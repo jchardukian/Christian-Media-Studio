@@ -1,6 +1,6 @@
 # Verse in Context: verse-explainer Shorts (draft series)
 
-**Status:** DRAFT 2, review applied, awaiting owner approval. The independent contextual review (`docs/editorial-review-verse-001-003.md`) found no must-fix items; all 7 should-fix items are applied (see the "Applied" note at the end of that review). Scripts only: nothing narrated, generated or spent.
+**Status:** APPROVED by the owner on 2026-12-07 ("approve the verse Shorts"), with spend of about $3–3.50 for all three. This is draft 2, with the review applied. The independent contextual review (`docs/editorial-review-verse-001-003.md`) found no must-fix items; all 7 should-fix items are applied (see the "Applied" note at the end of that review). Scripts only: nothing narrated, generated or spent.
 
 ## Concept
 The owner's idea (2026-12-07): a Shorts series that explains one well-known Bible verse or phrase per video, to build subscribers before long-forms have an audience. Each Short takes a verse people already search for and quote, and shows what it meant in its setting, fairly and briefly.
@@ -68,3 +68,12 @@ A 2-clip version (about $0.66–0.74) is possible only where a scripture card wi
 - v001 says the promise was first to exiles from Jerusalem, that God is the speaker ("God says"), that the "you" is plural, and that "many Christians" see in it God's heart for his people. It does not tell viewers it doesn't apply to them, since traditions differ on how far it applies. To keep it near 40 s, j2 quotes only "Plant gardens and eat their fruit" (not "Build houses…").
 - v002's MAT 7:16 is from a warning about false prophets, and the narration says so. The warning against harsh, hypocritical judging now comes first, and the "You hypocrite!" clause of 7:5 is quoted.
 - v003 says Paul wrote "as a prisoner" (Philippians 1:13 mentions his bonds); it does not name the city, which is debated.
+
+## On-screen structure (so a viewer knows what they are watching)
+The owner asked (2026-12-07) how the verse is labeled so the opening animation doesn't feel random. Every verse Short uses the same frame:
+- **Series tag (top, the whole video):** a small gold "VERSE IN CONTEXT" kicker above a pill holding the reference ("Jeremiah 29:11"). It is on screen from the first frame to the end card, in the top safe area below the platform's top bar. It is hidden only while a full scripture card is up, because the card shows its own reference.
+- **Hook title (0 to ~3 s):** the famous words in large type over the first animated clip ("For I know the thoughts that I think toward you…" / "Don't judge" / "I can do all things through Christ"), so the first frame already says which verse this is. It then shrinks into the series tag.
+- **Context cards:** each quoted context verse (for example Jeremiah 29:5 and 29:10) appears as a scripture card with its own reference, so the viewer sees the verses around the famous one.
+- **The verse itself:** a full card with the reference in gold, marked as the verse of the episode.
+- **Captions:** word captions in the lower third, as on the main channel's Shorts.
+- **End card:** "Follow for more verses in context" with the series tag.
