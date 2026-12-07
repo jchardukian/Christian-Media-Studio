@@ -64,11 +64,11 @@
 
   function scrimTop(p, h = 470, a = 0.55) {
     const id = 'st' + Math.random().toString(36).slice(2, 7); const defs = el('defs', {}, p); const lg = el('linearGradient', { id, x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
-    el('stop', { offset: '0', 'stop-color': '#0b1022', 'stop-opacity': a }, lg); el('stop', { offset: '1', 'stop-color': '#0b1022', 'stop-opacity': 0 }, lg);
+    el('stop', { offset: '0', 'stop-color': '#0b1022', 'stop-opacity': a }, lg); el('stop', { offset: '0.7', 'stop-color': '#0b1022', 'stop-opacity': a * 0.85 }, lg); el('stop', { offset: '1', 'stop-color': '#0b1022', 'stop-opacity': 0 }, lg);
     return el('rect', { x: -10, y: -10, width: 1940, height: h, fill: `url(#${id})` }, p);
   }
   // a line of text that appears at an absolute time and stays until t1
-  function line(root, rel, o, t0, t1) { const t = S.title(root, Object.assign({ x: 960, weight: 700 }, o)); return u => { if (u < rel(t0)) { t.g.setAttribute('opacity', 0); return; } t.update(u - rel(t0), rel(t1) - rel(t0), 0.12); }; }
+  function line(root, rel, o, t0, t1) { const t = S.title(root, Object.assign({ x: 960, weight: 700 }, o)); return u => { if (u < rel(t0)) { t.g.setAttribute('opacity', 0); return; } t.g.setAttribute('opacity', 1); t.update(u - rel(t0), rel(t1) - rel(t0), 0.12); }; }
 
   scene('night');
   scene('title', ({ root, D }) => {
@@ -80,7 +80,7 @@
   });
   scene('loop'); scene('crowd'); scene('birds'); scene('lilies');
   scene('math', ({ root, rel }) => {
-    scrimTop(root, 560, 0.6);
+    scrimTop(root, 560, 0.68);
     const s = i => sentAbs('b12', i), end = range.math.end - 0.3;
     const a = line(root, rel, { text: '2 hours a night', y: 170, size: 74, color: '#fbf3e4' }, s(1) - 0.1, end);
     const b = line(root, rel, { text: '× 365 nights = 730 hours', y: 270, size: 64, color: '#fbf3e4' }, s(1) + 2.4, end);
@@ -89,7 +89,7 @@
   });
   scene('notlist', ({ root, rel }) => {
     const s = i => sentAbs('b13', i), e = sentAbs('b13', 2) - 0.2;
-    scrimTop(root, 520, 0.55);
+    scrimTop(root, 520, 0.68);
     const h = line(root, rel, { text: 'Jesus is NOT saying…', y: 150, size: 70, color: '#fff2c8' }, s(0), e);
     const a = line(root, rel, { text: '✕  don’t plan', y: 250, size: 58, color: '#f2c14e', weight: 600 }, s(1) + 0.4, e);
     const b = line(root, rel, { text: '✕  don’t care about your family, bills or work', y: 340, size: 58, color: '#f2c14e', weight: 600 }, s(1) + 2.0, e);

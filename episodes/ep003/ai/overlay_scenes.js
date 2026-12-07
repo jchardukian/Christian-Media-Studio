@@ -64,7 +64,7 @@
 
   function scrimTop(p, h = 470, a = 0.55) {
     const id = 'st' + Math.random().toString(36).slice(2, 7); const defs = el('defs', {}, p); const lg = el('linearGradient', { id, x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
-    el('stop', { offset: '0', 'stop-color': '#0b1022', 'stop-opacity': a }, lg); el('stop', { offset: '1', 'stop-color': '#0b1022', 'stop-opacity': 0 }, lg);
+    el('stop', { offset: '0', 'stop-color': '#0b1022', 'stop-opacity': a }, lg); el('stop', { offset: '0.7', 'stop-color': '#0b1022', 'stop-opacity': a * 0.85 }, lg); el('stop', { offset: '1', 'stop-color': '#0b1022', 'stop-opacity': 0 }, lg);
     return el('rect', { x: -10, y: -10, width: 1940, height: h, fill: `url(#${id})` }, p);
   }
   // a line of text that appears at an absolute time and stays until t1
@@ -81,7 +81,7 @@
   scene('psalm'); scene('garden'); scene('paul'); scene('meaning');
   scene('notlist', ({ root, rel }) => {
     const s = i => sentAbs('b13', i), e = range.notlist.end - 0.3;
-    scrimTop(root, 560, 0.58);
+    scrimTop(root, 600, 0.68);
     const h = line(root, rel, { text: 'Unanswered prayer doesn’t have to mean…', y: 150, size: 66, color: '#fff2c8' }, s(0), e);
     const a = line(root, rel, { text: '✕  you did something wrong', y: 250, size: 58, color: '#f2c14e', weight: 600 }, s(2) + 0.3, e);
     const b = line(root, rel, { text: '✕  your faith was too small', y: 340, size: 58, color: '#f2c14e', weight: 600 }, s(3), e);
