@@ -31,7 +31,7 @@ Review copies: `deliverables/review/videos/ep003_*_v1_review.mp4` (the long-form
 - Final videos: 0 decode errors. The only frozen frames are the last 3 s of the end card.
 - Full contact sheets were reviewed: cards, captions, step titles, the crisis line and the end card all show correctly. Jesus is only seen from behind or at a distance.
 - Narration matches the script (ASR 98.9% on the long-form, 100% on the Shorts). `tools/scripture.py` verifies 33 scripture quotation instances verbatim against the WEB (engwebp). The long-form has 26: 16 spoken plus 10 on-screen cards. The Shorts have 2, 4 and 1. Together they cover 12 unique verse references.
-- Fixed in this episode: an overlay bug that kept lines such as the "doesn't have to mean" list hidden. The same bug affects ep002's scheduled long-form: the owner will be asked about it.
+- Overlay text: the `line()` bug fix is in, and multi-line text sits on a darker backing so it reads over bright scenes (re-rendered 2026-12-07). ep002 was corrected the same way.
 
 ## Long-form
 **Title:** What the Bible Says About Unanswered Prayer

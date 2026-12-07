@@ -90,3 +90,13 @@ A/B alternatives: "Can't Stop Worrying? What Jesus Actually Said (Matthew 6)"; "
 **TikTok caption:** 3 things to try when worry wakes you at 3 a.m. #bible #jesus #anxiety #faith #prayer #christiantiktok
 
 All posts: YouTube category Education (27), not made for kids, AI-generated/altered content: Yes. TikTok AI-generated label on.
+
+## 2026-12-07: long-form corrected (owner: "Yes fix ep 2")
+A bug in the overlay's `line()` helper hid every timed text line once it had been hidden before its start time. So the worry-hours math (2:03), the "Jesus is NOT saying…" list (2:28) and the two closing lines (5:41) never appeared, although narration and captions were fine. The helper is fixed, the text has a darker backing so it reads over bright scenes, and the overlay was re-rendered and composited onto the same track, captions, mix and end card. No paid generation.
+
+- New master `build/v1/longform_poll.mp4`: 361.833 s (unchanged), −14.2 LUFS, 0 decode errors, the only freeze is the end card. The audio stream is bit-identical to the approved version (MD5 `fdb061d7…`). All restored lines checked frame by frame.
+- Hosted as `<prefix>/ep002_longform_poll_v2.mp4`; SHA256 `c42050b2f6b0…` matches the master.
+- Buffer post `6b159d3453f3e69d92d51d22` now points at the v2 file: still `scheduled` for Sun Dec 13 4:00 PM CT, thumbnail frame 7.5 s, and Buffer reads 361.833 s. Title, description and metadata are unchanged.
+- The old `ep002_longform_poll.mp4` stays in R2 until the Dec 17 cleanup, which deletes all `ep002_*` objects.
+- Review copy: `deliverables/review/videos/ep002_longform_v3_review.mp4` (720p).
+- The ep002 Shorts were checked and don't use `line()`; all their text appears.
