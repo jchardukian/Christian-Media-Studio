@@ -1,6 +1,20 @@
-# ep003: publishing materials (DRAFT, awaiting the owner's "Approved")
+# ep003: publishing materials
 
-Nothing is scheduled or uploaded yet. After the owner approves, the files go to R2 and the posts go into Buffer, as for ep002.
+## Release (owner: "Approved", 2026-12-07)
+| Post | When (America/Chicago) | Buffer post ID | File |
+|---|---|---|---|
+| YouTube long-form "What the Bible Says About Unanswered Prayer" (regularVideo, Education, not for kids, AI-generated) | Sun 2026-12-20 4:00 PM | `6b16d106d4e0b52ed9977833` | `build/v1/longform_poll.mp4` |
+| YouTube Short 1 "Even Jesus Asked God to Take It Away #shorts" | Mon 2026-12-21 12:00 PM | `6b16d11347b9bc0d1dd322ed` | `build/v1/short1_poll.mp4` |
+| TikTok Short 1 (AI label on) | Mon 2026-12-21 7:00 PM | `6b16d145d4e0b52ed9977f30` | same |
+| YouTube Short 2 "A Prayer for When God Feels Silent #shorts" | Wed 2026-12-23 12:00 PM | `6b16d13b61e966098b09f8b8` | `build/v1/short2_poll.mp4` |
+| TikTok Short 2 (AI label on) | Wed 2026-12-23 7:00 PM | `6b16d14b35ee36147d1af448` | same |
+| YouTube Short 3 "3 Things to Do When God Seems Silent #shorts" | Sat 2026-12-26 12:00 PM | `6b16d13fd4e0b52ed9977b98` | `build/v1/short3_poll.mp4` |
+| TikTok Short 3 (AI label on) | Sat 2026-12-26 7:00 PM | `6b16d14f1aabade460dad89c` | same |
+
+- **Buffer:** all seven posts are `scheduled`. Buffer reads the lengths as 348.867 s, 37.2 s, 31.033 s and 30.733 s, which match the files.
+- **Hosting:** the files are in R2 at `bible-lived-publish/<prefix>/ep003_*`. Each hosted file's SHA256 matches its master (`717c7ddf…`, `10384338…`, `b6cddac7…`, `2706cb8b…`).
+- **Dec 20 check-in, 4:23 PM CT:** verifies the long-form went live and reminds the owner of the Studio steps.
+- **Dec 28 check-in, 9:13 AM CT:** verifies all 7 posts, records free analytics, and deletes the ep003 files from R2.
 
 ## Proposed schedule (America/Chicago)
 The Shorts end with "the full video is on our channel", so the long-form goes first.
