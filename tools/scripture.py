@@ -13,7 +13,7 @@ import json, re, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BIBLE = ROOT / "data/bible/engwebp_vpl.txt"
 BOOK_NAMES = {
-    "GEN": "Genesis", "MAT": "Matthew", "MAR": "Mark", "LUK": "Luke", "JOH": "John", "ACT": "Acts",
+    "GEN": "Genesis", "MAT": "Matthew", "MAR": "Mark", "2CO": "2 Corinthians", "LUK": "Luke", "JOH": "John", "ACT": "Acts",
     "ROM": "Romans", "EPH": "Ephesians", "COL": "Colossians", "PHI": "Philippians", "1PE": "1 Peter",
     "HEB": "Hebrews", "PSA": "Psalm", "PRO": "Proverbs", "ISA": "Isaiah", "JAM": "James",
 }
