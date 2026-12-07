@@ -1,0 +1,10 @@
+#!/usr/bin/env python3
+"""Caption words for a verse Short: aligned words (tools/align_words.py) + gold highlights. usage: words.py N"""
+import json, re, sys, pathlib
+B = pathlib.Path(__file__).resolve().parents[1] / 'build'; n = sys.argv[1]
+HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'^(judge|judged|hypocrite|beam|speck|fruits|humbly|harsh)',
+      '3': r'^(prisoner|content|contentment|christ|strength|strengthens|harder)'}[n]
+W = json.load(open(B / f'v00{n}_words.json'))
+for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip('.,!?:;\'"')))
+json.dump({'words': W}, open(B / f'v00{n}_extra.json', 'w'))
+print(n, len(W), 'words,', sum(w['hl'] for w in W), 'highlighted')

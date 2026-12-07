@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Assemble a verse Short's picture (1080x1920), adapted from ep004's build_track.py + build_short_n.py: clips at 1x with
+one smooth camera drift, ping-pong (forward then backward) where a slot is longer than a clip, PPLOOP = ping-pong twice,
+QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N = 1, 2 or 3)"""
+import json, pathlib, subprocess, sys
+import shots
+HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
+B = ROOT / 'episodes/verse/build'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
+FPS, XF, W, H = 30, 0.4, 1080, 1920
+def run(*a): subprocess.run([str(x) for x in a], check=True)
+def dur(p): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)]))
+
+byid = {s[0]: s for s in shots.V1 + shots.V2 + shots.V3}
+NOPP = {'a1'}                        # a1: the exiles take small steps toward the gate; never played backward
+PPLOOP = {'a2', 'a3', 'b4', 'c2', 'c4'}   # ping-pong twice: slots of 11-20 s (mostly under scripture cards)
+CLIPFIRST = {'b1'}                   # hook shot: clip first, so the short last-frame hold falls after 10 s
+CLIPMAX, CLIPSTART = {}, {}
+STILLMAX = 5.0
+CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
+MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47)}            # c4: QC, painted paper wash on the bottom 2.6% of the frame
+
+def src(sid):
+    k = byid[sid][2]
+    if k.startswith('reuse:'):
+        e, r = k.split(':')[1].split('.', 1); lib = ROOT / 'episodes' / e / 'ai'
+        return lib / 'img' / f'{r}.png', lib / 'clip' / f'{r}.mp4', True
+    return HERE / 'img' / f'{sid}.png', HERE / 'clip' / f'{sid}.mp4', False
+
+def segs(sid, d):
+    """[(kind, seconds)] for a shot of length d: still hold, clip (pp / loop), last-frame tail."""
+    img, clip, _ = src(sid)
+    cd0 = min(dur(clip) - CLIPSTART.get(sid, 0.0), CLIPMAX.get(sid, 99)); pp = sid not in NOPP and d > cd0 + 0.04
+    cd = min((4 if sid in PPLOOP else 2) * cd0 if pp else cd0, d); hold = max(0.0, d - cd)
+    tail = hold / 2 if hold > STILLMAX else 0.0; hold -= tail
+    if sid in CLIPFIRST: tail, hold = tail + hold, 0.0
+    return cd0, pp, cd, hold, tail
+
+def plan(n):
+    """Shots in order; each runs from its cut time to the next cut (+XF for the 0.4 s dissolve); the last runs to the end."""
+    T = json.load(open(B / f'v00{n}_narration_timings.json')); END = T['duration']
+    sh = shots.ALL[n]; cuts = [0.0] + [s[1] for s in sh[1:]]
+    return [(s[0], cuts[i], (cuts[i + 1] + XF) if i + 1 < len(sh) else END) for i, s in enumerate(sh)]
+
+def shot_video(sid, d, out):
+    img, clip, flip = src(sid); n = round(d * FPS); tmp = OUT / 'tmp'; tmp.mkdir(exist_ok=True); parts = []
+    vf = f'scale={2*W}:{2*H}:force_original_aspect_ratio=increase:flags=lanczos,crop={2*W}:{2*H},setsar=1,fps=30' + (',hflip' if flip else '')
+    cd0, pp, cd, hold, tail = segs(sid, d); ss = CLIPSTART.get(sid, 0.0)
+    if hold > 0.04:
+        run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', img, '-vf', vf, '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_h.mp4'); parts.append(tmp / f'{sid}_h.mp4')
+    if pp:
+        run('ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{cd0:.3f}', '-i', clip, '-filter_complex', '[0:v]fps=30,split[f][r];[r]reverse,trim=start_frame=1[rv];[f][rv]concat=n=2:v=1[o]', '-map', '[o]', '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_pp.mp4')
+        clip, ss = tmp / f'{sid}_pp.mp4', 0.0
+        if sid in PPLOOP:
+            (tmp / f'{sid}_pp2.txt').write_text(f"file '{sid}_pp.mp4'\nfile '{sid}_pp.mp4'\n")
+            run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'{sid}_pp2.txt', '-c', 'copy', tmp / f'{sid}_pp2.mp4'); clip = tmp / f'{sid}_pp2.mp4'
+    run('ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-t', f'{cd:.3f}', '-i', clip, '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_c.mp4'); parts.append(tmp / f'{sid}_c.mp4')
+    if tail > 0.04:
+        run('ffmpeg', '-v', 'error', '-y', '-sseof', '-0.1', '-i', tmp / f'{sid}_c.mp4', '-frames:v', '1', '-update', '1', tmp / f'{sid}_last.png')
+        run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{tail:.3f}', '-i', tmp / f'{sid}_last.png', '-vf', 'fps=30,setsar=1', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_t.mp4'); parts.append(tmp / f'{sid}_t.mp4')
+    (tmp / f'{sid}.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts))
+    run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'{sid}.txt', '-c', 'copy', tmp / f'{sid}_raw.mp4')
+    _, z0, z1, x0, y0, x1, y1 = MOVE.get(sid, CLIPMOVE)
+    p = f'(0.5-0.5*cos(PI*on/{max(1, n - 1)}))'
+    z = f'({z0}+({z1}-{z0})*{p})'; cx = f'({x0}+({x1}-{x0})*{p})'; cy = f'({y0}+({y1}-{y0})*{p})'
+    zp = f"zoompan=z='{z}':x='max(0,min(iw-iw/zoom,{cx}*iw-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih-ih/zoom/2))':d=1:s={W}x{H}:fps={FPS}"
+    run('ffmpeg', '-v', 'error', '-y', '-i', tmp / f'{sid}_raw.mp4', '-vf', f'{zp},tpad=stop_mode=clone:stop_duration=2,setsar=1', '-frames:v', n, '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out)
+
+if __name__ == '__main__':
+    n = sys.argv[1]; pl = plan(n); files = []
+    for sid, t0, t1 in pl:
+        f = OUT / f'v{n}_shot_{sid}.mp4'; print(sid, f'{t0:.2f}-{t1:.2f}', [round(x, 2) if isinstance(x, float) else x for x in segs(sid, t1 - t0)], flush=True)
+        shot_video(sid, t1 - t0, f); files.append(f)
+    inp = []; [inp.extend(['-i', f]) for f in files]; fc = []; prev = '[0:v]'
+    for i in range(1, len(files)):
+        lab = f'[x{i}]' if i < len(files) - 1 else '[vout]'
+        fc.append(f'{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={pl[i][1]:.3f}{lab}'); prev = lab
+    run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', '[vout]', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', OUT / f'v{n}_track.mp4')
+    print('track', dur(OUT / f'v{n}_track.mp4'))
