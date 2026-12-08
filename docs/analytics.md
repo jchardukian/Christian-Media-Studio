@@ -15,3 +15,4 @@ Still open from `episodes/ep001/publish.md`: Buffer shows the long-form's AI lab
 
 ## Owner report (2026-12-08, from YouTube Studio)
 - **ep001 YouTube Short** "A Debt That Would Take 164,000 Years to Repay" (`HByZ5RB3ZBQ`, posted Dec 7 12:04 PM CT): about **450 views, 35 likes, 3 subscribers** at about 1 day. That is a like rate of about 7.8% of views. These are the channel's first subscribers from a Short.
+- Owner update (2026-12-08, later): the same Short is at **515 views and 7 subscribers** (about 1 subscriber per 74 views). The ep001 long-form still has **0 views**. Owner: "Shorts are going to be the key early."
