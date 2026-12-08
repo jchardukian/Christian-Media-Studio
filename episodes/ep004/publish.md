@@ -91,7 +91,14 @@ All posts: YouTube category Education (27), not made for kids, AI-generated/alte
 
 **Owner steps in YouTube Studio once the long-form is live:** pick the auto thumbnail frame that shows the emotional problem best (for example Marcus at the fridge note or Peter weeping), not a scripture card, pin the poll comment, upload the SRT, add tags, and set each Short's related video to the long-form.
 
-## Extra Shorts (draft, not approved)
+## Extra Shorts (approved and scheduled)
+**Owner: "Approved" (2026-12-08)**, for these masters (after the true-peak fix) and dates. Scheduled in Buffer 2026-12-08 (America/Chicago). Hosted on R2 as `<prefix>/ep004_shortN_poll.mp4`; each hosted SHA256 matches its master and Buffer reads the matching duration. Pin the current poll comment (ep005's) on each when it goes live.
+
+| Post | Platform | When | Master SHA256 | Buffer post ID |
+|---|---|---|---|---|
+| Short 4 (Marcus) | YouTube | Sat 2027-01-02 12:00 PM (B) | `07b7b27954f6…` | `6b1813f879d666e69a6d16ed` |
+| Short 4 | TikTok | Sat 2027-01-02 6:30 AM (A) | same | `6b1814b1b21dd8adab7d2986` |
+
 Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `short4.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix as Shorts 1–3 (end card: see below). Not scheduled; the owner decides whether it posts. Timely in early January (the story starts on January 1).
 
 ### Short 4 (extra)
@@ -107,4 +114,4 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration se
 - Checked for each: contact sheet every 2 s viewed (`deliverables/review/ep004_shortN_v1_contact.png`), 0 decode errors, freezedetect (−60 dB, 2 s) only in the end card, faster-whisper ASR against the script, `ai/audit_motion.py` (animated clips only in the first 10 s, no still over 5 s after: 0 violations), all on-screen scripture verified by `tools/scripture.py` against the WEB. Jesus is only seen from behind or at a distance. Help lines are in each description.
 - **Short 4:** 55.33 s (49.5 s story + end card), −14.1 LUFS, 1080×1920; master `build/v1/short4_poll.mp4` SHA256 `07b7b27954f6…`; review copy `deliverables/review/videos/ep004_short4_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `e7412e76f0df…`; animated 79% of the story; ASR 124/130 words (95.4%): "first"/"ninth" heard as 1st/9th, "ruin" as "ruins"; "start again tomorrow" was skipped by the whole-file pass but is heard clearly when 28–31 s is checked alone. Shot e5 (Marcus steps out into the sunrise) plays only 1.3–3.2 s, framed right, then holds: after that he walks out of the 9:16 frame. The friend line (b19.2) was dropped to keep the story under 50 s. Over the 50 s target by about 5 s with the end card. Marcus apologises to his children together (two children on the bed), as in the long-form.
 
-**Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Still a draft: not approved for posting.
+**Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Approved and scheduled (see the table above).

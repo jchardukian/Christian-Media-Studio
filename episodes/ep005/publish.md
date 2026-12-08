@@ -106,7 +106,16 @@ All posts: YouTube category Education (27), not made for kids, AI-generated/alte
 
 **Owner steps in YouTube Studio once the long-form is live:** pick the uploaded thumbnail `deliverables/thumbnails/v6/thumb_doubt.jpg` (Sophie, "Is doubt a sin?"; or an auto frame showing Sophie with her phone or Thomas kneeling, not a scripture card), pin the poll comment, upload the SRT, add tags, add the help paragraph and helplines after checking each number, and set each Short's related video to the long-form.
 
-## Extra Shorts (draft, not approved)
+## Extra Shorts (approved and scheduled)
+**Owner: "Approved" (2026-12-08)**, for these masters (after the true-peak fix) and dates. Scheduled in Buffer 2026-12-08 (America/Chicago). Hosted on R2 as `<prefix>/ep005_shortN_poll.mp4`; each hosted SHA256 matches its master and Buffer reads the matching duration. Pin the current poll comment (ep005's) on each when it goes live.
+
+| Post | Platform | When | Master SHA256 | Buffer post ID |
+|---|---|---|---|---|
+| Short 4 (John the Baptist) | YouTube | Wed 2027-01-06 8:30 PM (D) | `132053ab3049…` | `6b1817a5c17a3df5f6a3ed69` |
+| Short 4 | TikTok | Wed 2027-01-06 12:00 PM (B) | same | `6b1817b3fc0e75b73f14d2a3` |
+| Short 5 (Sophie) | YouTube | Fri 2027-01-08 7:30 AM (A) | `a5ff378808b3…` | `6b1817bee5a89d35f5543576` |
+| Short 5 | TikTok | Fri 2027-01-08 7:00 PM (D) | same | `6b1817c6b32ddca86f4c98a8` |
+
 Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `shortN.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix and end card as Shorts 1–3. Not scheduled (owner: nothing past Jan 9 until the weekly review); the owner decides whether they post. The minor safeguards above hold in Short 5 (Sophie chest-up in her bedroom; the youth leader only with the group present; her mom at home).
 
 ### Short 4 (extra)
@@ -130,4 +139,4 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narr
 - **Short 4:** 45.20 s, −14.2 LUFS, 1080×1920; master `build/v1/short4_poll.mp4` SHA256 `132053ab3049…`; review copy `deliverables/review/videos/ep005_short4_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `731034c0c951…`; animated 89% of the story; ASR 106/108 words (98.1%; "receive"/"received", "our"/"a"). Jesus is seen only from behind. The two disciples walking away are ep002's h1, mirrored (ep002 Short 1 also used h1, unmirrored).
 - **Short 5:** 46.20 s, −14.1 LUFS (true peak −0.8 dBTP; Shorts 1 and 4 measure −0.8 and −0.9), 1080×1920; master `build/v1/short5_poll.mp4` SHA256 `a5ff378808b3…`; review copy `deliverables/review/videos/ep005_short5_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `97ee33cf61ab…`; animated 93% of the story; ASR 107/111 words (96.4%; "sixteen-year-old" written as digits, "we'll"/"will", "prays"/"praised", "our"/"a"; the audio is bit-identical to the earlier build). QC fix (2026-12-08): the hands-and-phone close-up (5.0–8.4 s) showed hands darker than Sophie's, a continuity slip; it is now a wider 9:16 framing of her own typing clip (p1, from 1.0 s): her face, her hands on the phone and the night window. The Mark 9:24 card sits on her hoodie so her face stays clear. Minor safeguards: Sophie is alone only in her own room; the youth leader appears with the group in the room; her mom hugs her at home.
 
-**Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Still a draft: not approved for posting.
+**Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Approved and scheduled (see the table above).

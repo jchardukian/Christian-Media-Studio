@@ -113,7 +113,14 @@ All posts: YouTube category Education (27), not made for kids, AI-generated/alte
 ## 2026-12-07: release moved earlier (owner cadence rule)
 Owner: never two days in a row without a post ("either every day or every other day"); approved the new calendar with "Yes for all". All 7 posts were moved 2 days earlier (Shorts every other day from Dec 20), and the long-form was also added to TikTok (Dec 18, 7 PM). Times are unchanged. The Dec 18 live check (4:23 PM) and the cleanup check (now Dec 27, 9:13 AM) were updated to the new dates and the 8th post.
 
-## Extra Shorts (draft, not approved)
+## Extra Shorts (approved and scheduled)
+**Owner: "Approved" (2026-12-08)**, for these masters (after the true-peak fix) and dates. Scheduled in Buffer 2026-12-08 (America/Chicago). Hosted on R2 as `<prefix>/ep003_shortN_poll.mp4`; each hosted SHA256 matches its master and Buffer reads the matching duration. Pin the current poll comment (ep005's) on each when it goes live.
+
+| Post | Platform | When | Master SHA256 | Buffer post ID |
+|---|---|---|---|---|
+| Short 4 (Elena) | YouTube | Wed 2026-12-23 5:30 PM (C) | `ac9d8fabba7d…` | `6b1813a679d666e69a6cf1cc` |
+| Short 4 | TikTok | Wed 2026-12-23 4:00 PM (C) | same | `6b1813e5b560f0d30db82feb` |
+
 Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `short4.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix as Shorts 1–3 (end card: see below). Not scheduled; the owner decides whether it posts.
 
 ### Short 4 (extra)
@@ -129,4 +136,4 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration se
 - Checked for each: contact sheet every 2 s viewed (`deliverables/review/ep003_shortN_v1_contact.png`), 0 decode errors, freezedetect (−60 dB, 2 s) only in the end card, faster-whisper ASR against the script, `ai/audit_motion.py` (animated clips only in the first 10 s, no still over 5 s after: 0 violations), all on-screen scripture verified by `tools/scripture.py` against the WEB. Jesus is only seen from behind or at a distance. Help lines are in each description.
 - **Short 4:** 54.80 s (49.0 s story + end card), −14.1 LUFS, 1080×1920; master `build/v1/short4_poll.mp4` SHA256 `ac9d8fabba7d…`; review copy `deliverables/review/videos/ep003_short4_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `0788b0161479…`; animated 78% of the story; ASR 124/126 words (98.4%; "Elena" heard as "Alina" twice, the voice says it correctly). Shot r3 (Elena's face, Psalm 13:5 card) starts at 1.8 s to skip an indoor breath puff. Uses x8 and r5, which Short 3 also re-framed (different crops and lines). Over the 50 s target by about 5 s with the end card.
 
-**Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Still a draft: not approved for posting.
+**Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Approved and scheduled (see the table above).

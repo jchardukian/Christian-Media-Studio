@@ -116,9 +116,23 @@ Checked on 2026-12-07 before sending to the owner.
 
 ---
 
-# Batch 2 (draft, not approved for posting): v004–v006
+# Batch 2: v004–v006 (approved and scheduled)
 
-Built 2026-12-08 (v1) after the independent review (`docs/editorial-review-verse-004-006-independent.md`, "Applied" note at its end). **Not approved for posting:** nothing is scheduled, uploaded or sent to Buffer. The owner's rule from 2026-12-08 stands (nothing scheduled past Jan 9 until the weekly review shows what performs). **Release order (the review's):** v006, then v005, then v004.
+**Owner: "Approved" (2026-12-08)**, for the masters and dates below. Scheduled in Buffer 2026-12-08 (America/Chicago).
+
+| Post | When | Master SHA256 | Buffer post ID |
+|---|---|---|---|
+| YouTube v006 Psalm 46:10 (short, Education, not for kids, AI-generated) | Thu 2026-12-10 5:30 PM (C) | `6202767b77b5…` | `6b18076dc8594894df804b65` |
+| TikTok v006 (AI label on) | Thu 2026-12-10 4:00 PM (C) | same | `6b1812e89dfa47e966ceb8ed` |
+| YouTube v005 Romans 8:28 | Sat 2026-12-12 12:00 PM (B) | `8df8f3283e9d…` | `6b18132eb560f0d30db7c84e` |
+| TikTok v005 | Sat 2026-12-12 7:00 PM (D) | same | `6b18137c30275da9fe65524b` |
+| YouTube v004 Matthew 18:20 | Mon 2026-12-21 7:30 AM (A) | `02ec6b078614…` | `6b18138c9dfa47e966cf243f` |
+| TikTok v004 | Mon 2026-12-21 9:30 PM (E) | same | `6b181399b560f0d30db80925` |
+
+- **Hosting:** `<prefix>/verse_v00{4,5,6}.mp4` on R2; each hosted SHA256 matches its master. Buffer reads 39.633 s, 41.767 s and 36.133 s, matching the files.
+- **Owner step:** pin the v004 safety comment on YouTube and TikTok once it is live (Dec 21).
+
+Built 2026-12-08 (v1) after the independent review (`docs/editorial-review-verse-004-006-independent.md`, "Applied" note at its end). **Release order (the review's):** v006, then v005, then v004.
 
 Files (builds not in git): `episodes/verse/build/v004.mp4`, `v005.mp4`, `v006.mp4` (1080x1920, 30 fps, H.264 + AAC). Review copies: `deliverables/review/videos/verse_v00N_v1_review.mp4`. Contact sheets (every 2 s): `deliverables/review/verse_v00N_contact.png`.
 
