@@ -90,6 +90,9 @@ Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan o
 
 **Total for verse Shorts v001–v003: $3.27 of the $3.50 cap.**
 
+### Verse Shorts batch 2 (up to $5.00)
+Owner, 2026-12-08: "I approve of up to $5 worth of more verse shorts as well". `episodes/verse/ai/fal.py` cap raised to $8.27 ($3.27 spent + $5.00). Batch 2 starts with v004–v006 after an independent editorial review; nothing is spent on a script that fails review.
+
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
