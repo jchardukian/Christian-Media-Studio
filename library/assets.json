@@ -3021,14 +3021,13 @@
    "characters": [
     "jesus"
    ],
-   "note": "Jesus seen from behind teaching a hillside crowd (clip). Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
    "aspect": "9:16",
    "image": "episodes/ep002/ai/img/q4.png",
    "clip": "episodes/ep002/ai/clip/q4.mp4",
    "origin": "ep002",
    "used_in": [
-    "ep002",
-    "verse-v002"
+    "ep002"
    ]
   },
   "q5": {
@@ -3553,6 +3552,30 @@
    "origin": "verse-v003",
    "used_in": [
     "verse-v003"
+   ]
+  },
+  "vs_b1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "teaching",
+    "crowd",
+    "hillside",
+    "galilee",
+    "lake",
+    "morning"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "clip; Jesus seen from behind (lower left), seated crowd on a terraced hillside above the lake, morning",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b1.png",
+   "clip": "episodes/verse/ai/clip/b1.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
    ]
   }
  },

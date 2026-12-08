@@ -1,7 +1,7 @@
 {
  "cap": 3.5,
- "total": 3.06,
- "reserved": 0.21,
+ "total": 3.27,
+ "reserved": 0.0,
  "items": [
   {
    "kind": "image",
@@ -220,6 +220,15 @@
    ],
    "cost": 0.08,
    "time": "2026-12-08T00:12:12Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "b1.mp4",
+   "tag": "b1",
+   "request_id": "01a252fe-8e05-74f1-9b46-d5d0e6c8763d",
+   "cost": 0.21,
+   "time": "2026-12-08T00:13:29Z"
   }
  ]
 }

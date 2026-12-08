@@ -104,9 +104,11 @@ Checked on 2026-12-07 before sending to the owner.
 - c1 (athlete on the field): painted white border; cropped off (`ai/deborder.py`). c4 (locker room): blank cream band above the lockers and a paper wash at the bottom; cropped, and the clip's camera starts further in (1.07x) to hide the last 2.6% of wash.
 - a1 (exiles at Babylon's gate): they take small steps, so it plays forward only (never reversed) and ends at 4.6 s; a2 starts there, so the first 10 s stay all clips.
 - v003 athlete: plain dark-blue jersey, no team, brand, league logo, number or lettering; cleats and lockers carry no logos or signs.
-- Jesus appears only in v002's hook clip (library clip ep002 `q4`, mirrored), seen from behind on a hillside. The crowd's edge figures are cut by the frame, as in any crowd shot.
+- Jesus appears only in v002's hook clip `b1` (new 2026-12-08, replacing the reused ep002 `q4`; owner-approved swap): a cool-morning, high over-the-shoulder view, Jesus in the lower left seen completely from behind (only the back of his head; checked in every frame of the clip, he never turns), a seated crowd on terraced hillside above the Sea of Galilee. It is visibly different from ep002's golden-hour `q4` (Jesus standing mid-frame, crowd standing in the foreground, village and olive hills). The crowd's edge figures are cut by the frame, as in any crowd shot.
 - No extra or duplicated main characters, no garbled text (Paul's scroll shows only small illegible script marks), no smoke or vapour artifacts. The stadium floodlights have a painted glow, not drifting smoke.
 
-**Library.** New assets recorded as `vs_a1`…`vs_c4` in `library/assets.json` (story moments marked `story`). Reused: ep002 Short clip `q4` (Jesus teaching a hillside crowd), mirrored. `library/lib.py` can't compute a cooldown for "verse-" IDs; by episode count ep002 + 4 would be ep006, so check the posting order if this matters.
+**Library.** New assets recorded as `vs_a1`…`vs_c4` in `library/assets.json` (story moments marked `story`). The new v002 hook is `vs_b1` (figure class). No library clip is reused: v1 of v002 reused ep002's `q4`, and that use was undone when `b1` replaced it on 2026-12-08, so no cooldown question remains.
 
-**Spend:** $2.98 of the $3.50 cap (11 pictures × $0.08 = $0.88, including one re-frame; 10 Kling 2.5 Turbo Standard clips × $0.21 = $2.10). Ledger: `ai/ledger.json`.
+**Spend:** $3.27 of the $3.50 cap (12 pictures × $0.08 = $0.96, including one re-frame; 11 Kling 2.5 Turbo Standard clips × $0.21 = $2.31). The first build cost $2.98; the v002 hook swap on 2026-12-08 added $0.29 (1 picture + 1 clip). Ledger: `ai/ledger.json`.
+
+**v002 re-render (2026-12-08, new hook):** 38.9 s, −14.4 LUFS, 0 decode errors, no freezes, motion audit 0 violations (all three Shorts), scripture 8 OK, final-mix ASR 100/101 ("most quoted" only). SHA256 prefix c8e1667bf0ce.
