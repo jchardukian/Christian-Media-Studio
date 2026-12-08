@@ -58,3 +58,28 @@ def _drop(lst, gone, move=None):
 SHORT1 = _drop(SHORT1, {'q2'}, {'q3': 3.99})
 SHORT2 = _drop(SHORT2, {'k4'}, {'k5': 16.77})
 SHORT3 = _drop(SHORT3, {'j2', 'j4'})
+
+# ---- Extra Shorts (draft, 2026-12-08): $0 re-cuts. Narration re-cut from existing sentences (tools/recut_narration.py);
+# every shot re-uses an approved long-form clip/picture, re-framed 9:16 by VCROP (centre x, zoom, centre y of the crop).
+# Shot ids are new, so each carries its source clip's QC trims and never-backward flags here (build_track.py reads X_*).
+VCROP, X_CLIPMAX, X_CLIPSTART, X_CLIPFIRST, X_NOPP = {}, {}, {}, set(), set()
+def RX(sid, t, lib, x=.5, z=1.0, y=.5, nopp=False, clipmax=None, first=False):
+    VCROP[sid] = (x, z, y)
+    if nopp: X_NOPP.add(sid)
+    if clipmax: X_CLIPMAX[sid] = clipmax
+    if first: X_CLIPFIRST.add(sid)
+    return (sid, t, 'reuse:' + lib, [], '', None)
+SHORT4 = [   # Elena: six months of the same prayer -> prays the psalm, no longer alone
+ RX('4a', 0.0, 'e1', x=.50),                         # praying at her bedside with her phone
+ RX('4b', 3.8, 'e2', x=.43),                         # the photo of her and her son
+ RX('4c', 8.94, 'e3', x=.30),                        # checks her phone in bed one more time
+ RX('4d', 13.9, 'e4', x=.45),                        # still: nothing; she reaches to turn off the lamp
+ RX('4e', 16.84, 'r1', x=.58),                       # praying over an open Bible
+ RX('4f', 21.5, 'r2', x=.48),                        # still: the open Bible by the lamp (card: Psalm 13:1)
+ RX('4g', 24.9, 'r3', x=.50),                        # eyes closed, at peace (card: Psalm 13:5)
+ RX('4h', 30.14, 'r4', x=.62),                       # still: the quiet phone on the nightstand
+ RX('4i', 32.3, 'x8', x=.45, nopp=True),            # friends arrive: Elena hugs her friend at the door (never backward)
+ RX('4i2', 35.3, 'r5', x=.20),                      # Thursday: her friend holds Elena's hand in prayer at the table
+ RX('4j', 38.4, 'z1', x=.38, nopp=True, first=True), # morning on the porch (a bird flies: never backward)
+ RX('4k', 45.92, 'm3', x=.62),                       # morning: Elena waters the herbs in a sunny kitchen
+]

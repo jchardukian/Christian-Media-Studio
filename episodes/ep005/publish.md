@@ -105,3 +105,20 @@ A/B alternatives: "Is It a Sin to Doubt God?"; "\"Help My Unbelief\": What the B
 All posts: YouTube category Education (27), not made for kids, AI-generated/altered content: Yes. TikTok AI-generated label on.
 
 **Owner steps in YouTube Studio once the long-form is live:** pick the uploaded thumbnail `deliverables/thumbnails/v6/thumb_doubt.jpg` (Sophie, "Is doubt a sin?"; or an auto frame showing Sophie with her phone or Thomas kneeling, not a scripture card), pin the poll comment, upload the SRT, add tags, add the help paragraph and helplines after checking each number, and set each Short's related video to the long-form.
+
+## Extra Shorts (draft, not approved)
+Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `shortN.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix and end card as Shorts 1–3. Not scheduled (owner: nothing past Jan 9 until the weekly review); the owner decides whether they post. The minor safeguards above hold in Short 5 (Sophie chest-up in her bedroom; the youth leader only with the group present; her mom at home).
+
+### Short 4 (extra)
+**Title:** Even John the Baptist Had a Question for Jesus #shorts
+(Alternative: "John the Baptist's Question From Prison")
+**Description:** From prison, John the Baptist sent his disciples to ask, "Are you he who comes, or should we look for another?" (Matthew 11:3). Whether he asked for himself or for his disciples is debated. Either way, Jesus didn't scold him: "the blind receive their sight, the lame walk" (11:5), and "among those who are born of women there has not arisen anyone greater than John the Baptizer" (11:11). Is doubt a sin? Full video on the channel. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** Even John the Baptist had a question for Jesus. #bible #jesus #johnthebaptist #faith #doubt #christiantiktok
+
+### Short 5 (extra)
+**Title:** At 2 a.m. She Typed: "What If None of It Is True?" #shorts
+(Alternative: "Is It a Sin to Even Ask?")
+**Description:** Sophie (an illustrative character, 16) types the question she'd never ask out loud at church, then wonders if it's a sin to even ask. She told her youth leader, who'd had questions too, and later her mom. Now a few of them read John together, and most nights she prays, "I believe. Help my unbelief!" (Mark 9:24). Is doubt a sin? Full video on the channel. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services. More helplines: Crisis Text Line (text HOME to 741741 US, CONNECT to 686868 Canada; Shout: text SHOUT to 85258 UK) · UK Childline 0800 1111 · Samaritans 116 123 · Kids Help Phone 1-800-668-6868 · Kids Helpline (AU) 1800 55 1800. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** At 2 a.m. she typed: what if none of it is true? #bible #faith #doubt #christiantiktok
+
+**Pinned comment (Shorts 4–5):** the same as Shorts 1–3.

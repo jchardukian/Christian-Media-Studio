@@ -46,3 +46,36 @@ SHORT3 = [   # 3 things to do when you doubt your faith
  Q('g5', 29.07, 'x2', [R_S], f"Afternoon at the kitchen table: {SOPHIE} reads an open Bible slowly with a pencil in her hand; only faint illegible marks, no readable text. Framed from mid-chest up.",
    "She reads slowly and turns a page; she writes a small note."),
 ]
+
+# ---- Extra Shorts (draft, 2026-12-08): $0 re-cuts. Narration re-cut from existing sentences (tools/recut_narration.py);
+# every shot re-uses an approved long-form clip/picture, re-framed 9:16 by VCROP (centre x, zoom, centre y of the crop).
+# Shot ids are new, so each carries its source clip's QC trims and never-backward flags here (build_track.py reads X_*).
+VCROP, X_CLIPMAX, X_CLIPSTART, X_CLIPFIRST, X_NOPP = {}, {}, {}, set(), set()
+def RX(sid, t, lib, x=.5, z=1.0, y=.5, nopp=False, clipmax=None, first=False):
+    VCROP[sid] = (x, z, y)
+    if nopp: X_NOPP.add(sid)
+    if clipmax: X_CLIPMAX[sid] = clipmax
+    if first: X_CLIPFIRST.add(sid)
+    return (sid, t, 'reuse:' + lib, [], '', None)
+SHORT4 = [   # Even John the Baptist sent Jesus a question (Matthew 11:3-11)
+ RX('5a', 0.0, 'j1', x=.20),                         # John at the prison bars, speaking to his disciples
+ RX('5b', 3.39, 'ps1', x=.43),                       # night window with a lamp (card: Matthew 11:3)
+ RX('5c', 9.21, 'j1', x=.80),                        # the two disciples at the bars, listening ("for his disciples' sake")
+ RX('5c2', 13.4, 'j2', x=.50),                       # still: John alone in the cell, looking up ("his own honest question")
+ RX('5d', 16.3, 'j3', x=.69),                        # John's disciples before Jesus (his back/edge only; crop keeps his head out)
+ RX('5e', 19.03, 'j4', x=.43, nopp=True),            # "the lame walk" (card: Matthew 11:5)
+ RX('5f', 25.13, 'j5', x=.50, nopp=True),            # "as they left": the disciples walk away
+ RX('5g', 29.8, 'ep002.h1', x=.43),                  # Jesus, seen from behind, speaks to the crowd (card: Matthew 11:11); library reuse, mirrored
+ RX('5h', 33.91, 'e1', x=.45, nopp=True),            # a small lamp flame: "Is doubt a sin?"
+]
+SHORT5 = [   # Sophie's 2 a.m. question -> told her leader, her mom, reads John with friends (minor safeguards as in the long-form)
+ RX('6a', 0.0, 'p1', x=.43, z=1.25, y=.25),          # bedroom at night, chest-up (ZOOM rule for p1)
+ RX('6b', 5.0, 'p2', x=.50),                         # her hands and the phone (no readable screen)
+ RX('6c', 10.96, 'p4', x=.40, z=1.3, y=.2),          # looking up, chest-up: "Is it a sin to even ask?"
+ RX('6d', 13.37, 'r1', x=.62),                       # youth group: other teens on the couch, Sophie and the leader
+ RX('6e', 17.6, 'r2', x=.40),                        # Sophie tells her youth leader (group in the room)
+ RX('6f', 24.35, 'r3', x=.42),                       # still: Sophie and her mom hug in the kitchen
+ RX('6g', 27.0, 'r4', x=.40),                        # a few of them read John together
+ RX('6h', 31.54, 'r5', x=.45, z=1.3, y=.25, nopp=True),  # she prays with her Bible (card: Mark 9:24, shown only)
+ RX('6i', 34.91, 'e2', x=.55),                       # a reed by the river at sunrise
+]

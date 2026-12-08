@@ -1,4 +1,4 @@
-// ep005 "You pick the next story" end card: 2 thumbnails with numbers (1 Completely alone?, 2 Still waiting on God?; approval doc poll). node endcard.js long|short
+// ep005 "You pick the next story" end card: 2 thumbnails with numbers (1 Completely alone?, 2 Still waiting on God?; approval doc poll). node endcard.js long|short [background.png out.mp4] (the optional pair re-uses this card for another episode's extra Shorts)
 const { chromium } = require(require('path').join(require('child_process').execSync('npm root -g').toString().trim(), 'playwright'));
 const { spawn } = require('child_process'); const path = require('path'), fs = require('fs');
 const R = path.resolve(__dirname, '../../..'); const mode = process.argv[2];
@@ -10,7 +10,7 @@ const thumbs = ['thumb_alone', 'thumb_waiting'].map(t => 'file://' + path.join(R
 const html = `<html><head><style>
 @font-face{font-family:N;src:url("${F('Nunito[wght].ttf')}")} @font-face{font-family:Fr;src:url("${F('Fraunces[SOFT,WONK,opsz,wght].ttf')}")}
 body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:#0b1022}
-.bg{position:absolute;inset:-40px;background:url("file://${path.join(__dirname, 'out', 'end_bg_' + mode + '.png')}") center/cover;filter:blur(18px) brightness(.45);animation:fi 1s ease both}
+.bg{position:absolute;inset:-40px;background:url("file://${process.argv[3] ? path.resolve(process.argv[3]) : path.join(__dirname, 'out', 'end_bg_' + mode + '.png')}") center/cover;filter:blur(18px) brightness(.45);animation:fi 1s ease both}
 h1{position:absolute;top:${headY}px;width:100%;text-align:center;margin:0;font:800 ${mode === 'long' ? 78 : 84}px Fr;color:#fbf3e4;text-shadow:0 4px 18px rgba(0,0,0,.6);animation:up .8s .3s ease both;line-height:1.08}
 h1 span{color:#f2c14e}
 .g{position:absolute;left:${mode === 'long' ? (W - 2 * tw - gap) / 2 : (W - tw) / 2}px;top:${top}px;display:grid;grid-template-columns:${mode === 'long' ? `${tw}px ${tw}px` : `${tw}px`};gap:${gap}px}
@@ -26,10 +26,10 @@ p b{color:#f2c14e}
 <div class="g">${thumbs.map((t, i) => `<div class="c" style="animation-delay:${0.9 + i * 0.45}s"><img src="${t}"><div class="n">${i + 1}</div></div>`).join('')}</div>
 <p>Comment <b>1 or 2</b> below</p></body></html>`;
 (async () => {
-  const f = path.join(__dirname, 'out', `_end_${mode}.html`); fs.writeFileSync(f, html);
+  const f = process.argv[4] ? path.resolve(process.argv[4]) + '.html' : path.join(__dirname, 'out', `_end_${mode}.html`); fs.writeFileSync(f, html);
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: W, height: H } });
   await p.goto('file://' + f); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
-  const out = path.join(__dirname, 'out', `endcard_${mode}.mp4`);
+  const out = process.argv[4] ? path.resolve(process.argv[4]) : path.join(__dirname, 'out', `endcard_${mode}.mp4`);
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let i = 0; i < Math.round(DUR * 30); i++) {
     await p.evaluate(t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }), i / 30 * 1000);

@@ -3,7 +3,9 @@
 (mirrored), 0.5 s cross-dissolves between scenes. usage: build_track.py [--only SCENE ...] [--final]"""
 import json, math, pathlib, subprocess, sys
 from shots import SHOTS
+import re as _re, shots_short as _ss
 from shots_short import SHORT1, SHORT2, SHORT3
+SHORTS = {int(k[5:]): v for k, v in vars(_ss).items() if _re.fullmatch(r'SHORT\d+', k)}   # Shorts 1-3 plus any extra Shorts (re-cuts)
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
 B = ROOT / 'episodes/ep005/build'; LIB = ROOT / 'episodes/ep001/ai'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
 FPS, XF, W, H = 30, 0.5, 1920, 1080
@@ -19,7 +21,7 @@ A = {sc: start[sc] + (0.6 if sc in V5SC else 0.0) for sc in order}          # wh
 segend = {sc: (A[order[i + 1]] + XF if i < len(order) - 1 else END) for i, sc in enumerate(order)}
 
 # shots per scene, with resolved sources
-byid = {s[0]: s for s in SHOTS + SHORT1 + SHORT2 + SHORT3}
+byid = {s[0]: s for s in SHOTS + [x for n in sorted(SHORTS) for x in SHORTS[n]]}
 def src(sid):
     s = byid[sid]; k = s[2]
     if k.startswith('reuse:'):
@@ -45,6 +47,10 @@ CLIPMAX = {'n7': 1.35, 'e6': 2.1, 'x1': 2.0, 'q3': 3.0, 'g1': 2.03}   # QC trims
 CLIPSTART = {}
 CLIPFIRST = {'f1', 'n6', 'e6'}   # play the clip before any hold, so no still run tops 5 s
 NOPP = {'u3', 'f1', 'j4', 'j5', 'x4', 'e6', 'r5', 'e1', 'k2'}   # kneeling/walking/opening/closing/flame steadying: never played backward
+# extra Shorts re-use long-form clips under their own shot ids: they carry the source clip's QC trims (shots_short.X_*),
+# and VCROP re-frames a 16:9 clip as 9:16 (centre x, zoom, centre y) before the vertical scale
+CLIPMAX.update(getattr(_ss, 'X_CLIPMAX', {})); CLIPSTART.update(getattr(_ss, 'X_CLIPSTART', {})); CLIPFIRST |= getattr(_ss, 'X_CLIPFIRST', set()); NOPP |= getattr(_ss, 'X_NOPP', set())
+VCROP = getattr(_ss, 'VCROP', {})
 # minor-character safeguard (approval doc): Sophie's bedroom shots are framed from the chest up: a fixed crop (zoom, centre x, y)
 ZOOM = {'p1': (1.3, .5, .22), 'p4': (1.35, .45, .2), 'y1': (1.4, .55, .25), 'r5': (1.3, .45, .25), 'g1': (1.35, .5, .45), 'g2': (1.35, .5, .42),
         'g3': (1.25, .5, .35), 'g5': (1.2, .5, .3),
@@ -67,7 +73,9 @@ def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
     BW, BH = 2 * W, 2 * H
     zc = ''
     if sid in ZOOM: z, zx, zy = ZOOM[sid]; zc = f'crop=iw/{z}:ih/{z}:(iw-iw/{z})*{zx}:(ih-ih/{z})*{zy},'
-    big = zc + f'scale={BW}:{BH}:force_original_aspect_ratio=increase:flags=lanczos,crop={BW}:{BH},setsar=1,fps=30' + flip
+    vc = ''
+    if sid in VCROP: vx, vz, vy = VCROP[sid]; vc = f'crop=ih*9/16/{vz}:ih/{vz}:(iw-ih*9/16/{vz})*{vx}:(ih-ih/{vz})*{vy},'
+    big = vc + zc + f'scale={BW}:{BH}:force_original_aspect_ratio=increase:flags=lanczos,crop={BW}:{BH},setsar=1,fps=30' + flip
     if clip is not None:
         ss = CLIPSTART.get(sid, 0.0); cd0 = min(dur(clip) - ss, CLIPMAX.get(sid, 99)); pp = sid not in NOPP and d > cd0 + 0.04
         cd = min((4 if sid in PPLOOP else 2) * cd0 if pp else cd0, d); hold = max(0.0, d - cd)

@@ -47,3 +47,36 @@ MOTION = {
 }
 SHORT1 = [(s[0], s[1], 'clip', s[3], s[4], MOTION[s[0]]) if s[0] in MOTION else s for s in SHORT1]
 SHORT2 = [(s[0], s[1], 'clip', s[3], s[4], MOTION[s[0]]) if s[0] in MOTION else s for s in SHORT2]
+
+# ---- Extra Shorts (draft, 2026-12-08): $0 re-cuts. Narration re-cut from existing sentences (tools/recut_narration.py);
+# every shot re-uses an approved long-form clip/picture, re-framed 9:16 by VCROP (centre x, zoom, centre y of the crop).
+# Shot ids are new, so each carries its source clip's QC trims and never-backward flags here (build_track.py reads X_*).
+VCROP, X_CLIPMAX, X_CLIPSTART, X_CLIPFIRST, X_NOPP = {}, {}, {}, set(), set()
+def RX(sid, t, lib, x=.5, z=1.0, y=.5, nopp=False, clipmax=None, first=False):
+    VCROP[sid] = (x, z, y)
+    if nopp: X_NOPP.add(sid)
+    if clipmax: X_CLIPMAX[sid] = clipmax
+    if first: X_CLIPFIRST.add(sid)
+    return (sid, t, 'reuse:' + lib, [], '', None)
+SHORT3 = [   # Worry asks you to live every day at once (Matthew 6:34)
+ RX('3a', 0.0, 'p4', x=.28),                         # Maya on the balcony at night under the stars
+ RX('3b', 5.56, 'w2', x=.56, nopp=True),             # travellers on a road at sunrise (card: Matthew 6:34)
+ RX('3c', 10.6, 'w1', x=.48),                        # still: Jesus and the disciples on the road, from behind
+ RX('3d', 13.0, 'w4', x=.50),                        # Maya, tired, on the landing with her bags
+ RX('3e', 16.3, 'w3', x=.50, nopp=True, clipmax=3.3),  # carrying every bag up the stairs (QC trim: head leaves frame)
+ RX('3f', 20.6, 'p5', x=.62, nopp=True, clipmax=3.5),  # one bag, one step at a time (QC trim: face drift)
+ RX('3g', 23.68, 'r3', x=.48, clipmax=2.9),          # praying over her list (QC trim: breath vapour starts ~3.2 s)
+ RX('3h', 29.17, 'r5', x=.52),                       # asleep at last
+]
+SHORT4 = [   # Worry assumes no one is paying attention (Matthew 6:26)
+ RX('4a', 0.0, 'm2', x=.45),                         # Maya awake in bed
+ RX('4b', 2.9, 'c1', x=.43),                         # Jesus, from behind, teaching the crowd
+ RX('4c', 5.37, 'b1', x=.50, nopp=True),             # birds over the lake (card: Matthew 6:26)
+ RX('4d', 10.4, 'b2', x=.46),                        # still: Jesus, from behind, points to the birds
+ RX('4e', 14.0, 'c6', x=.50),                        # the listening crowd: "Aren't you of much more value than they?"
+ RX('4f', 15.70, 'm5', x=.50, nopp=True),            # Maya walks a hospital corridor at night
+ RX('4g', 20.6, 'b4', x=.45),                        # a sparrow searching for food among rocks
+ RX('4h', 23.5, 'b6', x=.45),                        # still: Maya with coffee, sparrows on the sill
+ RX('4i', 26.5, 'a5', x=.40, clipmax=2.3),           # Maya at peace at her table (QC trim: vapour)
+ RX('4j', 28.98, 'f1', x=.62, nopp=True),            # a mother and child among the wildflowers
+]

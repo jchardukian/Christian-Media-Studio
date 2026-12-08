@@ -112,3 +112,13 @@ All posts: YouTube category Education (27), not made for kids, AI-generated/alte
 
 ## 2026-12-07: release moved earlier (owner cadence rule)
 Owner: never two days in a row without a post ("either every day or every other day"); approved the new calendar with "Yes for all". All 7 posts were moved 2 days earlier (Shorts every other day from Dec 20), and the long-form was also added to TikTok (Dec 18, 7 PM). Times are unchanged. The Dec 18 live check (4:23 PM) and the cleanup check (now Dec 27, 9:13 AM) were updated to the new dates and the 8th post.
+
+## Extra Shorts (draft, not approved)
+Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `short4.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix and end card as Shorts 1–3. Not scheduled; the owner decides whether it posts.
+
+### Short 4 (extra)
+**Title:** She Prayed the Same Prayer Every Night for 6 Months #shorts
+(Alternative: "When Your Prayer Feels Unanswered, Try This Psalm")
+**Description:** Every night, Elena (an illustrative character) prays for her son, and checks her phone one more time. One night she prays the psalm instead: "How long, LORD?" and "I trust in your loving kindness" (Psalm 13:1, 13:5). Her phone is still quiet, but she isn't praying alone anymore. Full video on unanswered prayer on the channel. If you're in crisis: call or text 988 (US) or contact local emergency services; please also talk to a doctor or licensed counselor, alongside a pastor or priest. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** The same prayer, every night, for six months. Then she prayed the psalm. #bible #prayer #psalms #unansweredprayer #faith #christiantiktok
+**Pinned comment:** the same as Shorts 1–3.

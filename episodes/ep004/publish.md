@@ -90,3 +90,13 @@ A/B alternatives: "Failing at the Same Sin Again? What the Bible Says"; "Same Fa
 All posts: YouTube category Education (27), not made for kids, AI-generated/altered content: Yes. TikTok AI-generated label on.
 
 **Owner steps in YouTube Studio once the long-form is live:** pick the auto thumbnail frame that shows the emotional problem best (for example Marcus at the fridge note or Peter weeping), not a scripture card, pin the poll comment, upload the SRT, add tags, and set each Short's related video to the long-form.
+
+## Extra Shorts (draft, not approved)
+Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `short4.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix and end card as Shorts 1–3. Not scheduled; the owner decides whether it posts. Timely in early January (the story starts on January 1).
+
+### Short 4 (extra)
+**Title:** He Promised "No More Yelling." By January 9th, He'd Failed #shorts
+(Alternative: "Already Broke Your New Year's Resolution? Read This")
+**Description:** On January 1, Marcus (an illustrative character) wrote a promise on the fridge. By the ninth he had snapped at his kids twice. The next time, he went back that same night and said sorry, and added a second line to the note: start again tomorrow. "His mercies don't fail. They are new every morning" (Lamentations 3:22–23). Full video on the channel. If you're struggling with an addiction, or anger that's hurting your family, please talk to a doctor or counselor as well as a pastor or priest. If you live with someone whose anger makes you feel unsafe, forgiving them never means staying in harm's way. If anyone is in danger, contact local emergency services. US: Childhelp 1-800-422-4453 · 988. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** Failed your New Year's promise already? His mercies are new every morning. #bible #faith #newyear #lamentations #christiantiktok
+**Pinned comment:** the same as Shorts 1–3.

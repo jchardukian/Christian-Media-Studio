@@ -100,3 +100,18 @@ A bug in the overlay's `line()` helper hid every timed text line once it had bee
 - The old `ep002_longform_poll.mp4` stays in R2 until the Dec 17 cleanup, which deletes all `ep002_*` objects.
 - Review copy: `deliverables/review/videos/ep002_longform_v3_review.mp4` (720p).
 - The ep002 Shorts were checked and don't use `line()`; all their text appears.
+
+## Extra Shorts (draft, not approved)
+Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `shortN.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix and end card as Shorts 1–2. Not scheduled; the owner decides whether they post. QC notes are in the "Extra Shorts QC" list below.
+
+### Short 3 (extra)
+**Title:** Jesus' Most Practical Line About Worry #shorts
+(Alternative: "Worry Asks You to Live Every Day at Once")
+**Description:** "Don't be anxious for tomorrow, for tomorrow will be anxious for itself. Each day's own evil is sufficient" (Matthew 6:34). Worry makes you carry tomorrow's trouble today, on top of today's. Jesus asks you to carry one day at a time. Maya is an illustrative character. Full story on the channel. If worry has become constant, talk to a doctor or counselor too. If you are in crisis, call or text 988 (US) or contact local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** Worry asks you to live every day at once. Jesus invites you to live one. #bible #jesus #worry #anxiety #faith #christiantiktok
+
+### Short 4 (extra)
+**Title:** Worry Assumes No One Is Paying Attention #shorts
+(Alternative: "Jesus Pointed at the Birds. Here's Why")
+**Description:** "See the birds of the sky… Your heavenly Father feeds them. Aren't you of much more value than they?" (Matthew 6:26). Jesus doesn't say nothing hard will ever happen; birds still have to search for food. His point is about value. Full story on the channel. If worry has become constant, talk to a doctor or counselor too. If you are in crisis, call or text 988 (US) or contact local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**TikTok caption:** Worry assumes no one is paying attention. Jesus says someone is. #bible #jesus #worry #anxiety #faith #christiantiktok

@@ -25,10 +25,11 @@
   }
   const headline = (p, text, y, size = 84, color = '#fbf3e4') => S.title(p, { text, x: 540, y, size, maxW: 940, color });
   // scripture cards of one scene (a beat may hold several): each shows from just before its words until the next starts
+  // (list entries: [beat id, card index, reference, sentence index, start offset, optional end offset after the sentence (default 1.0)])
   function cards(root, sent, list, D) {
     const dim = el('rect', { x: -10, y: -10, width: 1100, height: 1940, fill: '#0b1022', opacity: 0 }, root);
     const len = (bid, si) => { const x = beats.find(b => b.id === bid).sentences[si]; return x.end - x.start; };
-    const cs = list.map(([bid, k, pretty, si, off], i) => ({ t0: sent(bid, si, off || -0.25), e: sent(bid, si, len(bid, si) + 1.0), c: S.scriptureCard(root, { text: beats.find(b => b.id === bid).cards[k].text, pretty, x: 540, y: 900, w: 960, size: 58 }) }));
+    const cs = list.map(([bid, k, pretty, si, off, eo]) => ({ t0: sent(bid, si, off || -0.25), e: sent(bid, si, len(bid, si) + (eo === undefined ? 1.0 : eo)), c: S.scriptureCard(root, { text: beats.find(b => b.id === bid).cards[k].text, pretty, x: 540, y: 900, w: 960, size: 58 }) }));
     cs.forEach((x, i) => { x.t1 = Math.min(x.e, i + 1 < cs.length ? cs[i + 1].t0 - 0.05 : D - 0.15, D - 0.15); });
     return u => {
       let on = false;

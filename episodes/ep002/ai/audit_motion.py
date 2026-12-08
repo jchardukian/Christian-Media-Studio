@@ -24,7 +24,7 @@ def timeline(which):
         segend = {sc: (A[order[i + 1]] + 0.4 if i < len(order) - 1 else T['duration']) for i, sc in enumerate(order)}
         sc_of = lambda t: max((sc for sc in order if A[sc] <= t + 0.2), key=lambda sc: A[sc])
         plan = {sc: [] for sc in order}
-        for s in (SHORT1 if which == '1' else SHORT2): plan[sc_of(s[1])].append(s)
+        for s in bt.SHORTS[int(which)]: plan[sc_of(s[1])].append(s)
     out = []
     for sc in order:
         sh = plan[sc]
