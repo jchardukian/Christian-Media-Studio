@@ -14,7 +14,7 @@
 
 Review copies: `deliverables/review/videos/ep005_*_v1_review.mp4` (the long-form copy is 720p).
 
-**Spend:** $17.13 (75 pictures $6.00, 53 five-second clips $11.13; 2 picture requests that failed locally before sending cost $0) of the $20.00 cap (`ai/ledger.json`).
+**Spend:** $18.53 (82 pictures $6.56, 57 five-second clips $11.97; 2 picture requests that failed locally before sending cost $0; includes the $1.40 mom fix below) of the $20.00 cap (`ai/ledger.json`).
 
 ## QC (v1, 2026-12-07)
 - `ai/audit_motion.py` passes on all four videos: the first 10 s are animated clips only, and no still stays on screen over 5 s after that. Animation share: long-form 81%; Shorts 100%, 100% and 97% (a 1 s hold in g4).
@@ -25,7 +25,7 @@ Review copies: `deliverables/review/videos/ep005_*_v1_review.mp4` (the long-form
 - Master SHA256 prefixes: long-form `5b04a0fc4e8e`, Short 1 `01e473113a9b`, Short 2 `a84697b73687`, Short 3 `f3622aca01ca`.
 - Narration matches the script (speech recognition 899/903 words; the 4 differences are recogniser spellings: "we'll"/"will", "receive"/"received", "two"/"2", "psalm-writer" split). Shorts 99–100%. `tools/scripture.py` verifies every on-screen quotation verbatim against the WEB.
 - End card: 2 choices ("Completely alone?", "Still waiting on God?"); the voice line says "Pick one of these two and comment the number below" (long-form) and "Comment 1 or 2" (Shorts), confirmed by speech recognition (`tools/end_audio.py`).
-- For the owner to look at: in the clinic shots (w4, Short 3) Sophie's mom reads quite young.
+- Mom fix (2026-12-08, owner rule: fix cheap flaws): in v1 Sophie's mom read as a teen or a sister. A new reference sheet (`ai/img/R_mom.png`: mid-forties, grey at the temples, smile lines, camel cardigan) and edits of the existing frames changed only her in w4, w5, r3, r4 and Short 3's g4; Sophie and everyone else are unchanged (originals in `ai/img/raw/*_oldmom.png`). r4's first edit changed the youth leader instead, so it was redone ($0.08). w4, w5, r4 and g4 were re-animated (r3 is a still). Every new frame checked: no extra people, no faces at the frame edge, no text. Cost $1.40 (7 pictures, 4 clips). Long-form and Short 3 rebuilt; Shorts 1 and 2 do not show her.
 - Helplines in the descriptions are NOT yet verified: check each number before publishing.
 
 ## Long-form
