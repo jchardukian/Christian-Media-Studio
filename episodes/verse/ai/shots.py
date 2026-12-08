@@ -1,4 +1,4 @@
-"""Verse in Context Shorts v001-v003 (9:16). Shot list: (id, cut time s on build/v00N_narration_timings.json, kind, refs,
+"""Verse in Context Shorts v001-v006 (9:16). Shot list: (id, cut time s on build/v00N_narration_timings.json, kind, refs,
 picture prompt, clip prompt). kind 'clip' = new nano-banana-2 picture ($0.08) + 5 s Kling 2.5 Turbo Standard clip ($0.21);
 'reuse:epNNN.ID' = a generic library clip (ambient/figure class, never a story moment), mirrored for variety (v1 of v002
 used ep002 q4 as its hook; replaced 2026-12-08 by a new b1, owner-approved, so no library clip is reused now).
@@ -76,4 +76,77 @@ V3 = [   # Philippians 4:13
    "person, fully inside the frame. No logos, no text, no numbers anywhere.",
    "He breathes in slowly, his shoulders relax and a calm, content smile appears; the overhead light glows softly."),
 ]
-ALL = {'1': V1, '2': V2, '3': V3}
+
+# ---- Batch 2 (2026-12-08), after the independent review (docs/editorial-review-verse-004-006-independent.md): 4 moving
+# clips per Short and no stills; review shot replacements applied. House rules: no smoke, mist, steam or breath vapour;
+# no on-image text; nobody cut by the frame edge; exactly the people named; Jesus only from behind, small and far away.
+MODERN = (" Present day, a plain modest home: no logos, no brands, no readable text or writing anywhere (cards and papers are "
+          "blank or show only soft illegible marks).")
+ROMAN = " First-century Roman world: historically plausible clothing and architecture, no modern objects."
+V4 = [   # Matthew 18:20
+ C('d1', 0.0, [], "Night in a small, warm present-day kitchen lit by one pendant lamp: three adults (a middle-aged man, a young "
+   "woman and an older woman with grey hair) sit close together around a small wooden kitchen table, heads bowed and eyes closed, "
+   "hands folded on the table in prayer; two plain mugs, a closed book with a plain cover. Exactly three people, all fully inside "
+   "the frame and well away from its edges; faces soft and calm." + MODERN,
+   "The three keep their hands folded and still in prayer the whole time, heads bowed; only slow, calm breathing moves their shoulders; the lamp light glows softly. Nobody moves their hands."),
+ C('d2', 8.45, [], "Late afternoon at the doorway of a simple stone house in a first-century Galilean village: two men in plain wool "
+   "tunics and mantles stand face to face in a tense but quiet, serious conversation; the younger man (short black beard, "
+   "brown mantle) stands in the open doorway with his arms folded, the older man (greying beard, blue-grey mantle) stands on the "
+   "step outside with one open hand raised a little, pleading gently. Exactly two people, both fully inside the frame." + GAL,
+   "The older man speaks quietly with a small open-hand gesture; the younger man listens, looks down, and his folded arms loosen slightly; a cloth door curtain stirs."),
+ C('d3', 20.25, ['d2.png', R_PJ], "Soft morning light in the stone courtyard of a first-century Galilean house: the two men from the "
+   "first reference picture (the younger man with a short black beard and brown mantle, the older man with a greying beard and "
+   "blue-grey mantle) sit side by side on a low stone bench with two companions (a white-bearded elder and a young man), all "
+   "four with heads bowed in prayer, the two men's shoulders touching. Far in the background, small, through an open archway, "
+   "Jesus (the figure in the second reference picture: long dark hair, cream robe, terracotta mantle) sits among a few of his "
+   "disciples, seen completely from behind, his face not visible at all. Exactly four people in the foreground, all fully inside "
+   "the frame." + GAL,
+   "The four pray quietly with bowed heads; the older man rests a hand on the younger man's shoulder; leaves of a fig tree stir; the figures far in the background stay still."),
+ C('d4', 28.0, ['d2.png'], "Bright daylight in a first-century Galilean village lane: the same two men as in the reference picture "
+   "(the younger man with a short black beard and brown mantle, the older man with a greying beard and blue-grey mantle) stand "
+   "face to face, reconciled, their right hands joined in a firm, warm handclasp at the middle of the frame, both smiling "
+   "gently; a whitewashed wall and an olive tree behind. Exactly two people, both fully inside the frame, exactly two hands in "
+   "the clasp." + GAL,
+   "The two men hold the handclasp and nod to each other with warm, relieved smiles; olive leaves stir in the breeze."),
+]
+V5 = [   # Romans 8:28
+ C('e1', 0.0, [], "Soft grey morning light at a present-day kitchen table: a woman in her fifties with shoulder-length brown hair "
+   "and a cardigan sits holding an open blank sympathy card with both hands (no writing visible, only soft pale marks), her face "
+   "quiet and sad, eyes lowered; a vase of white lilies and a plain cup on the table beside her. Exactly one person, fully inside "
+   "the frame, face well away from the edges." + MODERN,
+   "She holds the open card still in both hands, reads it, pauses and slowly closes her eyes for a moment; the lily petals barely move. The cup is empty; nothing rises from it, no steam."),
+ C('e2', 8.25, [R_PAUL], f"Bright daylight in a plain room of a first-century house with an open window: {PAUL} stands by the "
+   "window, one hand raised as he dictates a letter, his face earnest; beside him a younger scribe (short dark hair, clean-shaven, "
+   "plain tunic) sits at a low wooden table writing on a sheet of papyrus with a reed pen (only small illegible marks on it). "
+   "Exactly two people, both fully inside the frame." + ROMAN,
+   "Paul speaks slowly with a small gesture of his raised hand; the scribe writes steadily and glances up; sunlight shifts softly through the window."),
+ C('e3', 15.4, ['e1.png'], "After a storm, soft clearing light: the same woman as in the reference picture (fifties, shoulder-length "
+   "brown hair, cardigan) sits on the wooden front steps of a plain present-day house; a friend (a woman in her sixties with short "
+   "grey hair and a green coat) sits close beside her with one hand resting on her shoulder; wet steps, a few fallen leaves and a "
+   "small broken branch on the lawn, the clouds parting behind. Exactly two people, both fully inside the frame." + MODERN,
+   "The friend gently pats the woman's shoulder; the woman leans a little toward her and nods; leaves on the lawn stir in a light breeze."),
+ C('e4', 23.7, [], "Warm daylight in the courtyard kitchen of a first-century house: a father (dark beard, plain tunic, sleeves "
+   "rolled) and his young son (about eight) stand side by side at a wooden table kneading bread dough, the boy watching and "
+   "copying his father's hands, both pressing dough with the heels of their hands; flour on the table, a clay bowl. Exactly two "
+   "people, both fully inside the frame, each with two hands." + ROMAN,
+   "Father and son knead the dough with the same slow rhythm, the boy copying his father's hands and looking up with a small smile."),
+]
+V6 = [   # Psalm 46:10
+ C('f1', 0.0, [], "Dawn over a perfectly calm lake in the hills of ancient Israel: smooth mirror-like water reflecting a soft "
+   "peach and pale-blue sky, tall reeds in the lower foreground, gentle hills on the far shore. Clear air. No people, no animals, "
+   "no boats.",
+   "Tiny ripples spread slowly across the mirror-calm water; the reeds sway very gently; the dawn light brightens slightly."),
+ C('f2', 7.3, [], "Harsh midday light on a wide plain in the ancient Near East: an ancient army marches toward the viewer in tight "
+   "ranks, bronze helmets, round shields and spears, two horse-drawn chariots at the front; drama and scale; a little dry dust at "
+   "the wheels only, clear sky. Soldiers small in the frame, no faces close up, no one cut awkwardly by the frame edge.",
+   "The camera stays fixed. The front ranks march steadily forward at a normal walking pace and their spears bob; the chariot horse steps forward. No flags or banners appear."),
+ C('f3', 11.6, [], "Early morning light spreading over an empty, quiet battlefield on a grassy plain: in the foreground a broken "
+   "wooden bow snapped in two and a shattered spear lying in the grass beside a dented round shield; the plain empty to the "
+   "horizon, the air clear, the last dust already settled. No people.",
+   "Morning sunlight slowly spreads across the grass toward the broken bow; grass blades sway in a light breeze."),
+ C('f4', 23.15, [], "Morning in an ancient walled city of Israel: a clear stream runs through a stone channel between houses; beside "
+   "it a small family group (a grey-bearded father, a mother, a teenage girl and a small boy) stands together, the father lifting "
+   "one hand as they sing, calm and unafraid; sunlight on the stone walls. Exactly four people, all fully inside the frame." + GAL.replace('Galilee', 'Israel'),
+   "The family sings softly together, the father's hand raised; the stream flows and sparkles; the mother puts an arm around the boy."),
+]
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6}

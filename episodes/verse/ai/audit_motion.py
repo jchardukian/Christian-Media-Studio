@@ -12,7 +12,7 @@ def timeline(n):
             if d > 0.04: out.append((t, t + d, k, lab)); t += d
     return out
 bad_total = 0
-for n in (sys.argv[1:] or ['1', '2', '3']):
+for n in (sys.argv[1:] or ['1', '2', '3', '4', '5', '6']):
     tl = timeline(n); bad = []
     hook = [(a, min(b, HOOK), lab) for a, b, k, lab in tl if k == 'still' and a < HOOK - 0.01]
     run = None

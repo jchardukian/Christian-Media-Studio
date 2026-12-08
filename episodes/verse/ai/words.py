@@ -3,7 +3,9 @@
 import json, re, sys, pathlib
 B = pathlib.Path(__file__).resolve().parents[1] / 'build'; n = sys.argv[1]
 HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'^(judge|judged|hypocrite|beam|speck|fruits|humbly|harsh)',
-      '3': r'^(prisoner|content|contentment|christ|strength|strengthens|harder)'}[n]
+      '3': r'^(prisoner|content|contentment|christ|strength|strengthens|harder)',
+      '4': r'^(brother|alone|witnesses|prayer|agree|win)$', '5': r'^(suffering|groan|spirit|weaknesses|good|grieving|christ)$',
+      '6': r'^(loud|war|raged|wars|stop|comfort|frightened|armies)$'}[n]
 W = json.load(open(B / f'v00{n}_words.json'))
 for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip('.,!?:;\'"')))
 json.dump({'words': W}, open(B / f'v00{n}_extra.json', 'w'))

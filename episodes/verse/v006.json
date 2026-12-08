@@ -45,8 +45,14 @@
   {
    "id": "s4",
    "scene": "point",
-   "text": "Many readers hear 'Be still' as 'Stop!', spoken to warring nations, and as calm for God's frightened people. Quiet prayer still fits. But first, it's a call to stop and trust.",
-   "kind": "commentary"
+   "text": "Many readers hear 'Be still' as 'Stop!', said to warring nations, and as comfort for God's frightened people, who sing, [[PSA 46:11|The LORD of Armies is with us.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PSA 46:11",
+     "text": "The LORD of Armies is with us."
+    }
+   ]
   },
   {
    "id": "s5",

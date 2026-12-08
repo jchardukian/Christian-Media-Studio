@@ -113,3 +113,105 @@ Checked on 2026-12-07 before sending to the owner.
 **Spend:** $3.27 of the $3.50 cap (12 pictures × $0.08 = $0.96, including one re-frame; 11 Kling 2.5 Turbo Standard clips × $0.21 = $2.31). The first build cost $2.98; the v002 hook swap on 2026-12-08 added $0.29 (1 picture + 1 clip). Ledger: `ai/ledger.json`.
 
 **v002 re-render (2026-12-08, new hook):** 38.9 s, −14.4 LUFS, 0 decode errors, no freezes, motion audit 0 violations (all three Shorts), scripture 8 OK, final-mix ASR 100/101 ("most quoted" only). SHA256 prefix c8e1667bf0ce.
+
+---
+
+# Batch 2 (draft, not approved for posting): v004–v006
+
+Built 2026-12-08 (v1) after the independent review (`docs/editorial-review-verse-004-006-independent.md`, "Applied" note at its end). **Not approved for posting:** nothing is scheduled, uploaded or sent to Buffer. The owner's rule from 2026-12-08 stands (nothing scheduled past Jan 9 until the weekly review shows what performs). **Release order (the review's):** v006, then v005, then v004.
+
+Files (builds not in git): `episodes/verse/build/v004.mp4`, `v005.mp4`, `v006.mp4` (1080x1920, 30 fps, H.264 + AAC). Review copies: `deliverables/review/videos/verse_v00N_v1_review.mp4`. Contact sheets (every 2 s): `deliverables/review/verse_v00N_contact.png`.
+
+## v006: Psalm 46:10 (post first)
+
+**YouTube title:** 'Be Still' Comes in a Psalm About War #shorts
+(Alternative: "'Be Still, and Know That I Am God': The Psalm Around It #shorts".)
+
+**YouTube description:**
+> "Be still, and know that I am God." It's often read as a call to quiet prayer, but Psalm 46 is loud: nations rage, kingdoms totter, and God "makes wars cease to the end of the earth". Here's the psalm around the verse.
+>
+> Read the context: all of Psalm 46 (a song "by the sons of Korah", 46:1). The Hebrew behind "Be still" can mean "let go" or "stop"; some translations render it "Cease striving" or "Stop fighting". Readers hear it both as a command to the warring nations and as comfort for God's frightened people. The psalm doesn't say what occasion it was written for.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Psalm46 #BeStill #VerseInContext #Christian
+
+**TikTok caption:** "Be still, and know that I am God" comes in a psalm about war. Here's the psalm around it. #Bible #Psalm46 #BeStill #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+## v005: Romans 8:28 (post second)
+
+**YouTube title:** Romans 8:28 Was Written Next to Suffering #shorts
+(Alternative: "What Paul Meant by 'All Things Work Together for Good' #shorts".)
+
+**YouTube description:**
+> "All things work together for good" is on mugs and sympathy cards. Paul wrote it in a passage about suffering: we groan, the Spirit helps our weakness, and the "good" in the next verse is being made like Christ.
+>
+> Read the context: Romans 8:18–39. Traditions read the wider wording of 8:29–30 ("foreknew", "predestined") differently; this Short quotes only "to be conformed to the image of his Son". Manuscript note: some ancient manuscripts, and many modern translations, make God the subject ("God works all things together for good" / "in all things God works for the good").
+>
+> If you're grieving: this verse is not a reason to hurry your grief or to call your loss good. Talk with someone you trust, or with a pastor, priest or counselor.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Romans828 #VerseInContext #Faith #Christian
+
+**TikTok caption:** "All things work together for good" was written next to suffering, not as "it's all fine". #Bible #Romans828 #VerseInContext #BibleTok #Faith (If you're grieving, talk with someone you trust. Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+## v004: Matthew 18:20 (post third)
+
+**YouTube title:** 'Where Two or Three Are Gathered': What Comes Right Before #shorts
+(Alternative: "Matthew 18:20 Begins With a Hard Conversation #shorts".)
+
+**YouTube description:**
+> "For where two or three are gathered together in my name, there I am in the middle of them." Right before it, Jesus talks about a brother who wrongs you, the "two or three witnesses", and two who agree in prayer. Here's how it fits together.
+>
+> If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help: talk with a pastor, priest or counselor, and where there is danger, contact the authorities.
+>
+> Read the context: Matthew 18:12–22 (the lost sheep, the steps of 18:15–17, two who agree in prayer in 18:19, and Peter's question about forgiving "seventy times seven" in 18:21–22) and Deuteronomy 19:15 (the "two or three witnesses" rule Jesus echoes). Many Christians apply 18:20 to gathered prayer, and many link it to the witnesses; the passage holds both. Some ancient manuscripts lack "against you" in 18:15.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Matthew18 #VerseInContext #Prayer #Christian
+
+**Pinned comment (YouTube and TikTok):** If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help.
+
+**TikTok caption:** "Where two or three are gathered" … look at what comes right before it. #Bible #Matthew18 #VerseInContext #BibleTok #Prayer (If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help. Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+## QC (batch 2)
+
+Checked on 2026-12-08 before sending to the owner.
+
+| | v004 Matthew 18:20 | v005 Romans 8:28 | v006 Psalm 46:10 |
+|---|---|---|---|
+| Length | 39.6 s | 41.8 s | 36.1 s |
+| Loudness (integrated / true peak) | −14.3 LUFS / −1.5 dBTP | −14.4 LUFS / −1.5 dBTP | −14.3 LUFS / −1.5 dBTP |
+| Decode errors / frozen video > 2 s | 0 / 0 | 0 / 0 | 0 / 0 |
+| Motion audit (`ai/audit_motion.py`) | stills in first 10 s: none; runs > 5 s: 0; 100% moving clips | none; 0; 100% | none; 0; 100% |
+| Speech recognition on the final video | 116/116 | 110/110 with word timestamps (one plain decode heard "But" for r5's opening "Not"; every segment check, at two recognizer sizes, hears "Not") | 100/101 ("here" for "hear"); "LORD" is spoken "Lord" |
+| Scripture (`tools/scripture.py`) | 6 quotations OK | 10 OK | 10 OK |
+| SHA256 prefix | `8e4f20bb131f` | `8df8f3283e9d` | `6202767b77b5` |
+
+**Format:** the same frame as v001–v003 (`ai/verse_common.js`): "VERSE IN CONTEXT" kicker and reference pill; the hook title shrinking into the pill; context cards with their references; the episode's verse with the gold "THE VERSE" label; Nunito Black word captions with no box; the end card "Follow for more verses in context". New in v004 only: the code-drawn safety note (navy box with a gold edge, between the card and the captions), from 8.9 s to 20.6 s, including under the 18:16 card. The v004 and v005 hook titles start with "…" because the quote starts mid-verse; the v006 46:10 card ends with "…" because the verse continues.
+
+**Pictures and clips (each viewed before animating; each clip checked frame by frame):**
+- Picture retakes before animating ($0.40): d1, e1 and d3 came back as insets with blank paper bands or a white wash at the edges, re-framed full-bleed; e4 had a washed-out band across the lower third; f2's first army was tiny, with a dust plume behind the chariot, so it was redrawn closer with no dust.
+- Clip retakes ($0.63): d1 (the hook) had hands merging on the table and a third hand, so it was retaken with hands staying folded; e1 grew a cloud of steam from the cup at 3 s (house rule: no vapour); f2 panned, brought in a banner, and cut faces at the frame edge, so it was retaken with a fixed camera (a plain red banner pole still enters at the right edge after 3.3 s; there is no emblem, and the Short uses only the first 4.3 s).
+- Free trim: d3 (the verse, v004): from about 2.7 s the white-bearded elder grows a third arm reaching across, so only the first 2.3 s are used, ping-ponged under the 18:20 card.
+- Jesus appears only in d3, small, far away through a doorway, kneeling with his back to the camera (sandal soles toward us); his face is never visible in any frame.
+- No smoke, mist, steam or breath vapour; no readable text (the sympathy card is blank, Paul's scribe's papyrus shows only illegible marks); exactly the people named in each shot, with no extra or merging people in the frames used.
+- v006: the lake-to-army change is a one-frame hard cut at 7.3 s, on "loud".
+- v005: the shared mix put a whoosh over r5's opening "Not"; v005 is re-mixed with the whoosh ending before each beat (`tools/sfx_mix.py --events versen`).
+
+**Library:** new assets `vs_d1`…`vs_f4` in `library/assets.json` (story moments marked `story`). Nothing is reused from v001–v003 or from the episodes.
+
+**Spend:** $4.51 of the $5.00 approved (17 pictures × $0.08 = $1.36, including 5 QC retakes; 15 clips × $0.21 = $3.15, including 3 QC retakes). Ledger: `ai/ledger.json`, $7.78 of the $8.27 cap; $0.49 left.
+
+**Honest comparison with v001–v003:** v006 is at least as strong as v001–v003 (the clearest surprise and the best hook contrast). v005 matches them; its weak spot is a long 14 s on the bread-kneading shot at the end (ping-ponged twice). v004 matches them in script and format, but its verse shot (d3) is a 2.3 s loop ping-ponged under the 18:20 card, because the rest of that clip had a third arm. It is mostly under the card and reads as gentle breathing, but it is the least lively shot of the batch. A $0.21 retake would fix it, and it fits in the $0.49 left if the owner wants it.

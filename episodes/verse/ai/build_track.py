@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble a verse Short's picture (1080x1920), adapted from ep004's build_track.py + build_short_n.py: clips at 1x with
 one smooth camera drift, ping-pong (forward then backward) where a slot is longer than a clip, PPLOOP = ping-pong twice,
-QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N = 1, 2 or 3)"""
+QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N = 1 to 6)"""
 import json, pathlib, subprocess, sys
 import shots
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -10,11 +10,12 @@ FPS, XF, W, H = 30, 0.4, 1080, 1920
 def run(*a): subprocess.run([str(x) for x in a], check=True)
 def dur(p): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)]))
 
-byid = {s[0]: s for s in shots.V1 + shots.V2 + shots.V3}
-NOPP = {'a1'}                        # a1: the exiles take small steps toward the gate; never played backward
-PPLOOP = {'a2', 'a3', 'b4', 'c2', 'c4'}   # ping-pong twice: slots of 11-20 s (mostly under scripture cards)
+byid = {s[0]: s for v in shots.ALL.values() for s in v}
+NOPP = {'a1', 'f2'}                  # a1: the exiles take small steps toward the gate; f2: the army marches; never played backward
+PPLOOP = {'a2', 'a3', 'b4', 'c2', 'c4', 'd2', 'd3', 'd4', 'e4', 'f3', 'f4'}   # ping-pong twice: slots of 8-20 s (mostly under scripture cards)
 CLIPFIRST = {'b1'}                   # hook shot: clip first, so the short last-frame hold falls after 10 s
-CLIPMAX, CLIPSTART = {}, {}
+CLIPMAX, CLIPSTART = {'d3': 2.3}, {}   # d3: QC, from ~2.7 s the white-bearded elder grows a third arm reaching across; trimmed (free)
+XFD = {'f2': 1 / 30}                 # v006: hard cut (one frame) from the still lake to the army, on "loud" (review)
 STILLMAX = 5.0
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47)}            # c4: QC, painted paper wash on the bottom 2.6% of the frame
@@ -39,7 +40,7 @@ def plan(n):
     """Shots in order; each runs from its cut time to the next cut (+XF for the 0.4 s dissolve); the last runs to the end."""
     T = json.load(open(B / f'v00{n}_narration_timings.json')); END = T['duration']
     sh = shots.ALL[n]; cuts = [0.0] + [s[1] for s in sh[1:]]
-    return [(s[0], cuts[i], (cuts[i + 1] + XF) if i + 1 < len(sh) else END) for i, s in enumerate(sh)]
+    return [(s[0], cuts[i], (cuts[i + 1] + XFD.get(sh[i + 1][0], XF)) if i + 1 < len(sh) else END) for i, s in enumerate(sh)]
 
 def shot_video(sid, d, out):
     img, clip, flip = src(sid); n = round(d * FPS); tmp = OUT / 'tmp'; tmp.mkdir(exist_ok=True); parts = []
@@ -73,6 +74,6 @@ if __name__ == '__main__':
     inp = []; [inp.extend(['-i', f]) for f in files]; fc = []; prev = '[0:v]'
     for i in range(1, len(files)):
         lab = f'[x{i}]' if i < len(files) - 1 else '[vout]'
-        fc.append(f'{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={pl[i][1]:.3f}{lab}'); prev = lab
+        fc.append(f'{prev}[{i}:v]xfade=transition=fade:duration={XFD.get(pl[i][0], XF):.4f}:offset={pl[i][1]:.3f}{lab}'); prev = lab
     run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', '[vout]', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', OUT / f'v{n}_track.mp4')
     print('track', dur(OUT / f'v{n}_track.mp4'))

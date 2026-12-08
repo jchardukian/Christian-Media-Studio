@@ -60,3 +60,24 @@ Suggested release order: **v006 first** (the clearest surprise and the strongest
 
 ## Word counts after fixes (at about 2.6 words/s)
 v004 about 110 words (about 42 s, so re-time and trim as noted); v005 about 107 (about 41 s); v006 about 101 (about 39 s).
+
+## Applied (2026-12-08, v004–v006 v1 production)
+All 3 must-fix and all 7 should-fix items are applied, with the review's wording (every quote passed `tools/scripture.py` against the WEB: v004 6 OK, v005 10 OK, v006 10 OK).
+
+**Must-fix**
+- **v004 g3/g4:** g3 now reads "Then, about two who agree in prayer, he says, [MAT 18:20]"; g4 reads "Many link that 'two or three' to those witnesses. So it fits prayer: prayer over a hard conversation, to win a brother back." The "still fits… But first" formula is gone. The title stays "What Comes Right Before": the Short now names both things that come before (the witnesses and the prayer of 18:19).
+- **v004 g2 safety:** a code-drawn on-screen note runs through the whole g2 beat (about 8.9–20.6 s, including under the 18:16 card): "If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help." The same line is in the draft description and as the pinned comment (`episodes/verse/publish.md`, Batch 2).
+- **Visual plan:** 4 moving clips per Short and no stills (12 new pictures, 12 clips; nothing reused from v001–v003 or the episodes). Motion audit: 0 violations; every second of all three Shorts is a moving clip, as in v001–v003.
+
+**Should-fix**
+- **Series formula:** removed from v004 and v006 (v003 is already published and unchanged).
+- **v004 g2:** "A brother wrongs you, Jesus says. Go to him alone, to win him back. If he won't listen, bring others, because [MAT 18:16 'at the mouth of two or three witnesses every word may be established.']" The card shows the shorter excerpt.
+- **v004 length:** 38.4 s spoken with both fixes, so no trim was needed; the optional longer hook line was used instead (below).
+- **v005 r2:** "Just before, he says, [ROM 8:23 'even we ourselves groan within ourselves'], and [ROM 8:26 'the Spirit also helps our weaknesses']." Both are kept: the narration is 40.6 s.
+- **v005 r5:** "Not 'it's all fine', and not 'stop grieving'. Many Christians read it as God at work even in suffering, making his people like Christ."
+- **v006 s4:** "Many readers hear 'Be still' as 'Stop!', said to warring nations, and as comfort for God's frightened people, who sing, [PSA 46:11 'The LORD of Armies is with us.']" Speech recognition hears "the Lord of Armies": the narrator says "LORD" as "Lord".
+- **v004 visuals:** clip 3 (the verse) is the two men from the doorway scene with two companions, praying in a courtyard, with Jesus far behind through a doorway, kneeling with his back to the camera (face never visible). The ending is a plain handclasp in daylight, not an embrace.
+- **v005 visuals:** hook = a woman at her kitchen table pausing over a sympathy card, lilies beside her (the suggested steam was left out under the house rule against vapour; the first clip grew steam anyway and was retaken); Paul dictating while a scribe writes, in daylight; the potter is replaced by a son copying his father's hands kneading bread; under the verse, the same woman on her porch steps after a storm with a friend's hand on her shoulder (present-day, so it doesn't echo v002's lane scene).
+- **v006 visuals:** clip 3 is a bow, spears and a shield lying in the grass as morning light spreads, with no smoke or airborne dust. The lake-to-army change is a one-frame hard cut on "loud" (at about 7.3 s, where the narration says it; the review estimated 4 s).
+
+**Optional items used:** the leading "…" on the v004 and v005 hook titles (styling, not part of the quote); v004 g1 "Often said when only a few people show up to pray"; the v004 description adds Deuteronomy 19:15 and 18:21–22; v006's city shot is "a stream running through a walled city" (no implied place); the hospital-window image was not used. **Not used:** the v005 hook title "We know that all things…" (the "…" option was chosen so the title matches the spoken hook); 46:1 is noted as a possible follow-up Short.

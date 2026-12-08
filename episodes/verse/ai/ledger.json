@@ -1,6 +1,6 @@
 {
  "cap": 3.5,
- "total": 3.27,
+ "total": 7.78,
  "reserved": 0.0,
  "items": [
   {
@@ -229,6 +229,328 @@
    "request_id": "01a252fe-8e05-74f1-9b46-d5d0e6c8763d",
    "cost": 0.21,
    "time": "2026-12-08T00:13:29Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "e1.png",
+   "tag": "e1",
+   "request_id": "01a253b8-8b0e-7e11-b867-89d2b49a232e",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:35:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "e4.png",
+   "tag": "e4",
+   "request_id": "01a253b8-8b5d-7472-9db5-87fa2a8f14ba",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:35:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "d1.png",
+   "tag": "d1",
+   "request_id": "01a253b8-8b09-76d3-8a42-3082e7f86f8e",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:35:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "d2.png",
+   "tag": "d2",
+   "request_id": "01a253b8-8b0c-72d2-9002-072c324cffcc",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:35:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "e2.png",
+   "tag": "e2",
+   "request_id": "01a253b8-8be3-7e81-b046-a2e5fe2bc9fb",
+   "refs": [
+    "R_paul.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:35:50Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "f1.png",
+   "tag": "f1",
+   "request_id": "01a253b8-cb5f-72b1-abf9-c6bbc6b7b997",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:36:05Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "f2.png",
+   "tag": "f2",
+   "request_id": "01a253b8-cbcf-7592-b34d-2b066ee3f2d9",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:36:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "f3.png",
+   "tag": "f3",
+   "request_id": "01a253b8-cc1a-74d1-b4d0-406d9cc23fa4",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:36:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "f4.png",
+   "tag": "f4",
+   "request_id": "01a253b8-ccdb-73c0-bccc-f1d3de4183f9",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:36:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "d1.png",
+   "tag": "d1 retake",
+   "request_id": "01a253ba-26f7-79c0-a297-0d790829081b",
+   "refs": [
+    "d1_v1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:37:34Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "f2.png",
+   "tag": "f2 retake",
+   "request_id": "01a253ba-26e4-7a63-ae8f-2ecc8db450ca",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-08T03:37:34Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "e4.png",
+   "tag": "e4 retake",
+   "request_id": "01a253ba-274a-79b2-b362-e01ae21203e8",
+   "refs": [
+    "e4_v1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:37:35Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "e1.png",
+   "tag": "e1 retake",
+   "request_id": "01a253ba-2742-7321-ab4a-b58d1a2b6fc0",
+   "refs": [
+    "e1_v1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:37:35Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "e3.png",
+   "tag": "e3",
+   "request_id": "01a253ba-a436-7a60-85c5-277c3fee64df",
+   "refs": [
+    "e1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:38:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "d4.png",
+   "tag": "d4",
+   "request_id": "01a253ba-a425-7a40-9541-55e91fd79748",
+   "refs": [
+    "d2.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:38:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "d3.png",
+   "tag": "d3",
+   "request_id": "01a253ba-a445-7962-bf35-9625173c4df2",
+   "refs": [
+    "d2.png",
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:38:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "d3.png",
+   "tag": "d3 re-frame",
+   "request_id": "01a253bb-2eb6-7110-9567-6d35d14fa92f",
+   "refs": [
+    "d3_v1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T03:38:42Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "e1.mp4",
+   "tag": "e1",
+   "request_id": "01a253bb-8537-7523-b56f-f38160a9a9d5",
+   "cost": 0.21,
+   "time": "2026-12-08T03:40:57Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "d3.mp4",
+   "tag": "d3",
+   "request_id": "01a253bb-8589-7930-8821-1fd63a738cae",
+   "cost": 0.21,
+   "time": "2026-12-08T03:41:05Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "d2.mp4",
+   "tag": "d2",
+   "request_id": "01a253bb-847e-7063-a302-9ed128f873b1",
+   "cost": 0.21,
+   "time": "2026-12-08T03:41:13Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "d4.mp4",
+   "tag": "d4",
+   "request_id": "01a253bb-859a-7230-8438-512a771ecddb",
+   "cost": 0.21,
+   "time": "2026-12-08T03:41:13Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "d1.mp4",
+   "tag": "d1",
+   "request_id": "01a253bb-8571-7dc0-bf1b-0a59a72d15d7",
+   "cost": 0.21,
+   "time": "2026-12-08T03:41:21Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "e2.mp4",
+   "tag": "e2",
+   "request_id": "01a253bd-7f26-7653-8b4b-fc359184d4d0",
+   "cost": 0.21,
+   "time": "2026-12-08T03:43:15Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "e3.mp4",
+   "tag": "e3",
+   "request_id": "01a253bd-9e99-7101-a888-893caebfde8e",
+   "cost": 0.21,
+   "time": "2026-12-08T03:43:22Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "f1.mp4",
+   "tag": "f1",
+   "request_id": "01a253bd-be91-7823-aaa6-ae6b73bd6b3c",
+   "cost": 0.21,
+   "time": "2026-12-08T03:43:31Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "f2.mp4",
+   "tag": "f2",
+   "request_id": "01a253bd-dd95-79a3-b6c4-ab0835a5c401",
+   "cost": 0.21,
+   "time": "2026-12-08T03:43:39Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "e4.mp4",
+   "tag": "e4",
+   "request_id": "01a253bd-bd63-7d11-8997-fae874a6c7e3",
+   "cost": 0.21,
+   "time": "2026-12-08T03:43:39Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "f3.mp4",
+   "tag": "f3",
+   "request_id": "01a253bf-98c6-7210-8843-9009a0a6367b",
+   "cost": 0.21,
+   "time": "2026-12-08T03:45:16Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "f4.mp4",
+   "tag": "f4",
+   "request_id": "01a253bf-b728-7423-b973-5847c9fdd3d2",
+   "cost": 0.21,
+   "time": "2026-12-08T03:45:24Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "e1.mp4",
+   "tag": "e1",
+   "request_id": "01a253c3-6bed-78a1-9169-aa6738c15d04",
+   "cost": 0.21,
+   "time": "2026-12-08T03:48:54Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "d1.mp4",
+   "tag": "d1",
+   "request_id": "01a253c3-6bf6-7913-8e12-2f47c41f21c3",
+   "cost": 0.21,
+   "time": "2026-12-08T03:48:54Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "f2.mp4",
+   "tag": "f2",
+   "request_id": "01a253c3-6bd3-76c1-b560-fa82be4cfbb7",
+   "cost": 0.21,
+   "time": "2026-12-08T03:49:02Z"
   }
  ]
 }

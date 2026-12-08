@@ -85,6 +85,19 @@
       st.card = up; dim.setAttribute('opacity', (0.55 * up).toFixed(3));
     });
 
+    // ---- 4b. on-screen notes (code-drawn, no narration time): e.g. v004's pastoral-safety line during the "go to him
+    //      alone" beat (independent review, 2026-12-08). Stays up over scripture cards; sits between the card and captions.
+    (cfg.notes || []).forEach(nt => {
+      const t0 = nt.t0(wordAt, beat), t1 = nt.t1(wordAt, beat), y = nt.y || 1320, fs = nt.size || 42;
+      const ng = g(svg), lines = nt.lines || S.wrapPx(nt.text, `800 ${fs}px Nunito`, 820), lh = fs * 1.3;
+      const bw = Math.max(...lines.map(l => S.measure(l, `800 ${fs}px Nunito`))) + 80, bh = lines.length * lh + 44;
+      el('rect', { x: 540 - bw / 2, y: y - bh / 2, width: bw, height: bh, rx: 26, fill: 'rgba(11,16,34,0.80)', stroke: GOLD, 'stroke-width': 3, filter: 'url(#softShadow)' }, ng);
+      lines.forEach((ln, i) => el('text', { x: 540, y: y - bh / 2 + 22 + lh * (i + 0.78), 'text-anchor': 'middle', 'font-family': 'Nunito',
+        'font-weight': 800, 'font-size': fs, fill: CREAM, text: ln }, ng));
+      S.overlays.push(t => { const a = ramp(t, t0, t0 + 0.4) * (1 - ramp(t, t1 - 0.4, t1));
+        ng.setAttribute('opacity', a.toFixed(3)); ng.setAttribute('display', a > 0.001 ? 'inline' : 'none'); });
+    });
+
     // ---- 4. captions ----
     const cap = S.captions(capL, WORDS, { x: 540, y: 1560, size: 68, maxChars: 16 });
     S.overlays.push(t => { capL.setAttribute('opacity', (1 - st.card).toFixed(3)); capL.setAttribute('display', t > SEND + 0.2 ? 'none' : 'inline'); cap.update(t); });

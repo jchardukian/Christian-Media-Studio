@@ -5,7 +5,7 @@
   {
    "id": "g1",
    "scene": "hook",
-   "text": "[[MAT 18:20|where two or three are gathered together in my name]]. Often said at prayer meetings. But look before it.",
+   "text": "[[MAT 18:20|where two or three are gathered together in my name]]. Often said when only a few people show up to pray. But look before it.",
    "kind": "scripture",
    "cards": [
     {
@@ -17,19 +17,20 @@
   {
    "id": "g2",
    "scene": "conflict",
-   "text": "Jesus is talking about a brother who wrongs you. First, he says, go to him alone. If he won't listen, bring others, [[MAT 18:16|that at the mouth of two or three witnesses every word may be established.]]",
+   "text": "A brother wrongs you, Jesus says. Go to him alone, to win him back. If he won't listen, bring others, because [[MAT 18:16|at the mouth of two or three witnesses every word may be established.]]",
    "kind": "scripture",
    "cards": [
     {
      "ref": "MAT 18:16",
-     "text": "that at the mouth of two or three witnesses every word may be established."
+     "text": "at the mouth of two or three witnesses every word may be established."
     }
-   ]
+   ],
+   "onscreen_note": "If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help."
   },
   {
    "id": "g3",
    "scene": "verse",
-   "text": "Then he says, [[MAT 18:20|For where two or three are gathered together in my name, there I am in the middle of them.]]",
+   "text": "Then, about two who agree in prayer, he says, [[MAT 18:20|For where two or three are gathered together in my name, there I am in the middle of them.]]",
    "kind": "scripture",
    "cards": [
     {
@@ -41,7 +42,7 @@
   {
    "id": "g4",
    "scene": "point",
-   "text": "Many link that 'two or three' to those witnesses. It still fits prayer groups. But first, it's about winning a brother back.",
+   "text": "Many link that 'two or three' to those witnesses. So it fits prayer: prayer over a hard conversation, to win a brother back.",
    "kind": "commentary"
   },
   {

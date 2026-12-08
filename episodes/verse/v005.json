@@ -17,12 +17,16 @@
   {
    "id": "r2",
    "scene": "groaning",
-   "text": "Earlier, he says, [[ROM 8:22|the whole creation groans and travails in pain together until now.]]",
+   "text": "Just before, he says, [[ROM 8:23|even we ourselves groan within ourselves]], and [[ROM 8:26|the Spirit also helps our weaknesses]].",
    "kind": "scripture",
    "cards": [
     {
-     "ref": "ROM 8:22",
-     "text": "the whole creation groans and travails in pain together until now."
+     "ref": "ROM 8:23",
+     "text": "even we ourselves groan within ourselves"
+    },
+    {
+     "ref": "ROM 8:26",
+     "text": "the Spirit also helps our weaknesses"
     }
    ]
   },
@@ -53,7 +57,7 @@
   {
    "id": "r5",
    "scene": "point",
-   "text": "Christians often read it not as 'everything turns out fine', but as God at work in suffering, making his people like Christ.",
+   "text": "Not 'it's all fine', and not 'stop grieving'. Many Christians read it as God at work even in suffering, making his people like Christ.",
    "kind": "commentary"
   },
   {

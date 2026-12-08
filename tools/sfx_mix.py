@@ -192,6 +192,14 @@ def ep003_events(T):
     return ev
 
 
+def versen_events(T):
+    # Verse Shorts batch 2: as shortn, but each whoosh ends 0.1 s before the beat's first word, so it never masks it
+    # (v005: the 0.8 s whoosh covered r5's opening "Not", and speech recognition heard "But it's all fine").
+    ev = [(b["start"] - 0.9, whoosh(0.8), 0.45) for b in T["beats"][1:]]
+    ev += [(t + 0.1, chime(880), 0.6) for t in card_times(T)] + [(0.3, chime(660), 0.5)]
+    return ev
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")

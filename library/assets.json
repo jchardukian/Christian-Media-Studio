@@ -3709,6 +3709,255 @@
    "used_in": [
     "ep005"
    ]
+  },
+  "vs_d1": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "kitchen",
+    "night",
+    "small group",
+    "family"
+   ],
+   "characters": [],
+   "note": "clip; three people praying around a kitchen table at night (hands stay folded; retake 2026-12-08)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d1.png",
+   "clip": "episodes/verse/ai/clip/d1.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_d2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "conflict",
+    "doorway",
+    "village",
+    "galilee",
+    "two men"
+   ],
+   "characters": [],
+   "note": "clip; two men in a tense, quiet talk at a doorway (Matthew 18:15)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d2.png",
+   "clip": "episodes/verse/ai/clip/d2.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_d3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "prayer",
+    "courtyard",
+    "reconciliation",
+    "jesus",
+    "disciples",
+    "galilee"
+   ],
+   "characters": [],
+   "note": "clip; four men praying on benches, Jesus far behind through a doorway, kneeling with his back to the camera; use the first 2.3 s only (from ~2.7 s the white-bearded elder grows a third arm)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d3.png",
+   "clip": "episodes/verse/ai/clip/d3.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_d4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "reconciliation",
+    "handclasp",
+    "village",
+    "daylight",
+    "two men"
+   ],
+   "characters": [],
+   "note": "clip; the two men from d2 reconciled, handclasp",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d4.png",
+   "clip": "episodes/verse/ai/clip/d4.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_e1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "grief",
+    "sympathy card",
+    "kitchen",
+    "lilies",
+    "woman"
+   ],
+   "characters": [],
+   "note": "clip; a woman reads a blank sympathy card (retake 2026-12-08: the first clip grew steam from the cup)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e1.png",
+   "clip": "episodes/verse/ai/clip/e1.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_e2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "paul",
+    "scribe",
+    "tertius",
+    "letter",
+    "dictating",
+    "daylight",
+    "epistle"
+   ],
+   "characters": [],
+   "note": "clip; Paul dictates while a scribe writes (Romans 16:22); papyrus shows only illegible marks",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e2.png",
+   "clip": "episodes/verse/ai/clip/e2.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_e3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "grief",
+    "comfort",
+    "friend",
+    "porch",
+    "after the storm"
+   ],
+   "characters": [],
+   "note": "clip; the woman from e1 comforted by a friend on her porch steps after a storm",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e3.png",
+   "clip": "episodes/verse/ai/clip/e3.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_e4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "father",
+    "son",
+    "bread",
+    "kneading",
+    "courtyard",
+    "learning"
+   ],
+   "characters": [],
+   "note": "clip; a son copies his father kneading dough (ping-pong safe)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e4.png",
+   "clip": "episodes/verse/ai/clip/e4.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_f1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "lake",
+    "dawn",
+    "calm",
+    "still",
+    "reeds",
+    "peace"
+   ],
+   "characters": [],
+   "note": "clip; mirror-calm lake at dawn, no mist, no people",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f1.png",
+   "clip": "episodes/verse/ai/clip/f1.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
+  },
+  "vs_f2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "army",
+    "war",
+    "march",
+    "soldiers",
+    "chariot",
+    "spears"
+   ],
+   "characters": [],
+   "note": "clip; ancient army marching toward the camera; never reverse; a plain red banner pole enters the right edge after ~3.3 s",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f2.png",
+   "clip": "episodes/verse/ai/clip/f2.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
+  },
+  "vs_f3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "battlefield",
+    "aftermath",
+    "broken bow",
+    "spear",
+    "shield",
+    "morning",
+    "peace"
+   ],
+   "characters": [],
+   "note": "clip; weapons lying in the grass at sunrise, no people, no smoke (the bow reads as unbroken)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f3.png",
+   "clip": "episodes/verse/ai/clip/f3.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
+  },
+  "vs_f4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "city",
+    "stream",
+    "family",
+    "singing",
+    "worship",
+    "morning"
+   ],
+   "characters": [],
+   "note": "clip; a family sings beside a stream running through a walled city (Psalm 46:4)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f4.png",
+   "clip": "episodes/verse/ai/clip/f4.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
   }
  },
  "rules": {
