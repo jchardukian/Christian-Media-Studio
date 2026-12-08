@@ -1,0 +1,61 @@
+{
+ "episode": "ep005-short5",
+ "working_title": "At 2 a.m. She Typed: 'What If None of It Is True?'",
+ "extra": true,
+ "note": "Extra Short re-cut at $0 from existing narration and clips (tools/recut_narration.py). Draft, not approved.",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "It's two in the morning. A sixteen-year-old we'll call Sophie types a question into her phone that she would never ask out loud at church. What if none of it is true?",
+   "kind": "commentary",
+   "src": [
+    "long:b01.0",
+    "long:b01.1",
+    "long:b01.2"
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "phone",
+   "text": "Is it a sin to even ask?",
+   "kind": "commentary",
+   "src": [
+    "long:b02.1"
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "resolution",
+   "text": "Sophie didn't get every answer that week. But she told her youth leader about the question at two in the morning. Her leader didn't flinch. She said she'd had questions too.",
+   "kind": "commentary",
+   "src": [
+    "long:b19.0",
+    "long:b19.1",
+    "long:b19.2",
+    "long:b19.3"
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "together",
+   "text": "Later, Sophie told her mom. Now, after church most Sundays, a few of them read a chapter of John together. And most nights, Sophie prays the father's prayer.",
+   "kind": "commentary",
+   "src": [
+    "long:b19.4",
+    "long:b19.5",
+    "long:b19.6"
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "send",
+   "text": "Is doubt a sin? Our full video looks at what the Bible says.",
+   "kind": "commentary",
+   "src": [
+    "short1:t5.0",
+    "short1:t5.1"
+   ]
+  }
+ ]
+}

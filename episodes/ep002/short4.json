@@ -1,0 +1,65 @@
+{
+ "episode": "ep002-short4",
+ "working_title": "Worry Assumes No One Is Paying Attention",
+ "extra": true,
+ "note": "Extra Short re-cut at $0 from existing narration and clips (tools/recut_narration.py). Draft, not approved.",
+ "beats": [
+  {
+   "id": "v1",
+   "scene": "hook",
+   "text": "Worry assumes no one else is paying attention. Jesus says someone is.",
+   "kind": "commentary",
+   "src": [
+    "long:b16.0",
+    "long:b16.1"
+   ]
+  },
+  {
+   "id": "v2",
+   "scene": "birds",
+   "text": "[[MAT 6:26|See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they?]]",
+   "kind": "scripture",
+   "src": [
+    "long:b07.1",
+    "long:b07.2",
+    "long:b07.3"
+   ],
+   "cards": [
+    {
+     "ref": "MAT 6:26",
+     "text": "See the birds of the sky, that they don’t sow, neither do they reap, nor gather into barns. Your heavenly Father feeds them. Aren’t you of much more value than they?"
+    }
+   ]
+  },
+  {
+   "id": "v3",
+   "scene": "search",
+   "text": "Notice what he doesn't say. He doesn't say nothing hard will ever happen. Birds still have to search for food.",
+   "kind": "commentary",
+   "src": [
+    "long:b08.0",
+    "long:b08.1",
+    "long:b08.2"
+   ]
+  },
+  {
+   "id": "v4",
+   "scene": "value",
+   "text": "His point is about value. If God feeds the birds, he isn't ignoring you.",
+   "kind": "commentary",
+   "src": [
+    "long:b08.3",
+    "long:b08.4"
+   ]
+  },
+  {
+   "id": "v5",
+   "scene": "send",
+   "text": "The full story is in our long video.",
+   "kind": "commentary",
+   "src": [
+    "short2:k5.1"
+   ]
+  }
+ ]
+}
