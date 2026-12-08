@@ -1,6 +1,6 @@
 {
  "cap": 3.5,
- "total": 7.78,
+ "total": 7.99,
  "reserved": 0.0,
  "items": [
   {
@@ -551,6 +551,16 @@
    "request_id": "01a253c3-6bd3-76c1-b560-fa82be4cfbb7",
    "cost": 0.21,
    "time": "2026-12-08T03:49:02Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "d3_v2.mp4",
+   "tag": "d3 retake (hands still)",
+   "request_id": "01a25411-3825-75b2-9a97-9f6502c9dac4",
+   "cost": 0.21,
+   "time": "2026-12-08T05:13:13Z",
+   "note": "take 2 of d3, clean for all 5 s; copied to clip/d3.mp4 (take 1 kept locally as clip/raw/d3_v1.mp4)"
   }
  ]
 }

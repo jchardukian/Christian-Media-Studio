@@ -99,12 +99,13 @@ Owner, 2026-12-08: "I approve of up to $5 worth of more verse shorts as well". `
 | 2026-12-08 | QC picture retakes before animating: d1, e1, d3 (paper-edge insets re-framed), e4 (washed band), f2 (stronger army shot, less dust) | picture | 5 | $0.08 | $0.40 | $1.36 | same |
 | 2026-12-08 | v004–v006 motion clips | image-to-video clip | 12 | $0.21 | $2.52 | $3.88 | same |
 | 2026-12-08 | QC clip retakes: d1 (hands merged in the hook), e1 (steam rose from the cup), f2 (camera pan, banner, edge faces) | image-to-video clip | 3 | $0.21 | $0.63 | $4.51 | same |
+| 2026-12-08 | QC clip retake: d3, the v004 verse shot (take 1 grew a third arm from ~2.7 s and was trimmed to 2.3 s; take 2, hands folded and still, is clean for all 5 s and is used) | image-to-video clip | 1 | $0.21 | $0.21 | $4.72 | same |
 
-**Total for verse Shorts batch 2 (v004–v006): $4.51 of the $5.00 approved** ($7.78 of the $8.27 cap in `episodes/verse/ai/ledger.json`; $0.49 left). One more flaw (d3, a third arm from ~2.7 s) was trimmed for free instead of retaken.
+**Total for verse Shorts batch 2 (v004–v006): $4.72 of the $5.00 approved** ($7.99 of the $8.27 cap in `episodes/verse/ai/ledger.json`; $0.28 left). The d3 flaw (a third arm from ~2.7 s) was first trimmed for free, then retaken for $0.21 so the verse shot no longer loops a 2.3 s span.
 
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
-| Dec 2026 (to Dec 8) | **$106.93** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix), verse batch 2 v004–v006 ($4.51) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
+| Dec 2026 (to Dec 8) | **$107.14** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix), verse batch 2 v004–v006 ($4.72) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
 
 ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.

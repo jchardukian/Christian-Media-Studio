@@ -101,7 +101,10 @@ V4 = [   # Matthew 18:20
    "Jesus (the figure in the second reference picture: long dark hair, cream robe, terracotta mantle) sits among a few of his "
    "disciples, seen completely from behind, his face not visible at all. Exactly four people in the foreground, all fully inside "
    "the frame." + GAL,
-   "The four pray quietly with bowed heads; the older man rests a hand on the younger man's shoulder; leaves of a fig tree stir; the figures far in the background stay still."),
+   "The four men sit still in quiet prayer with heads bowed; every man keeps both hands folded and still in his lap the whole "
+   "time, and nobody lifts, reaches or moves a hand or arm; only gentle, slow breathing moves their shoulders; the morning light "
+   "on the stone walls shifts very slightly. The figures far in the background through the doorway stay completely still and "
+   "small, the man in the terracotta mantle always seen from behind. Exactly four people in the foreground, each with two arms."),   # retake 2026-12-08: take 1 grew a third arm from ~2.7 s (a hand moved to a shoulder)
  C('d4', 28.0, ['d2.png'], "Bright daylight in a first-century Galilean village lane: the same two men as in the reference picture "
    "(the younger man with a short black beard and brown mantle, the older man with a greying beard and blue-grey mantle) stand "
    "face to face, reconciled, their right hands joined in a firm, warm handclasp at the middle of the frame, both smiling "
