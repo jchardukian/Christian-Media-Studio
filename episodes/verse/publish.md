@@ -9,9 +9,10 @@ Scripts approved by the owner on 2026-12-07. Built 2026-12-07. **Owner: "Approve
 | TikTok v001 (AI label on) | Tue 2026-12-15 12:00 PM (B) | `6b174b62966eb50a7a218f34` |
 | YouTube v003 Philippians 4:13 | Thu 2026-12-17 7:30 AM (A) | `6b174b6400ca2cb88c3bf5c7` |
 | TikTok v003 | Thu 2026-12-17 7:00 PM (D) | `6b174b6800ca2cb88c3bf775` |
-| YouTube / TikTok v002 "Judge not" | Sat 2026-12-19 (after the new hook is QC'd) | pending |
+| YouTube v002 "Judge not" (new hook) | Sat 2026-12-19 12:00 PM (B) | `6b174fb7966eb50a7a23a38a` |
+| TikTok v002 | Sat 2026-12-19 9:30 PM (E) | `6b174fba966eb50a7a23a693` |
 
-- **Hosting:** `<prefix>/verse_v001.mp4` and `verse_v003.mp4` on R2. The SHA256 of each hosted file matches its master (`c318becff735…`, `7b518f98fef0…`). Buffer reads 40.94 s and 39.278 s, matching the files.
+- **Hosting:** `<prefix>/verse_v001.mp4` and `verse_v003.mp4` on R2. The SHA256 of each hosted file matches its master (`c318becff735…`, `7b518f98fef0…`). Buffer reads 40.94 s and 39.278 s, matching the files. v002 (new hook) `verse_v002.mp4` hosted SHA256 `c8e1667bf0ce…` matches its master, and Buffer reads 38.867 s.
 
 Files (not in git; `episodes/*/build/` is ignored):
 - `episodes/verse/build/v001.mp4`, `v002.mp4`, `v003.mp4` (1080x1920, 30 fps, H.264 + AAC)

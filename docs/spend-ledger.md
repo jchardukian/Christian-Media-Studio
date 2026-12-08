@@ -72,6 +72,10 @@ Owner: "Approved, yes to $20, and approve the verse Shorts" (2026-12-07, in chat
 
 | Date | What | Model | Calls | Unit | Cost | Running | Authorization |
 |---|---|---|---|---|---|---|---|
+| 2026-12-07/08 | ep005 long-form + 3 Shorts: 2 reference sheets, pictures, 14 vertical re-frames, a poll thumbnail and 9 QC retakes | nano-banana-2 (+/edit) | 75 | $0.08 | $6.00 | $6.00 | owner: "Approved, yes to $20" |
+| 2026-12-07/08 | ep005 motion clips (39 long-form, 14 Shorts) | kling std image-to-video | 53 | $0.21 | $11.13 | $17.13 | same |
+
+**ep005 v1: $17.13 of the $20 cap.** A QC fix for Sophie's mom, who looked too young, is in progress within the cap.
 
 ## Verse in Context Shorts v001–v003 (about $3–3.50 total)
 Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan of about $0.87–0.95 per Short, ~$3.50 with one retake each. `episodes/verse/ai/fal.py` enforces a $3.50 cap; every call is in `episodes/verse/ai/ledger.json`.
@@ -80,12 +84,13 @@ Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan o
 |---|---|---|---|---|---|---|---|
 | 2026-12-07 | v001–v003 pictures (9 planned, 1 re-frame of the carpenter shot, 1 second athlete shot) | nano-banana-2 | 11 | $0.08 | $0.88 | $0.88 | owner: "approve the verse Shorts" |
 | 2026-12-07 | v001–v003 motion clips (no retakes; 1 ep002 clip reused) | kling std image-to-video | 10 | $0.21 | $2.10 | $2.98 | same |
+| 2026-12-08 | v002 new hook (replaces the reused ep002 clip): 1 picture + 1 clip | nano-banana-2 + kling std | 2 | $0.08 / $0.21 | $0.29 | $3.27 | owner: "Approved for all" (the ~$0.29 swap) |
 
-**Total for verse Shorts v001–v003: $2.98 of the $3.50 cap.** December stands at $83.60 before ep005.
+**Total for verse Shorts v001–v003: $3.27 of the $3.50 cap.**
 
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
-| Dec 2026 (to Dec 7) | **$80.62** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80) | about $100 |
+| Dec 2026 (to Dec 8) | **$101.02** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($17.13; mom fix pending, at most +$2.87) | about $100 (owner approved ep005 knowing it puts the month at about $100) |
 
 ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.
