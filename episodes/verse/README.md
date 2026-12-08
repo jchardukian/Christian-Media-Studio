@@ -47,7 +47,7 @@ Jeremiah 29:11 is one of the most-quoted verses. But it was first written to exi
 
 Description notes: v001, Jeremiah 29:1–14 and 2 Kings 24:10–16 (the "you" in 29:11 is plural in Hebrew); cite a source if the "most-quoted" claim is repeated in the description. v002, Matthew 7:1–6, 7:15–20 and Luke 6:37–42. v003, Philippians 4:10–19 and 1:7, 1:13 (place of writing debated); the WEB's "through Christ" follows the Majority Text, and many modern translations read "through him who strengthens me". Every description says the voice is synthetic and points viewers to a pastor, priest or counselor.
 
-## Batch 2: v004–v006 (DRAFT 1, awaiting owner approval)
+## Batch 2: v004–v006 (DRAFT 1, held. Owner, 2026-12-08: nothing is to be scheduled past Jan 9 until the data shows what performs; the weekly review decides whether, and how, these are made)
 **Status:** DRAFT 1, awaiting owner approval. Scripts only: nothing narrated, generated or spent. The contextual review (`docs/editorial-review-verse-004-006.md`) found 1 must-fix and 8 should-fix items; all are applied below (see the "Applied" note at the end of that review).
 
 **Verses and why:** each is widely quoted, has a surprising but uncontroversial setting, and avoids culture-war passages. Two are New Testament; Psalm 46:10 is the only Old Testament verse (a psalm, not a wisdom saying).
