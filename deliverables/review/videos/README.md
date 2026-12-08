@@ -56,7 +56,7 @@ Re-cut at $0 from existing narration sentences and clips (no new pictures, clips
 |---|---|---|---|
 | `ep002_short3_v1_review.mp4` | ep002 Short 3, "Jesus' Most Practical Line About Worry" (Matthew 6:34) | 39.0 s | `a8c82424f2091feea2e604d099d913736ac3bf187c9e824f5d2579b46dbe6c9a` |
 | `ep002_short4_v1_review.mp4` | ep002 Short 4, "Worry Assumes No One Is Paying Attention" (Matthew 6:26) | 38.8 s | `a105705f1f782948a1f0aca32db2241abe1f83880ffbf95c982c7001d617be6b` |
-| `ep003_short4_v1_review.mp4` | ep003 Short 4, "She Prayed the Same Prayer Every Night for 6 Months" (Elena; Psalm 13) | 54.8 s | `b40af0ba056a1da6227c29bb9f597898cfa25b6ff5a00296c636aa0b9a026bb0` |
-| `ep004_short4_v1_review.mp4` | ep004 Short 4, "He Promised: 'No More Yelling.' By January 9th, He'd Failed" (Marcus; Lamentations 3:22–23) | 55.3 s | `612c6deedff2ecdbeeef536301e08cf9e561f5ece57e640ecab0ee7b23d1b466` |
-| `ep005_short4_v1_review.mp4` | ep005 Short 4, "Even John the Baptist Had a Question for Jesus" (Matthew 11:3–11) | 45.2 s | `a53cc23cdc418aa07c5ecb6f911b6cbac1c78646dbee3c3313cba215556df9f2` |
-| `ep005_short5_v1_review.mp4` | ep005 Short 5, "At 2 a.m. She Typed: 'What If None of It Is True?'" (Sophie; Mark 9:24) | 46.2 s | `75a2bc3784a44f9036451a0709c068d3d95b03c855b1d788ebd18da240eb25ab` |
+| `ep003_short4_v1_review.mp4` | ep003 Short 4, "She Prayed the Same Prayer Every Night for 6 Months" (Elena; Psalm 13) | 54.8 s | `0788b0161479adf5b8604bc10b52ec071d3186cacb28b57fa5439006024deee1` |
+| `ep004_short4_v1_review.mp4` | ep004 Short 4, "He Promised: 'No More Yelling.' By January 9th, He'd Failed" (Marcus; Lamentations 3:22–23) | 55.3 s | `e7412e76f0dfef66837525d6ad96036035451974408372373438c66dba7fd0a8` |
+| `ep005_short4_v1_review.mp4` | ep005 Short 4, "Even John the Baptist Had a Question for Jesus" (Matthew 11:3–11) | 45.2 s | `731034c0c95188ed1f957390a6fc7d3efe9d4aac4d3987c507ca0400763dfcf9` |
+| `ep005_short5_v1_review.mp4` | ep005 Short 5, "At 2 a.m. She Typed: 'What If None of It Is True?'" (Sophie; Mark 9:24) | 46.2 s | `97ee33cf61ab937febddbba8a754e77488ebf37e39ad906c42cda9d39122e11a` |
