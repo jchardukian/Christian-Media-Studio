@@ -1,0 +1,66 @@
+{
+ "episode": "verse-v005",
+ "working_title": "Romans 8:28 Was Written Next to Suffering",
+ "beats": [
+  {
+   "id": "r1",
+   "scene": "hook",
+   "text": "[[ROM 8:28|all things work together for good]]. It's on mugs and sympathy cards. But Paul wrote it in a passage about suffering.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:28",
+     "text": "all things work together for good"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "groaning",
+   "text": "Earlier, he says, [[ROM 8:22|the whole creation groans and travails in pain together until now.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:22",
+     "text": "the whole creation groans and travails in pain together until now."
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "verse",
+   "text": "Then Paul writes, [[ROM 8:28|We know that all things work together for good for those who love God, for those who are called according to his purpose.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:28",
+     "text": "We know that all things work together for good for those who love God, for those who are called according to his purpose."
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "scene": "good",
+   "text": "Many find the 'good' in verse 29: [[ROM 8:29|to be conformed to the image of his Son]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:29",
+     "text": "to be conformed to the image of his Son"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "scene": "point",
+   "text": "Christians often read it not as 'everything turns out fine', but as God at work in suffering, making his people like Christ.",
+   "kind": "commentary"
+  },
+  {
+   "id": "r6",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ]
+}

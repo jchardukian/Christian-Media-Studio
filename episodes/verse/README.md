@@ -18,10 +18,15 @@ The owner's idea (2026-12-07): a Shorts series that explains one well-known Bibl
 | `v001.json` | Jeremiah 29:11 | Jeremiah 29:11 Was First Written to Exiles. Here's Why That Matters | 106 | ~41 s | 8 OK |
 | `v002.json` | Matthew 7:1 "Judge not" | 'Judge Not': What Jesus Said Next | 101 | ~39 s | 8 OK |
 | `v003.json` | Philippians 4:13 | Philippians 4:13 Was Written From Prison | 107 | ~41 s | 8 OK |
+| `v004.json` (DRAFT 1) | Matthew 18:20 "where two or three are gathered" | 'Where Two or Three Are Gathered': What Comes Right Before | 105 | ~40 s | 6 OK |
+| `v005.json` (DRAFT 1) | Romans 8:28 "all things work together for good" | Romans 8:28 Was Written Next to Suffering | 105 | ~40 s | 8 OK |
+| `v006.json` (DRAFT 1) | Psalm 46:10 "Be still" | 'Be Still, and Know That I Am God': The Psalm Around It | 105 | ~40 s | 8 OK |
 
 Durations are estimated at ep004's pace (about 2.6 spoken words per second). If a narration test runs over 40 s, the first cut is the commentary line before "Follow for more".
 
 Verify with `python3 tools/scripture.py episodes/verse/v00N.json`.
+
+Alternative titles for v004–v006: v004 "Matthew 18:20 Begins With a Hard Conversation"; v005 "What Paul Meant by 'All Things Work Together for Good'"; v006 "'Be Still' Comes in a Psalm About War".
 
 Alternative titles from the review: v002 "'Don't Judge': Read the Next Few Verses"; v003 "What Paul Meant by 'I Can Do All Things'".
 
@@ -41,6 +46,39 @@ Jeremiah 29:11 is one of the most-quoted verses. But it was first written to exi
 "I can do all things through Christ". It's on gym shirts and game-day eye black. But Paul first wrote it about something harder. He wrote as a prisoner, thanking a church for a gift. "I have learned in whatever state I am, to be content in it." "I know how to be humbled, and I also know how to abound." Then, "I can do all things through Christ who strengthens me." Here, 'all things' means contentment, in plenty and in need. Plenty of believers still pray it before a big game. But first, it's strength to be content, whatever you face. Follow for more verses in context.
 
 Description notes: v001, Jeremiah 29:1–14 and 2 Kings 24:10–16 (the "you" in 29:11 is plural in Hebrew); cite a source if the "most-quoted" claim is repeated in the description. v002, Matthew 7:1–6, 7:15–20 and Luke 6:37–42. v003, Philippians 4:10–19 and 1:7, 1:13 (place of writing debated); the WEB's "through Christ" follows the Majority Text, and many modern translations read "through him who strengthens me". Every description says the voice is synthetic and points viewers to a pastor, priest or counselor.
+
+## Batch 2: v004–v006 (DRAFT 1, awaiting owner approval)
+**Status:** DRAFT 1, awaiting owner approval. Scripts only: nothing narrated, generated or spent. The contextual review (`docs/editorial-review-verse-004-006.md`) found 1 must-fix and 8 should-fix items; all are applied below (see the "Applied" note at the end of that review).
+
+**Verses and why:** each is widely quoted, has a surprising but uncontroversial setting, and avoids culture-war passages. Two are New Testament; Psalm 46:10 is the only Old Testament verse (a psalm, not a wisdom saying).
+
+**Suggested release order (strongest hook first):** v004 Matthew 18:20 (the surprise, church conflict, is visible in the verses right before it), then v005 Romans 8:28, then v006 Psalm 46:10.
+
+### v004: "'Where Two or Three Are Gathered': What Comes Right Before" (105 words, about 40 s)
+Alternative title: "Matthew 18:20 Begins With a Hard Conversation". Hook title on screen: "where two or three are gathered together in my name".
+
+"where two or three are gathered together in my name". Often said at prayer meetings. But look before it. Jesus is talking about a brother who wrongs you. First, he says, go to him alone. If he won't listen, bring others, "that at the mouth of two or three witnesses every word may be established." Then he says, "For where two or three are gathered together in my name, there I am in the middle of them." Many link that 'two or three' to those witnesses. It still fits prayer groups. But first, it's about winning a brother back. Follow for more verses in context.
+
+### v005: "Romans 8:28 Was Written Next to Suffering" (105 words, about 40 s)
+Alternative title: "What Paul Meant by 'All Things Work Together for Good'". Hook title on screen: "all things work together for good".
+
+"all things work together for good". It's on mugs and sympathy cards. But Paul wrote it in a passage about suffering. Earlier, he says, "the whole creation groans and travails in pain together until now." Then Paul writes, "We know that all things work together for good for those who love God, for those who are called according to his purpose." Many find the 'good' in verse 29: "to be conformed to the image of his Son". Christians often read it not as 'everything turns out fine', but as God at work in suffering, making his people like Christ. Follow for more verses in context.
+
+### v006: "'Be Still, and Know That I Am God': The Psalm Around It" (105 words, about 40 s)
+Alternative title: "'Be Still' Comes in a Psalm About War". Hook title on screen: "Be still, and know that I am God."
+
+"Be still, and know that I am God." It's often read as a call to quiet prayer. But the psalm around it is loud. It sings of war: "The nations raged. The kingdoms were moved." Then it says of God, "He makes wars cease to the end of the earth." And God speaks: "Be still, and know that I am God. I will be exalted among the nations." Many readers hear 'Be still' as 'Stop!', spoken to warring nations, and as calm for God's frightened people. Quiet prayer still fits. But first, it's a call to stop and trust. Follow for more verses in context.
+
+### Shot ideas (cheap: 3–4 pictures + 3 clips each; first 10 s clips only; Jesus only from behind or at a distance; no logos, brands or readable modern text)
+- **v004 Matthew 18:20:** clip 1 (hook), a few people praying around a kitchen table at night, hands folded, faces soft; clip 2, two first-century men in a tense, quiet talk at a village doorway; picture, the same man walking up the lane with two elders; picture, Jesus seated among the disciples, seen from behind at a distance; clip 3 (the verse), a small circle of people in lamplight, the camera slowly pushing in; picture, two men embracing at the doorway (the brother "won back").
+- **v005 Romans 8:28:** clip 1 (hook), a plain mug and a sympathy card beside lilies on a table (no printed text other than the code-drawn verse); clip 2, a storm moving across a dry, cracked field (creation "groans"); picture, Paul writing a letter by lamplight; clip 3 (the verse), rain falling on that field and green shoots rising; picture, a potter's hands shaping clay ("conformed to the image"); picture, a quiet hospital-window sunrise (gentle, no patient shown).
+- **v006 Psalm 46:10:** clip 1 (hook), a still lake at dawn, the familiar "be still" image; clip 2, a hard cut to an ancient army on the march, chariots and dust; picture, waves breaking on rocks; clip 3 (the verse), a broken bow and spear on a quiet battlefield as smoke clears; picture, a city on a hill beside a river (46:4–5); picture, the still lake again at the end card.
+
+### Description notes (v004–v006)
+- **v004:** read Matthew 18:12–22 (the lost sheep, the steps of 18:15–17, then Peter's question about forgiving "seventy times seven") and Deuteronomy 19:15 (the "two or three witnesses" rule Jesus echoes). Verse 19 is about agreeing in prayer, which is why many Christians also apply 18:20 to gathered prayer. Some ancient manuscripts lack "against you" in 18:15. Pastoral line: this passage is not a rule that you must confront someone who has harmed you or stay somewhere unsafe; talk with a pastor, priest, counselor or, where there is danger, the authorities.
+- **v005:** read Romans 8:18–39. Traditions read the wider wording of 8:29–30 ("foreknew", "predestined") differently; the Short quotes only "to be conformed to the image of his Son". Some ancient manuscripts and many modern translations make God the subject ("God works all things together for good" / "in all things God works for the good"). Pastoral line: if you're grieving, this verse is not a reason to hurry your grief; talk with someone you trust.
+- **v006:** read all of Psalm 46 (a song "by the sons of Korah", 46:1). The Hebrew behind "Be still" can mean "let go, stop"; some translations render it "Cease striving" or "Stop fighting". The occasion is unknown (some link it to Jerusalem's deliverance in 2 Kings 19); don't state one.
+- Every description says the voice is synthetic and the illustrations AI-generated, points viewers to a pastor, priest or counselor, and credits the World English Bible (public domain).
 
 ## Cheap production plan (per Short)
 Each Short reuses the channel's painted style and code-drawn scripture cards ($0).

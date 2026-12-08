@@ -1,0 +1,54 @@
+{
+ "episode": "verse-v004",
+ "working_title": "'Where Two or Three Are Gathered': What Comes Right Before",
+ "beats": [
+  {
+   "id": "g1",
+   "scene": "hook",
+   "text": "[[MAT 18:20|where two or three are gathered together in my name]]. Often said at prayer meetings. But look before it.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 18:20",
+     "text": "where two or three are gathered together in my name"
+    }
+   ]
+  },
+  {
+   "id": "g2",
+   "scene": "conflict",
+   "text": "Jesus is talking about a brother who wrongs you. First, he says, go to him alone. If he won't listen, bring others, [[MAT 18:16|that at the mouth of two or three witnesses every word may be established.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 18:16",
+     "text": "that at the mouth of two or three witnesses every word may be established."
+    }
+   ]
+  },
+  {
+   "id": "g3",
+   "scene": "verse",
+   "text": "Then he says, [[MAT 18:20|For where two or three are gathered together in my name, there I am in the middle of them.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 18:20",
+     "text": "For where two or three are gathered together in my name, there I am in the middle of them."
+    }
+   ]
+  },
+  {
+   "id": "g4",
+   "scene": "point",
+   "text": "Many link that 'two or three' to those witnesses. It still fits prayer groups. But first, it's about winning a brother back.",
+   "kind": "commentary"
+  },
+  {
+   "id": "g5",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ]
+}
