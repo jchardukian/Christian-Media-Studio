@@ -1,6 +1,17 @@
 # Verse in Context: publish pack (v001–v003)
 
-Scripts approved by the owner on 2026-12-07. Built 2026-12-07. **Not scheduled or uploaded**: the release schedule is set separately.
+Scripts approved by the owner on 2026-12-07. Built 2026-12-07. **Owner: "Approved for all" (2026-12-08)**: post all three, and replace v002's reused hook (~$0.29).
+
+## Release (America/Chicago; posting-time test slots)
+| Post | When | Buffer post ID |
+|---|---|---|
+| YouTube v001 Jeremiah 29:11 (short, Education, not for kids, AI-generated) | Tue 2026-12-15 5:30 PM (C) | `6b174b5fb97aa26dc90a358f` |
+| TikTok v001 (AI label on) | Tue 2026-12-15 12:00 PM (B) | `6b174b62966eb50a7a218f34` |
+| YouTube v003 Philippians 4:13 | Thu 2026-12-17 7:30 AM (A) | `6b174b6400ca2cb88c3bf5c7` |
+| TikTok v003 | Thu 2026-12-17 7:00 PM (D) | `6b174b6800ca2cb88c3bf775` |
+| YouTube / TikTok v002 "Judge not" | Sat 2026-12-19 (after the new hook is QC'd) | pending |
+
+- **Hosting:** `<prefix>/verse_v001.mp4` and `verse_v003.mp4` on R2. The SHA256 of each hosted file matches its master (`c318becff735…`, `7b518f98fef0…`). Buffer reads 40.94 s and 39.278 s, matching the files.
 
 Files (not in git; `episodes/*/build/` is ignored):
 - `episodes/verse/build/v001.mp4`, `v002.mp4`, `v003.mp4` (1080x1920, 30 fps, H.264 + AAC)
