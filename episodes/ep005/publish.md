@@ -1,6 +1,23 @@
 # ep005: publishing materials
 
-**Status:** v1 produced 2026-12-07 from the approved script ("Approved, yes to $20", 2026-12-07). Waiting for the owner's review. Nothing is published, scheduled or uploaded.
+**Status:** v1 produced 2026-12-07 from the approved script ("Approved, yes to $20", 2026-12-07). Owner approved posting 2026-12-08 ("Yes approved"). Scheduled in Buffer.
+
+## Release (owner: "Yes approved", 2026-12-08; America/Chicago, posting-time test slots)
+| Post | When | Buffer post ID |
+|---|---|---|
+| YouTube long-form (regularVideo, Education, not for kids, AI-generated) | Sun 2027-01-03 4:00 PM | `6b1773888f7a00e624ea6f03` |
+| TikTok long-form (AI label on) | Sun 2027-01-03 4:00 PM (C) | `6b17738b2b7208a7613d341c` |
+| YouTube Short 1 (Thomas) | Tue 2027-01-05 8:30 PM (D) | `6b17738db0e92e6cb1b888ed` |
+| TikTok Short 1 | Tue 2027-01-05 12:00 PM (B) | `6b177390ca111b1e872404b7` |
+| YouTube Short 2 (Help my unbelief) | Thu 2027-01-07 12:00 PM (B) | `6b177394ca111b1e872405bd` |
+| TikTok Short 2 | Thu 2027-01-07 7:00 PM (D) | `6b1773978f7a00e624ea7fbc` |
+| YouTube Short 3 (3 things) | Sat 2027-01-09 7:30 AM (A) | `6b17739a8f7a00e624ea816e` |
+| TikTok Short 3 | Sat 2027-01-09 9:30 PM (E) | `6b17739d2b7208a7613d420b` |
+
+- **Hosting:** `<prefix>/ep005_{longform,short1,short2,short3}_poll.mp4` on R2. The SHA256 of each hosted file matches its master (`243f1dad3252…`, `01e473113a9b…`, `a84697b73687…`, `c87cf4196d57…`). Buffer reads 371.543 s, 41.433 s, 43.5 s and 44.533 s, matching the files.
+- **Check-ins:** Jan 3 4:23 PM (long-form live, Studio steps); Jan 11 9:13 AM (all 8 published, metrics, delete ep005 files, cadence check).
+- Long-form slot alternates with ep004 (6:30 PM) to 4 PM. Shorts slots rotate so each YouTube and TikTok slot meets new weekdays and Short positions.
+- This is the last approved post through Jan 9 (owner: nothing scheduled past Jan 9; the weekly review decides what comes next).
 
 ## Files
 | Item | File | Length | Loudness |
@@ -26,7 +43,7 @@ Review copies: `deliverables/review/videos/ep005_*_v1_review.mp4` (the long-form
 - Narration matches the script (speech recognition 899/903 words; the 4 differences are recogniser spellings: "we'll"/"will", "receive"/"received", "two"/"2", "psalm-writer" split). Shorts 99–100%. `tools/scripture.py` verifies every on-screen quotation verbatim against the WEB.
 - End card: 2 choices ("Completely alone?", "Still waiting on God?"); the voice line says "Pick one of these two and comment the number below" (long-form) and "Comment 1 or 2" (Shorts), confirmed by speech recognition (`tools/end_audio.py`).
 - Mom fix (2026-12-08, owner rule: fix cheap flaws): in v1 Sophie's mom read as a teen or a sister. A new reference sheet (`ai/img/R_mom.png`: mid-forties, grey at the temples, smile lines, camel cardigan) and edits of the existing frames changed only her in w4, w5, r3, r4 and Short 3's g4; Sophie and everyone else are unchanged (the v1 pictures and clips are in git history; local copies in `ai/img/raw/*_oldmom.png`). r4's first edit changed the youth leader instead, so it was redone ($0.08). w4, w5, r4 and g4 were re-animated (r3 is a still). Every new frame checked: no extra people, no faces at the frame edge, no text. Cost $1.40 (7 pictures, 4 clips). Long-form and Short 3 rebuilt; Shorts 1 and 2 do not show her. Re-run after the rebuild: motion audit unchanged (long-form 81%, Shorts 100/100/97%, 0 violations), 0 decode errors, frozen frames only in the end card, long-form −14.0 LUFS (6:11.5), Short 3 −14.3 LUFS (44.5 s), scripture check and speech recognition (narration 99.6%, end-card lines 100%) pass; contact sheets re-checked.
-- Helplines in the descriptions are NOT yet verified: check each number before publishing.
+- Helplines checked 2026-12-08: 988 (call/text, 988lifeline.org); Crisis Text Line HOME to 741741 (US) and CONNECT to 686868 (Canada) per crisistextline.org/international; Shout 85258 (UK); Childline UK 0800 1111; Samaritans 116 123; Kids Help Phone 1-800-668-6868; Childline Ireland 1800 66 66 66; Kids Helpline AU 1800 55 1800; Lifeline AU 13 11 14. Fixed: Canada was wrongly listed under 741741.
 
 ## Long-form
 **Title:** Is Doubt a Sin? What the Bible Actually Says
@@ -54,7 +71,7 @@ A/B alternatives: "Is It a Sin to Doubt God?"; "\"Help My Unbelief\": What the B
 > Sophie is an illustrative character, not a real person.
 >
 > This channel is not a church or a pastor. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services.
-> Helplines (VERIFY BEFORE PUBLISHING): US 988 Suicide & Crisis Lifeline: call or text 988, chat at 988lifeline.org · Crisis Text Line: text HOME to 741741 (US and Canada), 85258 (UK) · UK Childline 0800 1111 (under 19) · UK and Ireland Samaritans 116 123 · Canada Kids Help Phone 1-800-668-6868 or text 686868 · Ireland Childline 1800 66 66 66 · Australia Kids Helpline 1800 55 1800, Lifeline 13 11 14 · Elsewhere: your local emergency services.
+> Helplines: US 988 Suicide & Crisis Lifeline: call or text 988, chat at 988lifeline.org · Crisis Text Line: text HOME to 741741 (US), CONNECT to 686868 (Canada); UK Shout: text SHOUT to 85258 · UK Childline 0800 1111 (under 19) · UK and Ireland Samaritans 116 123 · Canada Kids Help Phone 1-800-668-6868 or text 686868 · Ireland Childline 1800 66 66 66 · Australia Kids Helpline 1800 55 1800, Lifeline 13 11 14 · Elsewhere: your local emergency services.
 >
 > Scriptures referenced: John 20:19–31, Mark 9:14–27, Matthew 11:2–11 (Luke 7:18–28), Psalm 13, James 1:5–8, Galatians 6:1–2, Isaiah 42:1–4 (Matthew 12:17–21).
 >
@@ -69,18 +86,18 @@ A/B alternatives: "Is It a Sin to Doubt God?"; "\"Help My Unbelief\": What the B
 
 ## Short 1
 **Title:** They Called Him "Doubting Thomas." Here's What Jesus Did #shorts
-**Description:** "Unless I see…" (John 20:25). Eight days later Jesus came to Thomas: "Reach here your finger, and see my hands… Don't be unbelieving, but believing" (John 20:27). Thomas answered, "My Lord and my God!" (John 20:28). Is doubt a sin? Full video on the channel. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services (VERIFY BEFORE PUBLISHING). Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**Description:** "Unless I see…" (John 20:25). Eight days later Jesus came to Thomas: "Reach here your finger, and see my hands… Don't be unbelieving, but believing" (John 20:27). Thomas answered, "My Lord and my God!" (John 20:28). Is doubt a sin? Full video on the channel. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
 **TikTok caption:** They called him "Doubting Thomas." Here's what Jesus did. #bible #jesus #thomas #faith #christiantiktok
 
 ## Short 2
 **Title:** "I Believe. Help My Unbelief!" The Most Honest Prayer in the Bible? #shorts
 (Alternative without a superlative: "'I Believe. Help My Unbelief!': A Prayer for Doubters")
-**Description:** Mark 9:22–24. A desperate father's faith was mixed, and he said so out loud, and Jesus didn't send him away. Is doubt a sin? Full video on the channel. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services (VERIFY BEFORE PUBLISHING). Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**Description:** Mark 9:22–24. A desperate father's faith was mixed, and he said so out loud, and Jesus didn't send him away. Is doubt a sin? Full video on the channel. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
 **TikTok caption:** "I believe. Help my unbelief!" Maybe the most honest prayer in the Bible. #bible #faith #doubt #prayer #christiantiktok
 
 ## Short 3
 **Title:** 3 Things to Do When You Doubt Your Faith #shorts
-**Description:** Bring it to God honestly (Mark 9:24), don't doubt alone, and keep looking: read a Gospel slowly, with your questions. Sophie is an illustrative character. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services. More helplines: Crisis Text Line (text HOME to 741741 US/Canada, 85258 UK) · UK Childline 0800 1111 · Samaritans 116 123 · Kids Help Phone 1-800-668-6868 · Kids Helpline (AU) 1800 55 1800 (VERIFY BEFORE PUBLISHING). Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
+**Description:** Bring it to God honestly (Mark 9:24), don't doubt alone, and keep looking: read a Gospel slowly, with your questions. Sophie is an illustrative character. If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. If you're in crisis, call or text 988 (US) or contact your local emergency services. More helplines: Crisis Text Line (text HOME to 741741 US, CONNECT to 686868 Canada; Shout: text SHOUT to 85258 UK) · UK Childline 0800 1111 · Samaritans 116 123 · Kids Help Phone 1-800-668-6868 · Kids Helpline (AU) 1800 55 1800. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
 **TikTok caption:** 3 things to do when you doubt your faith. #bible #faith #doubt #christiantiktok
 
 **Pinned comment (Shorts 1–3):** If your doubts come with depression, hopelessness or thoughts of harming yourself, please talk to a doctor or counselor as well as a pastor or priest. If you're young, tell a parent or another adult you trust. In a crisis, call or text 988 (US) or your local emergency number. You don't have to carry it alone.
