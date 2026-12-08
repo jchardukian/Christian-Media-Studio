@@ -136,3 +136,9 @@ Both: YouTube Short, Education, not made for kids, AI-generated Yes; TikTok AI-g
 - **Status:** the long-form published at 4:01 PM CT: https://www.youtube.com/watch?v=KuD5yJNbcB8 (Buffer status `sent`).
 - **Thumbnail through vidIQ:** YouTube refused it (`youtube_custom_thumbnail_permission_denied`). The channel doesn't have custom thumbnails enabled yet. No vidIQ credits were charged; 40 remain. To fix it, the owner enables custom thumbnails under YouTube Studio > Settings > Channel > Feature eligibility (a phone verification). After that, the owner either uploads `thumb_ep001.jpg` in Studio or asks for a retry. The image is hosted at `<R2 prefix>/thumb_ep001.jpg`.
 - **To check:** Buffer's post record now shows `isAiGenerated: false` and `notifySubscribers: false`, but the post was created with AI-generated set to Yes. The owner should check "Altered or synthetic content" under the video's Details in YouTube Studio and set it to Yes if it isn't.
+
+## Check-in 2026-12-08 (scheduled)
+- All three posts published: YouTube long-form `KuD5yJNbcB8` (Dec 6, 4:01 PM CT), YouTube Short `HByZ5RB3ZBQ` (Dec 7, 12:04 PM CT), TikTok Short `7716732093757279518` (Dec 7, 7:03 PM CT).
+- Deleted from R2: `ep001_longform.mp4` and `ep001_short.mp4` (both now 404). Kept: `ep001_short2.mp4` and `ep001_short3.mp4` (Shorts 2–3 post Dec 9 and Dec 11), all ep002+ and verse files, and the bucket. The Dec 12 check-in removes the remaining ep001 files only; the bucket stays for later episodes.
+- Buffer still shows the AI label off on both YouTube ep001 posts (long-form and Short); the TikTok post has it on. Owner step: set "Altered or synthetic content" to Yes in YouTube Studio for both.
+- Owner Studio steps still open: thumbnail, pinned poll comment, `.srt` upload, tags, and the Short's related video set to the long-form.
