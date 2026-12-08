@@ -1,7 +1,7 @@
 {
  "cap": 3.5,
- "total": 2.98,
- "reserved": 0.0,
+ "total": 3.06,
+ "reserved": 0.21,
  "items": [
   {
    "kind": "image",
@@ -208,6 +208,18 @@
    "request_id": "01a252a9-d4c2-7ac3-a646-aa68bf38937f",
    "cost": 0.21,
    "time": "2026-12-07T22:40:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "b1.png",
+   "tag": "b1",
+   "request_id": "01a252fe-1f42-76d1-a063-0a7a6c7df0f8",
+   "refs": [
+    "R_peter_jesus.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:12:12Z"
   }
  ]
 }

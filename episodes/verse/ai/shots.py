@@ -1,6 +1,7 @@
 """Verse in Context Shorts v001-v003 (9:16). Shot list: (id, cut time s on build/v00N_narration_timings.json, kind, refs,
 picture prompt, clip prompt). kind 'clip' = new nano-banana-2 picture ($0.08) + 5 s Kling 2.5 Turbo Standard clip ($0.21);
-'reuse:epNNN.ID' = a generic library clip (ambient/figure class, never a story moment), mirrored for variety.
+'reuse:epNNN.ID' = a generic library clip (ambient/figure class, never a story moment), mirrored for variety (v1 of v002
+used ep002 q4 as its hook; replaced 2026-12-08 by a new b1, owner-approved, so no library clip is reused now).
 Hook rule: the first 10 s are clips only; every shot here moves (ping-pong or loop where a slot is longer than a clip).
 Jesus is only seen from behind or at a distance. The athlete's shirt carries no team, brand or league logo."""
 import pathlib
@@ -15,6 +16,7 @@ GAL = " First-century Galilee: historically plausible clothing and architecture,
 PAUL = ("the apostle Paul (the man in the reference picture: a bald older man with a grey beard in a brown travelling cloak; "
         "exactly one Paul)")
 R_PAUL = str(ROOT / 'episodes/ep004/ai/img/R_paul.png')
+R_PJ = str(ROOT / 'episodes/ep004/ai/img/R_peter_jesus.png')   # Jesus's look; he is only ever seen from behind or at a distance
 CALM = " Gentle, natural motion at normal speed; the camera stays steady with only a slight slow push-in. Faces and hands stay stable; no smoke, no mist."
 C = lambda sid, t, refs, ip, cp: (sid, t, 'clip', refs, STYLE + ' ' + ip, cp + CALM)
 
@@ -36,7 +38,12 @@ V1 = [   # Jeremiah 29:11
    "The sunrise slowly brightens across the water; gentle ripples shimmer; cloaks stir softly in the breeze; a child leans on a parent's shoulder."),
 ]
 V2 = [   # Matthew 7:1 "Judge not"
- ('b1', 0.0, 'reuse:ep002.q4', [], 'library: Jesus seen from behind teaching a hillside crowd (ep002 Short), mirrored', ''),
+ C('b1', 0.0, [R_PJ], "Cool early morning, soft blue-gold light: a high, wide view over the shoulder of Jesus (the figure in the "
+   "reference sheet: long dark hair, cream robe, terracotta mantle), who stands small in the lower left of the frame seen "
+   "completely from behind, his face not visible at all; below him a large crowd of men, women and children sits on the "
+   "terraced green hillside listening, sloping down toward the calm blue Sea of Galilee and far hills. Only the back of "
+   "Jesus's head is visible; nobody cut off awkwardly at the frame edge." + GAL,
+   "The seated crowd listens quietly and a few people nod; the grass and the lake shimmer in a light morning breeze; Jesus stands still with his back to the camera."),
  C('b2', 10.196, ['raw/b2_inset.png'], "Re-frame the scene in the reference picture as one full-bleed tall painting that fills the whole frame edge to edge: extend the workshop upward (wooden roof beams, plastered wall) and downward (earth floor with wood shavings); no blank or blurred bands, no inset picture. Same carpenter, same pose, same style. A first-century Galilean carpenter's workshop in warm afternoon light: a bearded carpenter in a plain tunic "
    "carries a long rough wooden beam balanced on one shoulder, and with mild good humour squints closely at a tiny wood splinter "
    "he holds up between the finger and thumb of his other hand; tools on a workbench, sawdust in a sunbeam. Exactly one person, "
