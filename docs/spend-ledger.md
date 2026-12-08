@@ -91,6 +91,6 @@ Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan o
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
-| Dec 2026 (to Dec 8) | **$101.02** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($17.13; mom fix pending, at most +$2.87) | about $100 (owner approved ep005 knowing it puts the month at about $100) |
+| Dec 2026 (to Dec 8) | **$101.02** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($17.13; mom fix pending, at most +$2.87) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
 
 ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.

@@ -1,7 +1,7 @@
 {
  "cap": 20.0,
- "total": 17.13,
- "reserved": 0.0,
+ "total": 17.69,
+ "reserved": 0.63,
  "items": [
   {
    "kind": "image",
@@ -1407,6 +1407,96 @@
    "request_id": "01a252bf-0c41-7a30-901a-2cf296af0c1d",
    "cost": 0.21,
    "time": "2026-12-07T23:04:31Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "R_mom.png",
+   "tag": "R_mom",
+   "request_id": "01a25310-7dad-7cc1-bccd-3c918f792039",
+   "refs": [
+    "R_sophie.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:32:16Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "w4.png",
+   "tag": "w4 mom fix",
+   "request_id": "01a25310-d22d-79d3-b15b-211f24a728ed",
+   "refs": [
+    "w4_oldmom.png",
+    "R_mom.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:32:37Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "w5.png",
+   "tag": "w5 mom fix",
+   "request_id": "01a25311-132d-7dc1-bfe0-d1222e80318e",
+   "refs": [
+    "w5_oldmom.png",
+    "R_mom.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:32:54Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "r3.png",
+   "tag": "r3 mom fix",
+   "request_id": "01a25311-5469-7ec1-a5d1-b5d8e4f41ec9",
+   "refs": [
+    "r3_oldmom.png",
+    "R_mom.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:33:10Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "r4.png",
+   "tag": "r4 mom fix",
+   "request_id": "01a25311-958d-7220-a712-8db7f2763f9f",
+   "refs": [
+    "r4_oldmom.png",
+    "R_mom.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:33:27Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g4.png",
+   "tag": "g4 mom fix",
+   "request_id": "01a25311-d6cb-7b51-b3e4-9741720b5913",
+   "refs": [
+    "g4_oldmom.png",
+    "R_mom.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:33:44Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "r4.png",
+   "tag": "r4 mom fix",
+   "request_id": "01a25312-5690-7460-97ac-2d895aa55a36",
+   "refs": [
+    "r4_oldmom.png",
+    "R_mom.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-08T00:34:17Z"
   }
  ]
 }

@@ -12,3 +12,6 @@ Buffer refreshes metrics about once a day and can lag up to ~24 h, so an early z
 **Read:** no data yet. The long-form's snapshot was taken about 20 h after posting and the Short's 2 minutes after, so these zeros are not a real result. YouTube Studio (owner access) shows live numbers: views, impressions and click-through rate. Next free reads come with the scheduled check-ins: ep002 on Dec 17, and the 7-day long-form read-outs (ep002 Dec 20, ep003 ~Dec 25).
 
 Still open from `episodes/ep001/publish.md`: Buffer shows the long-form's AI label as off; the owner should set "Altered or synthetic content" to Yes in Studio.
+
+## Owner report (2026-12-08, from YouTube Studio)
+- **ep001 YouTube Short** "A Debt That Would Take 164,000 Years to Repay" (`HByZ5RB3ZBQ`, posted Dec 7 12:04 PM CT): about **450 views, 35 likes, 3 subscribers** at about 1 day. That is a like rate of about 7.8% of views. These are the channel's first subscribers from a Short.
