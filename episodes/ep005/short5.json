@@ -39,16 +39,31 @@
   {
    "id": "s4",
    "scene": "together",
-   "text": "Later, Sophie told her mom. Now, after church most Sundays, a few of them read a chapter of John together. And most nights, Sophie prays the father's prayer.",
+   "text": "Later, Sophie told her mom. Now, after church most Sundays, a few of them read a chapter of John together.",
    "kind": "commentary",
    "src": [
     "long:b19.4",
-    "long:b19.5",
-    "long:b19.6"
+    "long:b19.5"
    ]
   },
   {
    "id": "s5",
+   "scene": "prayer",
+   "text": "And most nights, Sophie prays the father's prayer.",
+   "kind": "commentary",
+   "src": [
+    "long:b19.6"
+   ],
+   "cards": [
+    {
+     "ref": "MAR 9:24",
+     "text": "I believe. Help my unbelief!",
+     "shown_only": true
+    }
+   ]
+  },
+  {
+   "id": "s6",
    "scene": "send",
    "text": "Is doubt a sin? Our full video looks at what the Bible says.",
    "kind": "commentary",
