@@ -49,7 +49,7 @@ NOPP = {'u3', 'f1', 'j4', 'j5', 'x4', 'e6', 'r5', 'e1', 'k2'}   # kneeling/walki
 ZOOM = {'p1': (1.3, .5, .22), 'p4': (1.35, .45, .2), 'y1': (1.4, .55, .25), 'r5': (1.3, .45, .25), 'g1': (1.35, .5, .45), 'g2': (1.35, .5, .42),
         'g3': (1.25, .5, .35), 'g5': (1.2, .5, .3),
         'k6': (1.3, .5, 0.0), 'k2b': (1.2, .98, .5)}   # g3: crops a text-like rug fringe; g5: crops a white blur at the bottom; k6: moves Sophie's face below the Short's headline and send pill; k2b: keeps Jesus's turned-away head (lost profile, enlarged in 9:16) out of the Short's frame
-ASSUME = 5.04   # planning only: length of a Kling clip not generated yet (audit_motion.py --plan)
+ASSUME = 5.04   # planning only: length of a clip not generated yet (audit_motion.py --plan)
 
 def shot_video(sid, i, d, out, W=W, H=H, moves=None, _kind=None):
     """Render one shot of length d: still hold (if needed) then clip at 1x, with one continuous smooth camera drift."""

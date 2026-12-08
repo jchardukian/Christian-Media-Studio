@@ -1,5 +1,5 @@
 """ep005 Shorts (9:16). Each picture re-frames an approved long-form picture as a tall composition (edit endpoint with that
-picture + the character sheet as references, $0.08), then a 5 s Kling clip ($0.21): every Short shot moves (hook rule).
+picture + the character sheet as references, $0.08), then a 5 s clip ($0.21): every Short shot moves (hook rule).
 A shot given as R(...) re-uses an ep005 long-form clip centre-cropped to 9:16 (no cost)."""
 from shots import STYLE, SOPHIE, LEADER, MOM, THOMAS, FATHER, SON, JESUS, R_S, R_A, R_J
 V = STYLE.replace('Cinematic composition, 16:9, full-bleed,', 'Tall vertical 9:16 composition, full-bleed,')

@@ -1,5 +1,5 @@
 """ep005 shot list (Is Doubt a Sin?, ~6 min). Times are seconds on build/narration_timings.json.
-kind: 'still' = one image, smooth drift (<= 5 s); 'clip' = image then a 5 s Kling Standard clip;
+kind: 'still' = one image, smooth drift (<= 5 s); 'clip' = image then a 5 s standard clip;
 'reuse:ep00N.ID' = an ep003/ep004 generic picture/clip (library rules: generic only, at most 6, each varied);
 'reuse:ID' = an ep005 shot shown again (callbacks). Hook rule: first 10 s all clips; no still run > 5 s.
 Minor-character safeguards (approval doc): Sophie (about 16) is always fully dressed in her mustard hoodie, framed from
