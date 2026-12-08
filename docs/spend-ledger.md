@@ -74,8 +74,10 @@ Owner: "Approved, yes to $20, and approve the verse Shorts" (2026-12-07, in chat
 |---|---|---|---|---|---|---|---|
 | 2026-12-07/08 | ep005 long-form + 3 Shorts: 2 reference sheets, pictures, 14 vertical re-frames, a poll thumbnail and 9 QC retakes | nano-banana-2 (+/edit) | 75 | $0.08 | $6.00 | $6.00 | owner: "Approved, yes to $20" |
 | 2026-12-07/08 | ep005 motion clips (39 long-form, 14 Shorts) | kling std image-to-video | 53 | $0.21 | $11.13 | $17.13 | same |
+| 2026-12-08 | ep005 QC fix: mom redrawn as mid-forties (new sheet, w4, w5, r3, r4, g4, one r4 redo) | nano-banana-2/edit | 7 | $0.08 | $0.56 | $17.69 | same |
+| 2026-12-08 | ep005 QC fix: re-animated w4, w5, r4, g4 | kling std image-to-video | 4 | $0.21 | $0.84 | $18.53 | same |
 
-**ep005 v1: $17.13 of the $20 cap.** A QC fix for Sophie's mom, who looked too young, is in progress within the cap.
+**ep005 v1: $18.53 of the $20 cap**, including the $1.40 QC fix for Sophie's mom (she looked too young).
 
 ## Verse in Context Shorts v001–v003 (about $3–3.50 total)
 Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan of about $0.87–0.95 per Short, ~$3.50 with one retake each. `episodes/verse/ai/fal.py` enforces a $3.50 cap; every call is in `episodes/verse/ai/ledger.json`.
@@ -91,6 +93,6 @@ Owner: "approve the verse Shorts" (same message, 2026-12-07), against the plan o
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
-| Dec 2026 (to Dec 8) | **$101.02** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($17.13; mom fix pending, at most +$2.87) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
+| Dec 2026 (to Dec 8) | **$102.42** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
 
 ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.
