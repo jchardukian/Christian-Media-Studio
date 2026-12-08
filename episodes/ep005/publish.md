@@ -5,19 +5,28 @@
 ## Files
 | Item | File | Length | Loudness |
 |---|---|---|---|
-| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | @LONG_LEN@ | @LONG_LUFS@ |
-| Short 1 (Doubting Thomas) | `build/v1/short1_poll.mp4` | @S1_LEN@ | @S1_LUFS@ |
-| Short 2 (Help my unbelief) | `build/v1/short2_poll.mp4` | @S2_LEN@ | @S2_LUFS@ |
-| Short 3 (3 things) | `build/v1/short3_poll.mp4` | @S3_LEN@ | @S3_LUFS@ |
+| Long-form (burned-in captions + poll end card) | `build/v1/longform_poll.mp4` | 6:11.5 | −14.0 LUFS |
+| Short 1 (Doubting Thomas) | `build/v1/short1_poll.mp4` | 41.4 s | −14.1 LUFS |
+| Short 2 (Help my unbelief) | `build/v1/short2_poll.mp4` | 43.5 s | −14.2 LUFS |
+| Short 3 (3 things) | `build/v1/short3_poll.mp4` | 44.5 s | −14.3 LUFS |
 | English subtitles (long-form) | `publish/ep005_longform.en.srt` | | |
 | Poll thumbnail (choice 2) | `deliverables/thumbnails/v6/thumb_waiting.jpg` | | |
 
 Review copies: `deliverables/review/videos/ep005_*_v1_review.mp4` (the long-form copy is 720p).
 
-**Spend:** @SPEND@ of the $20.00 cap (`ai/ledger.json`).
+**Spend:** $17.13 (75 pictures $6.00, 53 five-second clips $11.13; 2 picture requests that failed locally before sending cost $0) of the $20.00 cap (`ai/ledger.json`).
 
 ## QC (v1, 2026-12-07)
-@QC@
+- `ai/audit_motion.py` passes on all four videos: the first 10 s are animated clips only, and no still stays on screen over 5 s after that. Animation share: long-form 81%; Shorts 100%, 100% and 97% (a 1 s hold in g4).
+- Every picture and clip was checked frame by frame. Pictures retaken before animation: p2 (a face at the frame edge), th2 (a Jesus-like figure in the background), u2 (a menorah), u3 (two figures of Jesus, then a face in profile; retaken twice), f1 (Jesus's face with a halo), r1 (a rainbow poster), r4 (a Sophie look-alike and "NOTICE" text), q3 (two Thomases); u4 was dropped (a second Thomas and a child). Free crops instead of retakes: u1 and y1 (white borders), w2 (a "CAFF" sign), w3 (menu text), x4 (a face at the right edge), and in the Shorts g3 (a text-like rug fringe) and g5 (a white blur). Clips trimmed before a flaw appeared: n7 and e6 (vapour), x1 (reused ep003 clip, a page smear), q3 (hands merging), g1 (string lights growing); k2 (walking) is never played backward. No paid clip retakes.
+- Jesus is only seen from behind or at a distance. In u2, f2 and j3 (long-form) his head is turned away with only the edge of the beard and nose showing (lost profile, no eyes or features). In Short 2 the f2 callback enlarged that, so it is cropped to keep his head out of frame.
+- Sophie (about 16) appears only in her bedroom alone, or in public/family settings with her mom or a group nearby (café with other customers, clinic waiting room with her mom, home with her mom, church youth group). No one-to-one private scene with an adult. Same look throughout (mustard hoodie, long black hair, from `thumb_doubt`). Her face is kept clear of on-screen text (Short 2 headline and send card moved/cropped for this).
+- Final videos: 0 decode errors; the only frozen frames (freezedetect, -60 dB, 2 s) are the last ~3–4 s of the end card. Contact sheets reviewed (long-form every 4 s, Shorts every 2 s): title, search-bar typing, scripture cards, the doubt/unbelief panel, step headers, the doctor/988/helpline lines, captions and the end card all show correctly. Captions are hidden while a scripture card shows the same words (237 of 237 card words).
+- Master SHA256 prefixes: long-form `5b04a0fc4e8e`, Short 1 `01e473113a9b`, Short 2 `a84697b73687`, Short 3 `f3622aca01ca`.
+- Narration matches the script (speech recognition 899/903 words; the 4 differences are recogniser spellings: "we'll"/"will", "receive"/"received", "two"/"2", "psalm-writer" split). Shorts 99–100%. `tools/scripture.py` verifies every on-screen quotation verbatim against the WEB.
+- End card: 2 choices ("Completely alone?", "Still waiting on God?"); the voice line says "Pick one of these two and comment the number below" (long-form) and "Comment 1 or 2" (Shorts), confirmed by speech recognition (`tools/end_audio.py`).
+- For the owner to look at: in the clinic shots (w4, Short 3) Sophie's mom reads quite young.
+- Helplines in the descriptions are NOT yet verified: check each number before publishing.
 
 ## Long-form
 **Title:** Is Doubt a Sin? What the Bible Actually Says
@@ -35,6 +44,9 @@ A/B alternatives: "Is It a Sin to Doubt God?"; "\"Help My Unbelief\": What the B
 > 2:39 "How long, LORD?"
 > 2:57 Doubt and unbelief
 > 3:45 3 things to try
+> 3:51 1. Bring your doubts to God, honestly
+> 4:05 2. Don't doubt alone
+> 4:49 3. Keep looking, and keep showing up
 > 5:10 What happened to Sophie
 > 5:34 A dimly burning wick
 >
