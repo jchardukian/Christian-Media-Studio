@@ -83,3 +83,4 @@ SHORT4 = [   # Elena: six months of the same prayer -> prays the psalm, no longe
  RX('4j', 38.4, 'z1', x=.38, nopp=True, first=True), # morning on the porch (a bird flies: never backward)
  RX('4k', 45.92, 'm3', x=.62),                       # morning: Elena waters the herbs in a sunny kitchen
 ]
+X_CLIPSTART['4g'] = 1.8   # QC: r3 starts after the indoor breath puff at 1.0–1.5 s

@@ -48,3 +48,15 @@ The stills are timestamped. Thumbnails: current versions in `deliverables/thumbn
 - **Master:** `build/v5/longform.mp4` is gitignored, SHA256 `b71c9d8b2f735d28c321758f652cd9e956e8db88cdc623bb3c551b44136d1169`.
 - **v4 review copy:** removed from the tree; it remains in git history.
 - **The Short:** unchanged, since it never says "Leah". `ep001_short_v4.mp4` is still current.
+
+## Extra Shorts (2026-12-08, draft, not approved)
+Re-cut at $0 from existing narration sentences and clips (no new pictures, clips or voice). Review copies are re-encoded at 2 Mbps; the masters are `episodes/epNNN/build/v1/shortN_poll.mp4` (not in git). Titles, captions and QC notes are in each episode's `publish.md` under "Extra Shorts (draft, not approved)"; contact sheets are in `../epNNN_shortN_v1_contact.png`.
+
+| File | What | Duration | SHA256 |
+|---|---|---|---|
+| `ep002_short3_v1_review.mp4` | ep002 Short 3, "Jesus' Most Practical Line About Worry" (Matthew 6:34) | 39.0 s | `a8c82424f2091feea2e604d099d913736ac3bf187c9e824f5d2579b46dbe6c9a` |
+| `ep002_short4_v1_review.mp4` | ep002 Short 4, "Worry Assumes No One Is Paying Attention" (Matthew 6:26) | 38.8 s | `a105705f1f782948a1f0aca32db2241abe1f83880ffbf95c982c7001d617be6b` |
+| `ep003_short4_v1_review.mp4` | ep003 Short 4, "She Prayed the Same Prayer Every Night for 6 Months" (Elena; Psalm 13) | 54.8 s | `b40af0ba056a1da6227c29bb9f597898cfa25b6ff5a00296c636aa0b9a026bb0` |
+| `ep004_short4_v1_review.mp4` | ep004 Short 4, "He Promised: 'No More Yelling.' By January 9th, He'd Failed" (Marcus; Lamentations 3:22–23) | 55.3 s | `612c6deedff2ecdbeeef536301e08cf9e561f5ece57e640ecab0ee7b23d1b466` |
+| `ep005_short4_v1_review.mp4` | ep005 Short 4, "Even John the Baptist Had a Question for Jesus" (Matthew 11:3–11) | 45.2 s | `a53cc23cdc418aa07c5ecb6f911b6cbac1c78646dbee3c3313cba215556df9f2` |
+| `ep005_short5_v1_review.mp4` | ep005 Short 5, "At 2 a.m. She Typed: 'What If None of It Is True?'" (Sophie; Mark 9:24) | 46.2 s | `3323a5003e7d240b57b700d416dd1be7856ad1f2ce3a4c66e51ad7c01e43f354` |

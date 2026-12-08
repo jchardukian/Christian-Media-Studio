@@ -63,7 +63,8 @@ SHORT4 = [   # Marcus: "No more yelling" -> new every morning (story arc; Lament
  RX('4h', 25.2, 'z4', x=.53, nopp=True, first=True), # adds "Start again tomorrow" to the note
  RX('4i', 30.42, 'e1', x=.56),                       # Lamentations: the writer among the ruins
  RX('4j', 37.3, 'e2', x=.55),                        # still: sunrise over the ruins ("new every morning")
- RX('4k', 39.4, 'e5', x=.55, nopp=True, clipmax=3.0, first=True),  # Marcus opens the door to the sunrise (QC: first 3 s only; he drifts out of the 9:16 frame after)
+ RX('4k', 39.4, 'e5', x=.64, nopp=True, clipmax=1.9, first=True),  # Marcus steps out into the sunrise (QC: 1.3–3.2 s only, framed right; he leaves the 9:16 frame after), then holds
  RX('4l', 44.4, 'e3', x=.50),                        # breakfast with his kids
  RX('4m', 46.44, 't1', x=.40),                       # morning: open Bible and coffee
 ]
+X_CLIPSTART['4k'] = 1.3

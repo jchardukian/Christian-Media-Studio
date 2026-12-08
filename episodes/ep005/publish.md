@@ -122,3 +122,10 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narr
 **TikTok caption:** At 2 a.m. she typed: what if none of it is true? #bible #faith #doubt #christiantiktok
 
 **Pinned comment (Shorts 4–5):** the same as Shorts 1–3.
+
+### Extra Shorts QC (2026-12-08)
+- Re-cut only: every spoken sentence is an existing narration sentence (stretched to the Shorts' 1.06 pace where it came from the long-form), and every shot is an existing clip or picture re-framed for 9:16.
+- **End card:** the episode's own poll, the same as Shorts 1–3.
+- Checked for each: contact sheet every 2 s viewed (`deliverables/review/ep005_shortN_v1_contact.png`), 0 decode errors, freezedetect (−60 dB, 2 s) only in the end card, faster-whisper ASR against the script, `ai/audit_motion.py` (animated clips only in the first 10 s, no still over 5 s after: 0 violations), all on-screen scripture verified by `tools/scripture.py` against the WEB. Jesus is only seen from behind or at a distance. Help lines are in each description.
+- **Short 4:** 45.20 s, −14.2 LUFS, 1080×1920; master `build/v1/short4_poll.mp4` SHA256 `7adac3ee3a95…`; review copy `deliverables/review/videos/ep005_short4_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `a53cc23cdc41…`; animated 89% of the story; ASR 106/108 words (98.1%; "receive"/"received", "our"/"a"). Jesus is seen only from behind. The two disciples walking away are ep002's h1, mirrored (ep002 Short 1 also used h1, unmirrored).
+- **Short 5:** 46.20 s, −14.1 LUFS, 1080×1920; master `build/v1/short5_poll.mp4` SHA256 `05a8e96c2982…`; review copy `deliverables/review/videos/ep005_short5_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `3323a5003e7d…`; animated 93% of the story; ASR 108/111 words (97.3%; "sixteen-year-old" written as digits, "our"/"a"). The hands-and-phone shot is kept to 3.4 s (the hands fill the 9:16 frame and look warmer than Sophie's face in the phone glow). The Mark 9:24 card sits on her hoodie so her face stays clear. Minor safeguards: Sophie is alone only in her own room; the youth leader appears with the group in the room; her mom hugs her at home.

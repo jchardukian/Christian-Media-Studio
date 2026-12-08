@@ -5,9 +5,9 @@
   scene('phone', ({ root }) => { scrim(root, 640, 0.55); const h = headline(root, 'Is it a sin to even ask?', 260, 88, '#f2c14e'); return u => h.update(u - 0.1, 99, 0.12); });
   scene('resolution', () => () => {});
   scene('together', () => () => {});
-  // the father's prayer is shown, not spoken: a scripture card above the captions (the captions say different words, so both stay)
+  // the father's prayer is shown, not spoken: a scripture card on her hoodie, below her face and above the captions (the captions say different words, so both stay)
   scene('prayer', ({ root, sent, D }) => {
-    const c = S.scriptureCard(root, { text: SN.range.prayer.beats[0].cards[0].text, pretty: 'Mark 9:24', x: 540, y: 820, w: 960, size: 58 });
+    const c = S.scriptureCard(root, { text: SN.range.prayer.beats[0].cards[0].text, pretty: 'Mark 9:24', x: 540, y: 1200, w: 960, size: 58 });
     const t0 = sent('s5', 0, 0.2); return u => { if (u > t0) c.update(u - t0, D - t0 + 0.3); else c.g.setAttribute('opacity', 0); };
   });
   scene('send', ({ root }) => {

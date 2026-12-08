@@ -70,8 +70,8 @@ SHORT4 = [   # Even John the Baptist sent Jesus a question (Matthew 11:3-11)
 ]
 SHORT5 = [   # Sophie's 2 a.m. question -> told her leader, her mom, reads John with friends (minor safeguards as in the long-form)
  RX('6a', 0.0, 'p1', x=.43, z=1.25, y=.25),          # bedroom at night, chest-up (ZOOM rule for p1)
- RX('6b', 5.0, 'p2', x=.50),                         # her hands and the phone (no readable screen)
- RX('6c', 10.96, 'p4', x=.40, z=1.3, y=.2),          # looking up, chest-up: "Is it a sin to even ask?"
+ RX('6b', 5.0, 'p2', x=.50),                         # her hands and the phone (no readable screen; QC: kept short, the hands fill the 9:16 frame)
+ RX('6c', 8.4, 'p4', x=.40, z=1.3, y=.2),           # lowers the phone and looks up, chest-up: "What if none of it is true? Is it a sin to even ask?"
  RX('6d', 13.37, 'r1', x=.62),                       # youth group: other teens on the couch, Sophie and the leader
  RX('6e', 17.6, 'r2', x=.40),                        # Sophie tells her youth leader (group in the room)
  RX('6f', 24.35, 'r3', x=.42),                       # still: Sophie and her mom hug in the kitchen

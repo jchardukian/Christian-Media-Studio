@@ -102,7 +102,7 @@ A bug in the overlay's `line()` helper hid every timed text line once it had bee
 - The ep002 Shorts were checked and don't use `line()`; all their text appears.
 
 ## Extra Shorts (draft, not approved)
-Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `shortN.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix and end card as Shorts 1–2. Not scheduled; the owner decides whether they post. QC notes are in the "Extra Shorts QC" list below.
+Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narration sentences and approved clips that already exist (`tools/recut_narration.py`, spec in `shortN.json`, shots in `ai/shots_short.py`), with the same captions, cards, music/mix as Shorts 1–2 (end card: see below). Not scheduled; the owner decides whether they post.
 
 ### Short 3 (extra)
 **Title:** Jesus' Most Practical Line About Worry #shorts
@@ -115,3 +115,10 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narr
 (Alternative: "Jesus Pointed at the Birds. Here's Why")
 **Description:** "See the birds of the sky… Your heavenly Father feeds them. Aren't you of much more value than they?" (Matthew 6:26). Jesus doesn't say nothing hard will ever happen; birds still have to search for food. His point is about value. Full story on the channel. If worry has become constant, talk to a doctor or counselor too. If you are in crisis, call or text 988 (US) or contact local emergency services. Scripture: WEB (public domain). Synthetic narration; AI-generated illustrations.
 **TikTok caption:** Worry assumes no one is paying attention. Jesus says someone is. #bible #jesus #worry #anxiety #faith #christiantiktok
+
+### Extra Shorts QC (2026-12-08)
+- Re-cut only: every spoken sentence is an existing narration sentence (stretched to the Shorts' 1.06 pace where it came from the long-form), and every shot is an existing clip or picture re-framed for 9:16.
+- **End card:** this episode's own poll offers stories that have since been made, so the extras end on the current poll ("Completely alone?" / "Still waiting on God?", comment 1 or 2; the same poll as ep005), drawn over this episode's own end-card background. Pin the ep005 poll comment, not this episode's.
+- Checked for each: contact sheet every 2 s viewed (`deliverables/review/ep002_shortN_v1_contact.png`), 0 decode errors, freezedetect (−60 dB, 2 s) only in the end card, faster-whisper ASR against the script, `ai/audit_motion.py` (animated clips only in the first 10 s, no still over 5 s after: 0 violations), all on-screen scripture verified by `tools/scripture.py` against the WEB. Jesus is only seen from behind or at a distance. Help lines are in each description.
+- **Short 3:** 38.97 s, −14.3 LUFS, 1080×1920; master `build/v1/short3_poll.mp4` SHA256 `47e894a788e8…`; review copy `deliverables/review/videos/ep002_short3_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `a8c82424f209…`; animated 90% of the story; ASR 90/90 words (100%). Shot r3 (Maya praying) is trimmed to its first 2.9 s: an indoor breath puff starts at about 3.2 s.
+- **Short 4:** 38.77 s, −14.3 LUFS, 1080×1920; master `build/v1/short4_poll.mp4` SHA256 `675784886e1f…`; review copy `deliverables/review/videos/ep002_short4_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `a105705f1f78…`; animated 80% of the story; ASR 85/85 words (100%). The empty bread-and-fish table was replaced with the crowd shot; the shot that showed only Jesus' arm was re-framed.
