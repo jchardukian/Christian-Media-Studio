@@ -1,7 +1,7 @@
 {
  "cap": 20.0,
- "total": 17.69,
- "reserved": 0.63,
+ "total": 18.53,
+ "reserved": 0.0,
  "items": [
   {
    "kind": "image",
@@ -1497,6 +1497,42 @@
    ],
    "cost": 0.08,
    "time": "2026-12-08T00:34:17Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "g4.mp4",
+   "tag": "g4 mom fix",
+   "request_id": "01a25312-c2fd-7c23-bf39-b90f2046c191",
+   "cost": 0.21,
+   "time": "2026-12-08T00:36:37Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "w5.mp4",
+   "tag": "w5 mom fix",
+   "request_id": "01a25312-c2f8-76d0-9b12-4998d709c399",
+   "cost": 0.21,
+   "time": "2026-12-08T00:36:37Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "w4.mp4",
+   "tag": "w4 mom fix",
+   "request_id": "01a25312-c3fe-7c41-974d-0b2bd5eda822",
+   "cost": 0.21,
+   "time": "2026-12-08T00:36:37Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "r4.mp4",
+   "tag": "r4 mom fix",
+   "request_id": "01a25314-f229-7550-a611-eca2dd5d265e",
+   "cost": 0.21,
+   "time": "2026-12-08T00:38:36Z"
   }
  ]
 }

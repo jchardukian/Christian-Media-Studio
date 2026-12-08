@@ -3577,6 +3577,138 @@
    "used_in": [
     "verse-v002"
    ]
+  },
+  "ep005_R_mom": {
+   "class": "character",
+   "era": "modern",
+   "tags": [
+    "mom",
+    "mother",
+    "reference",
+    "east-asian"
+   ],
+   "characters": [
+    "sophie_mom"
+   ],
+   "note": "Sophie's mom reference sheet (mid-forties, grey at the temples, camel cardigan); replaces the too-young mom in R_sophie.png",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/R_mom.png",
+   "clip": null,
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_w4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "clinic",
+    "waiting-room",
+    "mom",
+    "sophie"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Sophie and her mom in a clinic waiting room (mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/w4.png",
+   "clip": "episodes/ep005/ai/clip/w4.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_w5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "living-room",
+    "mom",
+    "sophie",
+    "talk"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Sophie talks to her mom on the couch (mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/w5.png",
+   "clip": "episodes/ep005/ai/clip/w5.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_r3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "kitchen",
+    "hug",
+    "mom",
+    "sophie"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Sophie hugs her mom in the kitchen (still; mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/r3.png",
+   "clip": null,
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_r4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "church",
+    "youth-group",
+    "bible",
+    "fellowship-hall"
+   ],
+   "characters": [
+    "sophie",
+    "youth_leader",
+    "sophie_mom"
+   ],
+   "note": "youth group Bible study, mom in the background (mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/r4.png",
+   "clip": "episodes/ep005/ai/clip/r4.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_g4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "clinic",
+    "waiting-room",
+    "mom",
+    "sophie"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Short 3: Sophie and her mom in a clinic waiting room (mom fixed to mid-forties)",
+   "aspect": "9:16",
+   "image": "episodes/ep005/ai/img/g4.png",
+   "clip": "episodes/ep005/ai/clip/g4.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
   }
  },
  "rules": {
