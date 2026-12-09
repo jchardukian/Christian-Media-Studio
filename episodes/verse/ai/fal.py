@@ -2,9 +2,11 @@
 import base64, json, pathlib, sys, threading, time, urllib.request, urllib.error
 HERE = pathlib.Path(__file__).resolve().parent
 LEDGER = HERE / "ledger.json"; CAP = 17.99   # owner: v001-v003 ($3.27), batch 2 "up to $5" ($4.72); proven-topic Shorts v007-v010 approved at about $9.60 ("Yes budget is okay go ahead", 2026-12-09) -> $7.99 + $10.00; hard cap
-PRICE = {'image': 0.08, 'std': 0.21, 'pro': 0.35}
+PRICE = {'image': 0.08, 'std': 0.21, 'std10': 0.42, 'pro': 0.35}   # std10: Kling 2.5 Turbo Standard, 10 s ($0.21 per 5 s)
+import os
+if os.environ.get('FAL_CAP'): CAP = min(CAP, float(os.environ['FAL_CAP']))   # opt-in lower cap for one batch (v007/v008: $12.99)
 EP = {'t2i': 'fal-ai/nano-banana-2', 'edit': 'fal-ai/nano-banana-2/edit',
-      'std': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'pro': 'fal-ai/kling-video/v2.5-turbo/pro/image-to-video'}
+      'std': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'std10': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'pro': 'fal-ai/kling-video/v2.5-turbo/pro/image-to-video'}
 H = {'Content-Type': 'application/json', 'Authorization': 'Key proxy-injected'}
 _lock = threading.Lock()
 def _ledger(): return json.loads(LEDGER.read_text()) if LEDGER.exists() else {'cap': CAP, 'total': 0.0, 'reserved': 0.0, 'items': []}
@@ -30,6 +32,15 @@ def queue(ep, body, timeout=1800):
         st = _req(sub['status_url'], None, 60)
         if st.get('status') == 'COMPLETED': return _req(sub['response_url'], None, 120), sub['request_id']
     raise RuntimeError('queue timeout ' + sub['request_id'])
+def _fetch(url, out):   # download to a temp name, then rename: a full disk never leaves a 0-byte or truncated file behind
+    tmp = str(out) + '.part'
+    try: urllib.request.urlretrieve(url, tmp); pathlib.Path(tmp).replace(out)
+    except BaseException: pathlib.Path(tmp).unlink(missing_ok=True); raise
+def refetch(tag_or_out):   # usage: python3 -c "import fal; fal.refetch('g1')"  (free: re-downloads a finished job's result)
+    for it in reversed(_ledger()['items']):
+        if it.get('result_url') and tag_or_out in (it.get('tag'), it.get('out')):
+            d = HERE / ('clip' if it['kind'] != 'image' else 'img') / it['out']; _fetch(it['result_url'], d); return str(d)
+    raise SystemExit('no stored result URL for ' + tag_or_out)
 def uri(p):
     p = pathlib.Path(p); return ('data:image/png;base64,' if p.suffix == '.png' else 'data:image/jpeg;base64,') + base64.b64encode(p.read_bytes()).decode()
 def image(out, prompt, refs=(), ar='16:9', tag=''):
@@ -39,16 +50,18 @@ def image(out, prompt, refs=(), ar='16:9', tag=''):
         body = {'prompt': prompt, 'aspect_ratio': ar, 'output_format': 'png', 'num_images': 1}
         if refs: body['image_urls'] = [uri(r) for r in refs]
         res, rid = queue(ep, body, 600)
-        urllib.request.urlretrieve(res['images'][0]['url'], out)
+        res_url = res['images'][0]['url']; _fetch(res_url, out)
     except BaseException as e:
-        commit(PRICE['image'], {'kind': 'image', 'out': pathlib.Path(out).name, 'tag': tag, 'error': str(e)[:200], 'note': 'counted conservatively'}); raise
+        commit(PRICE['image'], {'kind': 'image', 'out': pathlib.Path(out).name, 'tag': tag, 'error': str(e)[:200], 'note': 'counted conservatively',
+                                **({'request_id': rid, 'result_url': res_url} if 'res_url' in locals() else {})}); raise
     commit(PRICE['image'], {'kind': 'image', 'endpoint': ep, 'out': pathlib.Path(out).name, 'tag': tag, 'request_id': rid, 'refs': [pathlib.Path(r).name for r in refs]})
 def video(out, start_img, prompt, tier='std', tag=''):
     reserve(PRICE[tier])
     try:
-        res, rid = queue(EP[tier], {'prompt': prompt, 'image_url': uri(start_img), 'duration': '5',
+        res, rid = queue(EP[tier], {'prompt': prompt, 'image_url': uri(start_img), 'duration': '10' if tier == 'std10' else '5',
                                     'negative_prompt': 'blur, distortion, morphing face, extra fingers, text, subtitles, fast motion, camera shake'})
-        urllib.request.urlretrieve(res['video']['url'], out)
-    except BaseException as e:
-        commit(PRICE[tier], {'kind': tier, 'out': pathlib.Path(out).name, 'tag': tag, 'error': str(e)[:200], 'note': 'counted conservatively'}); raise
+        res_url = res['video']['url']; _fetch(res_url, out)
+    except BaseException as e:   # a finished job keeps its request id and result URL, so a failed download can be fetched again
+        commit(PRICE[tier], {'kind': tier, 'out': pathlib.Path(out).name, 'tag': tag, 'error': str(e)[:200], 'note': 'counted conservatively',
+                             **({'request_id': rid, 'result_url': res_url} if 'res_url' in locals() else {})}); raise
     commit(PRICE[tier], {'kind': tier, 'endpoint': EP[tier], 'out': pathlib.Path(out).name, 'tag': tag, 'request_id': rid})

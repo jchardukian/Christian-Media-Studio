@@ -2,6 +2,7 @@
 # Verse Shorts: overlay render (--alpha) -> track + overlay + mix -> dissolve into the end card at the last beat ("Follow for
 # more verses in context"), which the narration speaks over the card. usage: finish.sh [1] … [8]   (run from anywhere)
 set -e; cd "$(dirname "$0")/.."; R=../..
+LIVE_END=${LIVE_END-"7 8"}   # Shorts whose end card runs over the live track (no frozen background)
 REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13" "Matthew 18:20" "Romans 8:28" "Psalm 46:10" "1 Samuel 17:28–37" "Mark 1:40–42")
 for n in ${@:-1 2 3}; do
  v=v00$n
@@ -12,8 +13,16 @@ for n in ${@:-1 2 3}; do
  OFF=$(python3 -c "import json;print(round(json.load(open('build/${v}_narration_timings.json'))['beats'][-1]['start']-0.35,3))")
  ED=$(python3 -c "print(round($L-$OFF+0.3,3))")
  nice ffmpeg -v error -y -i ai/out/v${n}_track.mp4 -i ai/out/${v}_overlay.mov -filter_complex "[0:v][1:v]overlay=format=auto,format=yuv420p[v]" -map "[v]" -c:v libx264 -crf 15 -preset medium -t $L ai/out/${v}_main.mp4
+ if [[ " $LIVE_END " == *" $n "* ]]; then   # opt-in (v007/v008): end card text over the live end of the track, blurred and dimmed as the
+   # card's own background (blur 18 px, brightness 0.42, slightly enlarged), so the picture keeps moving under it
+   ENDCARD_ALPHA=1 node ai/endcard.js $n "${REFS[$n]}" $ED > /dev/null
+   nice ffmpeg -v error -y -ss $OFF -i ai/out/v${n}_track.mp4 -i ai/out/endcard_${v}_alpha.mov -filter_complex \
+     "[0:v]scale=1210:2152,crop=1080:1920,gblur=sigma=18,colorchannelmixer=rr=.42:gg=.42:bb=.42[b];[b][1:v]overlay=format=auto,format=yuv420p[v]" \
+     -map "[v]" -c:v libx264 -crf 16 -pix_fmt yuv420p -t $ED ai/out/endcard_${v}.mp4
+ else
  ffmpeg -v error -y -ss $OFF -i ai/out/v${n}_track.mp4 -frames:v 1 -update 1 ai/out/end_bg_${v}.png
  node ai/endcard.js $n "${REFS[$n]}" $ED > /dev/null
+ fi
  nice ffmpeg -v error -y -i ai/out/${v}_main.mp4 -i ai/out/endcard_${v}.mp4 -i build/${v}_mix.wav -filter_complex \
    "[0:v]settb=AVTB,fps=30[a];[1:v]settb=AVTB,fps=30[b];[a][b]xfade=transition=fade:duration=0.5:offset=$OFF,format=yuv420p[v]" \
    -map "[v]" -map 2:a -c:v libx264 -crf 18 -preset medium -c:a aac -b:a 192k -t $L -movflags +faststart build/${v}.mp4

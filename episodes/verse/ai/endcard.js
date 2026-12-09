@@ -5,10 +5,13 @@ const { chromium } = require(require('path').join(require('child_process').execS
 const { spawn } = require('child_process'); const path = require('path'), fs = require('fs');
 const R = path.resolve(__dirname, '../../..'); const [N, REF, DUR] = [process.argv[2], process.argv[3], +process.argv[4]];
 const W = 1080, H = 1920;
+// ENDCARD_ALPHA=1 (opt-in, v007/v008): no background, transparent PNG frames -> out/endcard_v00N_alpha.mov; finish.sh lays it
+// over the live, blurred and darkened end of the track instead of a frozen frame.
+const ALPHA = process.env.ENDCARD_ALPHA === '1';
 const F = n => 'file://' + path.join(R, 'assets/fonts', n);
 const html = `<html><head><meta charset="utf-8"><style>
 @font-face{font-family:N;src:url("${F('Nunito[wght].ttf')}")} @font-face{font-family:Fr;src:url("${F('Fraunces[SOFT,WONK,opsz,wght].ttf')}")}
-body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:#0b1022}
+body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:${ALPHA ? 'transparent' : '#0b1022'}}
 .bg{position:absolute;inset:-60px;background:url("file://${path.join(__dirname, 'out', 'end_bg_v00' + N + '.png')}") center/cover;filter:blur(18px) brightness(.42);animation:drift ${DUR}s linear both}
 .k{position:absolute;top:216px;width:100%;text-align:center;font:900 34px N;letter-spacing:7px;color:#f2c14e;text-shadow:0 2px 6px rgba(11,16,34,.6)}
 .pill{position:absolute;top:258px;left:50%;transform:translateX(-50%);padding:0 38px;height:76px;line-height:76px;border-radius:38px;background:rgba(11,16,34,.74);border:3px solid #f2c14e;box-sizing:border-box;font:700 46px Fr;color:#fbf3e4;white-space:nowrap}
@@ -16,7 +19,7 @@ h1{position:absolute;top:760px;width:100%;text-align:center;margin:0;font:800 10
 h1 span{color:#f2c14e}
 p{position:absolute;top:1130px;width:100%;text-align:center;margin:0;font:800 46px N;letter-spacing:2px;color:rgba(251,243,228,.85);text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .9s ease both}
 @keyframes drift{from{transform:scale(1.0)}to{transform:scale(1.08)}} @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
-</style></head><body><div class="bg"></div>
+</style></head><body>${ALPHA ? '' : '<div class="bg"></div>'}
 <div class="k">VERSE IN CONTEXT</div><div class="pill">${REF}</div>
 <h1>Follow for more<br><span>verses in context</span></h1>
 <p>The Bible, Lived</p></body></html>`;
@@ -24,11 +27,12 @@ p{position:absolute;top:1130px;width:100%;text-align:center;margin:0;font:800 46
   const f = path.join(__dirname, 'out', `_end_v00${N}.html`); fs.writeFileSync(f, html);
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: W, height: H } });
   await p.goto('file://' + f); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
-  const out = path.join(__dirname, 'out', `endcard_v00${N}.mp4`);
-  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', '-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+  const out = path.join(__dirname, 'out', ALPHA ? `endcard_v00${N}_alpha.mov` : `endcard_v00${N}.mp4`);
+  const enc = ALPHA ? ['-c:v', 'png', '-i', '-', '-c:v', 'qtrle', '-pix_fmt', 'argb'] : ['-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p'];
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', ...enc, out], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let i = 0; i < Math.round(DUR * 30); i++) {
     await p.evaluate(t => document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }), i / 30 * 1000);
-    ff.stdin.write(await p.screenshot({ type: 'jpeg', quality: 94 }));
+    ff.stdin.write(await p.screenshot(ALPHA ? { type: 'png', omitBackground: true } : { type: 'jpeg', quality: 94 }));
   }
   ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close(); console.log(out);
 })();

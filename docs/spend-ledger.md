@@ -110,6 +110,7 @@ Owner, 2026-12-09, choosing "approve now" over waiting for the Dec 14 review: "A
 | Date | What | Kind | Calls | Unit | Cost | Running | Authorization |
 |---|---|---|---|---|---|---|---|
 | 2026-12-09 | v007/v008 first pictures | fal | 4 refused | $0.08 | $0.00 | $7.99 | fal account locked: "Exhausted balance". Nothing charged; production paused until the owner tops up fal.ai |
+| 2026-12-09 | v007/v008 run 2: 17 pictures, 16 clips (14 of them lost: the disk filled mid-download; m2 refused, balance exhausted) | fal | 33 | $0.08 / $0.21 | $4.72 | $12.71 | owner approval of about $9.60 (cap $17.99). $2.94 of clips lost to our disk error; downloads now go to .part files and log result URLs |
 
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |

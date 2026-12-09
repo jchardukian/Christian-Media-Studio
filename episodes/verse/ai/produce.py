@@ -12,10 +12,10 @@ def ji(s):
 def jc(s):
     sid, t, k, refs, ip, cp = s; out = CLIP / f'{sid}.mp4'
     if out.exists(): return 'skip ' + sid
-    fal.video(str(out), str(IMG / f'{sid}.png'), cp, 'std', tag=sid); return 'clip ' + sid
+    fal.video(str(out), str(IMG / f'{sid}.png'), cp, 'std10' if k == 'clip10' else 'std', tag=sid); return 'clip ' + sid
 fn = ji if sys.argv[1] == 'images' else jc
 ids = sys.argv[2:]
-items = [s for v in ALL.values() for s in v if s[2] == 'clip' and (not ids or s[0] in ids)]
+items = [s for v in ALL.values() for s in v if s[2] in ('clip', 'clip10') and (not ids or s[0] in ids)]
 with cf.ThreadPoolExecutor(5) as ex:
     for f in cf.as_completed([ex.submit(fn, s) for s in items]):
         try: print(f.result(), flush=True)

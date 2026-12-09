@@ -2,7 +2,8 @@
 """Assemble a verse Short's picture (1080x1920), adapted from ep004's build_track.py + build_short_n.py: clips at 1x with
 one smooth camera drift, ping-pong (forward then backward) where a slot is longer than a clip, PPLOOP = ping-pong twice,
 QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N = 1 to 8)
-v007 re-uses clips: a shot id 'h1@2' is another use of clip h1 (shots.SEQ); SPEED slows a forward-only clip (v008 k3b)."""
+v007/v008 (2026-12-09, opt-in through shots.EDIT): a forward-only edit with hard cuts instead (edit_plan / build_edit): no
+ping-pong, no loop, no held picture, no last-frame tail; a clip may be slowed (frame-blended) but never reversed."""
 import json, pathlib, subprocess, sys
 import shots
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -74,7 +75,47 @@ def shot_video(sid, d, out):
     zp = f"zoompan=z='{z}':x='max(0,min(iw-iw/zoom,{cx}*iw-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih-ih/zoom/2))':d=1:s={W}x{H}:fps={FPS}"
     run('ffmpeg', '-v', 'error', '-y', '-i', tmp / f'{sid}_raw.mp4', '-vf', f'{zp},tpad=stop_mode=clone:stop_duration=2,setsar=1', '-frames:v', n, '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out)
 
-if __name__ == '__main__':
+def edit_plan(n):
+    """shots.EDIT[n] -> [(clip id, t0, t1, clip in s, speed, cont)]; the last entry runs to the end of the narration."""
+    T = json.load(open(B / f'v00{n}_narration_timings.json')); END = T['duration']; E = shots.EDIT[n]; out = []
+    for i, e in enumerate(E):
+        t0, cid, cin, sp = e[:4]; t1 = E[i + 1][0] if i + 1 < len(E) else END
+        out.append((cid, t0, t1, cin, sp, len(e) > 4 and e[4]))
+    return out
+
+def build_edit(n):
+    """Forward-only edit: every frame comes from a clip playing forward (speed <= 1), hard cuts on frame boundaries. A shot
+    that runs out of clip frames is an error (never padded with a frozen frame)."""
+    tmp = OUT / 'tmp'; tmp.mkdir(exist_ok=True); pl = edit_plan(n); groups = []
+    for e in pl:
+        if e[5]: groups[-1].append(e)
+        else: groups.append([e])
+    vf0 = f'scale={2*W}:{2*H}:force_original_aspect_ratio=increase:flags=lanczos,crop={2*W}:{2*H},setsar=1'
+    files = []
+    for gi, g in enumerate(groups):
+        parts = []
+        for j, (cid, t0, t1, cin, sp, cont) in enumerate(g):
+            nf = round(t1 * FPS) - round(t0 * FPS); clip = src(cid)[1]; part = tmp / f'v{n}_e{gi}_{j}.mp4'
+            tf = f'setpts=(PTS-STARTPTS)/{sp},framerate=fps={FPS}' if sp != 1 else f'setpts=PTS-STARTPTS,fps={FPS}'
+            run('ffmpeg', '-v', 'error', '-y', '-ss', f'{cin:.3f}', '-i', clip, '-vf', f'{tf},{vf0}', '-frames:v', nf, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', part)
+            got = int(subprocess.check_output(['ffprobe', '-v', 'error', '-count_frames', '-select_streams', 'v', '-show_entries', 'stream=nb_read_frames', '-of', 'csv=p=0', str(part)]))
+            if got < nf: raise SystemExit(f'{cid} @ {t0:.2f}: clip runs out ({got} of {nf} frames); no freeze padding allowed')
+            print(f'  {cid:4} {t0:6.2f}-{t1:6.2f}  clip {cin:.2f}-{cin + (t1 - t0) * sp:.2f} s at {sp}x', flush=True); parts.append(part)
+        (tmp / f'v{n}_e{gi}.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts))
+        run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}_e{gi}.txt', '-c', 'copy', tmp / f'v{n}_e{gi}_raw.mp4')
+        nfr = sum(round(e[2] * FPS) - round(e[1] * FPS) for e in g)
+        _, z0, z1, x0, y0, x1, y1 = MOVE.get(g[0][0], CLIPMOVE)
+        pz = f'(0.5-0.5*cos(PI*on/{max(1, nfr - 1)}))'
+        z = f'({z0}+({z1}-{z0})*{pz})'; cx = f'({x0}+({x1}-{x0})*{pz})'; cy = f'({y0}+({y1}-{y0})*{pz})'
+        zp = f"zoompan=z='{z}':x='max(0,min(iw-iw/zoom,{cx}*iw-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih-ih/zoom/2))':d=1:s={W}x{H}:fps={FPS}"
+        f = OUT / f'v{n}_shot{gi:02d}_{g[0][0]}.mp4'
+        run('ffmpeg', '-v', 'error', '-y', '-i', tmp / f'v{n}_e{gi}_raw.mp4', '-vf', f'{zp},setsar=1', '-frames:v', nfr, '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f); files.append(f)
+    (tmp / f'v{n}_track.txt').write_text(''.join(f"file '{f}'\n" for f in files))
+    run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}_track.txt', '-c', 'copy', OUT / f'v{n}_track.mp4')
+    print('track', dur(OUT / f'v{n}_track.mp4'))
+
+if __name__ == '__main__' and sys.argv[1] in shots.EDIT: build_edit(sys.argv[1])
+elif __name__ == '__main__':
     n = sys.argv[1]; pl = plan(n); files = []
     for sid, t0, t1 in pl:
         f = OUT / f'v{n}_shot_{sid}.mp4'; print(sid, f'{t0:.2f}-{t1:.2f}', [round(x, 2) if isinstance(x, float) else x for x in segs(sid, t1 - t0)], flush=True)

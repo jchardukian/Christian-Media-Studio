@@ -1,6 +1,6 @@
 {
  "cap": 3.5,
- "total": 7.99,
+ "total": 12.71,
  "reserved": 0.0,
  "items": [
   {
@@ -597,6 +597,379 @@
    "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"); not charged",
    "cost": 0.0,
    "time": "2026-12-09T13:56:36Z"
+  },
+  {
+   "kind": "image",
+   "out": "g5.png",
+   "tag": "g5",
+   "error": "HTTP 403 https://queue.fal.run/fal-ai/nano-banana-2: {\"detail\":\"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing.\"}",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"; the balance top-up was still propagating); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T16:01:30Z"
+  },
+  {
+   "kind": "image",
+   "out": "m1.png",
+   "tag": "m1",
+   "error": "HTTP 403 https://queue.fal.run/fal-ai/nano-banana-2: {\"detail\":\"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing.\"}",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"; the balance top-up was still propagating); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T16:01:30Z"
+  },
+  {
+   "kind": "image",
+   "out": "g3.png",
+   "tag": "g3",
+   "error": "HTTP 403 https://queue.fal.run/fal-ai/nano-banana-2: {\"detail\":\"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing.\"}",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"; the balance top-up was still propagating); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T16:01:30Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "m3.png",
+   "tag": "m3",
+   "request_id": "01a25b89-d83a-75b1-b323-7221984f922b",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-09T16:01:46Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "g3.png",
+   "tag": "g3",
+   "request_id": "01a25b8a-416a-71d0-96c4-6773525742dd",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-09T16:02:13Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "m1.png",
+   "tag": "m1",
+   "request_id": "01a25b8a-4278-7f32-bf64-4fdba46aefee",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-09T16:02:13Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "g5.png",
+   "tag": "g5",
+   "request_id": "01a25b8a-427d-7fe0-b48f-4586a8aceffc",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-09T16:02:14Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g3.png",
+   "tag": "g3",
+   "request_id": "01a25b8a-c901-7161-91d9-2bdec4222db5",
+   "refs": [
+    "g3_inset.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:02:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g6.png",
+   "tag": "g6",
+   "request_id": "01a25b8b-7b4f-7fb1-b438-c1478d346890",
+   "refs": [
+    "g3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:33Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g8.png",
+   "tag": "g8",
+   "request_id": "01a25b8b-7b52-7600-9195-ca5925304c7a",
+   "refs": [
+    "g3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:33Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g4.png",
+   "tag": "g4",
+   "request_id": "01a25b8b-7ba8-7aa1-a3b5-bcbcb643d65e",
+   "refs": [
+    "g3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:34Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g1.png",
+   "tag": "g1",
+   "request_id": "01a25b8b-7b3b-7033-a4a3-e3db030a69b7",
+   "refs": [
+    "g3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:34Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g2.png",
+   "tag": "g2",
+   "request_id": "01a25b8b-7b78-76f0-8cc8-609b27a2da61",
+   "refs": [
+    "g3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:34Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m2.png",
+   "tag": "m2",
+   "request_id": "01a25b8b-bbdf-7cb3-8452-91de32370a44",
+   "refs": [
+    "m1.png",
+    "m3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:50Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m4.png",
+   "tag": "m4",
+   "request_id": "01a25b8b-bbea-7010-b06c-146ace24f9cd",
+   "refs": [
+    "m3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:50Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m5.png",
+   "tag": "m5",
+   "request_id": "01a25b8b-bce7-7c51-92cc-25e54435c821",
+   "refs": [
+    "m1.png",
+    "m3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:50Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m6.png",
+   "tag": "m6",
+   "request_id": "01a25b8b-bcff-7481-964b-677e618ad8b9",
+   "refs": [
+    "m1.png",
+    "m3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:50Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m7.png",
+   "tag": "m7",
+   "request_id": "01a25b8b-bdee-77a1-a0af-c1d8376f22e5",
+   "refs": [
+    "m3.png",
+    "m1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:03:51Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "m8.png",
+   "tag": "m8",
+   "request_id": "01a25b8b-fd17-7b82-90c1-2c7b9659bf7e",
+   "refs": [
+    "m1.png",
+    "m3.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:04:07Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "g7.png",
+   "tag": "g7",
+   "request_id": "01a25b8c-3e3e-77b0-b51b-81114ed0fd04",
+   "refs": [
+    "g3.png",
+    "g6.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-09T16:04:23Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "g3.mp4",
+   "tag": "g3",
+   "request_id": "01a25b8d-b287-7ac2-bdcc-33a17084ca63",
+   "cost": 0.21,
+   "time": "2026-12-09T16:06:31Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "g5.mp4",
+   "tag": "g5",
+   "request_id": "01a25b8d-b280-7533-91a7-7a9ef3d6380a",
+   "cost": 0.21,
+   "time": "2026-12-09T16:06:31Z"
+  },
+  {
+   "kind": "std",
+   "out": "g4.mp4",
+   "tag": "g4",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:06:31Z"
+  },
+  {
+   "kind": "std",
+   "out": "g1.mp4",
+   "tag": "g1",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:06:39Z"
+  },
+  {
+   "kind": "std",
+   "out": "g2.mp4",
+   "tag": "g2",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:06:47Z"
+  },
+  {
+   "kind": "std",
+   "out": "m2.mp4",
+   "tag": "m2",
+   "error": "HTTP 403 https://queue.fal.run/fal-ai/kling-video/v2.5-turbo/standard/image-to-video: {\"detail\":\"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing.\"}",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T16:06:48Z"
+  },
+  {
+   "kind": "std",
+   "out": "g7.mp4",
+   "tag": "g7",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:07:28Z"
+  },
+  {
+   "kind": "std",
+   "out": "g6.mp4",
+   "tag": "g6",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:07:28Z"
+  },
+  {
+   "kind": "std",
+   "out": "m1.mp4",
+   "tag": "m1",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:07:52Z"
+  },
+  {
+   "kind": "std",
+   "out": "m3.mp4",
+   "tag": "m3",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:07:52Z"
+  },
+  {
+   "kind": "std10",
+   "out": "g8.mp4",
+   "tag": "g8",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.42,
+   "time": "2026-12-09T16:08:01Z"
+  },
+  {
+   "kind": "std",
+   "out": "m5.mp4",
+   "tag": "m5",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:08:25Z"
+  },
+  {
+   "kind": "std",
+   "out": "m4.mp4",
+   "tag": "m4",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:08:32Z"
+  },
+  {
+   "kind": "std",
+   "out": "m6.mp4",
+   "tag": "m6",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:08:56Z"
+  },
+  {
+   "kind": "std",
+   "out": "m8.mp4",
+   "tag": "m8",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:08:58Z"
+  },
+  {
+   "kind": "std",
+   "out": "m7.mp4",
+   "tag": "m7",
+   "error": "[Errno 28] No space left on device",
+   "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
+   "cost": 0.21,
+   "time": "2026-12-09T16:09:06Z"
   }
  ]
 }

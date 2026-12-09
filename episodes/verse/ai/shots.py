@@ -153,28 +153,50 @@ V6 = [   # Psalm 46:10
    "The family sings softly together, the father's hand raised; the stream flows and sparkles; the mother puts an arm around the boy."),
 ]
 
-# ---- Proven-topic story Shorts (2026-12-09): prompts come straight from the scripts' "shots" (episodes/verse/v00N.json,
-# DRAFT 2 after docs/research/review-v007-v010.md); here only the reference pictures (character consistency) and the cut
-# times (from build/v00N_words.json) are added. Playback notes in the clip prompts ("played forward and back") are stripped.
-# Each shot is used once in order, except v007: SEQ below re-uses h1 and the tail of h1b ('id@use' = another use of a clip).
-import json as _json, re as _re
-def _story(n, refs, ip_pre={}):
-    d = _json.loads((ROOT / f'episodes/verse/v00{n}.json').read_text())
-    return {s['id']: (refs.get(s['id'], []), ip_pre.get(s['id'], '') + s['picture_prompt'],
-                      _re.sub(r' ?\((it is played|held about)[^)]*\)', '', s['clip_prompt'])) for s in d['shots']}
-_S7 = _story(7, {'h1b': ['h1.png'], 'h3': ['h1.png'], 'h4': ['h1.png']},
-             {k: "The boy David and his brother Eliab look exactly like the two people in the reference picture (same faces, hair, "
-                 "clothes). " if k == 'h1b' else "David looks exactly like the teenage shepherd boy in the reference picture (same "
-                 "face, curly auburn hair, tunic); ignore the other person in it. " for k in ('h1b', 'h3', 'h4')})
-_S8 = _story(8, {'k1': [R_PJ], 'k2': ['k1.png'], 'k3a': ['k1.png', R_PJ], 'k3b': ['k1.png', R_PJ], 'k4': ['k1.png']},
-             {**{k: "The thin man looks exactly like the kneeling man in the first reference picture (same face, beard, hair, cloak). "
-                 "Jesus looks like the figure in the second reference picture, seen only from behind. " for k in ('k3a', 'k3b')},
-              **{k: "The man looks exactly like the kneeling man in the reference picture (same face, beard, hair, cloak); ignore "
-                 "the other people in it. " for k in ('k2', 'k4')}})
-V7 = [C(sid, t, *_S7[sid]) for sid, t in (('h1', 0.0), ('h1b', 4.6), ('h2', 15.4), ('h3', 21.5), ('h4', 26.1))]   # 1 Samuel 17
-V8 = [C(sid, t, *_S8[sid]) for sid, t in (('k1', 0.0), ('k2', 4.6), ('k3a', 14.5), ('k3b', 22.4), ('k4', 27.9))]   # Mark 1:40-42
-# v007 cut sequence (script's shot_timing_note, retimed on build/v007_words.json): h1 hook; h1b forward once under "Eliab
-# hears David asking about Goliath"; h1 again under the 17:28 card; the keeper; the last part of h1b (David turns back to the
-# soldiers) under "He answers in one line, then turns away"; Saul; the brook to the end.
-SEQ = {'7': [('h1', 0.0), ('h1b', 4.6), ('h1@2', 9.2), ('h2', 15.4), ('h1b@tail', 18.3), ('h3', 21.5), ('h4', 26.1)]}
+# ---- Proven-topic story Shorts v007/v008 (2026-12-09, REDESIGNED the same day on the owner's direction to mirror the proven
+# 1M+ Bible Shorts: "If they're all animation I don't want any sections to be just pictures or slideshow"). One photoreal,
+# cinematic film look (PHOTO), about 8 clips per Short, hard cuts every ~2-5.5 s, every clip played FORWARD ONLY (never
+# reversed, looped, ping-ponged or held); a clip may be split across two non-adjacent cuts with no overlap. Prompts come
+# from the scripts' "shots" (episodes/verse/v00N.json); here only the style, the reference pictures (character consistency)
+# and the edit (EDIT, on build/v00N_words.json) are added. Jesus' face may be shown (owner, 2026-12-09); God the Father never.
+import json as _json
+PHOTO = ("Photorealistic cinematic film still from a high-budget biblical drama, shot on 35mm film: natural light, shallow "
+         "depth of field, soft film grain, realistic skin texture and fabrics, muted warm earthy colour grade. Tall vertical "
+         "9:16 frame filled edge to edge with one continuous photograph: no borders, no letterbox bands, no panels, no inset "
+         "picture. No text, no letters, no numbers, no logos, no watermark anywhere. Main subject in the middle third; keep the "
+         "top and bottom of the frame simple (room for on-screen text).")
+LIVE = (" Realistic, natural motion at normal speed, one continuous forward action from start to end; cinematic film look; "
+        "faces, hands and bodies stay stable and anatomically correct, no morphing; no smoke, no mist, no text.")
+REFNOTE = {'raw/g3_inset': '', 'g3': "David (and Eliab, wherever he appears) look exactly like the two brothers in the {w} reference picture (same faces, hair, clothes). ",
+           'g6': "King Saul looks exactly like the seated king in the {w} reference picture (same face, beard, circlet, mantle). ",
+           'm1': "Jesus looks exactly like the man walking in front in the {w} reference picture (same face, hair, beard, cream robe, terracotta mantle). ",
+           'm3': "The man with leprosy looks exactly like the man walking alone in the {w} reference picture (same face, beard, hair, torn cloak). "}
+def _story2(n, refs, pre0={}):
+    d = _json.loads((ROOT / f'episodes/verse/v00{n}.json').read_text()); out = []
+    for s in d['shots']:
+        r = refs.get(s['id'], [])
+        pre = ''.join(REFNOTE[x.split('.')[0]].format(w=('first', 'second')[i] if len(r) > 1 else '') .replace('the  ', 'the ') for i, x in enumerate(r)) + ('Same photographic style as the reference pictures. ' if r else '')
+        out.append((s['id'], 0.0, s['kind'], r, PHOTO + ' ' + pre0.get(s['id'], '') + pre + s['picture_prompt'], s['clip_prompt'] + LIVE))
+    return out
+V7 = _story2(7, {'g3': ['raw/g3_inset.png'], 'g1': ['g3.png'], 'g2': ['g3.png'], 'g4': ['g3.png'], 'g6': ['g3.png'], 'g7': ['g3.png', 'g6.png'], 'g8': ['g3.png']},   # 1 Samuel 17
+             {'g3': "Re-frame the scene in the reference picture as one full-bleed tall vertical photograph that fills the whole "
+                    "frame edge to edge: extend it upward (hills and sky) and downward (the ground and the two brothers' legs and "
+                    "feet); no blank, blurred or repeated bands, no inset picture. Same two people, same faces, same pose. "})
+# g3 take 1 (2026-12-09) came back as a landscape inset between blurred bands; take 2 re-frames it (raw/g3_inset.png)
+V8 = _story2(8, {'m2': ['m1.png', 'm3.png'], 'm4': ['m3.png'], 'm5': ['m1.png', 'm3.png'], 'm6': ['m1.png', 'm3.png'],
+                 'm7': ['m3.png', 'm1.png'], 'm8': ['m1.png', 'm3.png']})                                            # Mark 1:40-42
+# EDIT (opt-in, v007/v008 only; build_track.py uses it instead of the ping-pong planner): (cut time s, clip id, start s in
+# the clip, speed). Each entry plays forward from its start until the next entry's cut; speed < 1 slows it (frame-blended).
+# cont=True marks a speed change inside the same shot (no cut). The last entry runs to the end of the narration, under the
+# end card (finish.sh LIVE_END) from the last beat - 0.35 s. audit_motion.py checks: forward only, no clip footage used twice,
+# no segment past the clip's end, split segments never adjacent, speed >= 0.85 before the end card.
+EDIT = {
+ '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
+       (15.58, 'g5', 0.00, 1.0), (18.42, 'g4', 1.72, 1.0), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
+       (31.30, 'g8', 0.00, 1.0), (35.96, 'g1', 2.76, 0.92), (38.42, 'g8', 4.66, 1.0), (40.94, 'g8', 7.18, 0.715, True)],
+ '8': [(0.00, 'm1', 0.00, 1.0), (3.18, 'm2', 0.00, 1.0), (5.94, 'm3', 0.00, 1.0), (10.24, 'm4', 0.00, 1.0),
+       (14.68, 'm5', 0.00, 0.958), (19.94, 'm1', 3.18, 1.0), (21.80, 'm6', 0.00, 1.0), (26.84, 'm7', 0.00, 0.90),
+       (32.42, 'm2', 2.76, 1.0), (34.70, 'm8', 0.00, 1.0), (37.29, 'm8', 2.59, 0.61, True)],
+}
+SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
 ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8}

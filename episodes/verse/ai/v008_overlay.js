@@ -5,7 +5,7 @@
 const LEV_AND = (w, b) => w(/^And$/, b('k2').start);          // "Unclean! Unclean! And it said, He shall…": card hand-over
 VERSE_SHORT({
   ref: 'Mark 1:40–42',
-  hook: { lines: ['He touched him', 'before he healed him'], size: 100, y: 760, shrink: 3.2 },
+  hook: { lines: ['He touched him', 'before he healed him'], label: true, shrink: 3.2 },
   cards: [
     { ref: 'Leviticus 13:45', src: 'LEV 13:45', t0: (w, b) => w(/^Unclean/, b('k2').start) - 0.3, t1: (w, b) => LEV_AND(w, b) - 0.5 },
     { ref: 'Leviticus 13:46', src: 'LEV 13:46', t0: (w, b) => LEV_AND(w, b) - 0.1, t1: (w, b) => b('k2').end + 0.3 },

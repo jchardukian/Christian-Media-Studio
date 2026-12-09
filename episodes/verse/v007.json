@@ -1,7 +1,7 @@
 {
  "episode": "verse-v007",
  "working_title": "David's First Giant Was His Own Brother",
- "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent.",
+ "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent. Shot plan REDESIGNED 2026-12-09 (owner: mirror the proven Shorts, no picture/slideshow sections): photoreal clips, forward only.",
  "format": "story Short (Verse in Context frame); topic from docs/research/viral-shorts-scan-2026-12-09.md #3, our own angle",
  "reference_pill": "1 Samuel 17:28–37",
  "hook_title": {
@@ -85,44 +85,64 @@
  "period": "Iron Age Israel, about 1000 BC: historically plausible clothing, armour and tents; no modern objects.",
  "shots": [
   {
-   "id": "h1",
-   "t_est": 0.0,
+   "id": "g1",
    "kind": "clip",
-   "covers": "h1 (0–3.4 s, the hook) and the 1SA 17:28 card (about 8.4–14.1 s): Eliab's rebuke",
-   "picture_prompt": "Early morning at the Israelite battle line on a hillside above the Valley of Elah: Eliab (tall soldier, full black beard, leather armour over a dark red tunic, bronze helmet under one arm) stands over his younger brother David (ruddy teenage shepherd, beardless, short curly auburn hair, plain wool tunic, shepherd's bag, empty-handed), glaring down at him with folded arms; David looks up at him, surprised and hurt; soldiers drawn up in battle lines on the slope behind, banners and tents further back, green hills. Exactly two people in the foreground, both fully inside the frame. Iron Age Israel, about 1000 BC: historically plausible clothing, armour and tents; no modern objects.",
-   "clip_prompt": "Eliab stands over David with folded arms and a stern face, breathing heavily; David looks up at him, hurt, standing still; banners and tent cloth stir in a light breeze. Nobody touches anyone; hands stay where they are. Ambient motion only (it is played forward and back)."
+   "covers": "hook (0–2.96 s, first part: the walk) and \"Only then did he face the giant.\" (35.96–38.42 s, last part: he stops at the front)",
+   "picture_prompt": "Early morning on a ridge above the Valley of Elah: David (a ruddy, beardless teenage shepherd of about sixteen, short curly auburn hair, plain undyed wool tunic with a leather belt, a small leather shepherd's bag on a strap), empty-handed, walks toward the camera between the ranks of Israelite soldiers standing on the slope (spears held upright, round shields, bronze helmets), heading for the front of the battle line, his face calm and determined; behind and below, the wide green valley with a dry stream bed and the far ridge. No giant, no fighting, no weapons in David's hands. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "The camera moves backward in front of David as he walks steadily forward between the soldiers; soldiers turn their heads to watch him pass; near the end he stops at the front of the line and looks out over the valley, calm and resolved. His hands stay empty."
   },
   {
-   "id": "h1b",
-   "t_est": 3.4,
+   "id": "g2",
    "kind": "clip",
-   "covers": "start of h2 (\"Eliab hears David asking about Goliath\"), 3.4–8.4 s, played forward once; its last ~2.8 s are cut back in under \"He answers in one line, then turns away\" (about 17.2–20.0 s)",
-   "picture_prompt": "Morning at the Israelite battle line on a hillside above the Valley of Elah: David (ruddy teenage shepherd, beardless, short curly auburn hair, plain wool tunic, shepherd's bag, empty-handed, no loaves or bundle) stands among three Israelite soldiers (leather armour, plain tunics, spears held upright), pointing down toward the valley as he asks them a question; behind him, a few paces away, his tall oldest brother Eliab (tall soldier, full black beard, leather armour over a dark red tunic, bronze helmet under one arm) turns his head toward them, frowning. Banners and tents further back, green hills. Exactly four people in the foreground, all fully inside the frame. No giant, no fighting. Iron Age Israel, about 1000 BC: historically plausible clothing, armour and tents; no modern objects.",
-   "clip_prompt": "David gestures toward the valley as he talks; the soldiers listen; Eliab slowly turns his head and frowns; near the end, David glances back over his shoulder at Eliab, then turns back toward the soldiers; banners stir in the wind. Nobody touches anyone."
+   "covers": "\"It was his oldest brother. Eliab hears David asking about Goliath, and his anger burns\" (2.96–8.40 s)",
+   "picture_prompt": "Morning at the Israelite camp on the hillside: Eliab, David's oldest brother (a tall soldier in his late twenties, full black beard, leather armour over a dark red tunic, bronze helmet) stands in the foreground on the right, in sharp focus, his bearded face in three-quarter view; a few paces behind him, in soft focus, David (a ruddy, beardless teenage shepherd of about sixteen, short curly auburn hair, plain undyed wool tunic with a leather belt, a small leather shepherd's bag on a strap), empty-handed, stands talking with two soldiers and points down toward the valley. Tents and banners behind. Exactly four people. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "Eliab slowly turns his head toward David as he overhears him; his brow lowers and his jaw tightens with rising anger, and he takes a step toward him; behind him David keeps talking to the soldiers and pointing toward the valley. Nobody touches anyone.",
+   "qc_note": "The picture had a hard seam at y=1027 with a blurred band below; cropped locally to the clean region (x 190-768, y 0-1027; raw/g2_take1.png) and resized to 9:16 ($0). Two of the three soldiers are cut out."
   },
   {
-   "id": "h2",
-   "t_est": 14.1,
+   "id": "g3",
    "kind": "clip",
-   "covers": "h3, first sentence (the keeper), 14.1–17.2 s; then cut back to the tail of h1b for \"He answers in one line, then turns away\"",
-   "picture_prompt": "Soft dawn on the grassy hills near Bethlehem: an older shepherd keeper (grey beard, brown cloak, shepherd's staff) stands calmly watching over a small flock of sheep grazing on the slope; a low stone sheepfold, a few olive trees, a pale gold sky. Exactly one person, fully inside the frame. Iron Age Israel, about 1000 BC: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The sheep graze and slowly move across the slope; the keeper leans on his staff and watches them; the grass sways in a light breeze."
+   "covers": "the 1SA 17:28 card, Eliab's rebuke (8.40–13.86 s)",
+   "picture_prompt": "At the Israelite camp on the hillside, tents behind: Eliab, David's oldest brother (a tall soldier in his late twenties, full black beard, leather armour over a dark red tunic, bronze helmet) stands close in front of his younger brother David (a ruddy, beardless teenage shepherd of about sixteen, short curly auburn hair, plain undyed wool tunic with a leather belt, a small leather shepherd's bag on a strap), glaring down at him and pointing back toward the distant hills with one finger; David, empty-handed, looks up at him, surprised and hurt. Both faces clearly visible in profile and three-quarter view. Exactly two people in the foreground, both fully inside the frame. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "Eliab speaks angrily down at David, jabbing his finger back toward the hills, then folds his arms; David looks up at him, stung, and stays silent; the camera slowly moves a little around the two brothers. Nobody touches anyone.",
+   "qc_note": "Take 1 came back as a landscape inset between blurred bands (ai/img/raw/g3_inset.png); take 2 re-framed it but left a separate photo strip above a hard seam at y=384 (raw/g3_take2.png); that strip was replaced locally with a continuous hazy sky graded from the real sky line ($0)."
   },
   {
-   "id": "h3",
-   "t_est": 20.0,
+   "id": "g4",
    "kind": "clip",
-   "covers": "h4 (the king's doubt)",
-   "picture_prompt": "Inside a large army tent lit by daylight through the open flap: King Saul (very tall, dark beard streaked with grey, simple bronze circlet, deep blue mantle) sits on a plain wooden seat, leaning forward with a doubtful, unconvinced frown; David (the same ruddy teenage shepherd, beardless, short curly auburn hair, plain wool tunic, shepherd's bag, sling in his belt) stands before him, small beside the king's size, calm and steady. Exactly two people, both fully inside the frame. Iron Age Israel, about 1000 BC: historically plausible clothing, armour and tents; no modern objects.",
-   "clip_prompt": "Saul shakes his head slowly; David keeps standing straight and calm, hands still at his sides; the tent flap moves gently in the wind."
+   "covers": "David's face: hurt (13.86–15.58 s, first part); then \"He answers in one line, then turns away.\" (18.42–21.74 s, the rest)",
+   "picture_prompt": "Close-up of David (a ruddy, beardless teenage shepherd of about sixteen, short curly auburn hair, plain undyed wool tunic with a leather belt, a small leather shepherd's bag on a strap)'s face and shoulders at the army camp, eyes lowered, hurt; the blurred dark-red shoulder of his brother Eliab at the edge of the frame in the foreground; soldiers and tents soft in the background. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "David keeps his eyes lowered for a moment, hurt; then he lifts his chin, looks up at his brother and calmly says one short sentence; then he turns away and walks off toward the other soldiers, out of the frame."
   },
   {
-   "id": "h4",
-   "t_est": 24.8,
+   "id": "g5",
    "kind": "clip",
-   "covers": "h5 + h6 (the verse and the close)",
-   "picture_prompt": "Bright morning at a shallow brook in a valley floor: David (the same ruddy teenage shepherd, beardless, short curly auburn hair, plain wool tunic, shepherd's bag, sling in his belt, wooden staff laid beside him) kneels at the water's edge and picks up a smooth round stone from the brook, his face calm and focused; smooth pebbles in clear water, reeds, the valley's slopes behind. Exactly one person, fully inside the frame. No soldiers, no giant, no sword, no armour (1 Sam 17:39), no weapons other than the sling. Iron Age Israel, about 1000 BC: historically plausible clothing; no modern objects.",
-   "clip_prompt": "David kneels steady at the brook holding the smooth stone still in his hand, breathing slowly, calm and resolved; the brook flows and sparkles; the reeds sway; the camera pushes in very slowly. His staff stays beside him; no sword, no armour. Ambient motion only (held about 18 s, played forward and back)."
+   "covers": "\"But David had left the sheep with a keeper.\" (15.58–18.42 s)",
+   "picture_prompt": "Soft golden dawn on the grassy hills near Bethlehem: an older shepherd (grey beard, brown wool cloak, wooden staff) walks behind a small flock of sheep moving across the slope; a low stone sheepfold and a few olive trees. Exactly one person. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "The shepherd walks slowly behind the flock with his staff as the sheep trot forward across the slope; the camera tracks sideways with them."
+  },
+  {
+   "id": "g6",
+   "kind": "clip",
+   "covers": "\"Then King Saul doubts him:\" and the 1SA 17:33 card (21.74–26.48 s)",
+   "picture_prompt": "Inside a large royal army tent lit by daylight through the open flap: King Saul (a very tall, broad man of about fifty, dark beard streaked with grey, simple bronze circlet, deep blue mantle over leather armour) sits on a plain wooden seat, leaning forward, looking at David (a ruddy, beardless teenage shepherd of about sixteen, short curly auburn hair, plain undyed wool tunic with a leather belt, a small leather shepherd's bag on a strap), who stands before him, empty-handed, seen in three-quarter view from behind; Saul's face doubtful and unconvinced. Exactly two people, both fully inside the frame. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "Saul frowns, slowly shakes his head and speaks, with a small dismissive wave of one open hand; David stands still before him, listening; the tent cloth moves in the wind; the camera pushes in slowly toward Saul.",
+   "qc_note": "Blurred band below y=1135; cropped locally to x 60-698, y 0-1135 (raw/g6_take1.png) ($0)."
+  },
+  {
+   "id": "g7",
+   "kind": "clip",
+   "covers": "\"David answers:\" and the 1SA 17:37 card, first part (26.48–31.30 s)",
+   "picture_prompt": "In the royal tent: medium close-up of David (a ruddy, beardless teenage shepherd of about sixteen, short curly auburn hair, plain undyed wool tunic with a leather belt, a small leather shepherd's bag on a strap) facing the king, speaking earnestly and confidently, one hand lifted; the king's blurred blue-mantled shoulder in the foreground edge; daylight from the tent flap on David's face. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "David speaks earnestly and confidently to the king, lifting one hand and then closing it into a fist as he describes the lion and the bear; he takes a small step forward; the camera pushes in slowly on his face.",
+   "qc_note": "Bands above y=383 and below y=1135, and a second King Saul (a blurred foreground shoulder plus the seated king). Cropped locally to x 330-753, y 383-1135 (raw/g7_take1.png): David speaking, the one seated Saul behind him ($0)."
+  },
+  {
+   "id": "g8",
+   "kind": "clip10",
+   "covers": "the 17:37 card, second part (31.30–35.96 s, first part: the stones); then \"What has God already carried you through?\" and the end card (38.42 s to the end, the rest: he walks off toward the valley). 10 s clip.",
+   "picture_prompt": "Bright morning at a shallow brook on the valley floor: David (a ruddy, beardless teenage shepherd of about sixteen, short curly auburn hair, plain undyed wool tunic with a leather belt, a small leather shepherd's bag on a strap) kneels at the water's edge, his wooden shepherd's staff lying beside him, picking a smooth round stone out of the clear water; smooth pebbles, reeds, the valley slopes behind. Exactly one person. No soldiers, no giant, no sword, no armour, no weapons other than a sling in his belt. Iron Age Israel, about 1000 BC: period-accurate wool tunics and cloaks, leather and bronze armour, goat-hair tents; no modern objects.",
+   "clip_prompt": "David picks a smooth stone out of the water, looks at it and drops it into his shepherd's bag, then picks out another; then he stands up, takes his staff and walks away along the brook toward the open valley, the camera following behind him. No sword, no armour, no other people."
   }
  ],
  "publish": {
@@ -143,5 +163,5 @@
   "alt_titles_note": "Main title kept. 'Before Goliath, David Had to Get Past His Brother' (first alternative) is the safer, literal option if the owner prefers: some viewers will say his first giants were the lion and the bear (17:37)."
  },
  "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'First giant' is a figure of speech, stated as the angle, not a claim. The narration does not give Eliab a motive beyond the reason he states himself in 17:28 (jealousy after 16:6-7 is a common inference, left out of the narration; the description says the text doesn't say whether more lay behind it). Eliab overhears David asking about Goliath (17:26-28; the narration says 'Goliath' where the text says 'this Philistine', 17:23 names him). 'Left the sheep with a keeper' is a spoken paraphrase of 17:20, and 'He answers in one line, then turns away' paraphrases 17:29-30; neither is on a card. David is empty-handed in every shot: he had left his baggage with the keeper of the baggage before Eliab spoke (17:22). The narration says the LORD's name as 'Lord' (as in v006). Visuals: David is a youth; no Goliath, no battle, no beheading (17:51) or blood; Eliab is angry but nobody is struck or pushed. God is not depicted. Family-conflict angle: David answers his brother in one line and turns away (17:29-30), no retaliation; the close points to God's past faithfulness, not to resenting family; no advice to cut off relatives.",
- "shot_timing_note": "t_est = estimated cut times at ~2.9 spoken words/s (the pace of the built v004-v006); recompute from build/v007_narration_timings.json. 5 clips (review 2026-12-09; the old optional 'David arriving with the loaves' clip is dropped: per 17:22 he had left his baggage before Eliab spoke, so David is empty-handed in every shot). Order: h1 0–3.4 s (hook), h1b 3.4–8.4 s (David asking the soldiers while Eliab overhears; forward once), h1 again 8.4–14.1 s under the 17:28 card, h2 keeper 14.1–17.2 s, the last ~2.8 s of h1b again 17.2–20.0 s (David turns back to the soldiers: 'then turns away', 17:30), h3 Saul 20.0–24.8 s, h4 brook 24.8 s to the end. The first 10 s are all moving clip; no stills. Clips held over ~6 s or played forward/back (h1, h4) use ambient, reversible motion only. Cards: 'display_text' is what the card shows (adds the publish.md '…' where the quote starts or ends mid-verse); 'text' stays the bare WEB excerpt that tools/scripture.py checks. 17:37 has no '…': it is David's whole speech, though Saul speaks after it in the same verse."
+ "shot_timing_note": "Built 2026-12-09 (owner direction: mirror the proven 1M+ Shorts; no section may be just pictures or a slideshow). One photoreal cinematic style; 8 Kling clips (g1–g7 5 s, g8 10 s); hard cuts on the word timings of build/v007_words.json; every clip plays FORWARD ONLY (never reversed, looped or held); g1, g4 and g8 are each split across two non-adjacent cuts with no overlap. Cuts (s): g1 0–2.96 | g2 2.96–8.40 | g3 8.40–13.86 | g4 13.86–15.58 | g5 15.58–18.42 | g4 (rest) 18.42–21.74 | g6 21.74–26.48 | g7 26.48–31.30 | g8 31.30–35.96 | g1 (rest) 35.96–38.42 | g8 (rest) 38.42–44.94 (end card from 40.94 over the live, blurred clip). Clips 5 s at 24 fps; where a slot is a little longer than its footage the clip is slowed to 0.92–0.93x (frame-blended); g8's last 4 s under the end card is slower. Exact figures: episodes/verse/ai/shots.py EDIT['7'] and audit_motion.py. Hook label (white box) 0–3 s replaces the big hook title. Characters stay consistent through reference pictures (g3 = David and Eliab, g6 = Saul)."
 }

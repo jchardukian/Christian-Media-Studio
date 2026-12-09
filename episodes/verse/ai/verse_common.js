@@ -35,17 +35,27 @@
     el('text', { x: 0, y: 16, 'text-anchor': 'middle', 'font-family': 'Fraunces', 'font-weight': 700, 'font-size': 46, fill: CREAM, text: cfg.ref }, pill);
     const H = cfg.hook, HS = H.shrink || 2.7;                     // hook title starts shrinking at HS, lands at HS+0.6
     S.overlays.push(t => {
-      const land = ramp(t, HS + 0.45, HS + 0.65) * (1 - ramp(t, HS + 0.65, HS + 1.0));   // small pulse as the title lands
+      const land = H.label ? 0 : ramp(t, HS + 0.45, HS + 0.65) * (1 - ramp(t, HS + 0.65, HS + 1.0));   // small pulse as the title lands
       pill.setAttribute('transform', `translate(540,${TAG_Y}) scale(${1 + 0.07 * land})`);
       const vis = (1 - st.card) * (1 - ramp(t, SEND - 0.2, SEND + 0.3));
       tag.setAttribute('opacity', vis.toFixed(3)); kick.setAttribute('opacity', 1);
     });
 
+    // ---- 2a. hook label (opt-in, v007/v008, 2026-12-09): the proven Shorts' short white label (white box, black text) at
+    //      the top for the first ~3 s, in place of the big hook title (both together would clutter the hook).
+    if (H.label) {
+      const lf = `800 ${H.labelSize || 50}px Nunito`, lt = H.lines.join(' '), lw = S.measure(lt, lf) + 56, ly = H.labelY || 470;
+      const lab = g(hookL);
+      el('rect', { x: 540 - lw / 2, y: ly - 44, width: lw, height: 88, rx: 12, fill: '#ffffff', filter: 'url(#softShadow)' }, lab);
+      el('text', { x: 540, y: ly + 17, 'text-anchor': 'middle', 'font-family': 'Nunito', 'font-weight': 800, 'font-size': H.labelSize || 50, fill: '#111111', text: lt }, lab);
+      S.overlays.push(t => { const a = 1 - ramp(t, HS, HS + 0.3); lab.setAttribute('opacity', a.toFixed(3)); hookL.setAttribute('display', a > 0.001 ? 'inline' : 'none'); });
+    }
     // ---- 2. hook title ----
     const hs = H.size || 96, n = H.lines.length, hy = H.y || 760, half = (n * hs * 1.1) / 2 + 260;
     const sid = 'hookScrim';
     const lg = el('linearGradient', { id: sid, x1: 0, y1: 0, x2: 0, y2: 1 }, el('defs', {}, hookL));
     [[0, 0], [0.3, 0.5], [0.42, 0.6], [0.58, 0.6], [0.7, 0.5], [1, 0]].forEach(([o, a]) => el('stop', { offset: o, 'stop-color': NAVY, 'stop-opacity': a }, lg));
+    if (!H.label) {
     const scrim = el('rect', { x: -10, y: hy - half, width: 1100, height: 2 * half, fill: `url(#${sid})` }, hookL);
     const tg = g(hookL);
     const title = S.title(tg, { text: H.lines.join(' '), lines: H.lines, x: 0, y: 0, size: hs, maxW: 960, color: CREAM });
@@ -58,6 +68,7 @@
       scrim.setAttribute('opacity', (1 - ramp(t, HS, HS + 0.6)).toFixed(3));
       hookL.setAttribute('display', t > HS + 0.7 ? 'none' : 'inline');
     });
+    }
 
     // ---- 3. scripture cards ----
     const dim = el('rect', { x: -10, y: -10, width: 1100, height: 1940, fill: NAVY, opacity: 0 }, dimL);

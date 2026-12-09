@@ -1,7 +1,7 @@
 {
  "episode": "verse-v008",
  "working_title": "Jesus Touched Him Before He Healed Him",
- "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent.",
+ "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent. Shot plan REDESIGNED 2026-12-09 (owner: mirror the proven Shorts, no picture/slideshow sections): photoreal clips, forward only.",
  "format": "story Short (Verse in Context frame); topic from docs/research/viral-shorts-scan-2026-12-09.md #6, our own angle",
  "reference_pill": "Mark 1:40–42",
  "hook_title": {
@@ -87,50 +87,66 @@
   }
  ],
  "characters": {
-  "Jesus": "the figure in ep004's reference sheet (R_peter_jesus.png): long dark hair, cream robe, terracotta mantle; seen only from behind or at a distance, never his face",
-  "the man": "a thin man in his thirties, dark beard, loose uncombed hair, a torn grey-brown cloak, a fold of the cloak held over his upper lip (Lev 13:45); his skin shows only faint pale patches on one forearm, no sores, no wounds, no disfigurement"
+  "Jesus": "a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder; face shown (owner approved 2026-12-09), reverent and consistent across shots",
+  "the man": "thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin shows only a few faint pale patches on his forearms and hands, no sores, no wounds, no disfigurement"
  },
  "period": "First-century Galilee: historically plausible clothing and architecture; no modern objects.",
  "shots": [
   {
-   "id": "k1",
-   "t_est": 0.0,
+   "id": "m1",
    "kind": "clip",
-   "covers": "k1 + start of k2 (hook)",
-   "picture_prompt": "Warm late-morning light on a dusty road outside a small Galilean village: a high view over the shoulder of Jesus (the figure in the reference sheet: long dark hair, cream robe, terracotta mantle), who stands in the lower left of the frame seen completely from behind, his face not visible at all; a few steps ahead of him on the road, a thin man (dark beard, loose uncombed hair, torn grey-brown cloak) kneels in the dust, looking up with a pleading, hopeful face; a few onlookers stand back at a distance near the village wall. Faint pale patches on one forearm only; no sores, no wounds, no disfigurement. Only the back of Jesus's head is visible; nobody cut off awkwardly at the frame edge. First-century Galilee: historically plausible clothing and architecture; no modern objects.",
-   "clip_prompt": "The kneeling man looks up and slowly lifts his open hands a little in a plea; Jesus stands still with his back to the camera; the distant onlookers stay back; the dust and the cloth of the cloaks stir in a light breeze."
+   "covers": "hook \"Jesus could have healed this man with a word.\" (0–3.18 s, first part: walking); \"Mark writes, Being moved with compassion,\" (19.94–21.80 s, the rest: he stops, moved)",
+   "picture_prompt": "Warm late-morning light on a dusty road outside a small Galilean village: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) walks toward the camera along the road, his face clearly visible, gentle and attentive; three disciples (bearded men in plain tunics and mantles) walk a few steps behind him; stone walls and olive trees. Exactly four people. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects.",
+   "clip_prompt": "Jesus walks steadily toward the camera as the camera moves backward in front of him; the disciples follow; then he slows and stops, his eyes settling on someone just in front of the camera, his face softening with deep compassion."
   },
   {
-   "id": "k2",
-   "t_est": 4.5,
+   "id": "m2",
    "kind": "clip",
-   "covers": "k2 (the law: alone, outside the camp)",
-   "picture_prompt": "Dusk on a rocky hillside outside a small walled village: the same thin man (dark beard, loose uncombed hair, torn grey-brown cloak) sits alone beside a small rough shelter of stones and branches, a fold of his cloak held over his upper lip, looking toward the warm lamp-lit village in the distance; an empty clay bowl beside him; a soft violet sky. Exactly one person, fully inside the frame. No sores, no wounds, no disfigurement; the mood is lonely and quiet, not frightening. First-century Galilee: historically plausible clothing and architecture; no modern objects.",
-   "clip_prompt": "The man sits still and watches the distant village lights; the lamps in the village flicker softly; the grass around the rocks sways in the evening breeze."
+   "covers": "\"He touched him first.\" (3.18–5.94 s, first part: the hand reaches and rests); \"Jesus touched him while he was still unclean.\" (32.42–34.70 s, the rest)",
+   "picture_prompt": "On the dusty road: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands over the man with leprosy (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin shows only a few faint pale patches on his forearms and hands, no sores, no wounds, no disfigurement), who kneels in front of him looking up with hope; Jesus is beginning to reach out his right hand toward the man's shoulder; both faces visible in profile and three-quarter view. Exactly two people; exactly one hand reaching. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects. [Made as m6's picture and swapped in 2026-12-09: it shows the hand already resting on the shoulder, which suits this shot.]",
+   "clip_prompt": "Jesus keeps his right hand resting gently on the kneeling man's shoulder and speaks to him softly; the man slowly looks up at him, his face softening into wonder, then bows his head. No other hands move, no new hands appear."
   },
   {
-   "id": "k3a",
-   "t_est": 13.8,
+   "id": "m3",
    "kind": "clip",
-   "covers": "k3 (the plea) and the start of k4 (\"Mark writes, Being moved with compassion,\"), 13.8–21.4 s",
-   "picture_prompt": "Close, warm daylight on the same dusty road: the kneeling thin man (dark beard, loose uncombed hair, torn grey-brown cloak) lifts his open hands toward Jesus, looking up with a pleading, hopeful face; Jesus (long dark hair, cream robe, terracotta mantle) is seen only from behind, his back and shoulder filling the left edge of the frame, his face not visible at all; nobody is touching yet. Exactly two people; the man has two hands. No sores, no wounds, no disfigurement. First-century Galilee: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The man holds his open hands still toward Jesus, breathing slowly, eyes steady on him; Jesus stays still with his back to the camera; cloaks and dust stir in a light breeze. Ambient motion only (held about 7.6 s, played forward and back); no hands move, no head turns."
+   "covers": "\"The law said a man with leprosy must cry out,\" and the LEV 13:45 card (5.94–10.24 s)",
+   "picture_prompt": "A dusty road at the edge of a Galilean village: the man with leprosy (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin shows only a few faint pale patches on his forearms and hands, no sores, no wounds, no disfigurement) walks alone toward the camera, holding a fold of his cloak over his upper lip; at the roadside a woman with a clay water jar and an old man draw back, keeping their distance. Exactly three people. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects.",
+   "clip_prompt": "The man walks slowly forward, calling out with the fold of his cloak held over his upper lip; the woman and the old man step back off the road and turn away; the camera moves slowly backward in front of him."
   },
   {
-   "id": "k3b",
-   "t_est": 21.4,
+   "id": "m4",
    "kind": "clip",
-   "covers": "k4 from \"he stretched out his hand\" (the touch), 21.4–27.6 s; forward only, never reversed; the 1:41 card covers the rest of the hold",
-   "picture_prompt": "Close, warm daylight on the same dusty road: seen from behind and slightly above Jesus's right shoulder (long dark hair, cream robe, terracotta mantle; only the back of his head and his shoulder visible, his face not visible at all), Jesus's right hand reaches toward the shoulder of the kneeling thin man (dark beard, loose hair, torn grey-brown cloak), not yet touching; the man looks up in hope. Exactly two people; exactly one hand reaching; the man's own hands folded at his chest. No sores, no wounds, no disfigurement. First-century Galilee: historically plausible clothing; no modern objects.",
-   "clip_prompt": "Jesus's hand moves slowly forward and comes to rest gently on the man's shoulder; the man's face softens in wonder; Jesus stays turned away from the camera. No other hands move, no new hands appear."
+   "covers": "the LEV 13:46 card: alone, outside the camp (10.24–14.68 s)",
+   "picture_prompt": "Dusk on a rocky hillside outside the village: the man with leprosy (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin shows only a few faint pale patches on his forearms and hands, no sores, no wounds, no disfigurement) sits alone beside a small rough shelter of stones and branches, looking toward the warm lamp-lit village in the distance; a soft violet sky. Exactly one person. The mood is lonely and quiet, not frightening. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects.",
+   "clip_prompt": "The man pulls his torn cloak tighter around his shoulders and lowers his head; the camera slowly pulls back, leaving him small and alone on the hillside; the lamps flicker in the distant village."
   },
   {
-   "id": "k4",
-   "t_est": 27.6,
+   "id": "m5",
    "kind": "clip",
-   "covers": "k5 + k6 + k7 (the cure and the close)",
-   "picture_prompt": "Bright sunlight on the road at the edge of the village: the same man, now standing, his cloak pulled back from his face, looks down in wonder at his clean, healthy forearms held out in the light, a broad joyful smile; the village gate and an olive tree behind. Exactly one person, fully inside the frame. First-century Galilee: historically plausible clothing and architecture; no modern objects.",
-   "clip_prompt": "The man stands still in the sunlight, holding his clean forearms out, breathing slowly with a steady, joyful face; olive leaves stir in the breeze; the light shimmers softly; the camera pushes in very slowly. Ambient motion only (held about 10 s, played forward and back); his hands and face stay as they are."
+   "covers": "\"This man kneels to Jesus and begs,\" and the MAR 1:40 card (14.68–19.94 s)",
+   "picture_prompt": "On the dusty road in warm daylight: the man with leprosy (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin shows only a few faint pale patches on his forearms and hands, no sores, no wounds, no disfigurement) has just come up to Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) and is starting to kneel in the dust in front of him; Jesus stands in three-quarter view, his face visible, looking down at him with compassion. Exactly two people in the foreground; disciples small and far behind. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects.",
+   "clip_prompt": "The kneeling man bows forward and lifts his open hands toward Jesus, pleading earnestly, then looks up at his face; Jesus stays still, looking down at him with compassion."
+  },
+  {
+   "id": "m6",
+   "kind": "clip",
+   "covers": "the MAR 1:41 card from \"he stretched out his hand\" (21.80–26.84 s)",
+   "picture_prompt": "Warm close-up on the dusty road: the right hand of Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder), in his cream sleeve with the edge of the terracotta mantle, reaches toward the shoulder of the kneeling man's torn grey-brown cloak, not yet touching; the man's own hands, clasped at his chest, show a few faint pale patches on the skin; shallow depth of field. Exactly one hand reaching; the man has two hands. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects. [Made as m2's picture and swapped in 2026-12-09: it shows the hand reaching, not yet touching, which suits this shot.]",
+   "clip_prompt": "Jesus's outstretched hand moves slowly forward and comes to rest gently on the bowed man's shoulder; the man's clasped hands tremble slightly and he lifts his face toward Jesus; Jesus speaks a few warm words to him. No other hands move, no new hands appear."
+  },
+  {
+   "id": "m7",
+   "kind": "clip",
+   "covers": "\"Then, Mark says, immediately the leprosy departed from him.\" (26.84–32.42 s)",
+   "picture_prompt": "On the dusty road in bright sunlight: the man with leprosy (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin now completely clean and healthy), still kneeling, holds his hands and forearms out in front of him and looks down at them, his face dawning with joy; the edge of Jesus's terracotta mantle soft in the foreground. Exactly one face visible. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects.",
+   "clip_prompt": "The man turns his clean hands over, staring at them in wonder; a broad joyful smile spreads across his face and he looks up with tears of joy. His hands stay clean."
+  },
+  {
+   "id": "m8",
+   "kind": "clip",
+   "covers": "\"He didn't keep his distance.\" and the end card (34.70 s to the end)",
+   "picture_prompt": "On the dusty road in warm sunlight: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) helps the man with leprosy (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin now clean and healthy) up from his knees, holding him by both forearms; both smiling; two disciples smile in the background. Exactly two people in the foreground. First-century Galilee: period-accurate linen and wool clothing, stone and mud-brick houses; no modern objects.",
+   "clip_prompt": "Jesus helps the man up onto his feet and the two embrace warmly, Jesus's hand on the man's back; the camera moves slowly around them."
   }
  ],
  "publish": {
@@ -150,5 +166,5 @@
   "tiktok_caption": "Jesus could have healed him with a word. He touched him first. Mark 1:40–42 in context. #Bible #Jesus #Mark1 #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
  },
  "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'Could have healed him with a word' is supported by Jesus healing at a distance by a word elsewhere (Matthew 8:5-13), cited in the description; the script does not claim to know why Jesus touched him beyond Mark's 'moved with compassion'. The narration does not claim the man had gone years untouched, or that touching made Jesus unclean (both common inferences, not stated in Mark 1). Mark 1:41 has a textual variant ('anger'), named in the description. Leprosy imagery: no sores, wounds or disfigurement, only faint pale patches on one forearm; the Lev 13:45 details (torn clothes, loose hair, covered upper lip) are shown with dignity; no stigmatising words ('leper' is used only inside WEB quotes and the description says biblical leprosy is not modern Hansen's disease). Jesus is seen only from behind, never his face, as in v002 and v004. 'Jesus touched him while he was still unclean' follows Mark's order (1:41, then 1:42, 'when he had said this'); the narration does not say Jesus became unclean (Lev 5:3 is debated in application). The description adds Mark 1:44 (Jesus sends him to the priest as Moses commanded) so the law is not cast as the villain. The close is a statement ('He didn't keep his distance': he stretched out his hand, 1:41), not a question; it gives no medical advice.",
- "shot_timing_note": "t_est = estimated cut times at ~2.9 spoken words/s; recompute from the narration timings. 5 clips (review 2026-12-09: the old 14 s k3 hold is split into the plea and the touch). k1 and k2 are both moving clips, so the first 10 s are all clip; no stills. k3a (the plea, ambient) runs 13.8–21.4 s; cut to k3b on the spoken words \"he stretched out his hand\" so the hand moves as it is said. k3b plays forward only (never reversed) for about 6.2 s under the 1:41 card: if the 5 s clip falls short, slow it slightly (about 0.8x) rather than reverse it. Clips held over ~6 s or played forward/back (k2, k3a, k4) use ambient, reversible motion only. Cards: 'display_text' is what the card shows (adds the publish.md '…' where the quote starts or ends mid-verse); 'text' stays the bare WEB excerpt that tools/scripture.py checks. QC: k1, k3a and k3b are over-the-shoulder shots of Jesus; check every frame for a head turn."
+ "shot_timing_note": "Built 2026-12-09 (owner direction: mirror the proven 1M+ Shorts; no section may be just pictures or a slideshow). One photoreal cinematic style; Jesus' face is shown (owner approved 2026-12-09), reverent and consistent via reference pictures (m1 = Jesus, m3 = the man). 8 Kling 5 s clips, hard cuts on build/v008_words.json; every clip plays FORWARD ONLY (never reversed, looped or held); m1 and m2 are each split across two non-adjacent cuts with no overlap. Cuts (s): m1 0–3.18 | m2 3.18–5.94 | m3 5.94–10.24 | m4 10.24–14.68 | m5 14.68–19.94 | m1 (rest) 19.94–21.80 | m6 21.80–26.84 | m7 26.84–32.42 | m2 (rest) 32.42–34.70 | m8 34.70–41.29 (end card from 37.29 over the live, blurred clip). Slots a little longer than their footage are slowed to 0.90–0.96x (frame-blended); m8 under the end card is slower. Exact figures: episodes/verse/ai/shots.py EDIT['8']. Hook label (white box) 0–3 s replaces the big hook title. Leprosy: faint pale patches only, no sores."
 }
