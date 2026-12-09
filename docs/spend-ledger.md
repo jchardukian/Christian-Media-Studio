@@ -108,6 +108,7 @@ Owner, 2026-12-09, choosing "approve now" over waiting for the Dec 14 review: "A
 
 | Date | What | Kind | Calls | Unit | Cost | Running | Authorization |
 |---|---|---|---|---|---|---|---|
+| 2026-12-09 | v007/v008 first pictures | fal | 4 refused | $0.08 | $0.00 | $7.99 | fal account locked: "Exhausted balance". Nothing charged; production paused until the owner tops up fal.ai |
 
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |

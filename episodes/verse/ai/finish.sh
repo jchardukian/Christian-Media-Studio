@@ -1,8 +1,8 @@
 #!/bin/bash
 # Verse Shorts: overlay render (--alpha) -> track + overlay + mix -> dissolve into the end card at the last beat ("Follow for
-# more verses in context"), which the narration speaks over the card. usage: finish.sh [1] … [6]   (run from anywhere)
+# more verses in context"), which the narration speaks over the card. usage: finish.sh [1] … [8]   (run from anywhere)
 set -e; cd "$(dirname "$0")/.."; R=../..
-REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13" "Matthew 18:20" "Romans 8:28" "Psalm 46:10")
+REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13" "Matthew 18:20" "Romans 8:28" "Psalm 46:10" "1 Samuel 17:28–37" "Mark 1:40–42")
 for n in ${@:-1 2 3}; do
  v=v00$n
  cat ai/verse_common.js ai/${v}_overlay.js > ai/out/_${v}_scenes.js

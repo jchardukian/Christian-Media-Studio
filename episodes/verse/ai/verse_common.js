@@ -14,6 +14,10 @@
   // first caption word at or after `after` whose text matches re
   const wordAt = (re, after = 0) => { const w = WORDS.find(x => x.s >= after - 0.01 && re.test(x.w)); if (!w) throw new Error('no word ' + re); return w.s; };
   const beat = id => beats.find(b => b.id === id);
+  // a card named by its script ref (src: '1SA 17:28') shows the script's display_text (the WEB excerpt plus the "…" where
+  // it starts or ends mid-verse), else its text; cards that give their own text (v001-v006) are unchanged
+  const scriptCard = ref => { for (const b of beats) for (const c of (b.cards || [])) if (c.ref === ref) return c; throw new Error('no card ' + ref); };
+  const cardText = c => c.text || (sc => sc.display_text || sc.text)(scriptCard(c.src));
 
   window.VERSE_SHORT = function (cfg) {
     const svg = document.getElementById('stage');
@@ -59,10 +63,14 @@
     const dim = el('rect', { x: -10, y: -10, width: 1100, height: 1940, fill: NAVY, opacity: 0 }, dimL);
     const cards = cfg.cards.map(c => {
       const t0 = c.t0(wordAt, beat), t1 = c.t1(wordAt, beat);
-      const size = c.size || 58, font = `italic 500 ${size}px "EB Garamond"`, q = '“' + c.text + '”';
+      const text = cardText(c), size = c.size || 58, font = `italic 500 ${size}px "EB Garamond"`, q = '“' + text + '”';
       const nl = w => S.wrapPx(q, font, w - 140).length; let cw = 960;   // narrowest card with the same line count: no orphan word
       while (cw > 560 && nl(cw - 10) === nl(960)) cw -= 10;
-      const card = S.scriptureCard(cardL, { text: c.text, pretty: c.ref, x: 540, y: c.y || 900, w: Math.max(cw + 20, 620), size });
+      if (c.keepQuote) {                                         // opt-in (v008 1:41): no line may end on a lone opening quote ("‘I")
+        const ok = w => !S.wrapPx(q, font, Math.max(w + 20, 620) - 140).some(l => /[‘“]\S{0,2}$/.test(l));
+        for (let w = 960; w >= 560; w -= 10) if (nl(w) === nl(960) && ok(w)) cw = w;
+      }
+      const card = S.scriptureCard(cardL, { text, pretty: c.ref, x: 540, y: c.y || 900, w: Math.max(cw + 20, 620), size });
       if (c.main) {                                              // gold "THE VERSE" label on the card's top edge
         const lab = g(card.g.firstChild, { transform: `translate(0,${-card.h / 2})` });
         const lw = S.measure('THE VERSE', '900 30px Nunito') + 9 * 7 + 56;   // + letter-spacing

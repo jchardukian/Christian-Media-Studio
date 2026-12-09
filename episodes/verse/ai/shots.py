@@ -152,4 +152,29 @@ V6 = [   # Psalm 46:10
    "one hand as they sing, calm and unafraid; sunlight on the stone walls. Exactly four people, all fully inside the frame." + GAL.replace('Galilee', 'Israel'),
    "The family sings softly together, the father's hand raised; the stream flows and sparkles; the mother puts an arm around the boy."),
 ]
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6}
+
+# ---- Proven-topic story Shorts (2026-12-09): prompts come straight from the scripts' "shots" (episodes/verse/v00N.json,
+# DRAFT 2 after docs/research/review-v007-v010.md); here only the reference pictures (character consistency) and the cut
+# times (from build/v00N_words.json) are added. Playback notes in the clip prompts ("played forward and back") are stripped.
+# Each shot is used once in order, except v007: SEQ below re-uses h1 and the tail of h1b ('id@use' = another use of a clip).
+import json as _json, re as _re
+def _story(n, refs, ip_pre={}):
+    d = _json.loads((ROOT / f'episodes/verse/v00{n}.json').read_text())
+    return {s['id']: (refs.get(s['id'], []), ip_pre.get(s['id'], '') + s['picture_prompt'],
+                      _re.sub(r' ?\((it is played|held about)[^)]*\)', '', s['clip_prompt'])) for s in d['shots']}
+_S7 = _story(7, {'h1b': ['h1.png'], 'h3': ['h1.png'], 'h4': ['h1.png']},
+             {k: "The boy David and his brother Eliab look exactly like the two people in the reference picture (same faces, hair, "
+                 "clothes). " if k == 'h1b' else "David looks exactly like the teenage shepherd boy in the reference picture (same "
+                 "face, curly auburn hair, tunic); ignore the other person in it. " for k in ('h1b', 'h3', 'h4')})
+_S8 = _story(8, {'k1': [R_PJ], 'k2': ['k1.png'], 'k3a': ['k1.png', R_PJ], 'k3b': ['k1.png', R_PJ], 'k4': ['k1.png']},
+             {**{k: "The thin man looks exactly like the kneeling man in the first reference picture (same face, beard, hair, cloak). "
+                 "Jesus looks like the figure in the second reference picture, seen only from behind. " for k in ('k3a', 'k3b')},
+              **{k: "The man looks exactly like the kneeling man in the reference picture (same face, beard, hair, cloak); ignore "
+                 "the other people in it. " for k in ('k2', 'k4')}})
+V7 = [C(sid, t, *_S7[sid]) for sid, t in (('h1', 0.0), ('h1b', 4.6), ('h2', 15.4), ('h3', 21.5), ('h4', 26.1))]   # 1 Samuel 17
+V8 = [C(sid, t, *_S8[sid]) for sid, t in (('k1', 0.0), ('k2', 4.6), ('k3a', 14.5), ('k3b', 22.4), ('k4', 27.9))]   # Mark 1:40-42
+# v007 cut sequence (script's shot_timing_note, retimed on build/v007_words.json): h1 hook; h1b forward once under "Eliab
+# hears David asking about Goliath"; h1 again under the 17:28 card; the keeper; the last part of h1b (David turns back to the
+# soldiers) under "He answers in one line, then turns away"; Saul; the brook to the end.
+SEQ = {'7': [('h1', 0.0), ('h1b', 4.6), ('h1@2', 9.2), ('h2', 15.4), ('h1b@tail', 18.3), ('h3', 21.5), ('h4', 26.1)]}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8}

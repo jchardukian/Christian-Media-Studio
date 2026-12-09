@@ -200,6 +200,17 @@ def versen_events(T):
     return ev
 
 
+def versen2_events(T):
+    # Verse Shorts v007+: as versen, but the whoosh sits inside the silence between beats (it starts after the previous
+    # beat's last word and ends 0.1 s before the next beat's first): with the 0.45 s gaps of --tight narration, versen's
+    # 0.8 s whoosh covered the previous beat's last word (v008: ASR heard "outside of the cow" for "camp").
+    B = T["beats"]; ev = []
+    for p, b in zip(B, B[1:]):
+        d = max(0.2, min(0.8, b["start"] - p["end"] - 0.15)); ev.append((b["start"] - 0.1 - d, whoosh(d), 0.45))
+    ev += [(t + 0.1, chime(880), 0.6) for t in card_times(T)] + [(0.3, chime(660), 0.5)]
+    return ev
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")

@@ -1,5 +1,5 @@
 """fal.ai client for the Verse in Context Shorts (v001-v003) with a hard cap and a ledger. Key is injected by the session proxy (hosts fal.run, queue.fal.run)."""
-import base64, json, pathlib, sys, threading, time, urllib.request
+import base64, json, pathlib, sys, threading, time, urllib.request, urllib.error
 HERE = pathlib.Path(__file__).resolve().parent
 LEDGER = HERE / "ledger.json"; CAP = 13.99   # owner: v001-v003 ($3.27), batch 2 "up to $5" (2026-12-08, spent $4.72); proven-topic Shorts "Approved now" (2026-12-09) for about $6 for four -> $7.99 + $6.00; hard cap
 PRICE = {'image': 0.08, 'std': 0.21, 'pro': 0.35}
@@ -19,7 +19,10 @@ def commit(cost, item):
         item.update(cost=cost, time=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime())); L['items'].append(item); LEDGER.write_text(json.dumps(L, indent=1))
 def _req(url, body=None, timeout=300):
     r = urllib.request.Request(url, data=json.dumps(body).encode() if body is not None else None, headers=H)
-    with urllib.request.urlopen(r, timeout=timeout) as f: return json.load(f)
+    try:
+        with urllib.request.urlopen(r, timeout=timeout) as f: return json.load(f)
+    except urllib.error.HTTPError as e:   # keep fal's reason (e.g. a 403 body) in the error and the ledger
+        raise RuntimeError(f'HTTP {e.code} {url.split("?")[0]}: {e.read()[:300].decode("utf-8", "replace")}') from None
 def queue(ep, body, timeout=1800):
     sub = _req('https://queue.fal.run/' + ep, body, 120); t0 = time.time()
     while time.time() - t0 < timeout:

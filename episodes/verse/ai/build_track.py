@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Assemble a verse Short's picture (1080x1920), adapted from ep004's build_track.py + build_short_n.py: clips at 1x with
 one smooth camera drift, ping-pong (forward then backward) where a slot is longer than a clip, PPLOOP = ping-pong twice,
-QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N = 1 to 6)"""
+QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N = 1 to 8)
+v007 re-uses clips: a shot id 'h1@2' is another use of clip h1 (shots.SEQ); SPEED slows a forward-only clip (v008 k3b)."""
 import json, pathlib, subprocess, sys
 import shots
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -11,26 +12,30 @@ def run(*a): subprocess.run([str(x) for x in a], check=True)
 def dur(p): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)]))
 
 byid = {s[0]: s for v in shots.ALL.values() for s in v}
-NOPP = {'a1', 'f2'}                  # a1: the exiles take small steps toward the gate; f2: the army marches; never played backward
-PPLOOP = {'a2', 'a3', 'b4', 'c2', 'c4', 'd2', 'd3', 'd4', 'e4', 'f3', 'f4'}   # ping-pong twice: slots of 8-20 s (mostly under scripture cards)
+base = lambda sid: sid.split('@')[0]
+NOPP = {'a1', 'f2', 'h1b', 'h1b@tail', 'h3', 'k1', 'k3b'}   # a1: the exiles take small steps toward the gate; f2: the army marches;
+                                     # v007 h1b/h3 and v008 k1/k3b: one-way actions (gesture, head shake, plea, the touch); never played backward
+PPLOOP = {'a2', 'a3', 'b4', 'c2', 'c4', 'd2', 'd3', 'd4', 'e4', 'f3', 'f4', 'h4', 'k2', 'k4'}   # ping-pong twice: slots of 8-20 s (mostly under scripture cards)
 CLIPFIRST = {'b1'}                   # hook shot: clip first, so the short last-frame hold falls after 10 s
-CLIPMAX, CLIPSTART = {}, {}           # d3 take 1 grew a third arm from ~2.7 s (was trimmed to 2.3 s); retaken 2026-12-08, take 2 clean for all 5 s
+CLIPMAX, CLIPSTART = {}, {'h1b@tail': 1.44}   # d3 take 1 grew a third arm from ~2.7 s (was trimmed to 2.3 s); retaken 2026-12-08, take 2 clean for all 5 s
+                                     # h1b@tail: h1b's last 3.6 s (David glances back at Eliab, then turns to the soldiers)
 XFD = {'f2': 1 / 30}                 # v006: hard cut (one frame) from the still lake to the army, on "loud" (review)
+SPEED = {'k3b': 0.85}                 # v008 k3b (the touch) is forward only for ~5.9 s: slowed to 0.85x rather than reversed (script)
 STILLMAX = 5.0
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47)}            # c4: QC, painted paper wash on the bottom 2.6% of the frame
 
 def src(sid):
-    k = byid[sid][2]
+    b = base(sid); k = byid[b][2]
     if k.startswith('reuse:'):
         e, r = k.split(':')[1].split('.', 1); lib = ROOT / 'episodes' / e / 'ai'
         return lib / 'img' / f'{r}.png', lib / 'clip' / f'{r}.mp4', True
-    return HERE / 'img' / f'{sid}.png', HERE / 'clip' / f'{sid}.mp4', False
+    return HERE / 'img' / f'{b}.png', HERE / 'clip' / f'{b}.mp4', False
 
 def segs(sid, d):
     """[(kind, seconds)] for a shot of length d: still hold, clip (pp / loop), last-frame tail."""
     img, clip, _ = src(sid)
-    cd0 = min(dur(clip) - CLIPSTART.get(sid, 0.0), CLIPMAX.get(sid, 99)); pp = sid not in NOPP and d > cd0 + 0.04
+    cd0 = min(dur(clip) - CLIPSTART.get(sid, 0.0), CLIPMAX.get(sid, 99)) / SPEED.get(sid, 1.0); pp = sid not in NOPP and d > cd0 + 0.04
     cd = min((4 if sid in PPLOOP else 2) * cd0 if pp else cd0, d); hold = max(0.0, d - cd)
     tail = hold / 2 if hold > STILLMAX else 0.0; hold -= tail
     if sid in CLIPFIRST: tail, hold = tail + hold, 0.0
@@ -39,13 +44,16 @@ def segs(sid, d):
 def plan(n):
     """Shots in order; each runs from its cut time to the next cut (+XF for the 0.4 s dissolve); the last runs to the end."""
     T = json.load(open(B / f'v00{n}_narration_timings.json')); END = T['duration']
-    sh = shots.ALL[n]; cuts = [0.0] + [s[1] for s in sh[1:]]
+    sh = shots.SEQ.get(n, shots.ALL[n]); cuts = [0.0] + [s[1] for s in sh[1:]]
     return [(s[0], cuts[i], (cuts[i + 1] + XFD.get(sh[i + 1][0], XF)) if i + 1 < len(sh) else END) for i, s in enumerate(sh)]
 
 def shot_video(sid, d, out):
     img, clip, flip = src(sid); n = round(d * FPS); tmp = OUT / 'tmp'; tmp.mkdir(exist_ok=True); parts = []
     vf = f'scale={2*W}:{2*H}:force_original_aspect_ratio=increase:flags=lanczos,crop={2*W}:{2*H},setsar=1,fps=30' + (',hflip' if flip else '')
     cd0, pp, cd, hold, tail = segs(sid, d); ss = CLIPSTART.get(sid, 0.0)
+    if sid in SPEED:                 # slowed clip: frame-blended to 30 fps so the slow-down doesn't judder
+        run('ffmpeg', '-v', 'error', '-y', '-ss', f'{ss:.3f}', '-i', clip, '-vf', f'setpts=PTS/{SPEED[sid]},framerate=fps=30', '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_sp.mp4')
+        clip, ss = tmp / f'{sid}_sp.mp4', 0.0
     if hold > 0.04:
         run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', f'{hold:.3f}', '-i', img, '-vf', vf, '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', tmp / f'{sid}_h.mp4'); parts.append(tmp / f'{sid}_h.mp4')
     if pp:

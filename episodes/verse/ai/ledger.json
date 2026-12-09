@@ -561,6 +561,42 @@
    "cost": 0.21,
    "time": "2026-12-08T05:13:13Z",
    "note": "take 2 of d3, clean for all 5 s; copied to clip/d3.mp4 (take 1 kept locally as clip/raw/d3_v1.mp4)"
+  },
+  {
+   "kind": "image",
+   "out": "h1.png",
+   "tag": "h1",
+   "error": "HTTP Error 403: Forbidden",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T13:56:15Z"
+  },
+  {
+   "kind": "image",
+   "out": "h2.png",
+   "tag": "h2",
+   "error": "HTTP Error 403: Forbidden",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T13:56:15Z"
+  },
+  {
+   "kind": "image",
+   "out": "k1.png",
+   "tag": "k1",
+   "error": "HTTP Error 403: Forbidden",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T13:56:15Z"
+  },
+  {
+   "kind": "image",
+   "out": "h1.png",
+   "tag": "h1",
+   "error": "HTTP 403 https://queue.fal.run/fal-ai/nano-banana-2: {\"detail\":\"User is locked. Reason: Exhausted balance. Top up your balance at fal.ai/dashboard/billing.\"}",
+   "note": "refused by fal before any job was created (HTTP 403 \"User is locked. Reason: Exhausted balance\"); not charged",
+   "cost": 0.0,
+   "time": "2026-12-09T13:56:36Z"
   }
  ]
 }
