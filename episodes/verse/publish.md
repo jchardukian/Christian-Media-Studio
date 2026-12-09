@@ -122,13 +122,13 @@ Checked on 2026-12-07 before sending to the owner.
 
 | Post | When | Master SHA256 | Buffer post ID |
 |---|---|---|---|
-| YouTube v007 David's brother | Sun 2026-12-27 12:00 PM (B) | `5abf60307fcc…` | `6b19a22619c1022beba8724b` |
+| YouTube v007 David's brother | Sun 2026-12-27 12:00 PM (B) | `5abf60307fccbe4ae223692528a55ae1dfb71291b2e9070da42c2662c02ec9af` | `6b19a22619c1022beba8724b` |
 | TikTok v007 | Sun 2026-12-27 9:30 PM (E) | same | `6b19a23819c1022beba87c00` |
-| YouTube v008 Jesus touches the leper | Tue 2026-12-29 8:30 PM (D) | `88d34dcc57b2…` | `6b19a23b5a3ac088e65b8067` |
+| YouTube v008 Jesus touches the leper | Tue 2026-12-29 8:30 PM (D) | `88d34dcc57b2de7c49f5fd62b3f43265b9af471a488419e7dd158e8582213673` | `6b19a23b5a3ac088e65b8067` |
 | TikTok v008 | Tue 2026-12-29 6:30 AM (A) | same | `6b19a23ed36a8aa387804f19` |
-| YouTube v009 The twelve scouts | Thu 2026-12-31 7:30 AM (A) | `9f6467615027…` | `6b19a24a56bc144a83dfbfa7` |
+| YouTube v009 The twelve scouts | Thu 2026-12-31 7:30 AM (A) | `9f6467615027e587b0d8c4bd6951ba3fe90701e1c4b895f250307d2c8e60ecd7` | `6b19a24a56bc144a83dfbfa7` |
 | TikTok v009 | Thu 2026-12-31 12:00 PM (B) | same | `6b19a24d5a3ac088e65b85c9` |
-| YouTube v010 Moses' five excuses | Mon 2027-01-04 5:30 PM (C) | `bfaa660dc9ae…` | `6b19a2503c728527582ac4a1` |
+| YouTube v010 Moses' five excuses | Mon 2027-01-04 5:30 PM (C) | `bfaa660dc9ae901c7497779fa3be0cad226729a1a23bb251e8aebfcb7e07bb79` | `6b19a2503c728527582ac4a1` |
 | TikTok v010 | Mon 2027-01-04 4:00 PM (C) | same | `6b19a25a5a3ac088e65b8886` |
 
 - **Hosting:** `<prefix>/verse_v0{07,08,09,10}.mp4` on R2; each hosted SHA256 matches its master. Buffer reads 44.938 s, 41.300 s, 44.933 s and 44.736 s, matching the files.
