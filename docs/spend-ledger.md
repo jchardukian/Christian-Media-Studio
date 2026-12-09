@@ -103,7 +103,8 @@ Owner, 2026-12-08: "I approve of up to $5 worth of more verse shorts as well". `
 
 **Total for verse Shorts batch 2 (v004–v006): $4.72 of the $5.00 approved** ($7.99 of the $8.27 cap in `episodes/verse/ai/ledger.json`; $0.28 left). The d3 flaw (a third arm from ~2.7 s) was first trimmed for free, then retaken for $0.21 so the verse shot no longer loops a 2.3 s span.
 
-### Proven-topic Shorts (up to $6.00)
+### Proven-topic Shorts (up to $6.00, raised to about $9.60 / cap $10.00)
+Update 2026-12-09: the owner asked that these Shorts mirror the proven Shorts' look, with no picture or slideshow sections. The plan moved to about 8 clips per Short, about $9.60 for four. Owner: "We can allow his face and keep our sounds the same. Yes budget is okay go ahead I refilled credits". `fal.py` CAP is now $17.99 ($7.99 + $10.00).
 Owner, 2026-12-09, choosing "approve now" over waiting for the Dec 14 review: "Approved now". The offer was about $3 for two (David's rejection before Goliath; Jesus touching the leper) or about $6 for four (plus the 12 scouts and Moses' five excuses). The cap is set for the four: `episodes/verse/ai/fal.py` CAP raised from $8.27 to $13.99 ($7.99 spent + $6.00). The topics come from the $0 scan `docs/research/viral-shorts-scan-2026-12-09.md`. Scripts are our own, written from the WEB text, and each gets an independent review before anything is spent.
 
 | Date | What | Kind | Calls | Unit | Cost | Running | Authorization |

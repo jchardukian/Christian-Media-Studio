@@ -1,7 +1,7 @@
 """fal.ai client for the Verse in Context Shorts (v001-v003) with a hard cap and a ledger. Key is injected by the session proxy (hosts fal.run, queue.fal.run)."""
 import base64, json, pathlib, sys, threading, time, urllib.request, urllib.error
 HERE = pathlib.Path(__file__).resolve().parent
-LEDGER = HERE / "ledger.json"; CAP = 13.99   # owner: v001-v003 ($3.27), batch 2 "up to $5" (2026-12-08, spent $4.72); proven-topic Shorts "Approved now" (2026-12-09) for about $6 for four -> $7.99 + $6.00; hard cap
+LEDGER = HERE / "ledger.json"; CAP = 17.99   # owner: v001-v003 ($3.27), batch 2 "up to $5" ($4.72); proven-topic Shorts v007-v010 approved at about $9.60 ("Yes budget is okay go ahead", 2026-12-09) -> $7.99 + $10.00; hard cap
 PRICE = {'image': 0.08, 'std': 0.21, 'pro': 0.35}
 EP = {'t2i': 'fal-ai/nano-banana-2', 'edit': 'fal-ai/nano-banana-2/edit',
       'std': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'pro': 'fal-ai/kling-video/v2.5-turbo/pro/image-to-video'}
