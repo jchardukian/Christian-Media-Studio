@@ -43,11 +43,22 @@ def main():
     ap.add_argument("episode"); ap.add_argument("--voice", default="bm_george")
     ap.add_argument("--speed", type=float, default=0.92); ap.add_argument("--lang", default="en-gb")
     ap.add_argument("--tight", action="store_true"); ap.add_argument("--script", default="script.json"); ap.add_argument("--out", default="narration")
+    # opt-in (verse v009/v010, 2026-12-09): fit a fixed script inside the 45 s Shorts limit without changing its words
+    ap.add_argument("--pause_sentence", type=float); ap.add_argument("--tail", type=float)
+    # opt-in phoneme fix for a word, e.g. --phon "four=fˈɔɹ" (v010: the British voice's non-rhotic "four" was heard as
+    # "full"/"fall" by ASR; the rhotic vowel is heard as "four"). Applied only to sentences containing the word.
+    ap.add_argument("--phon", action="append", default=[])
+    # opt-in TTS-only respelling, e.g. --say "LORD’s=Lord's" (the phonemizer drops the 's of an all-caps "LORD’s")
+    ap.add_argument("--say", action="append", default=[])
     a = ap.parse_args()
     ep = ROOT / a.episode
     global PAUSE_SENTENCE, PAUSE_BEAT, PAUSE_SCENE, LEAD_IN
     if a.tight: PAUSE_SENTENCE, PAUSE_BEAT, PAUSE_SCENE, LEAD_IN = 0.2, 0.35, 0.45, 0.25
+    if a.pause_sentence is not None: PAUSE_SENTENCE = a.pause_sentence
     data = json.loads((ep / a.script).read_text())
+    def say(x):
+        for f in a.say: x = x.replace(*f.split("=", 1))
+        return tts_text(x)
     from kokoro_onnx import Kokoro
     k = Kokoro(str(ROOT / ".cache/kokoro-v1.0.onnx"), str(ROOT / ".cache/voices-v1.0.bin"))
     out = ep / "build"; out.mkdir(exist_ok=True)
@@ -63,7 +74,14 @@ def main():
         for si, s in enumerate(sentences(text)):
             if si:
                 track.append(np.zeros(int(PAUSE_SENTENCE * SR), np.float32)); t += PAUSE_SENTENCE
-            audio, sr = k.create(tts_text(s), voice=a.voice, speed=a.speed, lang=a.lang)
+            fixes = [f.split("=", 1) for f in a.phon if re.search(rf"\b{f.split('=', 1)[0]}\b", s, re.I)]
+            if fixes:
+                ph = k.tokenizer.phonemize(say(s), a.lang)
+                for w, rep in fixes:
+                    ph = re.sub(rf"(?<!\S){re.escape(k.tokenizer.phonemize(w, a.lang).strip(' .'))}(?=[\s.,!?;:]|$)", rep, ph)
+                audio, sr = k.create(ph, voice=a.voice, speed=a.speed, lang=a.lang, is_phonemes=True)
+            else:
+                audio, sr = k.create(say(s), voice=a.voice, speed=a.speed, lang=a.lang)
             assert sr == SR
             # trim leading/trailing silence for tight, controllable pacing
             nz = np.where(np.abs(audio) > 0.004)[0]
@@ -74,7 +92,7 @@ def main():
         beats.append({"id": beat["id"], "scene": beat["scene"], "kind": beat["kind"], "start": round(bstart, 3),
                       "end": round(t, 3), "sentences": sents, "quotes": quotes, "cards": beat.get("cards", [])})
         print(f"{beat['id']} {beat['scene']:10} {bstart:7.2f}-{t:7.2f}", flush=True)
-    tail = 1.2 if a.tight else 2.5
+    tail = a.tail if a.tail is not None else (1.2 if a.tight else 2.5)
     track.append(np.zeros(int(tail * SR), np.float32)); t += tail
     y = np.concatenate(track)
     sf.write(out / f"{a.out}.wav", y, SR)
