@@ -1,7 +1,7 @@
 {
  "cap": 3.5,
- "total": 12.71,
- "reserved": 0.0,
+ "total": 12.92,
+ "reserved": 1.05,
  "items": [
   {
    "kind": "image",
@@ -970,6 +970,15 @@
    "note": "fal finished the job (charged), but saving the result failed because this machine's disk was full; the result URL was not kept, so the clip is lost and must be made again",
    "cost": 0.21,
    "time": "2026-12-09T16:09:06Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "m2.mp4",
+   "tag": "m2",
+   "request_id": "01a25ba1-9f10-7721-80b4-131faba51970",
+   "cost": 0.21,
+   "time": "2026-12-09T16:28:09Z"
   }
  ]
 }
