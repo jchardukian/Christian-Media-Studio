@@ -1,7 +1,7 @@
 {
  "episode": "verse-v008",
  "working_title": "Jesus Touched Him Before He Healed Him",
- "status": "DRAFT 1 (script only, 2026-12-09): not reviewed, not approved, nothing narrated, generated or spent.",
+ "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent.",
  "format": "story Short (Verse in Context frame); topic from docs/research/viral-shorts-scan-2026-12-09.md #6, our own angle",
  "reference_pill": "Mark 1:40–42",
  "hook_title": {
@@ -30,7 +30,8 @@
     },
     {
      "ref": "LEV 13:46",
-     "text": "He shall dwell alone. His dwelling shall be outside of the camp."
+     "text": "He shall dwell alone. His dwelling shall be outside of the camp.",
+     "display_text": "…He shall dwell alone. His dwelling shall be outside of the camp."
     }
    ]
   },
@@ -62,19 +63,20 @@
   {
    "id": "k5",
    "scene": "cure",
-   "text": "Then, Mark says, [[MAR 1:42|immediately the leprosy departed from him]]. The touch came before the cure.",
+   "text": "Then, Mark says, [[MAR 1:42|immediately the leprosy departed from him]]. Jesus touched him while he was still unclean.",
    "kind": "scripture",
    "cards": [
     {
      "ref": "MAR 1:42",
-     "text": "immediately the leprosy departed from him"
+     "text": "immediately the leprosy departed from him",
+     "display_text": "…immediately the leprosy departed from him …"
     }
    ]
   },
   {
    "id": "k6",
    "scene": "point",
-   "text": "Who around you is living outside the camp?",
+   "text": "He didn't keep his distance.",
    "kind": "commentary"
   },
   {
@@ -100,36 +102,44 @@
   },
   {
    "id": "k2",
-   "t_est": 4.3,
+   "t_est": 4.5,
    "kind": "clip",
    "covers": "k2 (the law: alone, outside the camp)",
    "picture_prompt": "Dusk on a rocky hillside outside a small walled village: the same thin man (dark beard, loose uncombed hair, torn grey-brown cloak) sits alone beside a small rough shelter of stones and branches, a fold of his cloak held over his upper lip, looking toward the warm lamp-lit village in the distance; an empty clay bowl beside him; a soft violet sky. Exactly one person, fully inside the frame. No sores, no wounds, no disfigurement; the mood is lonely and quiet, not frightening. First-century Galilee: historically plausible clothing and architecture; no modern objects.",
    "clip_prompt": "The man sits still and watches the distant village lights; the lamps in the village flicker softly; the grass around the rocks sways in the evening breeze."
   },
   {
-   "id": "k3",
-   "t_est": 13.6,
+   "id": "k3a",
+   "t_est": 13.8,
    "kind": "clip",
-   "covers": "k3 + k4 (the plea and the verse: the touch)",
-   "picture_prompt": "Close, warm daylight on the same dusty road: seen from behind and slightly above Jesus's right shoulder (long dark hair, cream robe, terracotta mantle; only the back of his head and his shoulder visible, his face not visible at all), Jesus rests his right hand gently on the shoulder of the kneeling thin man (dark beard, loose hair, torn grey-brown cloak), who looks up at him with tears of relief and wonder. Exactly two people; exactly one hand on the man's shoulder; the man's own hands folded at his chest. No sores, no wounds, no disfigurement. First-century Galilee: historically plausible clothing; no modern objects.",
-   "clip_prompt": "Jesus's hand stays resting gently on the man's shoulder the whole time; the man's eyes fill with tears and a slow, amazed smile begins; Jesus stays turned away from the camera. No hands move apart, no new hands appear."
+   "covers": "k3 (the plea) and the start of k4 (\"Mark writes, Being moved with compassion,\"), 13.8–21.4 s",
+   "picture_prompt": "Close, warm daylight on the same dusty road: the kneeling thin man (dark beard, loose uncombed hair, torn grey-brown cloak) lifts his open hands toward Jesus, looking up with a pleading, hopeful face; Jesus (long dark hair, cream robe, terracotta mantle) is seen only from behind, his back and shoulder filling the left edge of the frame, his face not visible at all; nobody is touching yet. Exactly two people; the man has two hands. No sores, no wounds, no disfigurement. First-century Galilee: historically plausible clothing; no modern objects.",
+   "clip_prompt": "The man holds his open hands still toward Jesus, breathing slowly, eyes steady on him; Jesus stays still with his back to the camera; cloaks and dust stir in a light breeze. Ambient motion only (held about 7.6 s, played forward and back); no hands move, no head turns."
+  },
+  {
+   "id": "k3b",
+   "t_est": 21.4,
+   "kind": "clip",
+   "covers": "k4 from \"he stretched out his hand\" (the touch), 21.4–27.6 s; forward only, never reversed; the 1:41 card covers the rest of the hold",
+   "picture_prompt": "Close, warm daylight on the same dusty road: seen from behind and slightly above Jesus's right shoulder (long dark hair, cream robe, terracotta mantle; only the back of his head and his shoulder visible, his face not visible at all), Jesus's right hand reaches toward the shoulder of the kneeling thin man (dark beard, loose hair, torn grey-brown cloak), not yet touching; the man looks up in hope. Exactly two people; exactly one hand reaching; the man's own hands folded at his chest. No sores, no wounds, no disfigurement. First-century Galilee: historically plausible clothing; no modern objects.",
+   "clip_prompt": "Jesus's hand moves slowly forward and comes to rest gently on the man's shoulder; the man's face softens in wonder; Jesus stays turned away from the camera. No other hands move, no new hands appear."
   },
   {
    "id": "k4",
-   "t_est": 27.4,
+   "t_est": 27.6,
    "kind": "clip",
-   "covers": "k5 + k6 (the cure and the close)",
+   "covers": "k5 + k6 + k7 (the cure and the close)",
    "picture_prompt": "Bright sunlight on the road at the edge of the village: the same man, now standing, his cloak pulled back from his face, looks down in wonder at his clean, healthy forearms held out in the light, a broad joyful smile; the village gate and an olive tree behind. Exactly one person, fully inside the frame. First-century Galilee: historically plausible clothing and architecture; no modern objects.",
-   "clip_prompt": "The man turns his hands over slowly in the sunlight, then lifts his face to the sky with a joyful smile; olive leaves stir in the breeze."
+   "clip_prompt": "The man stands still in the sunlight, holding his clean forearms out, breathing slowly with a steady, joyful face; olive leaves stir in the breeze; the light shimmers softly; the camera pushes in very slowly. Ambient motion only (held about 10 s, played forward and back); his hands and face stay as they are."
   }
  ],
  "publish": {
   "youtube_title": "Jesus Touched Him Before He Healed Him #shorts",
   "alt_titles": [
    "Jesus Could Have Healed Him With a Word #shorts",
-   "Why Jesus Touched the Leper First #shorts"
+   "Why Jesus Touched Him First #shorts"
   ],
-  "youtube_description": "The law told a man with leprosy to live alone outside the camp and cry \"Unclean! Unclean!\" In Mark 1, one of them kneels and begs Jesus, and Jesus reaches out and touches him before he is made clean.\n\nRead the context: Mark 1:40–45 (also Matthew 8:1–4 and Luke 5:12–16) and Leviticus 13:45–46. Jesus heals by a word alone in Matthew 8:5–13, which is why the touch here stands out. A note on the text: a few ancient manuscripts of Mark 1:41 read that Jesus was \"moved with anger\" (or \"indignant\") rather than \"compassion\"; most translations, like the WEB, read compassion. Biblical \"leprosy\" covered a range of skin conditions and is not the same as modern Hansen's disease.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark1 #VerseInContext #Christian",
+  "youtube_description": "The law told a man with leprosy to live alone outside the camp and cry \"Unclean! Unclean!\" In Mark 1, one of them kneels and begs Jesus, and Jesus reaches out and touches him before he is made clean.\n\nRead the context: Mark 1:40–45 (also Matthew 8:1–4 and Luke 5:12–16) and Leviticus 13:45–46. Afterward Jesus sends him to the priest to offer what Moses commanded (Mark 1:44): the story ends by honoring the law, not dismissing it. Jesus heals by a word alone in Matthew 8:5–13, which is why the touch here stands out. A note on the text: a few ancient manuscripts of Mark 1:41 read that Jesus was \"moved with anger\" (or \"indignant\") rather than \"compassion\"; most translations, like the WEB, read compassion. Biblical \"leprosy\" covered a range of skin conditions and is not the same as modern Hansen's disease.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark1 #VerseInContext #Christian",
   "hashtags": [
    "#Bible",
    "#Jesus",
@@ -139,6 +149,6 @@
   ],
   "tiktok_caption": "Jesus could have healed him with a word. He touched him first. Mark 1:40–42 in context. #Bible #Jesus #Mark1 #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
  },
- "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'Could have healed him with a word' is supported by Jesus healing at a distance by a word elsewhere (Matthew 8:5-13), cited in the description; the script does not claim to know why Jesus touched him beyond Mark's 'moved with compassion'. The narration does not claim the man had gone years untouched, or that touching made Jesus unclean (both common inferences, not stated in Mark 1). Mark 1:41 has a textual variant ('anger'), named in the description. Leprosy imagery: no sores, wounds or disfigurement, only faint pale patches on one forearm; the Lev 13:45 details (torn clothes, loose hair, covered upper lip) are shown with dignity; no stigmatising words ('leper' is used only inside WEB quotes and the description says biblical leprosy is not modern Hansen's disease). Jesus is seen only from behind, never his face, as in v002 and v004. The close asks viewers to notice people on the edge; it gives no medical advice.",
- "shot_timing_note": "t_est = estimated cut times at ~2.9 spoken words/s; recompute from the narration timings. k1 and k2 are both moving clips, so the first 10 s are all clip; no stills. k3 (the touch) holds about 14 s under the plea and the verse card (ping-pong); the verse card covers most of it."
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'Could have healed him with a word' is supported by Jesus healing at a distance by a word elsewhere (Matthew 8:5-13), cited in the description; the script does not claim to know why Jesus touched him beyond Mark's 'moved with compassion'. The narration does not claim the man had gone years untouched, or that touching made Jesus unclean (both common inferences, not stated in Mark 1). Mark 1:41 has a textual variant ('anger'), named in the description. Leprosy imagery: no sores, wounds or disfigurement, only faint pale patches on one forearm; the Lev 13:45 details (torn clothes, loose hair, covered upper lip) are shown with dignity; no stigmatising words ('leper' is used only inside WEB quotes and the description says biblical leprosy is not modern Hansen's disease). Jesus is seen only from behind, never his face, as in v002 and v004. 'Jesus touched him while he was still unclean' follows Mark's order (1:41, then 1:42, 'when he had said this'); the narration does not say Jesus became unclean (Lev 5:3 is debated in application). The description adds Mark 1:44 (Jesus sends him to the priest as Moses commanded) so the law is not cast as the villain. The close is a statement ('He didn't keep his distance': he stretched out his hand, 1:41), not a question; it gives no medical advice.",
+ "shot_timing_note": "t_est = estimated cut times at ~2.9 spoken words/s; recompute from the narration timings. 5 clips (review 2026-12-09: the old 14 s k3 hold is split into the plea and the touch). k1 and k2 are both moving clips, so the first 10 s are all clip; no stills. k3a (the plea, ambient) runs 13.8–21.4 s; cut to k3b on the spoken words \"he stretched out his hand\" so the hand moves as it is said. k3b plays forward only (never reversed) for about 6.2 s under the 1:41 card: if the 5 s clip falls short, slow it slightly (about 0.8x) rather than reverse it. Clips held over ~6 s or played forward/back (k2, k3a, k4) use ambient, reversible motion only. Cards: 'display_text' is what the card shows (adds the publish.md '…' where the quote starts or ends mid-verse); 'text' stays the bare WEB excerpt that tools/scripture.py checks. QC: k1, k3a and k3b are over-the-shoulder shots of Jesus; check every frame for a head turn."
 }

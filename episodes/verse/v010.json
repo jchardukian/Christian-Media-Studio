@@ -1,7 +1,7 @@
 {
  "episode": "verse-v010",
  "working_title": "Moses Gave God Five Excuses",
- "status": "DRAFT 1 (script only, 2026-12-09): not reviewed, not approved, nothing narrated, generated or spent.",
+ "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent.",
  "format": "story Short (Verse in Context frame); topic from docs/research/viral-shorts-scan-2026-12-09.md #1, our own angle",
  "reference_pill": "Exodus 3–4",
  "hook_title": {
@@ -15,7 +15,7 @@
   {
    "id": "n1",
    "scene": "hook",
-   "text": "Moses gave God five excuses. Only the last one made God angry.",
+   "text": "Moses gave God five excuses. God answered four. The fifth made him angry.",
    "kind": "commentary"
   },
   {
@@ -26,11 +26,15 @@
    "cards": [
     {
      "ref": "EXO 3:11",
-     "text": "Who am I"
+     "text": "Who am I",
+     "display_text": "Who am I …",
+     "style": "label"
     },
     {
      "ref": "EXO 3:12",
-     "text": "Certainly I will be with you."
+     "text": "Certainly I will be with you.",
+     "display_text": "Certainly I will be with you. …",
+     "style": "label"
     },
     {
      "ref": "EXO 3:14",
@@ -47,22 +51,28 @@
    "cards": [
     {
      "ref": "EXO 4:1",
-     "text": "they will not believe me"
+     "text": "they will not believe me",
+     "display_text": "…they will not believe me …",
+     "style": "label"
     },
     {
      "ref": "EXO 4:10",
-     "text": "I am slow of speech"
+     "text": "I am slow of speech",
+     "display_text": "…I am slow of speech …",
+     "style": "label"
     },
     {
      "ref": "EXO 4:12",
-     "text": "I will be with your mouth"
+     "text": "I will be with your mouth",
+     "display_text": "…I will be with your mouth …",
+     "style": "label"
     }
    ]
   },
   {
    "id": "n4",
    "scene": "verse",
-   "text": "Then five. Moses says, [[EXO 4:13|Oh, Lord, please send someone else.]] No question this time, just: not me. And the text says, [[EXO 4:14|The LORD’s anger burned against Moses]].",
+   "text": "Five. Moses says, [[EXO 4:13|Oh, Lord, please send someone else.]] No reason this time, just: not me. And [[EXO 4:14|The LORD’s anger burned against Moses]].",
    "kind": "scripture",
    "cards": [
     {
@@ -72,14 +82,15 @@
     },
     {
      "ref": "EXO 4:14",
-     "text": "The LORD’s anger burned against Moses"
+     "text": "The LORD’s anger burned against Moses",
+     "display_text": "The LORD’s anger burned against Moses …"
     }
    ]
   },
   {
    "id": "n5",
    "scene": "point",
-   "text": "Yet God still sent him, with his brother Aaron beside him. Which of the five sounds most like you?",
+   "text": "God still sent him, with his brother Aaron beside him. Which of the five sounds most like you?",
    "kind": "commentary"
   },
   {
@@ -100,50 +111,50 @@
    "id": "n1",
    "t_est": 0.0,
    "kind": "clip",
-   "covers": "n1 + excuse one (hook)",
+   "covers": "n1 + excuse one (hook), 0–9.3 s",
    "picture_prompt": "Dawn at the foot of a rugged desert mountain: Moses (old shepherd, about eighty, long white-grey beard and hair, dark brown wool cloak, barefoot, his sandals lying beside him on the rocky ground) kneels a few paces from a thorny desert bush that burns with bright golden fire while its green leaves stay whole; he half raises one arm before his face in awe. The fire is clean flame only: no figure, no face, no eyes, no human shape in the flames. His staff lies beside him; a few sheep in the distance. Exactly one person, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The flames flicker steadily over the bush while the green leaves stay unburnt; Moses stays kneeling and slowly lowers his arm, looking toward the fire in awe; his cloak stirs in a light wind. No smoke, no figure in the fire."
+   "clip_prompt": "The flames flicker steadily over the bush while the green leaves stay unburnt; Moses stays kneeling with his arm half raised, still, breathing slowly in awe; his cloak and beard stir in a light wind. Ambient motion only (held about 9 s, played forward and back). No smoke, no figure in the fire."
   },
   {
    "id": "n1b",
-   "t_est": 8.6,
+   "t_est": 9.3,
    "kind": "clip",
-   "covers": "excuse two (the name)",
+   "covers": "excuse two (the name), 9.3–14.1 s",
    "picture_prompt": "Close view at dawn: Moses (old shepherd, about eighty, long white-grey beard and hair, weathered face, dark brown wool cloak) kneels and listens, his face lit warm gold by firelight from the burning bush just out of frame to the left; his eyes wide with awe, one hand pressed to his chest. Only the glow of the fire is seen, not the bush itself; no figure, no face, no eyes anywhere in the light. Exactly one person, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The warm firelight flickers across Moses's face; he listens in awe and slowly bows his head a little; his hand stays still on his chest. No smoke."
+   "clip_prompt": "The warm firelight flickers across Moses's face; he listens in still awe, breathing slowly; his hand stays still on his chest; his beard and hair stir slightly. Ambient motion only. No smoke."
   },
   {
    "id": "n3",
-   "t_est": 15.9,
+   "t_est": 14.1,
    "kind": "clip",
    "covers": "n3 ('God gives him signs', excuse four)",
-   "picture_prompt": "Bright daylight on sandy, rocky ground near the mountain: a long brown desert snake lies on the sand where a shepherd's staff was thrown, while Moses (old shepherd, long white-grey beard, dark brown wool cloak) steps back startled, one hand raised; the snake is natural, not monstrous, and not striking. Exactly one person, fully inside the frame. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The snake slides slowly across the sand; Moses takes one careful step back and watches it, wide-eyed; dust stays settled; the camera is steady."
+   "picture_prompt": "Bright daylight on sandy, rocky ground near the mountain: a long brown desert snake lies on the sand in front of Moses (no staff anywhere in the frame); Moses (old shepherd, long white-grey beard, dark brown wool cloak) has stepped back a few paces, startled, one hand raised; the snake is natural, not monstrous, and not striking. Exactly one person, fully inside the frame. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
+   "clip_prompt": "The snake lies on the sand, its body flexing slightly and its tongue flicking; Moses stays back at a startled distance, one hand raised, breathing hard; his cloak stirs; the camera is steady. Ambient motion only (held about 9.7 s, played forward and back); nobody walks."
   },
   {
    "id": "n2",
-   "t_est": 23.4,
+   "t_est": 23.8,
    "kind": "clip",
    "covers": "n4 (the fifth excuse and the anger)",
    "picture_prompt": "Morning beside the same burning bush (bright clean flame, green leaves unburnt, no figure or face in the fire): Moses (old shepherd, long white-grey beard and hair, dark brown wool cloak, barefoot) sits on a low rock at a respectful distance, both hands open in front of him in a worried, pleading gesture, his brow furrowed; the mountain slope and a pale sky behind. Exactly one person, fully inside the frame, two hands. Clear air, no smoke. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "Moses shakes his head and lowers his open hands, turning his face a little away from the fire; the flames keep flickering on the unburnt bush; no smoke, no figure in the fire."
+   "clip_prompt": "Moses sits still with his open hands held out in front of him, brow furrowed, breathing slowly; the flames keep flickering steadily on the unburnt bush, with no flare-up; his cloak stirs in the wind. Ambient motion only (held about 7.9 s, played forward and back); no smoke, no figure in the fire."
   },
   {
    "id": "n4",
-   "t_est": 32.6,
+   "t_est": 31.7,
    "kind": "clip",
    "covers": "n5 + n6 (Aaron, the close)",
    "picture_prompt": "Warm late afternoon on a wilderness path on the mountain: Moses (old shepherd, long white-grey beard and hair, dark brown wool cloak, staff in one hand) and his brother Aaron (about eighty-three, long grey beard, dark blue mantle) meet and embrace as brothers (Exodus 4:27), Aaron smiling with joy, Moses with relief; rocky slopes and a wide desert view behind. Exactly two people, both fully inside the frame, each with two arms. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The two brothers hold their embrace, then step back with hands on each other's shoulders, smiling; their cloaks stir in the warm wind. Arms stay natural; no extra hands."
+   "clip_prompt": "The two brothers hold their embrace, swaying very gently; their cloaks and beards stir in the warm wind; the light shimmers on the slopes. Ambient motion only (held about 9 s, played forward and back). Arms stay natural; no extra hands."
   }
  ],
  "publish": {
-  "youtube_title": "Moses Gave God Five Excuses. Only the Last One Made Him Angry #shorts",
+  "youtube_title": "Moses Gave God Five Excuses. The Fifth Made Him Angry #shorts",
   "alt_titles": [
    "Moses' Five Excuses at the Burning Bush #shorts",
    "The Excuse God Didn't Answer the Same Way #shorts"
   ],
-  "youtube_description": "At the burning bush, Moses raises five objections. God answers the first four: \"I will be with you\", his name, signs, and \"I will be with your mouth\". The fifth is only \"please send someone else\", and the text says the LORD's anger burned. Yet God still sends him, with Aaron.\n\nRead the context: Exodus 3:1–4:17 (the five objections: 3:11, 3:13, 4:1, 4:10, 4:13), then 4:27–31, where Aaron meets Moses. The meaning of \"I AM WHO I AM\" (3:14) is discussed at length by Jewish and Christian readers; this Short only quotes it. Moses was eighty when he spoke to Pharaoh (7:7).\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Moses #Exodus #VerseInContext #Christian",
+  "youtube_description": "At the burning bush, Moses raises five objections. God answers the first four: \"I will be with you\", his name, signs, and \"I will be with your mouth\". The fifth is only \"please send someone else\", and the text says the LORD's anger burned. Yet God still sends him, with Aaron.\n\nRead the context: Exodus 3:1–4:17 (the five objections: 3:11, 3:13, 4:1, 4:10, 4:13), then 4:27–31, where Aaron meets Moses. The meaning of \"I AM WHO I AM\" (3:14) is discussed at length by Jewish and Christian readers; this Short only quotes it. Moses was eighty when he spoke to Pharaoh (7:7). Some readers hear real humility in Moses' first question; we call them excuses for short.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Moses #Exodus #VerseInContext #Christian",
   "hashtags": [
    "#Bible",
    "#Moses",
@@ -151,8 +162,8 @@
    "#VerseInContext",
    "#Christian"
   ],
-  "tiktok_caption": "Moses gave God five excuses. Only the last one made God angry. Exodus 3–4 in context. #Bible #Moses #Exodus #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+  "tiktok_caption": "Moses gave God five excuses. God answered four. The fifth made him angry. Exodus 3–4 in context. #Bible #Moses #Exodus #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
  },
- "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'Only the last one made God angry' is the text: the LORD's anger is mentioned only after 4:13 (4:14). Excuse two is a spoken paraphrase of 3:13 ('What if they ask your name?'), not on a card. 'God gives him signs' summarises 4:2-9 (three signs); only the snake is shown. 'No question this time, just: not me' is commentary on 4:13, which is a request, not an objection with a reason; it is a fair reading but still a reading. 'Yet God still sent him, with his brother Aaron beside him' summarises 4:14-17 and 4:27-30; it does not claim God gave in. The 'excuses' word is ours; some readers prefer 'objections' or see humility in 3:11. God is never depicted: the bush burns with clean flame, no face or figure (the text's 'angel of the LORD in a flame of fire', 3:2, is left as fire). House rule: no smoke. The narration says 'LORD' as 'Lord' (as in v006). The close is a light, reflective question, not a rebuke of viewers.",
- "shot_timing_note": "5 moving clips (one more than v004-v006, about +$0.29) because the five numbered excuses move fast and a 4-clip plan would hold the bush for ~16 s. t_est at ~2.9 spoken words/s; recompute from the narration timings. First 10 s: n1 then n1b, both clips; no stills."
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'God answered four. The fifth made him angry' is what the text shows: the LORD's anger is first mentioned after 4:13 (4:14). The narration does not claim the first four caused no anger (many readers take 4:14 as cumulative). Excuse two is a spoken paraphrase of 3:13 ('What if they ask your name?'), not on a card. 'God gives him signs' summarises 4:2-9 (three signs); only the snake is shown. 'No reason this time, just: not me' is commentary on 4:13, which is a request, not an objection with a reason (only objections 1 and 2 are questions; 3 and 4 are statements with reasons); it is a fair reading but still a reading. 'God still sent him, with his brother Aaron beside him' summarises 4:14-17 and 4:27-30; it does not claim God gave in. The 'excuses' word is ours; some readers prefer 'objections' or see humility in 3:11 (the description says so). The n2 flame stays steady under 'anger burned' (no flare-up), so God's anger is not shown as a visual effect. The snake shot has no staff in frame (in 4:3 the staff became the snake). God is never depicted: the bush burns with clean flame, no face or figure (the text's 'angel of the LORD in a flame of fire', 3:2, is left as fire). House rule: no smoke. The narration says 'LORD' as 'Lord' (as in v006). The close is a light, reflective question, not a rebuke of viewers.",
+ "shot_timing_note": "5 moving clips (one more than v004-v006, about +$0.29) because the five numbered excuses move fast and a 4-clip plan would hold the bush for ~16 s. t_est at ~2.9 spoken words/s, before the short pauses after 'One.', 'Two.' and so on; recompute from the narration timings. First 10 s: n1 then n1b, both clips; no stills. Clips held over ~6 s or played forward/back use ambient, reversible motion only (all five here). OVERLAY BUILDER: cards with \"style\": \"label\" (EXO 3:11, 3:12, 4:1, 4:10, 4:12) are small code-drawn lower-third quote labels with the reference, not full-screen cards: they do not dim the clip and do not hide the series tag; the captions should step aside while one is up. Full cards stay for EXO 3:14, 4:13 (THE VERSE) and 4:14. Cards: 'display_text' is what the card or label shows (adds the publish.md '…' where the quote starts or ends mid-verse); 'text' stays the bare WEB excerpt that tools/scripture.py checks."
 }
