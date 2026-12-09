@@ -1,0 +1,138 @@
+{
+ "episode": "verse-v009",
+ "working_title": "Twelve Men Saw the Same Giants",
+ "status": "DRAFT 1 (script only, 2026-12-09): not reviewed, not approved, nothing narrated, generated or spent.",
+ "format": "story Short (Verse in Context frame); topic from docs/research/viral-shorts-scan-2026-12-09.md #7, our own angle",
+ "reference_pill": "Numbers 13–14",
+ "hook_title": {
+  "lines": [
+   "Same land.",
+   "Same giants.",
+   "Different eyes."
+  ],
+  "note": "Spoken-angle line, not scripture, so no quotation marks."
+ },
+ "beats": [
+  {
+   "id": "m1",
+   "scene": "hook",
+   "text": "Twelve men saw the same giants. Ten came back terrified. Two came back ready.",
+   "kind": "commentary"
+  },
+  {
+   "id": "m2",
+   "scene": "report",
+   "text": "They brought back fruit and said, [[NUM 13:27|Surely it flows with milk and honey]]. But the ten said, [[NUM 13:33|We were in our own sight as grasshoppers]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "NUM 13:27",
+     "text": "Surely it flows with milk and honey"
+    },
+    {
+     "ref": "NUM 13:33",
+     "text": "We were in our own sight as grasshoppers"
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "scene": "two",
+   "text": "Caleb said, [[NUM 13:30|we are well able to overcome it!]] And with Joshua he said, [[NUM 14:9|the LORD is with us. Don’t fear them.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "NUM 13:30",
+     "text": "we are well able to overcome it!"
+    },
+    {
+     "ref": "NUM 14:9",
+     "text": "the LORD is with us. Don’t fear them."
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "scene": "verse",
+   "text": "And God said, [[NUM 14:24|But my servant Caleb, because he had another spirit with him, and has followed me fully, him I will bring into the land into which he went.]] Joshua too.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "NUM 14:24",
+     "main": true,
+     "text": "But my servant Caleb, because he had another spirit with him, and has followed me fully, him I will bring into the land into which he went."
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "scene": "point",
+   "text": "Same land. Same giants. Different eyes. When you look at what's ahead, what do you see first?",
+   "kind": "commentary"
+  },
+  {
+   "id": "m6",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ],
+ "characters": {
+  "Caleb": "a sturdy man of about forty (Joshua 14:7), short brown beard, sun-browned face, ochre-yellow mantle over a plain tunic, a walking staff",
+  "Joshua": "a lean man with a short black beard and a dark blue mantle over a plain tunic",
+  "the other scouts": "ten men in plain desert travelling clothes (wool tunics, brown and grey mantles, head-cloths); none in yellow or dark blue"
+ },
+ "period": "Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing; no modern objects.",
+ "shots": [
+  {
+   "id": "m1",
+   "t_est": 0.0,
+   "kind": "clip",
+   "covers": "m1 + start of m2 (hook)",
+   "picture_prompt": "Dawn on a rocky ridge in the hill country of Canaan: a line of twelve scouts in plain desert travelling clothes, seen from behind, look down over a green valley toward a large fortified city on a far hill, with massive stone walls and towers; on the walls, far away, a few unusually tall warriors stand as small silhouettes against the sky. In the line of scouts, Caleb (ochre-yellow mantle) and Joshua (dark blue mantle) stand slightly apart from the rest. Clear air, warm gold light. No monsters, no faces visible, nobody cut by the frame edge. Late Bronze Age Canaan: historically plausible clothing and architecture; no modern objects.",
+   "clip_prompt": "The camera stays steady with a slight push-in toward the distant city; the scouts' mantles and head-cloths stir in the wind; one scout in the middle steps back half a pace; the light on the city walls slowly warms."
+  },
+  {
+   "id": "m2",
+   "t_est": 4.6,
+   "kind": "clip",
+   "covers": "m2 (the report: fruit, then fear)",
+   "picture_prompt": "Bright day in the dry wilderness of Paran: two scouts in plain brown travelling clothes walk toward the viewer carrying a single enormous cluster of purple grapes hanging from a wooden pole between their shoulders, with a basket of pomegranates and figs carried by a third scout behind them; dusty tents of a large desert camp in the distance. Exactly three people, all fully inside the frame. Late Bronze Age: historically plausible clothing; no modern objects.",
+   "clip_prompt": "The two scouts walk steadily toward the viewer with the heavy grape cluster swaying gently on the pole; the third follows with the basket; the desert heat shimmers softly on the far tents."
+  },
+  {
+   "id": "m3",
+   "t_est": 13.2,
+   "kind": "clip",
+   "covers": "m3 (Caleb and Joshua speak)",
+   "picture_prompt": "Late afternoon at the large desert camp at Kadesh: Caleb (sturdy man of about forty, short brown beard, ochre-yellow mantle) and Joshua (lean man, short black beard, dark blue mantle) stand on a low rock in front of a crowd of worried Israelite men and women, the necklines of their tunics torn (Numbers 14:6); Caleb lifts one open hand as he speaks with calm conviction, Joshua beside him. The crowd seen mostly from behind and in profile, uneasy. Exactly two people on the rock, both fully inside the frame. No stones in anyone's hands, no violence. Late Bronze Age: historically plausible clothing and tents; no modern objects.",
+   "clip_prompt": "Caleb speaks earnestly with a small open-hand gesture; Joshua nods beside him; the crowd shifts and murmurs; the tents' cloth flaps gently in the wind. Hands stay steady; nobody throws anything."
+  },
+  {
+   "id": "m4",
+   "t_est": 20.8,
+   "kind": "clip",
+   "covers": "m4 + m5 (the verse and the close)",
+   "picture_prompt": "Early morning on a hilltop: Caleb (sturdy man of about forty, short brown beard, sun-browned face, ochre-yellow mantle, walking staff) stands alone in three-quarter view looking out over green hill country, vineyards and olive groves in the valleys below and a fortified city small on a far hill, his face calm, steady and unafraid. Exactly one person, fully inside the frame. Late Bronze Age Canaan: historically plausible clothing; no modern objects.",
+   "clip_prompt": "Caleb breathes in slowly and a quiet, confident smile appears as he looks over the land; his mantle stirs in the breeze; morning light spreads across the valleys."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Twelve Men Saw the Same Giants. Only Two Were Ready #shorts",
+  "alt_titles": [
+   "Same Land, Same Giants, Different Eyes #shorts",
+   "Why Ten Spies Felt Like Grasshoppers #shorts"
+  ],
+  "youtube_description": "Twelve scouts explored the same land and saw the same fortified cities. Ten said, \"We were in our own sight as grasshoppers.\" Caleb and Joshua said, \"the LORD is with us. Don't fear them.\" Here's Numbers 13–14 in under a minute.\n\nRead the context: Numbers 13:1–33 and 14:1–38 (the giant grape cluster, 13:23; the report, 13:27–33; Joshua and Caleb, 14:6–9; God's word about Caleb, 14:24, and about Joshua and Caleb together, 14:30 and 14:38). Moses retells it in Deuteronomy 1:19–36, and Caleb remembers it at age eighty-five in Joshua 14:6–14. The \"Nephilim\" of 13:33 come from the scouts' frightened report; this Short doesn't speculate about who they were.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Numbers13 #CalebAndJoshua #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Numbers13",
+   "#CalebAndJoshua",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "Twelve men saw the same giants. Ten came back terrified. Two came back ready. Numbers 13–14 in context. #Bible #Numbers13 #CalebAndJoshua #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'Ten ... two' follows 13:2 (one man per tribe, so twelve), 13:30-33 and 14:6, 14:38 (only Joshua and Caleb named as dissenting). The 13:27 quote ('milk and honey') is attributed to 'they', as in the text; 'the ten' for 13:33 follows 13:31-32 ('the men who went up with him', who 'brought up an evil report'); Joshua is not named as dissenting until 14:6. 14:24 names only Caleb, so the narration adds 'Joshua too' (14:30, 14:38) so Joshua is not left out. 'Same giants' is the angle: the text has the fearful scouts report the giants (13:28, 13:32-33); Caleb and Joshua's speech doesn't dispute the people's size, only whether to fear. No Nephilim speculation, no 'giant skeleton' claims; the tall warriors in m1 are small, distant, human silhouettes. The outcome (forty years, the ten dying by plague, 14:34-37) is left out of the narration to stay short; the description points to it. God is not depicted. The close is an invitation, not a promise that viewers' 'giants' will fall.",
+ "shot_timing_note": "t_est = estimated cut times at ~2.9 spoken words/s; recompute from the narration timings. m1 and m2 are moving clips, so the first 10 s are all clip; no stills. m4 holds about 19 s (verse card, close, send); the 14:24 card covers about 11 s of it."
+}

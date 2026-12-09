@@ -1,0 +1,136 @@
+{
+ "episode": "verse-v007",
+ "working_title": "David's First Giant Was His Own Brother",
+ "status": "DRAFT 1 (script only, 2026-12-09): not reviewed, not approved, nothing narrated, generated or spent.",
+ "format": "story Short (Verse in Context frame); topic from docs/research/viral-shorts-scan-2026-12-09.md #3, our own angle",
+ "reference_pill": "1 Samuel 17:28–37",
+ "hook_title": {
+  "lines": [
+   "David’s first giant",
+   "wasn’t Goliath"
+  ],
+  "note": "Spoken hook line, not scripture, so no quotation marks."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "text": "David's first giant wasn't Goliath. It was his oldest brother.",
+   "kind": "commentary"
+  },
+  {
+   "id": "h2",
+   "scene": "brother",
+   "text": "Eliab hears David asking about the Philistine, and his anger burns: [[1SA 17:28|With whom have you left those few sheep in the wilderness? I know your pride and the evil of your heart]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1SA 17:28",
+     "text": "With whom have you left those few sheep in the wilderness? I know your pride and the evil of your heart"
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": "keeper",
+   "text": "But David had left the sheep with a keeper.",
+   "kind": "commentary",
+   "source_note": "Paraphrase of 1 Samuel 17:20 (\"left the sheep with a keeper\"); not on a card."
+  },
+  {
+   "id": "h4",
+   "scene": "king",
+   "text": "Then King Saul doubts him: [[1SA 17:33|You are not able to go against this Philistine]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1SA 17:33",
+     "text": "You are not able to go against this Philistine"
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "verse",
+   "text": "David answers: [[1SA 17:37|The LORD, who delivered me out of the paw of the lion and out of the paw of the bear, will deliver me out of the hand of this Philistine.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1SA 17:37",
+     "main": true,
+     "text": "The LORD, who delivered me out of the paw of the lion and out of the paw of the bear, will deliver me out of the hand of this Philistine."
+    }
+   ]
+  },
+  {
+   "id": "h6",
+   "scene": "point",
+   "text": "His brother's contempt, then the king's doubt, came before the giant. What has God already carried you through?",
+   "kind": "commentary"
+  },
+  {
+   "id": "h7",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ],
+ "characters": {
+  "David": "a ruddy teenage shepherd (youth, beardless), short curly auburn hair, plain undyed wool tunic, leather shepherd's bag, a sling tucked in his belt (1 Sam 16:12, 17:33, 17:40, 17:42)",
+  "Eliab": "David's oldest brother, a tall soldier in his late twenties, full black beard, leather armour over a dark red tunic, bronze helmet held under one arm (1 Sam 16:6-7, 17:13)",
+  "Saul": "a very tall king, dark beard streaked with grey, a simple bronze circlet, a deep blue mantle (1 Sam 9:2)"
+ },
+ "period": "Iron Age Israel, about 1000 BC: historically plausible clothing, armour and tents; no modern objects.",
+ "shots": [
+  {
+   "id": "h1",
+   "t_est": 0.0,
+   "kind": "clip",
+   "covers": "h1 + h2 (hook and Eliab's words)",
+   "picture_prompt": "Early morning in an Israelite army camp on a hillside above the Valley of Elah: Eliab (tall soldier, full black beard, leather armour over a dark red tunic, bronze helmet under one arm) stands over his younger brother David (ruddy teenage shepherd, beardless, short curly auburn hair, plain wool tunic, shepherd's bag), glaring down at him with folded arms; David holds a cloth bundle of loaves against his chest and looks up at him, surprised and hurt; tents and a few distant soldiers behind, green hills. Exactly two people in the foreground, both fully inside the frame. Iron Age Israel, about 1000 BC: historically plausible clothing, armour and tents; no modern objects.",
+   "clip_prompt": "Eliab speaks sharply and shakes his head once, arms still folded; David stands still holding the bundle and lowers his eyes; the tent cloth stirs in a light breeze. Nobody touches anyone; hands stay where they are."
+  },
+  {
+   "id": "h2",
+   "t_est": 14.3,
+   "kind": "clip",
+   "covers": "h3 (the keeper)",
+   "picture_prompt": "Soft dawn on the grassy hills near Bethlehem: an older shepherd keeper (grey beard, brown cloak, shepherd's staff) stands calmly watching over a small flock of sheep grazing on the slope; a low stone sheepfold, a few olive trees, a pale gold sky. Exactly one person, fully inside the frame. Iron Age Israel, about 1000 BC: historically plausible clothing; no modern objects.",
+   "clip_prompt": "The sheep graze and slowly move across the slope; the keeper leans on his staff and watches them; the grass sways in a light breeze."
+  },
+  {
+   "id": "h3",
+   "t_est": 17.4,
+   "kind": "clip",
+   "covers": "h4 (the king's doubt)",
+   "picture_prompt": "Inside a large army tent lit by daylight through the open flap: King Saul (very tall, dark beard streaked with grey, simple bronze circlet, deep blue mantle) sits on a plain wooden seat, leaning forward with a doubtful, unconvinced frown; David (the same ruddy teenage shepherd, beardless, short curly auburn hair, plain wool tunic, shepherd's bag, sling in his belt) stands before him, small beside the king's size, calm and steady. Exactly two people, both fully inside the frame. Iron Age Israel, about 1000 BC: historically plausible clothing, armour and tents; no modern objects.",
+   "clip_prompt": "Saul shakes his head slowly; David keeps standing straight and calm, hands still at his sides; the tent flap moves gently in the wind."
+  },
+  {
+   "id": "h4",
+   "t_est": 22.2,
+   "kind": "clip",
+   "covers": "h5 + h6 (the verse and the close)",
+   "picture_prompt": "Bright morning at a shallow brook in a valley floor: David (the same ruddy teenage shepherd, beardless, short curly auburn hair, plain wool tunic, shepherd's bag, sling in his belt, wooden staff laid beside him) kneels at the water's edge and picks up a smooth round stone from the brook, his face calm and focused; smooth pebbles in clear water, reeds, the valley's slopes behind. Exactly one person, fully inside the frame. No soldiers, no giant, no weapons other than the sling. Iron Age Israel, about 1000 BC: historically plausible clothing; no modern objects.",
+   "clip_prompt": "David turns the smooth stone over in his fingers and looks up toward the valley, calm and resolved; the brook flows and sparkles; the reeds sway."
+  }
+ ],
+ "publish": {
+  "youtube_title": "David's First Giant Was His Own Brother #shorts",
+  "alt_titles": [
+   "Before Goliath, David Had to Get Past His Brother #shorts",
+   "What Happened Right Before David Faced Goliath #shorts"
+  ],
+  "youtube_description": "Before David ever faced Goliath, his oldest brother accused him of pride and of abandoning his sheep, and the king told him he was too young. Here's the part of 1 Samuel 17 that comes before the sling.\n\nRead the context: 1 Samuel 17:12–40 (David brings food to his brothers, 17:17–20; he \"left the sheep with a keeper\", 17:20; Eliab's anger, 17:28; Saul's doubt, 17:33; the lion and the bear, 17:34–37). For background on Eliab, see 1 Samuel 16:6–7; the text doesn't say why he was angry.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #DavidAndGoliath #1Samuel17 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#DavidAndGoliath",
+   "#1Samuel17",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "Before Goliath, David had to get past his own brother, then the king. 1 Samuel 17 in context. #Bible #DavidAndGoliath #1Samuel17 #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'First giant' is a figure of speech, stated as the angle, not a claim. The narration does not give Eliab a motive (jealousy after 16:6-7 is a common inference, left out of the narration and only pointed to in the description). Eliab overhears David asking about the Philistine (17:26-28). 'Left the sheep with a keeper' is a spoken paraphrase of 17:20, not quoted on a card. The narration says the LORD's name as 'Lord' (as in v006). Visuals: David is a youth; no Goliath, no battle, no beheading (17:51) or blood; Eliab is angry but nobody is struck or pushed. God is not depicted. Family-conflict angle: the close points to God's past faithfulness, not to resenting family; no advice to cut off relatives.",
+ "shot_timing_note": "t_est = estimated cut times at ~2.9 spoken words/s (the pace of the built v004-v006); recompute from build/v007_narration_timings.json. h1 covers 0-14.3 s (a 5 s clip played forward, back, forward), so the first 10 s are all moving clip; every shot is a moving clip, no stills. Optional 5th clip (+$0.29) if h1's 14 s hold looks repetitive: David arriving at the camp with the loaves (17:20) from about 3.4 s."
+}
