@@ -1,7 +1,7 @@
 {
  "episode": "verse-v010",
  "working_title": "Moses Gave God Five Excuses",
- "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent.",
+ "status": "DRAFT 2 (script only, 2026-12-09): independent review (2026-12-09) fixes applied; not approved, nothing narrated, generated or spent. Built 2026-12-09 as v1 (photoreal clips, forward only, as v007/v008); awaiting the owner's review.",
  "format": "story Short (Verse in Context frame); topic from docs/research/viral-shorts-scan-2026-12-09.md #1, our own angle",
  "reference_pill": "Exodus 3–4",
  "hook_title": {
@@ -110,49 +110,52 @@
   {
    "id": "x1",
    "kind": "clip",
-   "covers": "hook \"Moses gave God five excuses.\"; its last part under \"One. Moses asks, Who am I?\"",
+   "covers": "hook \"Moses gave God five excuses.\" (0–2.84 s) and \"One. Moses asks, Who am I?\" (6.20–8.82 s; he hides his face, Exodus 3:6)",
    "picture_prompt": "Dawn at the foot of a rugged desert mountain (Horeb): Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), barefoot, his sandals lying on the rocky ground beside him with his wooden staff, kneels a few paces from a thorny desert bush that burns with bright golden fire while its green leaves stay whole (Exodus 3:2-5); a few sheep far away. The fire is plain, steady natural flame only: no figure, no face, no eyes, no human or animal shape anywhere in the flames. Clear air, no smoke. Exactly one person, fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
    "clip_prompt": "Moses slowly bows his head low before the burning bush, then lifts one hand to shield his face in awe; the flames flicker steadily over the unburnt green leaves; his cloak and beard stir in the wind. The fire stays plain flame; no smoke."
   },
   {
    "id": "x2",
    "kind": "clip",
-   "covers": "\"Who am I?\" / \"Certainly I will be with you.\" (3:11, 3:12 labels); also the reference picture for Moses",
+   "covers": "\"God answered four. The fifth made him angry.\" (2.84–6.20 s) and \"Certainly I will be with you.\" (8.82–11.30 s); also the reference picture for Moses",
    "picture_prompt": "Close view at dawn at the foot of a rugged desert mountain: Moses (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic) kneels, his face lit warm gold by the firelight of a burning bush just out of frame to the left, his eyes wide with awe and worry, one hand pressed to his chest. Only the glow of the fire is seen, not the bush itself; no figure, no face, no eyes anywhere in the light. Exactly one person, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
-   "clip_prompt": "Moses slowly lowers his eyes and shakes his head slightly, humbled, his hand pressed to his chest; the warm firelight flickers across his face; his beard stirs in the breeze."
+   "clip_prompt": "Moses slowly lowers his eyes and shakes his head slightly, humbled, his hand pressed to his chest; the warm firelight flickers across his face; his beard stirs in the breeze.",
+   "qc_note": "QC: a brief glow of the off-frame bush flickers at the left edge; MOVE['x2'] frames the shot slightly right (1.10–1.13x) to keep it out."
   },
   {
    "id": "x3",
    "kind": "clip",
-   "covers": "the bush: \"God answered four.\", \"I AM WHO I AM\" (3:14 card) and \"The LORD's anger burned\" (4:14 card), steady flame",
+   "covers": "the bush, plain steady flame: \"What if they ask your name? God answers, I AM WHO I AM\" (12.35–16.30 s, 3:14 card) and \"God gives him signs.\" (19.83–20.96 s); used only to 4.40 s",
    "picture_prompt": "Close view at dawn of a thorny desert bush burning with bright, steady golden flame while its green leaves stay whole and unburnt (Exodus 3:2), on rocky ground at the foot of a rugged mountain, pale sky behind. The fire is plain, steady natural flame only: no figure, no face, no eyes, no human or animal shape anywhere in the flames. Clear air, no smoke. No sparks, no flare. No people. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
-   "clip_prompt": "The flames flicker steadily and evenly over the bush while the green leaves stay unburnt; the camera pushes in very slowly. No flare-up, no smoke, no shapes or faces in the fire."
+   "clip_prompt": "The flames flicker steadily and evenly over the bush while the green leaves stay unburnt; the camera pushes in very slowly. No flare-up, no smoke, no shapes or faces in the fire.",
+   "qc_note": "QC: from about 4.4 s the flame spreads into several tongues over the whole bush; USABLE['x3'] = 4.40 (enforced by audit_motion.py)."
   },
   {
    "id": "x4",
    "kind": "clip",
-   "covers": "\"Three. Moses says, they will not believe me. God gives him signs.\" (4:1 label): the staff has become a snake (4:3), no staff in frame",
+   "covers": "\"Three. Moses says, they will not believe me.\" (16.30–19.83 s, 4:1 label): the snake, no staff; used only to 3.00 s",
    "picture_prompt": "Bright daylight on sandy, rocky ground near the mountain: a long brown desert snake lies on the sand in the foreground, natural, not monstrous, head low, not striking; a few paces behind it Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), startled, has turned to hurry away from it, glancing back over his shoulder with one empty hand raised. Moses holds nothing: no staff, rod or stick anywhere in the frame (in Exodus 4:3 the staff became the snake). Exactly one person, fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
-   "clip_prompt": "The snake slithers slowly forward across the sand; Moses hurries back a few steps away from it, glancing back over his shoulder, startled; his cloak swings. His hands stay empty; no staff or stick appears anywhere."
+   "clip_prompt": "The snake slithers slowly forward across the sand; Moses hurries back a few steps away from it, glancing back over his shoulder, startled; his cloak swings. His hands stay empty; no staff or stick appears anywhere.",
+   "qc_note": "QC: a staff appears in Moses' hand from frame 75 (3.13 s); USABLE['x4'] = 3.00 (enforced by audit_motion.py)."
   },
   {
    "id": "x5",
    "kind": "clip",
-   "covers": "\"Four. Moses says, I am slow of speech. God says, I will be with your mouth.\" (4:10, 4:12 labels)",
+   "covers": "\"Four. Moses says, I am slow of speech. God says, I will be with your mouth.\" (20.96–26.72 s, 4:10 and 4:12 labels)",
    "picture_prompt": "Morning on the mountainside, warm firelight from a burning bush just out of frame to the left: Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), sits on a low rock, troubled, two fingers of one hand touching his lips, his brow furrowed, looking down; his other hand rests on his knee. Exactly one person, two hands, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
    "clip_prompt": "Moses touches his lips hesitantly, then slowly lowers his hand and shakes his head, unsure of himself; the warm firelight flickers on his face; his cloak stirs in the breeze."
   },
   {
    "id": "x6",
    "kind": "clip",
-   "covers": "\"Five. Moses says, Oh, Lord, please send someone else. No reason this time, just: not me.\" (4:13, THE VERSE)",
+   "covers": "\"Two.\" (11.30–12.35 s, Moses' raised hands) and \"Five. Moses says, Oh, Lord, please send someone else. No reason this time, just:\" (26.72–31.60 s, 4:13 THE VERSE)",
    "picture_prompt": "Morning on the rocky mountain slope: Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), barefoot, stands with both open hands raised in front of his chest in a pleading, refusing gesture, his head bowed and turned partly away; small in the background to the right, the thorny bush still burns with bright clean flame, its green leaves unburnt. The fire is plain, steady natural flame only: no figure, no face, no eyes, no human or animal shape anywhere in the flames. Clear air, no smoke. Exactly one person, two hands, fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
    "clip_prompt": "Moses holds up his open hands and slowly turns away, shaking his head, pleading; the small flame in the background keeps burning steadily with no flare-up; his cloak stirs. No smoke, no figure in the fire."
   },
   {
    "id": "x7",
    "kind": "clip10",
-   "covers": "\"God still sent him, with his brother Aaron beside him.\", the close and the end card (10 s clip, split)",
+   "covers": "10 s clip: Aaron comes to meet Moses from \"not me\" (31.60 s; 4:14 goes on, \"he comes out to meet you\") under the 4:14 card, then \"God still sent him, with his brother Aaron beside him\", the close and the end card (41.39–44.74 s)",
    "picture_prompt": "Warm late afternoon on a wilderness path on the mountain of God (Exodus 4:27): Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic, his wooden staff in one hand), and his older brother Aaron (about eighty-three, long grey beard, dark blue mantle over a plain tunic) come toward each other on the path a few paces apart, Aaron smiling with joy and opening his arms, Moses with relief; rocky slopes and a wide desert view behind. Exactly two people, each with two arms, both fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
    "clip_prompt": "Aaron and Moses step toward each other and embrace warmly as brothers, then step back with a hand on each other's shoulder and turn to walk side by side along the path; their cloaks stir in the warm wind. Arms stay natural; no extra hands."
   }
@@ -174,5 +177,5 @@
   "tiktok_caption": "Moses gave God five excuses. God answered four. The fifth made him angry. Exodus 3–4 in context. #Bible #Moses #Exodus #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
  },
  "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'God answered four. The fifth made him angry' is what the text shows: the LORD's anger is first mentioned after 4:13 (4:14). The narration does not claim the first four caused no anger (many readers take 4:14 as cumulative). Excuse two is a spoken paraphrase of 3:13 ('What if they ask your name?'), not on a card. 'God gives him signs' summarises 4:2-9 (three signs); only the snake is shown. 'No reason this time, just: not me' is commentary on 4:13, which is a request, not an objection with a reason (only objections 1 and 2 are questions; 3 and 4 are statements with reasons); it is a fair reading but still a reading. 'God still sent him, with his brother Aaron beside him' summarises 4:14-17 and 4:27-30; it does not claim God gave in. The 'excuses' word is ours; some readers prefer 'objections' or see humility in 3:11 (the description says so). The n2 flame stays steady under 'anger burned' (no flare-up), so God's anger is not shown as a visual effect. The snake shot has no staff in frame (in 4:3 the staff became the snake). God is never depicted: the bush burns with clean flame, no face or figure (the text's 'angel of the LORD in a flame of fire', 3:2, is left as fire). House rule: no smoke. The narration says 'LORD' as 'Lord' (as in v006). The close is a light, reflective question, not a rebuke of viewers.",
- "shot_timing_note": "5 moving clips (one more than v004-v006, about +$0.29) because the five numbered excuses move fast and a 4-clip plan would hold the bush for ~16 s. t_est at ~2.9 spoken words/s, before the short pauses after 'One.', 'Two.' and so on; recompute from the narration timings. First 10 s: n1 then n1b, both clips; no stills. Clips held over ~6 s or played forward/back use ambient, reversible motion only (all five here). OVERLAY BUILDER: cards with \"style\": \"label\" (EXO 3:11, 3:12, 4:1, 4:10, 4:12) are small code-drawn lower-third quote labels with the reference, not full-screen cards: they do not dim the clip and do not hide the series tag; the captions should step aside while one is up. Full cards stay for EXO 3:14, 4:13 (THE VERSE) and 4:14. Cards: 'display_text' is what the card or label shows (adds the publish.md '…' where the quote starts or ends mid-verse); 'text' stays the bare WEB excerpt that tools/scripture.py checks."
+ "shot_timing_note": "Built 2026-12-09 (owner direction: mirror the proven 1M+ Shorts; no picture/slideshow sections), exactly as v007/v008. One photoreal cinematic style; 7 Kling clips (x1–x6 5 s, x7 10 s; 11 shots); hard cuts on the word timings of build/v010_words.json; every clip plays FORWARD ONLY (never reversed, looped or held); x1, x2, x3 and x6 are split across non-adjacent cuts with no footage used twice. Cuts (s): x1 0–2.84 | x2 –6.20 | x1 –8.82 | x2 –11.30 | x6 –12.35 | x3 –16.30 | x4 –19.83 | x3 –20.96 | x5 –26.72 | x6 –31.60 | x7 –44.74 (end card from 41.39 over the live, blurred clip). Footage is tight (x3 and x4 are trimmed for QC), so most clips run at 0.85–0.88x (frame-blended), x1's second part at 0.96x, and x7 at 0.51x under the end card. Exact figures: episodes/verse/ai/shots.py EDIT['10'] and audit_motion.py. Hook label (white box) 0–3 s. God is never depicted: the bush is plain flame with no face or figure; x3 is used only to 4.40 s, before its flame spreads over the whole bush, and nothing flares under 'anger burned' (that line is over x7 and the 4:14 card). The snake shot (x4) is used only to 3.00 s, before a staff appears in Moses' hand. Moses is consistent through the x2 reference picture. OVERLAY BUILDER: cards with \"style\": \"label\" (EXO 3:11, 3:12, 4:1, 4:10, 4:12) render as small lower-third quote labels with the reference (y 1400; 4:1 at y 455, above Moses, so the snake stays visible): no dimming, the series tag stays, captions step aside while one is up. Full cards for EXO 3:14, 4:13 (THE VERSE) and 4:14. Narration fits 45 s without changing a word: Kokoro speed 1.13 (v004–v009: 1.06), 0.14 s between sentences, 0.7 s tail; 'four' is voiced with a rhotic vowel (ASR heard 'full') and 'LORD’s' as 'Lord's' (the phonemizer dropped the 's); see tools/narrate.py --phon/--say. Cards: 'display_text' is what the card or label shows (adds the publish.md '…' where the quote starts or ends mid-verse); 'text' stays the bare WEB excerpt that tools/scripture.py checks."
 }

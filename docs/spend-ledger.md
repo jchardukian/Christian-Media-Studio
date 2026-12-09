@@ -112,10 +112,11 @@ Owner, 2026-12-09, choosing "approve now" over waiting for the Dec 14 review: "A
 | 2026-12-09 | v007/v008 first pictures | fal | 4 refused | $0.08 | $0.00 | $7.99 | fal account locked: "Exhausted balance". Nothing charged; production paused until the owner tops up fal.ai |
 | 2026-12-09 | v007/v008 run 2: 17 pictures, 16 clips (14 of them lost: the disk filled mid-download; m2 refused, balance exhausted) | fal | 33 | $0.08 / $0.21 | $4.72 | $12.71 | owner approval of about $9.60 (cap $17.99). $2.94 of clips lost to our disk error; downloads now go to .part files and log result URLs |
 | 2026-12-09 | v007/v008 run 3: the 14 missing clips (13 × 5 s, 1 × 10 s) | fal | 14 | $0.21 / $0.42 | $3.15 | $15.86 | same approval; cap $20.49 after the owner OK'd an extra $2.50 |
+| 2026-12-09 | v009/v010: 14 pictures, 12 clips of 5 s, 2 clips of 10 s | fal | 28 | $0.08 / $0.21 / $0.42 | $4.48 | $20.34 | same approval (cap $20.49); no retakes |
 
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
-| Dec 2026 (to Dec 9) | **$115.01** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix), verse batch 2 v004–v006 ($4.72), proven-topic v007/v008 ($7.87, $2.94 of it lost to a full disk) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
+| Dec 2026 (to Dec 9) | **$119.49** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix), verse batch 2 v004–v006 ($4.72), proven-topic v007–v010 ($12.35, $2.94 of it lost to a full disk) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
 
 ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.

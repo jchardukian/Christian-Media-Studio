@@ -1,5 +1,5 @@
 {
- "cap": 3.5,
+ "cap": 20.49,
  "total": 20.34,
  "reserved": 0.0,
  "items": [
@@ -1381,5 +1381,6 @@
    "cost": 0.42,
    "time": "2026-12-09T17:36:20Z"
   }
- ]
+ ],
+ "cap_note": "Informational only. The enforced guard is CAP in fal.py (20.49 since 2026-12-09)."
 }
