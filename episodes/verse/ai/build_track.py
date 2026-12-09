@@ -24,7 +24,7 @@ XFD = {'f2': 1 / 30}                 # v006: hard cut (one frame) from the still
 SPEED = {'k3b': 0.85}                 # v008 k3b (the touch) is forward only for ~5.9 s: slowed to 0.85x rather than reversed (script)
 STILLMAX = 5.0
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
-MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47)}            # c4: QC, painted paper wash on the bottom 2.6% of the frame
+MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42)}   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame
 
 def src(sid):
     b = base(sid); k = byid[b][2]

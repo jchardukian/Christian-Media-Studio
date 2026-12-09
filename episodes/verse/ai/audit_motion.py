@@ -24,6 +24,7 @@ def audit_edit(n):
     for i, (cid, t0, t1, cin, sp, cont) in enumerate(pl):
         clip = bt.src(cid)[1]; cl = bt.dur(clip) if clip.exists() else (10.04 if bt.byid[cid][2] == 'clip10' else 5.0417)
         c1 = cin + (t1 - t0) * sp
+        cl = min(cl, getattr(bt.shots, 'USABLE', {}).get(cid, cl))   # QC limit (a flaw later in the clip)
         print(f'    {t0:6.2f}-{t1:6.2f} anim  {cid} clip {cin:.2f}-{c1:.2f} of {cl:.2f} s at {sp}x' + (' (same shot, under the end card)' if cont else '') + ('' if clip.exists() else ' [clip missing]'))
         if not 0 < sp <= 1: bad.append(f'{cid} @ {t0:.2f}: speed {sp} (forward only, never faster or reversed)')
         if sp < 0.85 and t0 < OFF - 0.01: bad.append(f'{cid} @ {t0:.2f}: speed {sp} below 0.85 before the end card')

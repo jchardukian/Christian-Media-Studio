@@ -190,13 +190,17 @@ V8 = _story2(8, {'m2': ['m1.png', 'm3.png'], 'm4': ['m3.png'], 'm5': ['m1.png', 
 # cont=True marks a speed change inside the same shot (no cut). The last entry runs to the end of the narration, under the
 # end card (finish.sh LIVE_END) from the last beat - 0.35 s. audit_motion.py checks: forward only, no clip footage used twice,
 # no segment past the clip's end, split segments never adjacent, speed >= 0.85 before the end card.
+# QC 2026-12-09: g4's clip turns David's bare legs into trousers and boots from frame ~80; with build_track MOVE['g4'] (push-in
+# 1.25-1.28x framed high) the legs stay out of frame up to frame 102, so g4 is used only to 3.40 s and g5 carries "He answers
+# in one line" (cut to g4's turn on "then", 20.00 s). audit_motion.py enforces USABLE.
+USABLE = {'g4': 3.40}
 EDIT = {
  '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
-       (15.58, 'g5', 0.00, 1.0), (18.42, 'g4', 1.72, 1.0), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
-       (31.30, 'g8', 0.00, 1.0), (35.96, 'g1', 2.76, 0.92), (38.42, 'g8', 4.66, 1.0), (40.94, 'g8', 7.18, 0.715, True)],
+       (15.58, 'g5', 0.00, 1.0), (20.00, 'g4', 1.72, 0.96), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
+       (31.30, 'g8', 0.00, 1.0), (35.96, 'g1', 2.76, 0.92), (38.42, 'g8', 4.66, 1.0), (40.94, 'g8', 7.18, 0.705, True)],
  '8': [(0.00, 'm1', 0.00, 1.0), (3.18, 'm2', 0.00, 1.0), (5.94, 'm3', 0.00, 1.0), (10.24, 'm4', 0.00, 1.0),
-       (14.68, 'm5', 0.00, 0.958), (19.94, 'm1', 3.18, 1.0), (21.80, 'm6', 0.00, 1.0), (26.84, 'm7', 0.00, 0.90),
-       (32.42, 'm2', 2.76, 1.0), (34.70, 'm8', 0.00, 1.0), (37.29, 'm8', 2.59, 0.61, True)],
+       (14.68, 'm5', 0.00, 0.958), (19.94, 'm1', 3.18, 0.98), (21.80, 'm6', 0.00, 1.0), (26.84, 'm7', 0.00, 0.90),
+       (32.42, 'm2', 2.76, 0.98), (34.70, 'm8', 0.00, 1.0), (37.29, 'm8', 2.59, 0.60, True)],
 }
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
 ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8}
