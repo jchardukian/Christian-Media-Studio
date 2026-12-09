@@ -12,7 +12,7 @@ const F = n => 'file://' + path.join(R, 'assets/fonts', n);
 const html = `<html><head><meta charset="utf-8"><style>
 @font-face{font-family:N;src:url("${F('Nunito[wght].ttf')}")} @font-face{font-family:Fr;src:url("${F('Fraunces[SOFT,WONK,opsz,wght].ttf')}")}
 body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:${ALPHA ? 'transparent' : '#0b1022'}}
-.bg{position:absolute;inset:-60px;background:url("file://${path.join(__dirname, 'out', 'end_bg_v00' + N + '.png')}") center/cover;filter:blur(18px) brightness(.42);animation:drift ${DUR}s linear both}
+.bg{position:absolute;inset:-60px;background:url("file://${path.join(__dirname, 'out', 'end_bg_v' + N.padStart(3, '0') + '.png')}") center/cover;filter:blur(18px) brightness(.42);animation:drift ${DUR}s linear both}
 .k{position:absolute;top:216px;width:100%;text-align:center;font:900 34px N;letter-spacing:7px;color:#f2c14e;text-shadow:0 2px 6px rgba(11,16,34,.6)}
 .pill{position:absolute;top:258px;left:50%;transform:translateX(-50%);padding:0 38px;height:76px;line-height:76px;border-radius:38px;background:rgba(11,16,34,.74);border:3px solid #f2c14e;box-sizing:border-box;font:700 46px Fr;color:#fbf3e4;white-space:nowrap}
 h1{position:absolute;top:760px;width:100%;text-align:center;margin:0;font:800 104px/1.08 Fr;color:#fbf3e4;text-shadow:0 4px 18px rgba(0,0,0,.6);animation:up .8s .2s ease both}
@@ -24,10 +24,10 @@ p{position:absolute;top:1130px;width:100%;text-align:center;margin:0;font:800 46
 <h1>Follow for more<br><span>verses in context</span></h1>
 <p>The Bible, Lived</p></body></html>`;
 (async () => {
-  const f = path.join(__dirname, 'out', `_end_v00${N}.html`); fs.writeFileSync(f, html);
+  const f = path.join(__dirname, 'out', `_end_v${N.padStart(3, '0')}.html`); fs.writeFileSync(f, html);
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: W, height: H } });
   await p.goto('file://' + f); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
-  const out = path.join(__dirname, 'out', ALPHA ? `endcard_v00${N}_alpha.mov` : `endcard_v00${N}.mp4`);
+  const out = path.join(__dirname, 'out', ALPHA ? `endcard_v${N.padStart(3, '0')}_alpha.mov` : `endcard_v${N.padStart(3, '0')}.mp4`);
   const enc = ALPHA ? ['-c:v', 'png', '-i', '-', '-c:v', 'qtrle', '-pix_fmt', 'argb'] : ['-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p'];
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', ...enc, out], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let i = 0; i < Math.round(DUR * 30); i++) {

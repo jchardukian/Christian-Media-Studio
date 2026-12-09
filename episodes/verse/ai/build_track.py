@@ -24,7 +24,8 @@ XFD = {'f2': 1 / 30}                 # v006: hard cut (one frame) from the still
 SPEED = {'k3b': 0.85}                 # v008 k3b (the touch) is forward only for ~5.9 s: slowed to 0.85x rather than reversed (script)
 STILLMAX = 5.0
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
-MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42)}   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame
+MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42),
+        'x2': ('gentle', 1.10, 1.13, .56, .5, .56, .5)}   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame
 
 def src(sid):
     b = base(sid); k = byid[b][2]
@@ -44,7 +45,7 @@ def segs(sid, d):
 
 def plan(n):
     """Shots in order; each runs from its cut time to the next cut (+XF for the 0.4 s dissolve); the last runs to the end."""
-    T = json.load(open(B / f'v00{n}_narration_timings.json')); END = T['duration']
+    T = json.load(open(B / f'v{int(n):03d}_narration_timings.json')); END = T['duration']
     sh = shots.SEQ.get(n, shots.ALL[n]); cuts = [0.0] + [s[1] for s in sh[1:]]
     return [(s[0], cuts[i], (cuts[i + 1] + XFD.get(sh[i + 1][0], XF)) if i + 1 < len(sh) else END) for i, s in enumerate(sh)]
 
@@ -77,7 +78,7 @@ def shot_video(sid, d, out):
 
 def edit_plan(n):
     """shots.EDIT[n] -> [(clip id, t0, t1, clip in s, speed, cont)]; the last entry runs to the end of the narration."""
-    T = json.load(open(B / f'v00{n}_narration_timings.json')); END = T['duration']; E = shots.EDIT[n]; out = []
+    T = json.load(open(B / f'v{int(n):03d}_narration_timings.json')); END = T['duration']; E = shots.EDIT[n]; out = []
     for i, e in enumerate(E):
         t0, cid, cin, sp = e[:4]; t1 = E[i + 1][0] if i + 1 < len(E) else END
         out.append((cid, t0, t1, cin, sp, len(e) > 4 and e[4]))

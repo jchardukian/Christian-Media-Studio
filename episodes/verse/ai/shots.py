@@ -170,9 +170,11 @@ LIVE = (" Realistic, natural motion at normal speed, one continuous forward acti
 REFNOTE = {'raw/g3_inset': '', 'g3': "David (and Eliab, wherever he appears) look exactly like the two brothers in the {w} reference picture (same faces, hair, clothes). ",
            'g6': "King Saul looks exactly like the seated king in the {w} reference picture (same face, beard, circlet, mantle). ",
            'm1': "Jesus looks exactly like the man walking in front in the {w} reference picture (same face, hair, beard, cream robe, terracotta mantle). ",
-           'm3': "The man with leprosy looks exactly like the man walking alone in the {w} reference picture (same face, beard, hair, torn cloak). "}
+           'm3': "The man with leprosy looks exactly like the man walking alone in the {w} reference picture (same face, beard, hair, torn cloak). ",
+           'j3': "Caleb (ochre-yellow mantle) and Joshua (dark blue mantle) have the same faces, beards and clothes as the two men in the {w} reference picture. ",
+           'x2': "Moses looks exactly like the old shepherd in the {w} reference picture (same face, white-grey beard and hair, dark brown cloak). "}
 def _story2(n, refs, pre0={}):
-    d = _json.loads((ROOT / f'episodes/verse/v00{n}.json').read_text()); out = []
+    d = _json.loads((ROOT / f'episodes/verse/v{int(n):03d}.json').read_text()); out = []
     for s in d['shots']:
         r = refs.get(s['id'], [])
         pre = ''.join(REFNOTE[x.split('.')[0]].format(w=('first', 'second')[i] if len(r) > 1 else '') .replace('the  ', 'the ') for i, x in enumerate(r)) + ('Same photographic style as the reference pictures. ' if r else '')
@@ -193,14 +195,28 @@ V8 = _story2(8, {'m2': ['m1.png', 'm3.png'], 'm4': ['m3.png'], 'm5': ['m1.png', 
 # QC 2026-12-09: g4's clip turns David's bare legs into trousers and boots from frame ~80; with build_track MOVE['g4'] (push-in
 # 1.25-1.28x framed high) the legs stay out of frame up to frame 102, so g4 is used only to 3.40 s and g5 carries "He answers
 # in one line" (cut to g4's turn on "then", 20.00 s). audit_motion.py enforces USABLE.
-USABLE = {'g4': 3.40}
+USABLE = {'g4': 3.40,
+          'x4': 3.00,   # QC 2026-12-09: a staff appears in Moses' hand from frame 75 (3.13 s); the snake shot must have no staff
+          'x3': 4.40}   # QC 2026-12-09: from ~4.4 s the flame spreads over the whole bush (reads as a flare-up); steady before
 EDIT = {
  '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
        (15.58, 'g5', 0.00, 1.0), (20.00, 'g4', 1.72, 0.96), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
        (31.30, 'g8', 0.00, 1.0), (35.96, 'g1', 2.76, 0.92), (38.42, 'g8', 4.66, 1.0), (40.94, 'g8', 7.18, 0.705, True)],
+ '9': [(0.00, 'j1', 0.00, 0.90), (3.00, 'j2', 0.00, 0.90), (4.84, 'j3', 0.00, 0.90), (6.62, 'j4', 0.00, 1.0),
+       (10.58, 'j2', 1.656, 0.862), (14.50, 'j5', 0.00, 0.90), (17.28, 'j6', 0.00, 0.90), (21.50, 'j3', 1.602, 0.88),
+       (25.40, 'j5', 2.502, 0.89), (28.24, 'j4', 3.96, 0.90), (29.40, 'j6', 3.80, 0.88), (30.80, 'j7', 0.00, 0.90),
+       (34.86, 'j1', 2.70, 0.92), (37.40, 'j7', 3.654, 0.90), (41.44, 'j7', 7.29, 0.78, True)],
+ '10': [(0.00, 'x1', 0.00, 0.85), (2.84, 'x2', 0.00, 0.85), (6.20, 'x1', 2.414, 0.96), (8.82, 'x2', 2.856, 0.88),
+        (11.30, 'x6', 0.00, 0.85), (12.35, 'x3', 1.00, 0.85), (16.30, 'x4', 0.00, 0.85), (19.83, 'x3', 0.00, 0.85),
+        (20.96, 'x5', 0.00, 0.875), (26.72, 'x6', 0.893, 0.85), (31.60, 'x7', 0.00, 0.85), (41.39, 'x7', 8.322, 0.51, True)],
  '8': [(0.00, 'm1', 0.00, 1.0), (3.18, 'm2', 0.00, 1.0), (5.94, 'm3', 0.00, 1.0), (10.24, 'm4', 0.00, 1.0),
        (14.68, 'm5', 0.00, 0.958), (19.94, 'm1', 3.18, 0.98), (21.80, 'm6', 0.00, 1.0), (26.84, 'm7', 0.00, 0.90),
        (32.42, 'm2', 2.76, 0.98), (34.70, 'm8', 0.00, 1.0), (37.29, 'm8', 2.59, 0.60, True)],
 }
+# ---- v009 (Numbers 13-14) and v010 (Exodus 3-4), 2026-12-09, built exactly as v007/v008 (PHOTO, LIVE, forward-only EDIT).
+# 7 clips each (six 5 s + one 10 s). References: j3 = Caleb and Joshua (j7 shows them decades later, aged on purpose:
+# "Decades later, both did"); x2 = Moses. God is never depicted: the bush is plain steady flame; in x4 (the snake) no staff.
+V9 = _story2(9, {'j1': ['j3.png'], 'j5': ['j3.png'], 'j6': ['j3.png'], 'j7': ['j3.png']})                         # Numbers 13-14
+V10 = _story2(10, {s: ['x2.png'] for s in ('x1', 'x4', 'x5', 'x6', 'x7')})                                         # Exodus 3-4
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10}

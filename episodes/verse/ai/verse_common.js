@@ -72,7 +72,29 @@
 
     // ---- 3. scripture cards ----
     const dim = el('rect', { x: -10, y: -10, width: 1100, height: 1940, fill: NAVY, opacity: 0 }, dimL);
-    const cards = cfg.cards.map(c => {
+    // ---- 3a. label cards (opt-in, v010 2026-12-09; script cards with "style": "label"): a small lower-third quote label
+    //      with its reference, not a full card: no dimming, the series tag stays; captions step aside while one is up.
+    const labelL = g(svg);
+    const labels = cfg.cards.filter(c => c.label).map(c => {
+      const t0 = c.t0(wordAt, beat), t1 = c.t1(wordAt, beat), y = c.y || 1400, fs = c.size || 50;
+      const q = '“' + cardText(c) + '”', qf = `italic 500 ${fs}px "EB Garamond"`, lines = S.wrapPx(q, qf, 820), lh = fs * 1.2;
+      const lg = g(labelL), bw = Math.max(...lines.map(l => S.measure(l, qf)), S.measure(c.ref, '800 32px Nunito')) + 80;
+      const bh = lines.length * lh + 34 + 44;
+      el('rect', { x: 540 - bw / 2, y: y - bh / 2, width: bw, height: bh, rx: 22, fill: 'rgba(11,16,34,0.82)', stroke: GOLD, 'stroke-width': 3, filter: 'url(#softShadow)' }, lg);
+      lines.forEach((ln, i) => el('text', { x: 540, y: y - bh / 2 + 22 + lh * (i + 0.8), 'text-anchor': 'middle', 'font-family': 'EB Garamond',
+        'font-style': 'italic', 'font-weight': 500, 'font-size': fs, fill: CREAM, text: ln }, lg));
+      el('text', { x: 540, y: y + bh / 2 - 24, 'text-anchor': 'middle', 'font-family': 'Nunito', 'font-weight': 800, 'font-size': 32,
+        'letter-spacing': 2, fill: GOLD, text: c.ref }, lg);
+      return { t0, t1, lg };
+    });
+    st.label = 0;
+    S.overlays.push(t => {
+      let up = 0;
+      labels.forEach(({ t0, t1, lg }) => { const a = ramp(t, t0, t0 + 0.25) * (1 - ramp(t, t1, t1 + 0.25)); up = Math.max(up, a);
+        lg.setAttribute('opacity', a.toFixed(3)); lg.setAttribute('display', a > 0.001 ? 'inline' : 'none'); });
+      st.label = up;
+    });
+    const cards = cfg.cards.filter(c => !c.label).map(c => {
       const t0 = c.t0(wordAt, beat), t1 = c.t1(wordAt, beat);
       const text = cardText(c), size = c.size || 58, font = `italic 500 ${size}px "EB Garamond"`, q = '“' + text + '”';
       const nl = w => S.wrapPx(q, font, w - 140).length; let cw = 960;   // narrowest card with the same line count: no orphan word
@@ -119,6 +141,6 @@
 
     // ---- 4. captions ----
     const cap = S.captions(capL, WORDS, { x: 540, y: 1560, size: 68, maxChars: 16 });
-    S.overlays.push(t => { capL.setAttribute('opacity', (1 - st.card).toFixed(3)); capL.setAttribute('display', t > SEND + 0.2 ? 'none' : 'inline'); cap.update(t); });
+    S.overlays.push(t => { capL.setAttribute('opacity', ((1 - st.card) * (1 - (st.label || 0))).toFixed(3)); capL.setAttribute('display', t > SEND + 0.2 ? 'none' : 'inline'); cap.update(t); });
   };
 })();

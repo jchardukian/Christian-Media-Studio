@@ -18,9 +18,9 @@ def audit_edit(n):
     exists), frame checks: no frozen run >= 0.3 s, and no frame that repeats an earlier frame of the same clip (catches a
     reversed or looped segment). Returns the number of violations."""
     import json, subprocess, numpy as np
-    pl = bt.edit_plan(n); bad = []; T = json.load(open(bt.B / f'v00{n}_narration_timings.json'))
+    pl = bt.edit_plan(n); bad = []; T = json.load(open(bt.B / f'v{int(n):03d}_narration_timings.json'))
     OFF = T['beats'][-1]['start'] - 0.35; used = {}
-    print(f'== v00{n} (forward-only edit): {pl[-1][2]:.2f} s, {len({e[0] for e in pl})} clips, {sum(not e[5] for e in pl)} shots')
+    print(f'== v{int(n):03d} (forward-only edit): {pl[-1][2]:.2f} s, {len({e[0] for e in pl})} clips, {sum(not e[5] for e in pl)} shots')
     for i, (cid, t0, t1, cin, sp, cont) in enumerate(pl):
         clip = bt.src(cid)[1]; cl = bt.dur(clip) if clip.exists() else (10.04 if bt.byid[cid][2] == 'clip10' else 5.0417)
         c1 = cin + (t1 - t0) * sp
@@ -71,7 +71,7 @@ for n in (sys.argv[1:] or ['1', '2', '3', '4', '5', '6', '7', '8']):
             if run and run[1] - run[0] > MAXRUN + 0.05 and run[0] >= HOOK - 0.01: bad.append(run)
             run = None
     anim = sum(b - a for a, b, k, _ in tl if k == 'anim'); tot = tl[-1][1]
-    print(f'== v00{n}: {tot:.1f} s, animated {anim:.1f} s ({100*anim/tot:.0f}%)')
+    print(f'== v{int(n):03d}: {tot:.1f} s, animated {anim:.1f} s ({100*anim/tot:.0f}%)')
     print('  stills in first 10 s:', ', '.join(f'{lab} {a:.1f}-{b:.1f}' for a, b, lab in hook) or 'none')
     print(f'  picture runs > 5 s after the hook: {len(bad)}')
     for a, b, labs in bad: print(f'    {a:6.1f}-{b:6.1f} ({b-a:4.1f} s) {" ".join(dict.fromkeys(labs))}')

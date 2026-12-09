@@ -7,8 +7,10 @@ HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'
       '4': r'^(brother|alone|witnesses|prayer|agree|win)$', '5': r'^(suffering|groan|spirit|weaknesses|good|grieving|christ)$',
       '6': r'^(loud|war|raged|wars|stop|comfort|frightened|armies)$',
       '7': r'^(giant|brother|eliab|anger|pride|keeper|saul|lion|bear|deliver|delivered|carried)$',
-      '8': r'^(touched|unclean|alone|outside|compassion|clean|immediately|distance)$'}[n]
-W = json.load(open(B / f'v00{n}_words.json'))
+      '8': r'^(touched|unclean|alone|outside|compassion|clean|immediately|distance)$',
+      '9': r'^(twelve|giants|terrified|ready|grasshoppers|caleb|joshua|lord|fear|fully|decades|size)$',
+      '10': r'^(five|excuses|four|fifth|angry|one|two|three|signs|anger|aaron)$'}[n]
+W = json.load(open(B / f'v{int(n):03d}_words.json'))
 for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip('.,!?:;\'"')))
-json.dump({'words': W}, open(B / f'v00{n}_extra.json', 'w'))
+json.dump({'words': W}, open(B / f'v{int(n):03d}_extra.json', 'w'))
 print(n, len(W), 'words,', sum(w['hl'] for w in W), 'highlighted')

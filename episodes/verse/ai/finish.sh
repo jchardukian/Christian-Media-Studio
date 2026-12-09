@@ -1,11 +1,11 @@
 #!/bin/bash
 # Verse Shorts: overlay render (--alpha) -> track + overlay + mix -> dissolve into the end card at the last beat ("Follow for
-# more verses in context"), which the narration speaks over the card. usage: finish.sh [1] … [8]   (run from anywhere)
+# more verses in context"), which the narration speaks over the card. usage: finish.sh [1] … [10]   (run from anywhere)
 set -e; cd "$(dirname "$0")/.."; R=../..
-LIVE_END=${LIVE_END-"7 8"}   # Shorts whose end card runs over the live track (no frozen background)
-REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13" "Matthew 18:20" "Romans 8:28" "Psalm 46:10" "1 Samuel 17:28–37" "Mark 1:40–42")
+LIVE_END=${LIVE_END-"7 8 9 10"}   # Shorts whose end card runs over the live track (no frozen background)
+REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13" "Matthew 18:20" "Romans 8:28" "Psalm 46:10" "1 Samuel 17:28–37" "Mark 1:40–42" "Numbers 13–14" "Exodus 3–4")
 for n in ${@:-1 2 3}; do
- v=v00$n
+ v=v$(printf %03d $n)
  cat ai/verse_common.js ai/${v}_overlay.js > ai/out/_${v}_scenes.js
  [ -n "$KEEP_OVERLAY" ] && [ -f ai/out/${v}_overlay.mov ] || (cd $R && node engine/render.js --scenes ../episodes/verse/ai/out/_${v}_scenes.js --timings episodes/verse/build/${v}_narration_timings.json \
    --extra episodes/verse/build/${v}_extra.json --w 1080 --h 1920 --alpha 1 --workers 4 --out episodes/verse/ai/out/${v}_overlay.mov) > ai/${v}_overlay.log 2>&1

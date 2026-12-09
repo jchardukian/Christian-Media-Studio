@@ -89,36 +89,53 @@
  "period": "Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing; no modern objects.",
  "shots": [
   {
-   "id": "m1",
-   "t_est": 0.0,
+   "id": "j1",
    "kind": "clip",
-   "covers": "m1 + start of m2 (hook), 0–4.8 s; its last ~3 s are cut back in under the 13:33 'grasshoppers' quote (about 10.3–13.4 s)",
-   "picture_prompt": "Dawn on a rocky ridge in the hill country of Canaan: a line of twelve scouts in plain desert travelling clothes, seen from behind, look down over a green valley toward a large fortified city on a far hill, with massive stone walls and towers; on the walls, far away, a few unusually tall warriors stand as small silhouettes against the sky. In the line of scouts, Caleb (ochre-yellow mantle) and Joshua (dark blue mantle) stand slightly apart from the rest. Clear air, warm gold light. No monsters, no faces visible, nobody cut by the frame edge. Late Bronze Age Canaan: historically plausible clothing and architecture; no modern objects.",
-   "clip_prompt": "The camera stays steady with a slight push-in toward the distant city; the scouts' mantles and head-cloths stir in the wind; one scout in the middle steps back half a pace; the light on the city walls slowly warms."
+   "covers": "hook \"Twelve men saw the same giants.\" (first part); its last part under \"Same land. Same giants.\"",
+   "picture_prompt": "Dawn on a rocky ridge in the hill country of Canaan: a line of twelve scouts in plain desert travelling clothes (wool tunics, brown and grey mantles, head-cloths, walking staffs), seen from behind, look down over a green valley toward a large fortified city on a far hill, with massive stone walls and towers; on the walls, far away, a few unusually tall warriors stand as small dark human silhouettes against the sky. In the line, Caleb (ochre-yellow mantle) and Joshua (dark blue mantle) stand slightly apart from the rest. Clear air, warm gold light. No monsters, no faces visible, nobody cut by the frame edge. Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing, tents and architecture; no modern objects.",
+   "clip_prompt": "The camera pushes in slowly over the scouts' shoulders toward the distant walled city; their mantles and head-cloths stir in the wind; one scout in the middle steps back half a pace in fear; the light on the city walls slowly warms."
   },
   {
-   "id": "m2",
-   "t_est": 4.8,
+   "id": "j2",
    "kind": "clip",
-   "covers": "m2 up to \"But the ten said,\" (the fruit), 4.8–10.3 s, forward once",
-   "picture_prompt": "Bright day in the dry wilderness of Paran: two scouts in plain brown travelling clothes walk toward the viewer carrying a single enormous cluster of purple grapes hanging from a wooden pole between their shoulders, with a basket of pomegranates and figs carried by a third scout behind them; dusty tents of a large desert camp in the distance. Exactly three people, all fully inside the frame. Late Bronze Age: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The two scouts walk steadily toward the viewer with the heavy grape cluster swaying gently on the pole; the third follows with the basket; the desert heat shimmers softly on the far tents."
+   "covers": "\"Ten came back terrified.\" (first part) and \"But the ten said, We were in our own sight as grasshoppers\" (rest)",
+   "picture_prompt": "Midday on a dry, rocky path in the wilderness of Paran: ten frightened scouts in plain desert travelling clothes (brown and grey wool mantles, head-cloths, walking staffs; none in yellow or dark blue) hurry down the path toward the viewer in a loose group, several glancing back over their shoulders in fear, faces tense; far behind them the green hills of Canaan. Exactly ten people, all fully inside the frame, faces worried. Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing, tents and architecture; no modern objects.",
+   "clip_prompt": "The ten scouts hurry forward toward the camera at a fast walk, glancing back over their shoulders with fearful faces; the camera moves slowly backward in front of them; their mantles flap in the wind."
   },
   {
-   "id": "m3",
-   "t_est": 13.4,
+   "id": "j3",
    "kind": "clip",
-   "covers": "m3 (Caleb and Joshua speak)",
-   "picture_prompt": "Late afternoon at the large desert camp at Kadesh: Caleb (sturdy man of about forty, short brown beard, ochre-yellow mantle, the neckline of his tunic torn) and Joshua (lean man, short black beard, dark blue mantle, the neckline of his tunic torn) stand on a low rock in front of a crowd of worried, weeping Israelite men and women (Joshua and Caleb tore their clothes, Numbers 14:6; the crowd's clothes are whole); Caleb lifts one open hand as he speaks with calm conviction, Joshua beside him. The crowd seen mostly from behind and in profile, uneasy. Exactly two people on the rock, both fully inside the frame. No stones in anyone's hands, no violence. Late Bronze Age: historically plausible clothing and tents; no modern objects.",
-   "clip_prompt": "Caleb holds his open hand raised steadily, calm and earnest; Joshua stands firm beside him; the crowd sways slightly; the tents' cloth flaps gently and the mantles stir in the wind. Ambient motion only (held about 7.6 s, played forward and back). Hands stay steady; nobody throws anything."
+   "covers": "\"Two came back ready.\" (first part); the rest under the 14:24 verse; also the reference picture for Caleb and Joshua",
+   "picture_prompt": "Early morning on a rocky hill path above green valleys in Canaan: Caleb (a sturdy man of about forty, short brown beard, sun-browned face, ochre-yellow mantle over a plain undyed tunic, a wooden walking staff) and Joshua (a lean man of about forty, short black beard, dark blue mantle over a plain undyed tunic) walk side by side toward the viewer, calm, steady and unafraid, both faces clearly visible; vineyards and olive trees on the slopes behind. Exactly two people, both fully inside the frame. Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing, tents and architecture; no modern objects.",
+   "clip_prompt": "Caleb and Joshua walk steadily toward the camera side by side with calm, confident faces; the camera moves slowly backward in front of them; their mantles stir in the breeze."
   },
   {
-   "id": "m4",
-   "t_est": 21.0,
+   "id": "j4",
    "kind": "clip",
-   "covers": "m4 + m5 + m6 (the verse, the close and the send)",
-   "picture_prompt": "Early morning on a hilltop: Caleb (sturdy man of about forty, short brown beard, sun-browned face, ochre-yellow mantle, walking staff) stands alone in three-quarter view looking out over green hill country, vineyards and olive groves in the valleys below and a fortified city small on a far hill, his face calm, steady and unafraid. Exactly one person, fully inside the frame. Late Bronze Age Canaan: historically plausible clothing; no modern objects.",
-   "clip_prompt": "Caleb stands steady, breathing slowly as he looks over the land; his mantle stirs in the breeze; morning light spreads across the valleys; the camera pushes in very slowly. Ambient motion only (held about 21 s, played forward and back); his face stays calm, no smile forming."
+   "covers": "\"They brought back fruit and said, Surely it flows with milk and honey.\" (13:27 card)",
+   "picture_prompt": "Bright day at the edge of a large desert camp of goat-hair tents at Kadesh in the wilderness of Paran: two scouts in plain brown travelling clothes walk toward the viewer carrying a single enormous cluster of purple grapes hanging from a wooden pole between their shoulders (Numbers 13:23); behind them a third scout carries a basket of pomegranates and figs; a few men, women and children at the tents turn to look in wonder. The three scouts fully inside the frame. Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing, tents and architecture; no modern objects.",
+   "clip_prompt": "The two scouts walk steadily forward with the heavy grape cluster swaying gently on the pole; the third follows with the basket; the people by the tents step closer and point in wonder."
+  },
+  {
+   "id": "j5",
+   "kind": "clip",
+   "covers": "\"Caleb said, we are well able to overcome it!\" (13:30 card); the rest under the 14:24 verse",
+   "picture_prompt": "Late afternoon at the large desert camp at Kadesh: Caleb and Joshua, exactly as in the reference picture (same faces, beards and clothes: Caleb in the ochre-yellow mantle, Joshua in the dark blue mantle), the necklines of both their tunics torn (Numbers 14:6), stand on a low rock in front of a crowd of worried, weeping Israelite men and women whose clothes are whole and untorn; Caleb, in front, lifts one open hand as he speaks with calm conviction; Joshua stands beside him. The crowd is seen mostly from behind and in profile, uneasy. Exactly two people on the rock, both fully inside the frame. No stones in anyone's hands, no violence; goat-hair tents behind. Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing, tents and architecture; no modern objects.",
+   "clip_prompt": "Caleb speaks earnestly to the crowd with his open hand raised, then sweeps it out toward the distant hills; Joshua nods beside him; in the crowd a woman wipes her tears and people turn to each other; tent cloth flaps in the wind. Nobody throws anything; nobody's clothes tear."
+  },
+  {
+   "id": "j6",
+   "kind": "clip",
+   "covers": "\"And with Joshua he said, the LORD is with us. Don't fear them.\" (14:9 card); its tail under \"Joshua too.\"",
+   "picture_prompt": "Closer view at the same desert camp in late afternoon: Joshua, exactly as in the reference picture (lean, short black beard, dark blue mantle), the neckline of his tunic torn, speaks earnestly toward a crowd just out of frame, one hand pressed to his chest, his face steady and unafraid; beside him and slightly behind, Caleb (ochre-yellow mantle, short brown beard), the neckline of his tunic torn, nods. Behind them, out of focus, worried faces of the crowd (clothes whole) and goat-hair tents. Exactly two people in focus, both fully inside the frame. Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing, tents and architecture; no modern objects.",
+   "clip_prompt": "Joshua speaks with calm conviction, lifting his hand from his chest and opening it toward the crowd; Caleb nods firmly beside him; behind them the blurred crowd shifts uneasily; mantles stir in the wind."
+  },
+  {
+   "id": "j7",
+   "kind": "clip10",
+   "covers": "\"Decades later, both did.\", the close and the end card (10 s clip, split)",
+   "picture_prompt": "Decades later (Joshua 14:10): Caleb and Joshua as old men of about eighty-five, the same two men as in the reference picture but aged, with long white beards and lined faces, Caleb still in an ochre-yellow mantle with his walking staff and Joshua in a dark blue mantle, strong and upright, walk side by side along a path in the green hill country near Hebron, through vineyards and olive groves, toward a walled hill town of stone houses on the hill ahead, in warm morning light. Seen in three-quarter view from behind, faces partly visible. Exactly two people, both fully inside the frame. Late Bronze Age, wilderness of Paran and the hill country of Canaan: historically plausible clothing, tents and architecture; no modern objects.",
+   "clip_prompt": "The two old men walk slowly and steadily forward along the path side by side toward the hill town; Caleb lifts his staff toward the hill ahead and both look up at it calmly; olive leaves stir in the breeze; the camera follows slowly behind them."
   }
  ],
  "publish": {

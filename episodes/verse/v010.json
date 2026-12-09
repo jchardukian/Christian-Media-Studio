@@ -108,44 +108,53 @@
  "period": "Late Bronze Age, the wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
  "shots": [
   {
-   "id": "n1",
-   "t_est": 0.0,
+   "id": "x1",
    "kind": "clip",
-   "covers": "n1 + excuse one (hook), 0–9.3 s",
-   "picture_prompt": "Dawn at the foot of a rugged desert mountain: Moses (old shepherd, about eighty, long white-grey beard and hair, dark brown wool cloak, barefoot, his sandals lying beside him on the rocky ground) kneels a few paces from a thorny desert bush that burns with bright golden fire while its green leaves stay whole; he half raises one arm before his face in awe. The fire is clean flame only: no figure, no face, no eyes, no human shape in the flames. His staff lies beside him; a few sheep in the distance. Exactly one person, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The flames flicker steadily over the bush while the green leaves stay unburnt; Moses stays kneeling with his arm half raised, still, breathing slowly in awe; his cloak and beard stir in a light wind. Ambient motion only (held about 9 s, played forward and back). No smoke, no figure in the fire."
+   "covers": "hook \"Moses gave God five excuses.\"; its last part under \"One. Moses asks, Who am I?\"",
+   "picture_prompt": "Dawn at the foot of a rugged desert mountain (Horeb): Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), barefoot, his sandals lying on the rocky ground beside him with his wooden staff, kneels a few paces from a thorny desert bush that burns with bright golden fire while its green leaves stay whole (Exodus 3:2-5); a few sheep far away. The fire is plain, steady natural flame only: no figure, no face, no eyes, no human or animal shape anywhere in the flames. Clear air, no smoke. Exactly one person, fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
+   "clip_prompt": "Moses slowly bows his head low before the burning bush, then lifts one hand to shield his face in awe; the flames flicker steadily over the unburnt green leaves; his cloak and beard stir in the wind. The fire stays plain flame; no smoke."
   },
   {
-   "id": "n1b",
-   "t_est": 9.3,
+   "id": "x2",
    "kind": "clip",
-   "covers": "excuse two (the name), 9.3–14.1 s",
-   "picture_prompt": "Close view at dawn: Moses (old shepherd, about eighty, long white-grey beard and hair, weathered face, dark brown wool cloak) kneels and listens, his face lit warm gold by firelight from the burning bush just out of frame to the left; his eyes wide with awe, one hand pressed to his chest. Only the glow of the fire is seen, not the bush itself; no figure, no face, no eyes anywhere in the light. Exactly one person, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The warm firelight flickers across Moses's face; he listens in still awe, breathing slowly; his hand stays still on his chest; his beard and hair stir slightly. Ambient motion only. No smoke."
+   "covers": "\"Who am I?\" / \"Certainly I will be with you.\" (3:11, 3:12 labels); also the reference picture for Moses",
+   "picture_prompt": "Close view at dawn at the foot of a rugged desert mountain: Moses (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic) kneels, his face lit warm gold by the firelight of a burning bush just out of frame to the left, his eyes wide with awe and worry, one hand pressed to his chest. Only the glow of the fire is seen, not the bush itself; no figure, no face, no eyes anywhere in the light. Exactly one person, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
+   "clip_prompt": "Moses slowly lowers his eyes and shakes his head slightly, humbled, his hand pressed to his chest; the warm firelight flickers across his face; his beard stirs in the breeze."
   },
   {
-   "id": "n3",
-   "t_est": 14.1,
+   "id": "x3",
    "kind": "clip",
-   "covers": "n3 ('God gives him signs', excuse four)",
-   "picture_prompt": "Bright daylight on sandy, rocky ground near the mountain: a long brown desert snake lies on the sand in front of Moses (no staff anywhere in the frame); Moses (old shepherd, long white-grey beard, dark brown wool cloak) has stepped back a few paces, startled, one hand raised; the snake is natural, not monstrous, and not striking. Exactly one person, fully inside the frame. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The snake lies on the sand, its body flexing slightly and its tongue flicking; Moses stays back at a startled distance, one hand raised, breathing hard; his cloak stirs; the camera is steady. Ambient motion only (held about 9.7 s, played forward and back); nobody walks."
+   "covers": "the bush: \"God answered four.\", \"I AM WHO I AM\" (3:14 card) and \"The LORD's anger burned\" (4:14 card), steady flame",
+   "picture_prompt": "Close view at dawn of a thorny desert bush burning with bright, steady golden flame while its green leaves stay whole and unburnt (Exodus 3:2), on rocky ground at the foot of a rugged mountain, pale sky behind. The fire is plain, steady natural flame only: no figure, no face, no eyes, no human or animal shape anywhere in the flames. Clear air, no smoke. No sparks, no flare. No people. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
+   "clip_prompt": "The flames flicker steadily and evenly over the bush while the green leaves stay unburnt; the camera pushes in very slowly. No flare-up, no smoke, no shapes or faces in the fire."
   },
   {
-   "id": "n2",
-   "t_est": 23.8,
+   "id": "x4",
    "kind": "clip",
-   "covers": "n4 (the fifth excuse and the anger)",
-   "picture_prompt": "Morning beside the same burning bush (bright clean flame, green leaves unburnt, no figure or face in the fire): Moses (old shepherd, long white-grey beard and hair, dark brown wool cloak, barefoot) sits on a low rock at a respectful distance, both hands open in front of him in a worried, pleading gesture, his brow furrowed; the mountain slope and a pale sky behind. Exactly one person, fully inside the frame, two hands. Clear air, no smoke. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "Moses sits still with his open hands held out in front of him, brow furrowed, breathing slowly; the flames keep flickering steadily on the unburnt bush, with no flare-up; his cloak stirs in the wind. Ambient motion only (held about 7.9 s, played forward and back); no smoke, no figure in the fire."
+   "covers": "\"Three. Moses says, they will not believe me. God gives him signs.\" (4:1 label): the staff has become a snake (4:3), no staff in frame",
+   "picture_prompt": "Bright daylight on sandy, rocky ground near the mountain: a long brown desert snake lies on the sand in the foreground, natural, not monstrous, head low, not striking; a few paces behind it Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), startled, has turned to hurry away from it, glancing back over his shoulder with one empty hand raised. Moses holds nothing: no staff, rod or stick anywhere in the frame (in Exodus 4:3 the staff became the snake). Exactly one person, fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
+   "clip_prompt": "The snake slithers slowly forward across the sand; Moses hurries back a few steps away from it, glancing back over his shoulder, startled; his cloak swings. His hands stay empty; no staff or stick appears anywhere."
   },
   {
-   "id": "n4",
-   "t_est": 31.7,
+   "id": "x5",
    "kind": "clip",
-   "covers": "n5 + n6 (Aaron, the close)",
-   "picture_prompt": "Warm late afternoon on a wilderness path on the mountain: Moses (old shepherd, long white-grey beard and hair, dark brown wool cloak, staff in one hand) and his brother Aaron (about eighty-three, long grey beard, dark blue mantle) meet and embrace as brothers (Exodus 4:27), Aaron smiling with joy, Moses with relief; rocky slopes and a wide desert view behind. Exactly two people, both fully inside the frame, each with two arms. Late Bronze Age wilderness: historically plausible clothing; no modern objects.",
-   "clip_prompt": "The two brothers hold their embrace, swaying very gently; their cloaks and beards stir in the warm wind; the light shimmers on the slopes. Ambient motion only (held about 9 s, played forward and back). Arms stay natural; no extra hands."
+   "covers": "\"Four. Moses says, I am slow of speech. God says, I will be with your mouth.\" (4:10, 4:12 labels)",
+   "picture_prompt": "Morning on the mountainside, warm firelight from a burning bush just out of frame to the left: Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), sits on a low rock, troubled, two fingers of one hand touching his lips, his brow furrowed, looking down; his other hand rests on his knee. Exactly one person, two hands, fully inside the frame. Clear air, no smoke. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
+   "clip_prompt": "Moses touches his lips hesitantly, then slowly lowers his hand and shakes his head, unsure of himself; the warm firelight flickers on his face; his cloak stirs in the breeze."
+  },
+  {
+   "id": "x6",
+   "kind": "clip",
+   "covers": "\"Five. Moses says, Oh, Lord, please send someone else. No reason this time, just: not me.\" (4:13, THE VERSE)",
+   "picture_prompt": "Morning on the rocky mountain slope: Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic), barefoot, stands with both open hands raised in front of his chest in a pleading, refusing gesture, his head bowed and turned partly away; small in the background to the right, the thorny bush still burns with bright clean flame, its green leaves unburnt. The fire is plain, steady natural flame only: no figure, no face, no eyes, no human or animal shape anywhere in the flames. Clear air, no smoke. Exactly one person, two hands, fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
+   "clip_prompt": "Moses holds up his open hands and slowly turns away, shaking his head, pleading; the small flame in the background keeps burning steadily with no flare-up; his cloak stirs. No smoke, no figure in the fire."
+  },
+  {
+   "id": "x7",
+   "kind": "clip10",
+   "covers": "\"God still sent him, with his brother Aaron beside him.\", the close and the end card (10 s clip, split)",
+   "picture_prompt": "Warm late afternoon on a wilderness path on the mountain of God (Exodus 4:27): Moses, exactly as in the reference picture (an old shepherd of about eighty, long white-grey beard and hair, weathered face, dark brown wool shepherd's cloak over a plain undyed tunic, his wooden staff in one hand), and his older brother Aaron (about eighty-three, long grey beard, dark blue mantle over a plain tunic) come toward each other on the path a few paces apart, Aaron smiling with joy and opening his arms, Moses with relief; rocky slopes and a wide desert view behind. Exactly two people, each with two arms, both fully inside the frame. Late Bronze Age wilderness near the mountain of God (Horeb): historically plausible clothing; no modern objects.",
+   "clip_prompt": "Aaron and Moses step toward each other and embrace warmly as brothers, then step back with a hand on each other's shoulder and turn to walk side by side along the path; their cloaks stir in the warm wind. Arms stay natural; no extra hands."
   }
  ],
  "publish": {
