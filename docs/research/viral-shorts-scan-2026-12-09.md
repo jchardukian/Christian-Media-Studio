@@ -191,8 +191,8 @@ The angles and hooks below are **our own** and deliberately different from their
 #### 4. Angels in the text
 
 - **Their angle:** "what angels really look like" / "creepy".
-- **Our angle:** angels in Scripture so often open with "Do not be afraid" (Luke 1:13, 1:30, 2:10; Matt 28:5). Show why, briefly using the Isaiah 6 seraphim.
-- **Hook:** "When angels show up in the Bible, their first words are usually the same four."
+- **Our angle:** several angel appearances open with "Do not be afraid" (Luke 1:13, 1:30, 2:10; Matt 28:5). Show why, briefly using the Isaiah 6 seraphim.
+- **Hook:** "Three times in Luke's first two chapters, an angel opens with the same words: don't be afraid." (Explicit text: Luke 1:13, 1:30, 2:10. Do not claim this is how angels usually speak; that is an interpretation the count does not support.)
 - **Format fit:** a Verse in Context.
 - **Accuracy note:** the "wheels" of Ezekiel 1 are not explicitly called angels. Ezekiel 10:20 calls the living creatures cherubim. Say only what the text says.
 - **Sensitivity:** no horror styling.
@@ -301,3 +301,16 @@ The angles and hooks below are **our own** and deliberately different from their
 - **Channels with no 1M+ Shorts:** Give Me An Answer (view counts weren't shown), Dan McClellan and Armstrong Institute (no 1M+ Shorts).
 - **TikTok was not scanned.**
 - **"Combined views" is dominated by a single 76M outlier** for Moses. On a "number of channels" basis, the crucifixion and giants topics (three channels each) are the most *broadly* proven.
+
+## Review notes (2026-12-09, after the PR #1 review)
+- **Use this as a topic bank, not a forecast.** Lifetime views say a topic has had demand at some point; they do not say what current demand is. Hook patterns are inferred from titles only, because no opening lines were read.
+- **Exact events vs broad clusters.** Several top-10 rows group different passages under one theme:
+  - Moses: the Red Sea crossing (Ex 14) and the staff becoming a snake (Ex 4) are separate events.
+  - Lepers: Naaman (2 Kings 5) and Jesus touching the leper (Mark 1) are separate.
+  - Giants: Genesis 6, Numbers 13 and Job 41 are separate.
+  - Crucifixion: different scenes.
+
+  Read the "2+ channels" signal as evidence for the theme. Only some rows show the same exact event replicated on several channels.
+- **Usable-event count:** row #10 in the full table ("Most Evil People in the Bible – part 6", items unknown) is a compilation with unknown contents. It is excluded from the usable-event count, together with the other unknown-content compilations and the disputed claims.
+- **Next scan:** record upload age (or at least the upload year) where it is accessible, and look for recent breakouts from smaller channels, using free sources only.
+- **First candidates suggested for the owner's choice:** David's rejection before the battle (1 Sam 17:28–33) and Jesus touching the excluded man (Mark 1:40–42; Lev 13:45–46). This is not production or spend approval.
