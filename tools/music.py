@@ -25,6 +25,9 @@ CUES = [  # scene where cue begins -> mood
     ("psalm", "reflect"), ("garden", "tense"), ("meaning", "reflect"), ("widow", "story"), ("spirit", "reflect"),
     # ep005 (doubt); scene names not used by other episodes
     ("phone", "night"), ("thomas", "story"), ("upperroom", "warm"), ("healed", "warm"),
+    # race001 (bar chart race; scene names unique to it)
+    ("rhook", "story"), ("rgen", "story"), ("rlaw", "story"), ("rkings", "warm"), ("rquiet", "reflect"), ("rgospel", "warm"),
+    ("rletters", "story"), ("rend", "reflect"),
     # Short
     ("hook", "night"), ("smath", "story"), ("sfree", "warm"), ("sgrab", "tense"), ("scontrast", "reflect"), ("send", "warm"),
 ]

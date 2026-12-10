@@ -211,6 +211,15 @@ def versen2_events(T):
     return ev
 
 
+def race_events(T):
+    # race001 bar chart race: a soft chime at 0:00 (hook), a light whoosh + high chime on each narrated overtake
+    # ("race_sfx" in the timings copy written by episodes/race001/build_race.py), kept clear of the first word.
+    ev = [(0.3, chime(660), 0.45)]
+    for e in T.get("race_sfx", []):
+        ev.append((e["t"] - 0.35, whoosh(0.5), 0.3)); ev.append((e["t"], chime(988), 0.35))
+    return ev
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")

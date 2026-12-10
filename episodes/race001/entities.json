@@ -1,0 +1,226 @@
+{
+ "_note": "race001 entity style: colour follows the person (never the rank); emblem = simple code-drawn symbol, else the initial. Kings: crown; Jesus: cross; Moses: tablets; Jacob: stairway (Gen 28:12); Abraham/Abram: star (Gen 15:5); Joseph: sheaf (Gen 37:7); Aaron: budding staff (Num 17:8); Joshua: ram's horn; Peter: key (Mat 16:19); Paul, Samuel, Jeremiah: scroll; Noah: ark; Adam, Eve: leaf.",
+ "entities": {
+  "David": {
+   "color": "#f2c14e",
+   "emblem": "crown"
+  },
+  "Jesus": {
+   "color": "#f6ecd6",
+   "emblem": "cross"
+  },
+  "Moses": {
+   "color": "#d9774a",
+   "emblem": "tablets"
+  },
+  "Saul": {
+   "color": "#6f9fd8",
+   "emblem": "crown"
+  },
+  "Jacob": {
+   "color": "#5fbf9a",
+   "emblem": "stairs"
+  },
+  "Aaron": {
+   "color": "#b38ad8",
+   "emblem": "staff"
+  },
+  "Solomon": {
+   "color": "#e8a25a",
+   "emblem": "crown"
+  },
+  "Abraham": {
+   "color": "#4fb0c6",
+   "emblem": "star"
+  },
+  "Abram": {
+   "color": "#8fd3e0",
+   "emblem": "star"
+  },
+  "Joseph": {
+   "color": "#e07d96",
+   "emblem": "sheaf"
+  },
+  "Joshua": {
+   "color": "#a5c96a",
+   "emblem": "horn"
+  },
+  "Peter": {
+   "color": "#8c98f0",
+   "emblem": "key"
+  },
+  "Paul": {
+   "color": "#e8a8cf",
+   "emblem": "scroll"
+  },
+  "Isaac": {
+   "color": "#d8c07a"
+  },
+  "Esau": {
+   "color": "#c07a52"
+  },
+  "Laban": {
+   "color": "#a8a47c"
+  },
+  "Rachel": {
+   "color": "#f0b3a0"
+  },
+  "Leah": {
+   "color": "#c99ad0"
+  },
+  "Rebekah": {
+   "color": "#7fcfb6"
+  },
+  "Sarah": {
+   "color": "#f0c9a0"
+  },
+  "Sarai": {
+   "color": "#f5dcc0"
+  },
+  "Lot": {
+   "color": "#9fb0c8"
+  },
+  "Noah": {
+   "color": "#7ab8e8",
+   "emblem": "ark"
+  },
+  "Adam": {
+   "color": "#9cc97a",
+   "emblem": "leaf"
+  },
+  "Eve": {
+   "color": "#e3a0b8",
+   "emblem": "leaf"
+  },
+  "Cain": {
+   "color": "#c47a6a"
+  },
+  "Abel": {
+   "color": "#d8d08a"
+  },
+  "Seth": {
+   "color": "#a0a0d0"
+  },
+  "Enoch": {
+   "color": "#90c0b0"
+  },
+  "Balaam": {
+   "color": "#c09a88"
+  },
+  "Eleazar": {
+   "color": "#a8c0a8"
+  },
+  "Samuel": {
+   "color": "#a890d8",
+   "emblem": "scroll"
+  },
+  "Joab": {
+   "color": "#c8a878"
+  },
+  "Absalom": {
+   "color": "#d88aa8"
+  },
+  "Jonathan": {
+   "color": "#78c0b8"
+  },
+  "Hezekiah": {
+   "color": "#e0c060",
+   "emblem": "crown"
+  },
+  "Jeremiah": {
+   "color": "#98a8e0",
+   "emblem": "scroll"
+  }
+ },
+ "tie_order": [
+  "David",
+  "Jesus",
+  "Moses",
+  "Saul",
+  "Jacob",
+  "Aaron",
+  "Solomon",
+  "Abraham",
+  "Joseph",
+  "Joshua",
+  "Peter",
+  "Paul",
+  "Jeremiah",
+  "Joab",
+  "Samuel",
+  "John",
+  "Isaac",
+  "Hezekiah",
+  "Jonathan",
+  "Absalom",
+  "Jeroboam",
+  "Esau",
+  "Elijah",
+  "Ahab",
+  "Nebuchadnezzar",
+  "Daniel",
+  "Simon",
+  "Eleazar",
+  "Abram",
+  "Balaam",
+  "Abner",
+  "Zedekiah",
+  "Elisha",
+  "Mordecai",
+  "Jehu",
+  "Job",
+  "Noah",
+  "Laban",
+  "Pilate",
+  "Josiah",
+  "Esther",
+  "Mary",
+  "Isaiah",
+  "Haman",
+  "Rehoboam",
+  "Rachel",
+  "Nathan",
+  "Herod",
+  "Sarah",
+  "James",
+  "Gideon",
+  "Samson",
+  "Lot",
+  "Korah",
+  "Caleb",
+  "Leah",
+  "Eli",
+  "Philip",
+  "Jonah",
+  "Rebekah",
+  "Judas",
+  "Boaz",
+  "Barnabas",
+  "Phinehas",
+  "Ezra",
+  "Zerubbabel",
+  "Timothy",
+  "Jezebel",
+  "Cain",
+  "Naomi",
+  "Adam",
+  "Sarai",
+  "Abel",
+  "Miriam",
+  "Lazarus",
+  "Enoch",
+  "Ruth",
+  "Andrew",
+  "Martha",
+  "Silas",
+  "Bathsheba",
+  "Thomas",
+  "Deborah",
+  "Seth",
+  "Nehemiah",
+  "Stephen",
+  "Matthew",
+  "Eve",
+  "Ezekiel"
+ ]
+}
