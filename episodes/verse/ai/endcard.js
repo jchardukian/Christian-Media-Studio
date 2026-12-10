@@ -8,6 +8,17 @@ const W = 1080, H = 1920;
 // ENDCARD_ALPHA=1 (opt-in, v007/v008): no background, transparent PNG frames -> out/endcard_v00N_alpha.mov; finish.sh lays it
 // over the live, blurred and darkened end of the track instead of a frozen frame.
 const ALPHA = process.env.ENDCARD_ALPHA === '1';
+// Opt-in per-Short end card text (v012 2026-12-10): an "endcard" block in episodes/verse/v0NN.json, e.g.
+// {"kicker": "ELIJAH & ELISHA · 1 of 3", "lines": ["Part 2:", "a general, a river,", "and seven dips"], "follow": "Follow for more"}
+// (first line cream, the rest gold, then the follow line), so the card matches the Short's own last spoken line. Without the
+// block the card is unchanged ("VERSE IN CONTEXT" / "Follow for more verses in context").
+const SJ = path.join(R, 'episodes/verse', `v${N.padStart(3, '0')}.json`);
+const EC = (fs.existsSync(SJ) && JSON.parse(fs.readFileSync(SJ, 'utf8')).endcard) || null;
+const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const KICK = EC && EC.kicker ? esc(EC.kicker) : 'VERSE IN CONTEXT';
+const H1 = EC ? EC.lines.map((l, i) => i ? `<span>${esc(l)}</span>` : esc(l)).join('<br>') : 'Follow for more<br><span>verses in context</span>';
+const H1CSS = EC ? `font-size:${EC.size || (EC.lines.length > 2 ? 92 : 104)}px;top:${EC.lines.length > 2 ? 700 : 760}px` : '';
+const FOLLOW = EC && EC.follow ? `<div class="f">${esc(EC.follow)}</div>` : '';
 const F = n => 'file://' + path.join(R, 'assets/fonts', n);
 const html = `<html><head><meta charset="utf-8"><style>
 @font-face{font-family:N;src:url("${F('Nunito[wght].ttf')}")} @font-face{font-family:Fr;src:url("${F('Fraunces[SOFT,WONK,opsz,wght].ttf')}")}
@@ -17,11 +28,12 @@ body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:${ALPHA ? 't
 .pill{position:absolute;top:258px;left:50%;transform:translateX(-50%);padding:0 38px;height:76px;line-height:76px;border-radius:38px;background:rgba(11,16,34,.74);border:3px solid #f2c14e;box-sizing:border-box;font:700 46px Fr;color:#fbf3e4;white-space:nowrap}
 h1{position:absolute;top:760px;width:100%;text-align:center;margin:0;font:800 104px/1.08 Fr;color:#fbf3e4;text-shadow:0 4px 18px rgba(0,0,0,.6);animation:up .8s .2s ease both}
 h1 span{color:#f2c14e}
-p{position:absolute;top:1130px;width:100%;text-align:center;margin:0;font:800 46px N;letter-spacing:2px;color:rgba(251,243,228,.85);text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .9s ease both}
+h1.ec{${H1CSS}} .f{position:absolute;top:1060px;width:100%;text-align:center;font:800 64px N;color:#fbf3e4;text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .6s ease both}
+p{position:absolute;top:${FOLLOW ? 1190 : 1130}px;width:100%;text-align:center;margin:0;font:800 46px N;letter-spacing:2px;color:rgba(251,243,228,.85);text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .9s ease both}
 @keyframes drift{from{transform:scale(1.0)}to{transform:scale(1.08)}} @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 </style></head><body>${ALPHA ? '' : '<div class="bg"></div>'}
-<div class="k">VERSE IN CONTEXT</div><div class="pill">${REF}</div>
-<h1>Follow for more<br><span>verses in context</span></h1>
+<div class="k">${KICK}</div><div class="pill">${REF}</div>
+<h1${EC ? ' class="ec"' : ''}>${H1}</h1>${FOLLOW}
 <p>The Bible, Lived</p></body></html>`;
 (async () => {
   const f = path.join(__dirname, 'out', `_end_v${N.padStart(3, '0')}.html`); fs.writeFileSync(f, html);

@@ -1,0 +1,1 @@
+../ai/finish.sh

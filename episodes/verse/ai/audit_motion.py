@@ -21,7 +21,15 @@ def audit_edit(n):
     pl = bt.edit_plan(n); bad = []; T = json.load(open(bt.B / f'v{int(n):03d}_narration_timings.json'))
     OFF = T['beats'][-1]['start'] - 0.35; used = {}
     print(f'== v{int(n):03d} (forward-only edit): {pl[-1][2]:.2f} s, {len({e[0] for e in pl})} clips, {sum(not e[5] for e in pl)} shots')
+    import re as _re                                              # Shorts whose end card is blurred over the live track
+    LIVE = (_re.search(r'LIVE_END=\$\{LIVE_END-"([^"]*)"\}', (bt.HERE / 'finish.sh').read_text()) or [None, ''])[1].split()
+    holds = []
     for i, (cid, t0, t1, cin, sp, cont) in enumerate(pl):
+        if sp == 0:                                               # opt-in end-card hold (2026-12-10): only under the blurred end card
+            print(f'    {t0:6.2f}-{t1:6.2f} hold  {cid} last frame, under the blurred end card')
+            if not (i == len(pl) - 1 and cont and t0 >= OFF - 0.01 and str(int(n)) in LIVE and t1 - t0 <= 3.0 + 1e-6):
+                bad.append(f'{cid} @ {t0:.2f}: hold allowed only as the last entry, under the blurred live end card, at most 3 s')
+            holds.append((t0, t1)); continue
         clip = bt.src(cid)[1]; cl = bt.dur(clip) if clip.exists() else (10.04 if bt.byid[cid][2] == 'clip10' else 5.0417)
         c1 = cin + (t1 - t0) * sp
         cl = min(cl, getattr(bt.shots, 'USABLE', {}).get(cid, cl))   # QC limit (a flaw later in the clip)
@@ -42,19 +50,22 @@ def audit_edit(n):
         cut = np.zeros(nf, int)                                   # which edit entry each frame belongs to
         for i, e in enumerate(pl): cut[round(e[1] * 30):] = i
         d = np.abs(np.diff(F, axis=0)).mean((1, 2)); still, run0, worst = 0, None, 0.0
+        inhold = lambda k: any(round(a * 30) - 1 <= k < round(b * 30) for a, b in holds)
         for k, v in enumerate(d):                                 # frozen: consecutive frame differences ~0
-            if v < 0.08: run0 = k if run0 is None else run0
+            if v < 0.08 and not inhold(k): run0 = k if run0 is None else run0
             else:
                 if run0 is not None and (k - run0) / 30 >= 0.3: bad.append(f'frozen {run0/30:.2f}-{k/30:.2f} s'); still += 1
                 run0 = None
         rep = 0                                                   # a frame that repeats any earlier frame (>= 10 frames back)
         for k in range(12, nf):                                   # much more closely than the frame 10 back: a reversed, looped
+            if inhold(k): continue                                 # the opt-in end-card hold (checked above)
             m = np.abs(F[max(0, k - 400):k - 9] - F[k]).mean((1, 2)).min()   # or re-used segment. Calibrated 2026-12-09: forward
             r10 = np.abs(F[k - 10] - F[k]).mean()                 # clips score 1.0; ping-pong 0.03, re-use 0.003, v004/v006 flagged
             if m < 0.6 and m < 0.3 * r10:
                 rep += 1
                 if rep <= 3: bad.append(f'frame {k/30:.2f} s repeats an earlier frame (reversed, looped or re-used footage)')
-        print(f'  track frames {nf} ({nf/30:.2f} s): frozen runs >= 0.3 s: {still}; repeated frames: {rep}; min frame-to-frame change {d.min():.2f}')
+        print(f'  track frames {nf} ({nf/30:.2f} s): frozen runs >= 0.3 s: {still}; repeated frames: {rep}; min frame-to-frame change {d.min():.2f}'
+              + (f'; end-card hold {sum(b - a for a, b in holds):.2f} s (allowed, under the blurred end card)' if holds else ''))
     else: print('  (no built track yet: frame checks skipped)')
     print(f'  stills in first 10 s: none (every entry is a clip); violations: {len(bad)}'); [print('   !', b) for b in bad]
     return len(bad)

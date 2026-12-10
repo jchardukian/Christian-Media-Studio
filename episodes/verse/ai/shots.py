@@ -172,7 +172,11 @@ REFNOTE = {'raw/g3_inset': '', 'g3': "David (and Eliab, wherever he appears) loo
            'm1': "Jesus looks exactly like the man walking in front in the {w} reference picture (same face, hair, beard, cream robe, terracotta mantle). ",
            'm3': "The man with leprosy looks exactly like the man walking alone in the {w} reference picture (same face, beard, hair, torn cloak). ",
            'j3': "Caleb (ochre-yellow mantle) and Joshua (dark blue mantle) have the same faces, beards and clothes as the two men in the {w} reference picture. ",
-           'x2': "Moses looks exactly like the old shepherd in the {w} reference picture (same face, white-grey beard and hair, dark brown cloak). "}
+           'x2': "Moses looks exactly like the old shepherd in the {w} reference picture (same face, white-grey beard and hair, dark brown cloak). ",
+           'w1': "The eldest wise man looks exactly like the old traveller in the {w} reference picture (same face, long grey beard, deep blue gold-edged coat, dark-red felt cap). ",
+           'w2': "The elderly scribe with the scroll looks exactly like the scholar in the {w} reference picture (same face, white beard, cream robe and fringed cream mantle). ",
+           'r1': "Elijah looks exactly like the prophet in the {w} reference picture (same face, long wild dark-grey hair and rough beard, coarse dark-brown hair-cloth mantle); he carries no staff. ",
+           'r4': "The angel looks exactly like the tall calm man in the plain off-white linen robe in the {w} reference picture (same face and robe; no wings, no halo, no glow). "}
 def _story2(n, refs, pre0={}):
     d = _json.loads((ROOT / f'episodes/verse/v{int(n):03d}.json').read_text()); out = []
     for s in d['shots']:
@@ -218,5 +222,37 @@ EDIT = {
 # "Decades later, both did"); x2 = Moses. God is never depicted: the bush is plain steady flame; in x4 (the snake) no staff.
 V9 = _story2(9, {'j1': ['j3.png'], 'j5': ['j3.png'], 'j6': ['j3.png'], 'j7': ['j3.png']})                         # Numbers 13-14
 V10 = _story2(10, {s: ['x2.png'] for s in ('x1', 'x4', 'x5', 'x6', 'x7')})                                         # Exodus 3-4
+# ---- v011 (Matthew 2, Christmas) and v012 (1 Kings 19, Elijah & Elisha 1 of 3), 2026-12-10, built exactly as v007-v010.
+# 8 clips each (seven 5 s + one 10 s). References: w1 = the eldest wise man, w2 = the scribe; r1 = Elijah (copied to
+# img/R_elijah.png for the later parts), r4 = the angel (plain man, off-white linen robe, no wings, halo or glow). God is never
+# depicted (the Carmel fire is plain flame). Elijah never carries a staff (Elisha's marker).
+# Retakes 2026-12-10 (pictures only): w1 take 1 came back as a hooded local elder in a striped shawl, not an eastern traveller;
+# w2 take 1 put a blue-striped (modern tallit) shawl on the scribe (review #8 asks for a plain fringed mantle) -> edited from
+# take 1; r1 take 1 came back as a landscape inset between blank bands -> re-made with a stronger full-frame portrait clause.
+REFNOTE['raw/w2_take1'] = ''
+_W1 = ("He is clearly a foreign traveller from Persia, not a local: his head is uncovered except for a soft rounded dark-red "
+       "felt cap; he wears a deep blue travelling coat with a gold-embroidered edge, open at the neck over a saffron tunic; no hood, "
+       "no shawl, no stripes. ")
+_W2 = ("Edit the reference picture: keep everything identical (the same man, face, pose, room, scroll, lamp and table) but make "
+       "his shawl a plain undyed cream wool mantle with no stripes at all and no blue anywhere, only small white knotted fringes "
+       "(tzitzit) at its corners. ")
+_PLAIN = " The scribes' mantles are plain undyed cream wool with no stripes and no blue, small white fringes at the corners."
+_R1 = ("Vertical close-up portrait photograph: his head and shoulders fill the whole tall frame from top to bottom, the broom "
+       "branches above him and his dark-brown mantle below; no landscape band, no inset picture. ")
+V11 = _story2(11, {'w2': ['raw/w2_take1.png'], 'w3': ['w1.png'], 'w4': ['w1.png'], 'w5': ['w2.png'], 'w7': ['w1.png'], 'w8': ['w1.png']},
+              {'w1': _W1, 'w2': _W2, 'w3': _W1, 'w7': _W1, 'w8': _W1})                                                    # Matthew 2:1-12
+V11 = [s if s[0] != 'w5' else s[:4] + (s[4] + _PLAIN,) + s[5:] for s in V11]
+# r1 take 2 (full frame) had a pasted cloth band with a hard seam across the lower third, and the young dark-haired look read
+# like a stock Jesus figure; take 3 edits take 2 (same man) into an older, greyer, wilder Elijah in a tight close-up.
+REFNOTE['raw/r1_take2_seam'] = ''
+_R1 = ("Edit the reference picture into a tight head-and-shoulders close-up of the same man under the same flowering broom bush "
+       "(crop away his legs and the cloth over them; no seams, no bands): make him clearly older, in his late fifties, a gaunt, "
+       "deeply lined, sun-weathered face, his long wild windblown hair dark grey heavily streaked with grey, a rough unkempt "
+       "grey-streaked beard; the same coarse dark-brown hair-cloth mantle over his shoulders. ")
+V12 = _story2(12, {'r1': ['raw/r1_take2_seam.png'], 'r2': ['r1.png'], 'r3': ['r1.png'], 'r4': ['r1.png'], 'r5': ['r1.png', 'r4.png'], 'r6': ['r1.png'],
+                   'r7': ['r1.png', 'r4.png'], 'r8': ['r1.png']}, {'r1': _R1})                                                       # 1 Kings 19:1-8
+# $0 picture fixes 2026-12-10 (no retake money left): w5 and r5 came back as a sharp band (an inset) between blurred bands;
+# both are cropped to 9:16 from the sharp band and upscaled (w5: x 230-662, y 304-1072; r5: x 220-546, y 398-977 of the 768x1376
+# originals in img/raw/*_take1_inset.png) before animating.
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12}

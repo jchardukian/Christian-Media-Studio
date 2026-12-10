@@ -16,7 +16,9 @@
   const beat = id => beats.find(b => b.id === id);
   // a card named by its script ref (src: '1SA 17:28') shows the script's display_text (the WEB excerpt plus the "…" where
   // it starts or ends mid-verse), else its text; cards that give their own text (v001-v006) are unchanged
-  const scriptCard = ref => { for (const b of beats) for (const c of (b.cards || [])) if (c.ref === ref) return c; throw new Error('no card ' + ref); };
+  // opt-in (v012 2026-12-10): 'REF#k' names the k-th script card with that ref (two 1KI 19:5 labels); plain refs are unchanged
+  const scriptCard = ref => { const [r, k] = ref.split('#'); let i = 0;
+    for (const b of beats) for (const c of (b.cards || [])) if (c.ref === r && ++i === (+k || 1)) return c; throw new Error('no card ' + ref); };
   const cardText = c => c.text || (sc => sc.display_text || sc.text)(scriptCard(c.src));
 
   window.VERSE_SHORT = function (cfg) {
@@ -28,7 +30,8 @@
     const TAG_Y = 296;                                           // pill centre; kicker baseline at 246 -> tag spans ~226-334
     const tag = g(tagL);
     const kick = el('text', { x: 540, y: 246, 'text-anchor': 'middle', 'font-family': 'Nunito', 'font-weight': 900, 'font-size': 34,
-      'letter-spacing': 7, fill: GOLD, 'paint-order': 'stroke', stroke: 'rgba(11,16,34,0.55)', 'stroke-width': 6, 'stroke-linejoin': 'round', text: 'VERSE IN CONTEXT' }, tag);
+      'letter-spacing': 7, fill: GOLD, 'paint-order': 'stroke', stroke: 'rgba(11,16,34,0.55)', 'stroke-width': 6, 'stroke-linejoin': 'round', text: cfg.kicker || 'VERSE IN CONTEXT' }, tag);
+    // cfg.kicker (opt-in, v012 2026-12-10): a series marker (e.g. 'ELIJAH & ELISHA · 1 of 3') in place of the default kicker
     const pf = '700 46px Fraunces', pw = S.measure(cfg.ref, pf) + 76;
     const pill = g(tag);
     el('rect', { x: -pw / 2, y: -38, width: pw, height: 76, rx: 38, fill: 'rgba(11,16,34,0.74)', stroke: GOLD, 'stroke-width': 3, filter: 'url(#softShadow)' }, pill);

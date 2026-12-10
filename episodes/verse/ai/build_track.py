@@ -97,6 +97,12 @@ def build_edit(n):
         parts = []
         for j, (cid, t0, t1, cin, sp, cont) in enumerate(g):
             nf = round(t1 * FPS) - round(t0 * FPS); clip = src(cid)[1]; part = tmp / f'v{n}_e{gi}_{j}.mp4'
+            if sp == 0:              # opt-in end-card hold (v012/v013 2026-12-10): repeat the previous segment's last frame;
+                # audit_motion.py allows it only as the last entry, under the blurred live end card (LIVE_END), at most 3 s
+                assert cont and j and parts, 'a hold must continue the previous segment of the same shot'
+                run('ffmpeg', '-v', 'error', '-y', '-sseof', '-0.2', '-i', parts[-1], '-update', '1', '-frames:v', 1, tmp / f'v{n}_e{gi}_{j}_last.png')
+                run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', tmp / f'v{n}_e{gi}_{j}_last.png', '-vf', f'fps={FPS},setsar=1', '-frames:v', nf, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', part)
+                print(f'  {cid:4} {t0:6.2f}-{t1:6.2f}  hold of the last frame under the end card', flush=True); parts.append(part); continue
             tf = f'setpts=(PTS-STARTPTS)/{sp},framerate=fps={FPS}' if sp != 1 else f'setpts=PTS-STARTPTS,fps={FPS}'
             run('ffmpeg', '-v', 'error', '-y', '-ss', f'{cin:.3f}', '-i', clip, '-vf', f'{tf},{vf0}', '-frames:v', nf, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', part)
             got = int(subprocess.check_output(['ffprobe', '-v', 'error', '-count_frames', '-select_streams', 'v', '-show_entries', 'stream=nb_read_frames', '-of', 'csv=p=0', str(part)]))
