@@ -39,7 +39,8 @@ def audit_edit(n):
         if c1 > cl + 0.005: bad.append(f'{cid} @ {t0:.2f}: needs clip up to {c1:.3f} s, clip is {cl:.3f} s (would freeze)')
         for a, b in used.get(cid, []):
             if cin < b - 0.005 and a < c1 - 0.005: bad.append(f'{cid} @ {t0:.2f}: re-uses clip footage {max(a, cin):.2f}-{min(b, c1):.2f} s (loop)')
-        if i and pl[i - 1][0] == cid and not (cont and abs(pl[i - 1][3] + (pl[i - 1][2] - pl[i - 1][1]) * pl[i - 1][4] - cin) < 0.01):
+        if i and pl[i - 1][4] == 0: bad.append(f'{cid} @ {t0:.2f}: footage after a hold (a hold must be the last entry)')
+        elif i and pl[i - 1][0] == cid and not (cont and abs(pl[i - 1][3] + (pl[i - 1][2] - pl[i - 1][1]) * pl[i - 1][4] - cin) < 0.01):
             bad.append(f'{cid} @ {t0:.2f}: same clip back to back')
         used.setdefault(cid, []).append((cin, c1))
     if len(used) > 9: bad.append(f'{len(used)} distinct clips (max 9)')

@@ -250,3 +250,10 @@ Checked on 2026-12-08 before sending to the owner.
 **Spend:** $4.72 of the $5.00 approved (17 pictures × $0.08 = $1.36, including 5 QC retakes; 16 clips × $0.21 = $3.36, including 4 QC retakes, the last the d3 retake). Ledger: `ai/ledger.json`, $7.99 of the $8.27 cap; $0.28 left.
 
 **Honest comparison with v001–v003:** v006 is at least as strong as v001–v003 (the clearest surprise and the best hook contrast). v005 matches them; its weak spot is a long 14 s on the bread-kneading shot at the end (ping-ponged twice). v004 matches them in script and format. Its verse shot (d3) was first a 2.3 s loop ping-ponged under the 18:20 card (the rest of that clip had a third arm); after the $0.21 retake it plays a clean 5 s clip with one gentle reversal, so it is no longer the least lively shot of the batch.
+
+# v011–v014 (Christmas + Elijah & Elisha series): scheduling pre-approved
+**Owner, 2026-12-10:** "I approve for you to schedule them once they're done." This covers v011–v014 once each has passed full QC.
+- Nothing is scheduled past Jan 9 (the weekly-review rule).
+- v011 posts Dec 18–24, not Dec 21.
+- v012 ("asked to die") does not post Dec 24–25.
+- The series runs in text order: v012 Elijah, then v014 Naaman, then v013 the ax head.

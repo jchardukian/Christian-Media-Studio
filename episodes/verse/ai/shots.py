@@ -201,7 +201,9 @@ V8 = _story2(8, {'m2': ['m1.png', 'm3.png'], 'm4': ['m3.png'], 'm5': ['m1.png', 
 # in one line" (cut to g4's turn on "then", 20.00 s). audit_motion.py enforces USABLE.
 USABLE = {'g4': 3.40,
           'x4': 3.00,   # QC 2026-12-09: a staff appears in Moses' hand from frame 75 (3.13 s); the snake shot must have no staff
-          'x3': 4.40}   # QC 2026-12-09: from ~4.4 s the flame spreads over the whole bush (reads as a flare-up); steady before
+          'x3': 4.40,   # QC 2026-12-09: from ~4.4 s the flame spreads over the whole bush (reads as a flare-up); steady before
+          'w5': 3.70,   # QC 2026-12-10: after ~3.8 s the scribe climbs the steps with a twisted leg; used only to 3.70 s
+          'r7': 5.20}   # QC 2026-12-10: from ~5.4 s a second body in a light robe appears lying where Elijah slept; used to 5.20 s
 EDIT = {
  '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
        (15.58, 'g5', 0.00, 1.0), (20.00, 'g4', 1.72, 0.96), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
@@ -216,6 +218,16 @@ EDIT = {
  '8': [(0.00, 'm1', 0.00, 1.0), (3.18, 'm2', 0.00, 1.0), (5.94, 'm3', 0.00, 1.0), (10.24, 'm4', 0.00, 1.0),
        (14.68, 'm5', 0.00, 0.958), (19.94, 'm1', 3.18, 0.98), (21.80, 'm6', 0.00, 1.0), (26.84, 'm7', 0.00, 0.90),
        (32.42, 'm2', 2.76, 0.98), (34.70, 'm8', 0.00, 1.0), (37.29, 'm8', 2.59, 0.60, True)],
+
+ # v011/v012 (2026-12-10): the last clip plays at 1.0x until the end card; only the tail under the blurred end card is slower
+ # (cont=True) and, opt-in, may end in a hold of its last frame (speed 0: under the blurred live end card only, <= 3 s; the
+ # audit enforces both). v012: r7 is cut at 5.20 s (USABLE), so r8 tails at 0.5x and then holds 2.4 s under the end card.
+ '11': [(0.00, 'w1', 0.00, 1.0), (4.65, 'w2', 0.00, 1.0), (9.69, 'w3', 0.00, 1.0), (14.73, 'w4', 0.00, 1.0),
+        (17.37, 'w5', 0.00, 1.0), (20.97, 'w6', 0.00, 1.0), (26.00, 'w4', 2.64, 0.98), (28.40, 'w7', 0.00, 1.0),
+        (33.44, 'w8', 0.00, 1.0), (40.90, 'w8', 7.46, 0.77, True)],
+ '12': [(0.00, 'r1', 0.00, 1.0), (2.50, 'r2', 0.00, 0.93), (7.90, 'r3', 0.00, 0.97), (13.08, 'r1', 2.50, 0.97),
+        (15.68, 'r4', 0.00, 0.97), (20.86, 'r5', 0.00, 0.97), (23.05, 'r6', 0.00, 0.975), (27.46, 'r7', 0.00, 0.97),
+        (32.82, 'r5', 2.124, 0.92), (35.97, 'r8', 0.00, 1.0), (39.63, 'r8', 3.66, 0.50, True), (42.39, 'r8', None, 0, True)],
 }
 # ---- v009 (Numbers 13-14) and v010 (Exodus 3-4), 2026-12-09, built exactly as v007/v008 (PHOTO, LIVE, forward-only EDIT).
 # 7 clips each (six 5 s + one 10 s). References: j3 = Caleb and Joshua (j7 shows them decades later, aged on purpose:

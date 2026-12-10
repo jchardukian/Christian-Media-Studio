@@ -7,9 +7,9 @@ VERSE_SHORT({
   kicker: 'ELIJAH & ELISHA · 1 of 3',
   hook: { lines: ['Elijah asked', 'to die'], label: true, shrink: 2.9 },
   cards: [
-    { ref: '1 Kings 19:4', src: '1KI 19:4', t0: (w, b) => w(/^It$/, b('q2').sentences[1].start) - 0.3, t1: (w, b) => b('q2').end + 0.35 },
-    { ref: '1 Kings 19:5', src: '1KI 19:5', label: true, t0: (w, b) => w(/^lay$/, b('q3').sentences[1].start) - 0.2, t1: (w, b) => w(/^an$/, b('q3').sentences[1].start) - 0.45 },
-    { ref: '1 Kings 19:5', src: '1KI 19:5#2', label: true, t0: (w, b) => w(/^an$/, b('q3').sentences[1].start) - 0.2, t1: (w, b) => b('q3').end + 0.35 },
-    { ref: '1 Kings 19:7', src: '1KI 19:7', main: true, t0: (w, b) => w(/^Arise$/, b('q4').sentences[2].start) - 0.3, t1: (w, b) => b('q4').end + 0.35 },
+    { ref: '1 Kings 19:4', src: '1KI 19:4', y: 1330, t0: (w, b) => w(/^It$/, b('q2').sentences[1].start) - 0.3, t1: (w, b) => b('q2').end + 0.35 },
+    { ref: '1 Kings 19:5', src: '1KI 19:5', label: true, y: 470, t0: (w, b) => w(/^lay$/, b('q3').sentences[1].start) - 0.2, t1: (w, b) => w(/^an$/, b('q3').sentences[1].start) - 0.45 },
+    { ref: '1 Kings 19:5', src: '1KI 19:5#2', label: true, y: 1060, t0: (w, b) => w(/^an$/, b('q3').sentences[1].start) - 0.2, t1: (w, b) => b('q3').end + 0.35 },
+    { ref: '1 Kings 19:7', src: '1KI 19:7', main: true, y: 560, t0: (w, b) => w(/^Arise$/, b('q4').sentences[2].start) - 0.3, t1: (w, b) => b('q4').end + 0.35 },
   ],
 });
