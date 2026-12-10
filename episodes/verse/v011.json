@@ -1,0 +1,171 @@
+{
+ "episode": "verse-v011",
+ "working_title": "The Scholars Knew the Town. The Strangers Made the Trip",
+ "status": "DRAFT 1 (script only, 2026-12-10): not yet independently reviewed, not approved; nothing narrated, generated or spent. Written for the owner-approved Christmas + Elijah/Elisha set (docs/spend-ledger.md, 2026-12-10: \"yes and yes\").",
+ "format": "story Short (Verse in Context frame), Christmas: docs/research/channel-playbook-2026-12-10.md recommendation 8 (post Dec 18-24); our own angle",
+ "reference_pill": "Matthew 2:1–12",
+ "hook_title": {
+  "lines": [
+   "They had to ask",
+   "for directions"
+  ],
+  "note": "Hook label (white box, top, 0-3 s), 6 words, matching the spoken first line. Spoken hook, not scripture, so no quotation marks."
+ },
+ "beats": [
+  {
+   "id": "p1",
+   "scene": "hook",
+   "text": "Wise men from the east came to Jerusalem asking for directions. The city's scholars knew the answer. Matthew never says they went.",
+   "kind": "commentary"
+  },
+  {
+   "id": "p2",
+   "scene": "question",
+   "text": "Their question: [[MAT 2:2|Where is he who is born King of the Jews? For we saw his star in the east]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 2:2",
+     "text": "Where is he who is born King of the Jews? For we saw his star in the east",
+     "display_text": "Where is he who is born King of the Jews? For we saw his star in the east …",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "scene": "answer",
+   "text": "King Herod asks the chief priests and scribes, and they answer from the prophet: [[MAT 2:5|In Bethlehem of Judea]], [[MAT 2:6|for out of you shall come a governor who shall shepherd my people, Israel.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 2:5",
+     "text": "In Bethlehem of Judea",
+     "display_text": "…In Bethlehem of Judea …",
+     "style": "label"
+    },
+    {
+     "ref": "MAT 2:6",
+     "text": "for out of you shall come a governor who shall shepherd my people, Israel.",
+     "display_text": "…for out of you shall come a governor who shall shepherd my people, Israel.",
+     "ref_note": "Card may add a small second line \"quoting Micah 5:2\" (builder option; not part of the checked text)."
+    }
+   ],
+   "source_note": "\"they answer from the prophet\" summarises Matthew 2:4-5 (\"for this is written through the prophet\"); the prophet is Micah (5:2), named in the description, not in the narration."
+  },
+  {
+   "id": "p4",
+   "scene": "verse",
+   "text": "Bethlehem was about two hours' walk away. The wise men went, and [[MAT 2:10|When they saw the star, they rejoiced with exceedingly great joy.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAT 2:10",
+     "main": true,
+     "text": "When they saw the star, they rejoiced with exceedingly great joy."
+    }
+   ],
+   "source_note": "\"Bethlehem was about two hours' walk away\" is geography, not Matthew's text: Bethlehem lies about 9 km (under 6 miles) south of Jerusalem. \"The wise men went\" summarises 2:9."
+  },
+  {
+   "id": "p5",
+   "scene": "point",
+   "text": "Jerusalem had the right answer. The strangers had the joy. Most of us already know where to find him.",
+   "kind": "commentary"
+  },
+  {
+   "id": "p6",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ],
+ "characters": {
+  "the wise men": "Matthew gives no number and never calls them kings: always shown as a group of four travellers with a few attendants (never exactly three, no crowns), in long, richly dyed Persian-style travelling coats over trousers and soft rounded felt caps, as in early Christian art",
+  "the eldest wise man": "about sixty, deep-set dark eyes, long grey beard, weathered olive-brown face, deep blue travelling coat with a gold-embroidered edge, soft rounded dark-red felt cap (the face for the hook; reference picture w1)",
+  "the scribe": "an elderly Jewish scribe, white beard, kind, intelligent face, cream linen robe and a plain blue-and-white prayer shawl over his shoulders, a scroll in his hands; dignified, never a caricature",
+  "Herod": "King Herod, about seventy, heavy-lidded, clean-shaven with short grey hair, purple and gold robes, a gold diadem band; worried and calculating rather than cartoon-villainous",
+  "Mary": "a young Jewish mother of about eighteen, dark hair under a plain blue-grey head covering, simple wool dress; face shown, gentle",
+  "the young child": "Jesus as a small child (Matthew 2:11 says 'the young child', in a house), sitting on Mary's lap; face may be shown (owner approved 2026-12-09), peaceful"
+ },
+ "period": "Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+ "shots": [
+  {
+   "id": "w1",
+   "kind": "clip",
+   "covers": "HOOK, emotional face close-up: \"Wise men from the east came to Jerusalem asking for directions.\" (est. 0–3.8 s, white hook label 0–3 s); also the reference picture for the eldest wise man",
+   "picture_prompt": "Tight close-up at dusk inside a city gate of Jerusalem, warm oil-lamp light: the eldest wise man (about sixty, deep-set dark eyes, long grey beard, weathered olive-brown face, a deep blue travelling coat with a gold-embroidered edge, a soft rounded dark-red felt cap, no crown) looks up and to the side, searching the street, eyebrows raised in eager hope, lips parted as if about to ask a question; behind him, out of focus, honey-coloured stone walls and the shapes of other travellers. Exactly one face in focus, fully inside the frame. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "The old traveller turns his head slowly, scanning the street, then speaks a short question to someone just off-camera, his brows lifting with hope; the lamp flame flickers on his face; the camera pushes in slightly."
+  },
+  {
+   "id": "w2",
+   "kind": "clip",
+   "covers": "\"The city's scholars knew the answer. Matthew never says they went.\" (est. 3.8–8.0 s: the scroll, he looks up) and, the rest, \"In Bethlehem of Judea\" (est. 20.3–21.4 s, MAT 2:5 label)",
+   "picture_prompt": "Close view in a lamp-lit stone room: the scribe (an elderly Jewish scholar, white beard, kind, intelligent face, cream linen robe, plain blue-and-white prayer shawl over his shoulders) sits at a low wooden table and unrolls a long parchment scroll of handwritten Hebrew columns, one finger resting on a line; shelves of scroll jars behind him. Dignified and respectful, not a caricature. Exactly one person, fully inside the frame. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "The scribe slowly unrolls the scroll a little further and traces a line with his finger, nodding; then he looks up calmly, certain of the answer, and stays seated; the lamp light flickers. No other movement in the room.",
+   "qc_note": "Plan: check the scroll's writing does not form English or garbled Latin letters; trim if it does."
+  },
+  {
+   "id": "w3",
+   "kind": "clip",
+   "covers": "\"Their question: Where is he who is born King of the Jews?\" (est. 8.0–12.4 s, MAT 2:2 label)",
+   "picture_prompt": "Night in a narrow Jerusalem street lit by oil lamps: the wise men (travellers from the east in long, richly dyed Persian-style travelling coats over trousers, soft rounded felt caps, no crowns), four of them, with two attendants, stand in a loose group; one of them, the eldest wise man (about sixty, deep-set dark eyes, long grey beard, weathered olive-brown face, a deep blue travelling coat with a gold-embroidered edge, a soft rounded dark-red felt cap, no crown), leans toward a local man in a plain tunic and gestures as he asks a question; townspeople pause and turn to look at the strangers. Exactly four wise men and two attendants, all fully inside the frame. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "The eldest wise man asks his question with an open-handed gesture; the local man shakes his head, unsure, and glances toward the palace; townspeople whisper to each other; lamp flames flicker."
+  },
+  {
+   "id": "w4",
+   "kind": "clip",
+   "covers": "\"For we saw his star in the east.\" (est. 12.4–15.3 s) and, the rest, \"Bethlehem was about two hours' walk away.\" (est. 26.6–29.2 s)",
+   "picture_prompt": "Night in a wide desert landscape: seen from behind, the wise men (travellers from the east in long, richly dyed Persian-style travelling coats over trousers, soft rounded felt caps, no crowns) and their attendants ride and walk with a few laden pack camels along a ridge, small in the frame, toward the horizon; high above them shines one single bright star, clearly brighter than all the others, with no tail and no beam. Clear air. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "The small caravan moves steadily forward along the ridge away from the camera; cloaks and camel blankets stir in the wind; the single bright star stays still above; the camera rises slowly. No beam, no comet tail, no shooting stars."
+  },
+  {
+   "id": "w5",
+   "kind": "clip",
+   "covers": "\"King Herod asks the chief priests and scribes, and they answer from the prophet:\" (est. 15.3–20.3 s)",
+   "picture_prompt": "A lamp-lit hall in Herod's palace in Jerusalem, marble columns and rich hangings: King Herod (about seventy, heavy-lidded, clean-shaven, short grey hair, purple and gold robes, a gold diadem band) sits forward on his throne, troubled and calculating; before him stand five Jewish chief priests and scribes in linen robes and prayer shawls, one holding a scroll. Dignified, not caricatured. Exactly six people, all fully inside the frame. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "Herod leans forward with a worried frown and asks a question with a sharp gesture; the elderly scribe with the scroll steps forward and answers calmly; the others stand still; lamp flames flicker."
+  },
+  {
+   "id": "w6",
+   "kind": "clip",
+   "covers": "the MAT 2:6 card: \"for out of you shall come a governor who shall shepherd my people, Israel.\" (est. 21.4–26.6 s, dimmed full card)",
+   "picture_prompt": "Evening over the Judean hills: the small hill town of Bethlehem, a cluster of flat-roofed stone houses on a ridge, a few lamps lit in windows, terraced olive groves and a flock of sheep on the slope below; a soft violet sky with the first stars. No people close to the camera. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "The camera glides slowly toward the little town; lamps flicker on in a few windows; the sheep move slowly across the slope; olive leaves stir in the breeze."
+  },
+  {
+   "id": "w7",
+   "kind": "clip",
+   "covers": "\"The wise men went, and When they saw the star, they rejoiced with exceedingly great joy.\" (est. 29.2–34.9 s, MAT 2:10 = THE VERSE)",
+   "picture_prompt": "Night on the road near Bethlehem: three of the wise men (travellers from the east in long, richly dyed Persian-style travelling coats over trousers, soft rounded felt caps, no crowns) walk toward the camera (a fourth just behind them, half hidden), the eldest in front (the eldest wise man (about sixty, deep-set dark eyes, long grey beard, weathered olive-brown face, a deep blue travelling coat with a gold-embroidered edge, a soft rounded dark-red felt cap, no crown)); all of them have just looked up at the sky, their faces lit by soft starlight, mouths beginning to open in wonder. Exactly four wise men. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "The travellers stop walking and look up; their faces break into wide, joyful smiles; the eldest raises one hand toward the sky and laughs with joy; their coats stir in the night breeze. The camera stays at face height."
+  },
+  {
+   "id": "w8",
+   "kind": "clip10",
+   "covers": "10 s clip: \"Jerusalem had the right answer. The strangers had the joy. Most of us already know where to find him.\" and the send line, end card from about 42 s (est. 34.9–44.9 s)",
+   "picture_prompt": "Inside a simple stone house in Bethlehem lit by oil lamps (Matthew 2:11, a house, not a stable): Mary (a young Jewish mother of about eighteen, dark hair under a plain blue-grey head covering, simple wool dress) sits holding the young child Jesus (a small child, no longer a newborn, peaceful) on her lap; in front of them the wise men (travellers from the east in long, richly dyed Persian-style travelling coats over trousers, soft rounded felt caps, no crowns), four of them, kneel and bow low; on the floor before the child lie three gifts: a small open chest of gold, a carved box of frankincense resin and an alabaster jar of myrrh. Exactly two people seated, four kneeling; all fully inside the frame. Herodian Judea, late first century BC: Jerusalem's stone streets and Herod's palace, Bethlehem a small hill town of stone houses; historically plausible clothing; no modern objects.",
+   "clip_prompt": "The wise men bow down slowly until their foreheads nearly touch the floor; Mary smiles softly; the child reaches out a small hand toward the gifts; the lamp flames flicker; the camera pushes in very slowly. Hands and faces stay natural."
+  }
+ ],
+ "publish": {
+  "youtube_title": "The Scholars Knew Where Jesus Would Be Born. Who Actually Went? | Matthew 2 #shorts",
+  "alt_titles": [
+   "The Wise Men Had to Ask for Directions | Matthew 2 #shorts",
+   "The Experts Knew the Town. The Strangers Made the Trip | Matthew 2 #shorts"
+  ],
+  "alt_titles_note": "Main title is a question (playbook rec 1); the first alternative is the statement version for the question-vs-statement test.",
+  "youtube_description": "Wise men from the east arrive in Jerusalem asking, \"Where is he who is born King of the Jews?\" Herod's chief priests and scribes know the answer from the prophet: Bethlehem. Matthew then follows the wise men to Bethlehem and their \"exceedingly great joy\". He records no one from Jerusalem going with them.\n\nRead the context: Matthew 2:1–12 (the question, 2:2; Herod and all Jerusalem troubled, 2:3; the answer from the prophet, 2:4–6, quoting Micah 5:2; the star, 2:9–10; the house, the child with Mary and the gifts, 2:11; the dream, 2:12). Matthew doesn't say how many wise men there were, or that they were kings; he names three gifts: gold, frankincense and myrrh. The scribes simply answered Herod's question, and Matthew doesn't say why no one else went; we don't guess. Bethlehem is about 9 km (under 6 miles) south of Jerusalem.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #WiseMen #Christmas #Matthew2 #VerseInContext",
+  "hashtags": [
+   "#Bible",
+   "#WiseMen",
+   "#Christmas",
+   "#Matthew2",
+   "#VerseInContext"
+  ],
+  "tiktok_caption": "Wise men from the east had to ask for directions. Jerusalem's scholars knew the answer: Bethlehem. Who actually went? Matthew 2 in context. #Bible #WiseMen #Christmas #Matthew2 #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "post_window": "Dec 18–24 (seasonal; playbook rec 8). Slot to be chosen by the posting-time test and the cadence rule."
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. The wise men asked in Jerusalem (2:2); they did not ask Herod in person at first: Herod heard of it (2:3), consulted the chief priests and scribes (2:4) and then met the wise men secretly and sent them to Bethlehem (2:7-8), so the narration says 'came to Jerusalem asking for directions', not 'asked Herod'. The inference about the scholars is kept soft: 'Matthew never says they went' and 'Jerusalem had the right answer', never 'they refused' or 'they didn't care'; the description says Matthew gives no reason. The angle is knowing vs going, aimed at the viewer ('Most of us already know where to find him'), not at Jewish people: Mary, Joseph and Jesus are Jewish, the scribes simply answered a king's question, and Herod is the one who schemes (2:7-8, 2:16, not narrated). The scribes are shown with dignity, never as caricatures. No 'three kings': the wise men are shown as four (Matthew gives no number) with no crowns; three gifts are shown because the text names three. 'The star' is only the star: one bright star, no comet tail, no beam, no astronomy or astrology talk. The visit is in a house (2:11), not the stable or manger; only Mary is with the child, as in 2:11. The child's face may be shown (owner approved). Pack camels are a period-plausible detail, not in the text. 'About two hours' walk' is geography (about 9 km), stated in source_note and description. Herod's massacre (2:16) is not shown or narrated. The close is a statement, not a question to the viewer.",
+ "shot_timing_note": "PLAN (estimated at 2.9 words/s plus 0.15 s between sentences; real cuts come from build/v011_words.json after narration). 8 Kling clips: w1–w7 5 s and w8 10 s (45 s of footage for about 44.9 s, so most shots play at 0.9–1.0x instead of v010's 0.85–0.88x). Every clip plays FORWARD ONLY; w2 and w4 are split across non-adjacent cuts, later part later in the clip. Planned cuts (s): w1 0–3.8 | w2 –8.0 | w3 –12.4 | w4 –15.3 | w5 –20.3 | w2 (rest) –21.4 | w6 –26.6 | w4 (rest) –29.2 | w7 –34.9 | w8 –44.9 (end card from about 42 s over the live, blurred clip). First 10 s: w1, w2, w3, all moving clips, and w1 opens on a moving face close-up (playbook rec 3). Hook label (white box) 0–3 s: 'They had to ask for directions'. Reference picture: w1 (the eldest wise man) is made first and used for w3, w7 and w8. Labels ('style': 'label': MAT 2:2, 2:5) render as small lower-third quote labels; full cards for MAT 2:6 and 2:10 (THE VERSE). Cards: 'display_text' is what the card shows (publish.md '…' convention); 'text' stays the bare WEB excerpt that tools/scripture.py checks. Estimated cost: 8 pictures $0.64 + 7 × $0.21 + 1 × $0.42 = $2.53. Narration: same voice and sound as v004–v010 (owner)."
+}

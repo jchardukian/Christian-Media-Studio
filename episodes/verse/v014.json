@@ -1,0 +1,196 @@
+{
+ "episode": "verse-v014",
+ "working_title": "Healed Because He Listened to People With No Names",
+ "status": "DRAFT 1 (script only, 2026-12-10): not yet independently reviewed, not approved; nothing narrated, generated or spent. Written for the owner-approved Christmas + Elijah/Elisha set (docs/spend-ledger.md, 2026-12-10: \"yes and yes\").",
+ "format": "story Short (Verse in Context frame), mini-series 'Elijah & Elisha' part 3 of 3: playbook recommendation 7 (Naaman is the cluster's biggest hit; the playbook calls it saturated, so the angle and wording are deliberately our own: the unnamed people)",
+ "series": {
+  "name": "Elijah & Elisha",
+  "part": 3,
+  "of": 3,
+  "marker": "Elijah & Elisha · 3 of 3",
+  "note": "Mini-series 'Elijah & Elisha' (v012-v014; playbook rec 7 and the owner's series-counter note). On-screen marker: the top kicker reads 'ELIJAH & ELISHA · N OF 3' in place of 'VERSE IN CONTEXT' for the whole video (reference pill unchanged), and the hook label carries it for the first 3 s. BUILDER: verse_common.js hard-codes the kicker text, so this needs a $0 opt-in kicker override (like the opt-in 'label' cards)."
+ },
+ "reference_pill": "2 Kings 5:1–14",
+ "hook_title": {
+  "lines": [
+   "A general healed",
+   "by listening"
+  ],
+  "series_line": "Elijah & Elisha · 3 of 3",
+  "note": "Hook label (white box, top, 0-3 s), 5 words, summarising the spoken first line; the series line sits small above it in the gold kicker. Spoken hook, not scripture, so no quotation marks."
+ },
+ "beats": [
+  {
+   "id": "u1",
+   "scene": "hook",
+   "text": "A great general was healed because he listened to people this story never names.",
+   "kind": "commentary",
+   "source_note": "'people this story never names': in 2 Kings 5:1-14 the girl, Elisha's messenger and Naaman's servants are unnamed. (Gehazi is named later, from 5:20; the text doesn't say he was the 5:10 messenger.)"
+  },
+  {
+   "id": "u2",
+   "scene": "girl",
+   "text": "Naaman led Syria's army, [[2KI 5:1|but he was a leper.]] A captive Israelite girl told his wife, [[2KI 5:3|I wish that my lord were with the prophet who is in Samaria!]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "2KI 5:1",
+     "text": "but he was a leper.",
+     "display_text": "…but he was a leper.",
+     "style": "label"
+    },
+    {
+     "ref": "2KI 5:3",
+     "text": "I wish that my lord were with the prophet who is in Samaria!",
+     "display_text": "…I wish that my lord were with the prophet who is in Samaria! …",
+     "style": "label"
+    }
+   ],
+   "source_note": "'Naaman led Syria's army' paraphrases 5:1 ('captain of the army of the king of Syria'). 'A captive Israelite girl told his wife' paraphrases 5:2-3."
+  },
+  {
+   "id": "u3",
+   "scene": "messenger",
+   "text": "Elisha didn't even come out. He sent a messenger: [[2KI 5:10|Go and wash in the Jordan seven times]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "2KI 5:10",
+     "text": "Go and wash in the Jordan seven times",
+     "display_text": "…Go and wash in the Jordan seven times …",
+     "style": "label"
+    }
+   ],
+   "source_note": "'Elisha didn't even come out' follows 5:10-11 (he sent a messenger; Naaman says 'I thought, He will surely come out to me'). The king of Israel's letter episode (5:5-8) is left out to stay short."
+  },
+  {
+   "id": "u4",
+   "scene": "servants",
+   "text": "Naaman left in a rage. His servants pleaded, [[2KI 5:13|if the prophet had asked you to do some great thing, wouldn’t you have done it?]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "2KI 5:13",
+     "text": "if the prophet had asked you to do some great thing, wouldn’t you have done it?",
+     "display_text": "…if the prophet had asked you to do some great thing, wouldn’t you have done it? …"
+    }
+   ],
+   "source_note": "'Naaman left in a rage' paraphrases 5:11-12 ('Naaman was angry ... he turned and went away in a rage'). 'His servants pleaded' paraphrases 5:13 ('His servants came near and spoke to him')."
+  },
+  {
+   "id": "u5",
+   "scene": "verse",
+   "text": "So he dipped seven times, and [[2KI 5:14|his flesh was restored like the flesh of a little child, and he was clean.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "2KI 5:14",
+     "main": true,
+     "text": "his flesh was restored like the flesh of a little child, and he was clean.",
+     "display_text": "…his flesh was restored like the flesh of a little child, and he was clean.",
+     "y_hint": "high (about y 560), so his arm and face stay visible"
+    }
+   ],
+   "source_note": "'So he dipped seven times' paraphrases 5:14 ('he went down and dipped himself seven times in the Jordan')."
+  },
+  {
+   "id": "u6",
+   "scene": "point",
+   "text": "A captive girl. A messenger. A few servants. None named. All of them right.",
+   "kind": "commentary"
+  },
+  {
+   "id": "u7",
+   "scene": "send",
+   "text": "Follow for more.",
+   "kind": "commentary"
+  }
+ ],
+ "characters": {
+  "Naaman": "an Aramean general of about forty-five, strong and proud, close-cropped black beard, dark eyes, a bronze scale-armour coat over a deep red tunic, a gold-trimmed cloak; on his left forearm and the back of his left hand only a few faint pale patches of skin, no sores, no wounds, no disfigurement (reference picture z1, made first). After 5:14 the patches are gone.",
+  "the captive girl": "an Israelite girl of about twelve, dark braided hair under a plain head-cloth, a simple undyed servant's dress, earnest brown eyes; unharmed, dignified, no chains (reference picture z3)",
+  "Naaman's wife": "about forty, dark hair under a fine embroidered veil, a rich blue dress, gold earrings",
+  "the messenger": "a young Israelite man in a plain grey wool tunic, short beard, calm; unnamed",
+  "Naaman's servants": "three Aramean men in plain tunics and short cloaks, respectful",
+  "Elisha": "not shown: the point of 5:10-11 is that he doesn't come out. If the owner wants him on screen (5:15, after Naaman's healing), use the v013 reference t2 so he matches.",
+  "series": "Series look (keep identical in v012-v014 and the later long-form): Elijah = long wild dark-grey hair and rough beard ('a hairy man', 2 Kings 1:8), coarse dark-brown hair-cloth mantle, wide leather belt (2 Kings 1:8). Elisha = bald on top (2 Kings 2:23), short dark-grey beard, wearing the same dark-brown mantle (he took up Elijah's mantle, 2 Kings 2:13), grey-blue tunic, plain staff (2 Kings 4:29). Reference pictures: r1 (Elijah, v012) and t2 (Elisha, v013); every picture with either man passes that reference image."
+ },
+ "period": "Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+ "shots": [
+  {
+   "id": "z1",
+   "kind": "clip",
+   "covers": "HOOK, emotional face close-up: \"A great general was healed because he listened to people this story never names.\" (est. 0–5.0 s, hook label 0–3 s); also the reference picture for Naaman (made first)",
+   "picture_prompt": "Tight close-up in warm evening light inside a Damascus courtyard: Naaman (an Aramean general of about forty-five, strong and proud, close-cropped black beard, dark eyes, a bronze scale-armour coat over a deep red tunic, a gold-trimmed cloak; on his left forearm and the back of his left hand only a few faint pale patches of skin, no sores, no wounds, no disfigurement); his proud face is grave and troubled, his eyes lowered toward his left hand, which he holds up near his chest, a faint pale patch visible on the back of it. Not shouting; quiet, private worry. Exactly one person, face and hand fully inside the frame. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "Naaman turns his left hand slowly and looks at the faint pale patch, his jaw tightening; then he lifts his eyes and stares ahead, proud but troubled, and pulls the edge of his cloak over his hand; the camera pushes in slowly. No sores appear; the patches stay faint."
+  },
+  {
+   "id": "z2",
+   "kind": "clip",
+   "covers": "\"Naaman led Syria's army, but he was a leper.\" (est. 5.0–8.1 s, 2KI 5:1 label) and the rest, \"…with the prophet who is in Samaria!\" (est. 13.1–15.1 s, he looks up, listening)",
+   "picture_prompt": "A parade ground outside Damascus in morning light: Naaman (an Aramean general of about forty-five, strong and proud, close-cropped black beard, dark eyes, a bronze scale-armour coat over a deep red tunic, a gold-trimmed cloak; on his left forearm and the back of his left hand only a few faint pale patches of skin, no sores, no wounds, no disfigurement) stands in a two-wheeled war chariot in front of ranks of Aramean soldiers with spears and round shields, reviewing them, his cloak drawn over his left arm. Many soldiers in the background, Naaman fully inside the frame. Clear air, no dust. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "The soldiers raise their spears in salute; Naaman nods to them, stern and proud; then he glances down and tugs his cloak further over his left arm, and looks up and away, thoughtful; banners stir in the wind."
+  },
+  {
+   "id": "z3",
+   "kind": "clip",
+   "covers": "\"A captive Israelite girl told his wife, I wish that my lord were with the prophet who is in Samaria!\" (est. 8.1–13.1 s, 2KI 5:3 label); also the reference picture for the girl",
+   "picture_prompt": "Inside a rich Damascus house, soft window light: the captive girl (an Israelite girl of about twelve, dark braided hair under a plain head-cloth, a simple undyed servant's dress, earnest brown eyes; unharmed, dignified, no chains) kneels beside Naaman's wife (about forty, dark hair under a fine embroidered veil, a rich blue dress, gold earrings), who sits on a cushioned bench; the girl looks up at her and speaks earnestly, one hand open; the wife has turned toward her, listening. Exactly two people, both fully inside the frame. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "The girl speaks earnestly with a small open-handed gesture; Naaman's wife listens, her expression changing from sadness to hope, and she leans closer; the curtain stirs in the breeze."
+  },
+  {
+   "id": "z4",
+   "kind": "clip",
+   "covers": "\"Elisha didn't even come out. He sent a messenger:\" (est. 15.1–18.5 s)",
+   "picture_prompt": "Midday in Samaria: Naaman (an Aramean general of about forty-five, strong and proud, close-cropped black beard, dark eyes, a bronze scale-armour coat over a deep red tunic, a gold-trimmed cloak; on his left forearm and the back of his left hand only a few faint pale patches of skin, no sores, no wounds, no disfigurement) waits in his chariot with horses and a second chariot of attendants at the door of a modest stone house; the wooden door has just opened and the messenger (a young Israelite man in a plain grey wool tunic, short beard, calm) steps out alone toward him. No one else in the doorway. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "The messenger walks calmly up to the chariot and begins to speak; Naaman leans forward, frowning, and glances past him at the empty doorway; the horses shift and toss their heads."
+  },
+  {
+   "id": "z5",
+   "kind": "clip",
+   "covers": "\"Go and wash in the Jordan seven times.\" (est. 18.5–21.6 s, 2KI 5:10 label) and \"Naaman left in a rage.\" (est. 21.6–23.3 s)",
+   "picture_prompt": "Close view at the chariot: Naaman (an Aramean general of about forty-five, strong and proud, close-cropped black beard, dark eyes, a bronze scale-armour coat over a deep red tunic, a gold-trimmed cloak; on his left forearm and the back of his left hand only a few faint pale patches of skin, no sores, no wounds, no disfigurement), in profile and three-quarter view, listens with growing anger, his face flushed, his hand gripping the chariot rail. Exactly one person in focus. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "Naaman's face hardens into anger; he throws up one hand in disgust, turns sharply away and grabs the reins as the chariot begins to wheel around; his cloak swings. No shouting into the camera."
+  },
+  {
+   "id": "z6",
+   "kind": "clip",
+   "covers": "\"His servants pleaded, if the prophet had asked you to do some great thing,\" (est. 23.3–28.6 s, 2KI 5:13 card)",
+   "picture_prompt": "On a dusty road outside Samaria, the chariots halted: Naaman's servants (three Aramean men in plain tunics and short cloaks, respectful) stand beside Naaman's chariot looking up at him respectfully, the nearest one with open hands, pleading; Naaman (an Aramean general of about forty-five, strong and proud, close-cropped black beard, dark eyes, a bronze scale-armour coat over a deep red tunic, a gold-trimmed cloak; on his left forearm and the back of his left hand only a few faint pale patches of skin, no sores, no wounds, no disfigurement) stands in the chariot, still angry, looking away. Exactly four people, all fully inside the frame. Clear air, no dust clouds. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "The servant pleads gently with open hands; the others nod; Naaman slowly turns his head to look at them, and his anger begins to fade into reluctant thought; the horses stand still."
+  },
+  {
+   "id": "z7",
+   "kind": "clip",
+   "covers": "\"…wouldn't you have done it?\" and \"So he dipped seven times,\" (est. 28.6–33.6 s)",
+   "picture_prompt": "The Jordan River on a bright day, a modest green-brown river between reed beds: Naaman (an Aramean general of about forty-five, strong and proud, close-cropped black beard, dark eyes, a bronze scale-armour coat over a deep red tunic, a gold-trimmed cloak; on his left forearm and the back of his left hand only a few faint pale patches of skin, no sores, no wounds, no disfigurement), his armour and cloak left on the bank, wearing only a plain knee-length linen undertunic, stands waist-deep in the water; his servants watch from the bank beside his armour. The pale patches on his forearm are faint. All people fully inside the frame. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "Naaman takes a breath and dips completely under the water, rises, and dips again; the servants on the bank count quietly on their fingers; the river flows gently; reeds sway. No splashing frenzy."
+  },
+  {
+   "id": "z8",
+   "kind": "clip10",
+   "covers": "10 s clip: \"…and his flesh was restored like the flesh of a little child, and he was clean.\" (from est. 33.6 s; 2KI 5:14 = THE VERSE, card high so his arm stays visible), the close and the send line (to est. 45.0 s; end card from about 42.5 s over the live, blurred clip)",
+   "picture_prompt": "Close view in the Jordan: Naaman (the same Aramean general, close-cropped black beard, wet hair, plain linen undertunic, waist-deep in the green-brown water) has just risen from the river and holds up his left forearm and hand in front of his face, staring at them: the skin is now completely clear and smooth, with no patches at all. Exactly one person in focus, two hands. Iron Age Aram (Syria) and Israel, ninth century BC: a wealthy Damascus house, Samaria, the Jordan River; historically plausible Aramean armour and clothing, horses and two-wheeled chariots; no modern objects.",
+   "clip_prompt": "Naaman turns his clear forearm over in disbelief, touches the smooth skin with his other hand, and his stern face breaks into tears of joy and a wide smile; he lifts both hands from the water and laughs; water drips from his beard; the camera pushes in slowly. The skin stays clear; hands stay natural."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Healed Because He Listened to People With No Names | 2 Kings 5 #shorts",
+  "alt_titles": [
+   "Why Did Naaman Almost Walk Away From His Healing? | 2 Kings 5 #shorts",
+   "A Captive Girl, a Messenger and a Few Servants | 2 Kings 5 #shorts"
+  ],
+  "alt_titles_note": "Main title is a statement (the question titles are v011 and v013); the first alternative is the question version. None uses another channel's wording ('Elisha heals Naaman' is the 4.15M Short's title, so we avoid it).",
+  "youtube_description": "Elijah & Elisha, Part 3 of 3.\n\nNaaman commanded Syria's army, but he had leprosy. A captive Israelite girl pointed him to the prophet. Elisha didn't even come out; he sent a messenger: \"Go and wash in the Jordan seven times.\" Naaman left in a rage, until his servants reasoned with him. Then \"his flesh was restored like the flesh of a little child, and he was clean.\" Not one of the people who pointed him the right way is named.\n\nRead the context: 2 Kings 5:1–19 (the girl, 5:2–3; the letter to the king of Israel, 5:5–8; the messenger, 5:10; Naaman's anger, 5:11–12; the servants, 5:13; the healing, 5:14; Naaman's confession, 5:15). Biblical \"leprosy\" covered a range of skin diseases, not only what is called leprosy today.\n\nPart 1: Elijah under the broom tree (1 Kings 19). Part 2: the borrowed ax head (2 Kings 6). Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Naaman #2Kings5 #ElijahAndElisha #VerseInContext",
+  "hashtags": [
+   "#Bible",
+   "#Naaman",
+   "#2Kings5",
+   "#ElijahAndElisha",
+   "#VerseInContext"
+  ],
+  "tiktok_caption": "A great general was healed because he listened to people the story never names. Elijah & Elisha, part 3 of 3. 2 Kings 5 in context. #Bible #Naaman #2Kings5 #ElijahAndElisha #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'People this story never names' is true of 2 Kings 5:1-14 (the girl, the messenger, the servants); the text doesn't say the messenger was Gehazi. 'Healed because he listened' is our framing of 5:13-14 (he went down after his servants spoke); the healing itself is 'according to the saying of the man of God' (5:14), so the narration doesn't credit the servants with the healing, only with being right. 'Elisha didn't even come out' follows 5:10-11. The letter to the king of Israel (5:5-8) is left out (description). Leprosy depiction: only a few faint pale patches on Naaman's forearm and hand, no sores, wounds or disfigurement, never played for disgust; 'leper' appears only inside the WEB quote (5:1), and the description notes that biblical 'leprosy' covered several skin diseases. The captive girl is a child: shown unharmed and dignified, never in chains or distress. Modesty: Naaman bathes in a linen undertunic. Originality: Naaman is the cluster's biggest hit (Verse And Vibes, 4.15M, plain title 'Elisha heals Naaman', opening on a shouting Naaman); our hook, angle (the unnamed people), title and first frame (quiet worry, not shouting) are our own. God and Elisha are not depicted. The close is a list-statement, not a question to the viewer.",
+ "shot_timing_note": "PLAN (estimated at 2.9 words/s plus 0.15 s between sentences; real cuts come from build/v014_words.json). 8 Kling clips: z1–z7 5 s and z8 10 s. Every clip plays FORWARD ONLY; z2 is split across non-adjacent cuts, the later part later in the clip. Planned cuts (s): z1 0–5.0 | z2 –8.1 | z3 –13.1 | z2 (rest) –15.1 | z4 –18.5 | z5 –23.3 | z6 –28.6 | z7 –33.6 | z8 –45.0 (end card from about 42.5 s over the live, blurred clip). First 10 s: z1, z2, z3, all moving; the opening is Naaman's face in close-up (playbook rec 3), quiet worry rather than the shouting face other Naaman Shorts open on. Hook label 0–3 s: 'A general healed by listening', with the series marker above. SERIES MARKER and END CARD overrides as in v012. Reference pictures: z1 (Naaman) and z3 (the girl) are made first; z1 is passed to z2 and z4–z8. Labels: 2KI 5:1, 5:3, 5:10; full cards for 2KI 5:13 and 5:14 (THE VERSE, placed high, about y 560, so the healed arm stays visible). Optional $0 callback if the cut allows: 'A messenger.' over the unused tail of z4. Estimated cost: 8 pictures $0.64 + 7 × $0.21 + 1 × $0.42 = $2.53."
+}

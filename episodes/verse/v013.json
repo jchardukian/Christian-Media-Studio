@@ -1,0 +1,171 @@
+{
+ "episode": "verse-v013",
+ "working_title": "The Miracle Was for a Borrowed Ax",
+ "status": "DRAFT 1 (script only, 2026-12-10): not yet independently reviewed, not approved; nothing narrated, generated or spent. Written for the owner-approved Christmas + Elijah/Elisha set (docs/spend-ledger.md, 2026-12-10: \"yes and yes\").",
+ "format": "story Short, strange-detail (Verse in Context frame), mini-series 'Elijah & Elisha' part 2 of 3: playbook recommendation 7 (the floating ax head is in the playbook's live Elijah/Elisha cluster); our own angle and wording",
+ "series": {
+  "name": "Elijah & Elisha",
+  "part": 2,
+  "of": 3,
+  "marker": "Elijah & Elisha · 2 of 3",
+  "note": "Mini-series 'Elijah & Elisha' (v012-v014; playbook rec 7 and the owner's series-counter note). On-screen marker: the top kicker reads 'ELIJAH & ELISHA · N OF 3' in place of 'VERSE IN CONTEXT' for the whole video (reference pill unchanged), and the hook label carries it for the first 3 s. BUILDER: verse_common.js hard-codes the kicker text, so this needs a $0 opt-in kicker override (like the opt-in 'label' cards)."
+ },
+ "reference_pill": "2 Kings 6:1–7",
+ "hook_title": {
+  "lines": [
+   "A borrowed",
+   "ax head"
+  ],
+  "series_line": "Elijah & Elisha · 2 of 3",
+  "note": "Hook label (white box, top, 0-3 s), 3 words, matching the spoken first words; the series line sits small above it in the gold kicker. Spelling 'ax' follows the WEB on screen and in the narration (titles use 'Axe', the common search spelling)."
+ },
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "A borrowed ax head sank in the Jordan River, and a prophet made the iron float.",
+   "kind": "commentary"
+  },
+  {
+   "id": "s2",
+   "scene": "loss",
+   "text": "Elisha, who took over from Elijah, was with his company of prophets, cutting beams to build a bigger place to live. Then [[2KI 6:5|the ax head fell into the water.]] He cried out, [[2KI 6:5|Alas, my master! For it was borrowed.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "2KI 6:5",
+     "text": "the ax head fell into the water.",
+     "display_text": "…the ax head fell into the water. …",
+     "style": "label"
+    },
+    {
+     "ref": "2KI 6:5",
+     "main": true,
+     "text": "Alas, my master! For it was borrowed.",
+     "display_text": "…Alas, my master! For it was borrowed."
+    }
+   ],
+   "source_note": "'Elisha, who took over from Elijah' summarises 2 Kings 2:9-15. 'cutting beams to build a bigger place to live' summarises 6:1-4. 'He cried out' paraphrases the lead-in of 6:5 ('Then he cried out and said'); both quotes are verbatim parts of 6:5."
+  },
+  {
+   "id": "s3",
+   "scene": "float",
+   "text": "Elisha asked, [[2KI 6:6|Where did it fall?]] He cut a stick, threw it in, and [[2KI 6:6|made the iron float.]] [[2KI 6:7|He said, “Take it.”]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "2KI 6:6",
+     "text": "Where did it fall?",
+     "display_text": "…Where did it fall? …",
+     "style": "label"
+    },
+    {
+     "ref": "2KI 6:6",
+     "text": "made the iron float.",
+     "display_text": "…made the iron float.",
+     "style": "label"
+    },
+    {
+     "ref": "2KI 6:7",
+     "text": "He said, “Take it.”",
+     "display_text": "He said, “Take it.” …",
+     "style": "label"
+    }
+   ],
+   "source_note": "'He cut a stick, threw it in' paraphrases 6:6 ('He cut down a stick, threw it in there')."
+  },
+  {
+   "id": "s4",
+   "scene": "point",
+   "text": "No king. No army. Just a borrowed tool that couldn't be given back, and God cared about that too.",
+   "kind": "commentary",
+   "source_note": "Commentary. 'couldn't be given back' states the situation in 6:5 (it sank). 'God cared about that too' is an inference from a miracle done by 'the man of God' (6:6); the text gives no comment of its own. Background, in the description only: the law required a borrower to make good what was lost (Exodus 22:14)."
+  },
+  {
+   "id": "s5",
+   "scene": "send",
+   "text": "Part 3: a general, a river, and seven dips. Follow for more.",
+   "kind": "commentary"
+  }
+ ],
+ "characters": {
+  "Elisha": "a sturdy man in his forties, bald on top with short dark hair at the sides, a short dark beard touched with grey, calm steady eyes, wearing Elijah's coarse dark-brown hair-cloth mantle over a plain grey-blue tunic, a plain wooden staff (reference picture t2, made first; the same look in v014 if he appears, and in the long-form)",
+  "the man": "one of the company of prophets, in his twenties, short dark beard, curly dark hair, sleeves of a plain brown wool tunic tied back for work; the text gives no name or age",
+  "the company of prophets": "bearded men of various ages in plain brown, grey and undyed wool tunics, sleeves tied back for work",
+  "series": "Series look (keep identical in v012-v014 and the later long-form): Elijah = long wild dark-grey hair and rough beard ('a hairy man', 2 Kings 1:8), coarse dark-brown hair-cloth mantle, wide leather belt (2 Kings 1:8). Elisha = bald on top (2 Kings 2:23), short dark-grey beard, wearing the same dark-brown mantle (he took up Elijah's mantle, 2 Kings 2:13), grey-blue tunic, plain staff (2 Kings 4:29). Reference pictures: r1 (Elijah, v012) and t2 (Elisha, v013); every picture with either man passes that reference image."
+ },
+ "period": "Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+ "shots": [
+  {
+   "id": "t1",
+   "kind": "clip",
+   "covers": "HOOK, emotional face close-up: \"A borrowed ax head sank in the Jordan River,\" (est. 0–3.0 s, hook label 0–3 s, he stares at the water); the rest, he turns and cries out: \"He cried out, Alas, my master!\" (est. 16.0–18.2 s)",
+   "picture_prompt": "Tight close-up on the riverbank: the man who lost the ax head (one of the company of prophets, in his twenties, short dark beard, curly dark hair, sleeves of a plain brown wool tunic tied back for work) stares down at the river in shock, mouth open, eyes wide with dismay, holding a bare wooden ax handle with no head on it close to his chest; the green-brown Jordan out of focus below. Exactly one person, face and both hands fully inside the frame. Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+   "clip_prompt": "The young man stares down at the water in disbelief, then slowly turns his head away from the river and calls out urgently to someone off-camera, distress on his face, the empty handle in his hands; the camera holds close on his face.",
+   "qc_note": "Plan: the handle must stay empty (no iron head appears); trim if it does."
+  },
+  {
+   "id": "t2",
+   "kind": "clip",
+   "covers": "\"and a prophet made the iron float.\" (est. 3.0–5.7 s: Elisha looks toward the water) and the rest, \"Elisha asked, Where did it fall?\" (est. 19.7–21.9 s); also the reference picture for Elisha (made first)",
+   "picture_prompt": "Medium close view on the riverbank in clear morning light: Elisha (a sturdy man in his forties, bald on top with short dark hair at the sides, a short dark beard touched with grey, calm steady eyes, wearing Elijah's coarse dark-brown hair-cloth mantle over a plain grey-blue tunic, a plain wooden staff) stands calm and attentive, looking toward the water just out of frame, one hand on his staff; behind him, out of focus, trees and the river. Exactly one person, fully inside the frame, two hands. Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+   "clip_prompt": "Elisha turns his head toward the river, calm and attentive; then he steps forward, asks a short question and points with his free hand toward the water; his mantle stirs in the breeze."
+  },
+  {
+   "id": "t3",
+   "kind": "clip",
+   "covers": "\"Elisha, who took over from Elijah, was with his company of prophets, cutting beams to build a bigger place to live.\" (est. 5.7–10.7 s)",
+   "picture_prompt": "Wide view of the wooded bank of the Jordan in morning light: the company of prophets (bearded men of various ages in plain brown, grey and undyed wool tunics, sleeves tied back for work), about six of them, fell slender trees and carry trimmed beams on their shoulders; Elisha (a sturdy man in his forties, bald on top with short dark hair at the sides, a short dark beard touched with grey, calm steady eyes, wearing Elijah's coarse dark-brown hair-cloth mantle over a plain grey-blue tunic, a plain wooden staff) stands among them, helping to lift a beam. A few stacked logs, iron axes, the river behind. Everyone fully inside the frame. Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+   "clip_prompt": "The men work steadily: two swing axes at a tree trunk, two carry a beam past the camera, and Elisha helps lift another; leaves stir; sunlight flickers through the branches."
+  },
+  {
+   "id": "t4",
+   "kind": "clip",
+   "covers": "\"…to build a bigger place to live. Then the ax head fell into the water.\" (est. 10.7–16.0 s, 2KI 6:5 label; the splash should land about 2.5–3.5 s into the clip)",
+   "picture_prompt": "Close view at the water's edge: the man who lost the ax head (one of the company of prophets, in his twenties, short dark beard, curly dark hair, sleeves of a plain brown wool tunic tied back for work) swings an iron ax at the trunk of a leaning tree that hangs over the river; the ax head is a dark iron wedge on a wooden handle. Exactly one person, two hands. Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+   "clip_prompt": "The man swings the ax at the trunk once and again; on the next swing the iron head slips off the handle and flies into the river with a small splash; he freezes, holding the bare handle, staring at the ripples.",
+   "qc_note": "Plan: if the model can't separate the head from the handle cleanly, trim to the swing and cut on the splash; no retake unless there's no usable splash."
+  },
+  {
+   "id": "t5",
+   "kind": "clip",
+   "covers": "reaction: \"For it was borrowed.\" (est. 18.2–19.7 s, under the main 2KI 6:5 card) and the rest, \"No king. No army.\" (est. 27.8–29.4 s)",
+   "picture_prompt": "On the riverbank: four men of the company of prophets (bearded men of various ages in plain brown, grey and undyed wool tunics, sleeves tied back for work) stand together at the water's edge watching the river, worried, one with his hand on another's shoulder; beams lie on the ground beside them. Exactly four people, all fully inside the frame. Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+   "clip_prompt": "The men watch the water anxiously, then their faces relax into relief and quiet smiles, one shaking his head in amazement; leaves stir in the breeze."
+  },
+  {
+   "id": "t6",
+   "kind": "clip",
+   "covers": "\"He cut a stick, threw it in, and made the iron float.\" (est. 21.9–26.2 s, 2KI 6:6 labels)",
+   "picture_prompt": "Medium view at the river's edge: Elisha (a sturdy man in his forties, bald on top with short dark hair at the sides, a short dark beard touched with grey, calm steady eyes, wearing Elijah's coarse dark-brown hair-cloth mantle over a plain grey-blue tunic, a plain wooden staff) has just thrown a short stick, which is landing on the calm green-brown water a few steps from the bank; the water near it is starting to ripple. Exactly one person, fully inside the frame. Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+   "clip_prompt": "The stick lands on the water; a moment later the dark iron ax head rises to the surface beside it and floats there, bobbing gently; Elisha watches calmly. The iron stays one solid ax head; no other objects appear.",
+   "qc_note": "Plan: check that exactly one ax head appears and stays the same shape."
+  },
+  {
+   "id": "t7",
+   "kind": "clip10",
+   "covers": "10 s clip: \"He said, Take it.\" (est. 26.2–27.8 s, 2KI 6:7 label), then after t5's rest \"Just a borrowed tool that couldn't be given back, and God cared about that too.\" and \"Part 3: a general, a river, and seven dips. Follow for more.\" (est. 29.4–40.0 s; end card from about 37.5 s over the live, blurred clip)",
+   "picture_prompt": "At the river's edge: the man who lost the ax head (one of the company of prophets, in his twenties, short dark beard, curly dark hair, sleeves of a plain brown wool tunic tied back for work) kneels on the bank and reaches out toward the dark iron ax head floating on the water just in front of him, beside a short stick; Elisha (a sturdy man in his forties, bald on top with short dark hair at the sides, a short dark beard touched with grey, calm steady eyes, wearing Elijah's coarse dark-brown hair-cloth mantle over a plain grey-blue tunic, a plain wooden staff) stands a step behind him, calm. Exactly two people, each with two hands, fully inside the frame. Iron Age Israel, ninth century BC: the wooded banks of the Jordan River (tamarisk and poplar thickets, a green-brown river); historically plausible wool and linen clothing, simple iron and wooden tools; no modern objects.",
+   "clip_prompt": "The man lifts the floating iron ax head out of the water with both hands, stares at it, then stands and turns to Elisha with a relieved, grateful smile, holding it close; Elisha nods and rests a hand on his shoulder; behind them the others go back to carrying beams. Hands stay natural; one ax head only."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Why Did Elisha Make an Axe Head Float? | 2 Kings 6 #shorts",
+  "alt_titles": [
+   "The Miracle Was for a Borrowed Axe | 2 Kings 6 #shorts",
+   "Iron Floated Because an Axe Was Borrowed | 2 Kings 6 #shorts"
+  ],
+  "alt_titles_note": "Main title is a question about a strange detail (playbook rec 1); the answer is in the man's own cry (6:5). Titles use 'Axe' (common search spelling); narration and cards use the WEB's 'ax'.",
+  "youtube_description": "Elijah & Elisha, Part 2 of 3.\n\nElisha's company of prophets is cutting beams by the Jordan when an iron ax head flies into the river. The man's first words: \"Alas, my master! For it was borrowed.\" Elisha asks where it fell, throws in a stick, and \"made the iron float\". No king, no army: just a borrowed tool that couldn't be given back.\n\nRead the context: 2 Kings 6:1–7. Elisha took up Elijah's mantle in 2 Kings 2:9–15. Background: under the law, a borrower had to make good what was lost (Exodus 22:14). The text doesn't explain how the iron floated, and we don't either.\n\nPart 1: Elijah under the broom tree (1 Kings 19). Part 3: Naaman, a general told to wash seven times (2 Kings 5). Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Elisha #2Kings6 #ElijahAndElisha #VerseInContext",
+  "hashtags": [
+   "#Bible",
+   "#Elisha",
+   "#2Kings6",
+   "#ElijahAndElisha",
+   "#VerseInContext"
+  ],
+  "tiktok_caption": "An iron ax head sank in the Jordan. The man's first words: \"it was borrowed.\" Then it floated. Elijah & Elisha, part 2 of 3. 2 Kings 6 in context. #Bible #Elisha #2Kings6 #ElijahAndElisha #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. The man is unnamed and his age isn't given; he is shown as a young member of 'the sons of the prophets' (6:1), which is a depiction choice. 'Elisha, who took over from Elijah' summarises 2 Kings 2:9-15 and links the series. The hook ('a prophet made the iron float') is what 6:6 says. The narration doesn't claim the man was poor or couldn't pay; 'couldn't be given back' only states that it sank. 'God cared about that too' is an inference from a miracle done by 'the man of God'; it is stated simply, and the text adds no comment of its own. Exodus 22:14 (restitution for borrowed things) is background in the description only. No explanation of how the iron floated: the text gives none (the description says so). God is not depicted. The close is a statement, not a question to the viewer; the send line teases Part 3.",
+ "shot_timing_note": "PLAN (estimated at 2.9 words/s plus 0.15 s between sentences; real cuts come from build/v013_words.json). This is the shortest of the four (108 words, about 38–40 s), so 7 Kling clips are enough: t1–t6 5 s and t7 10 s (40 s of footage). Every clip plays FORWARD ONLY; t1, t2, t5 and t7 are split across non-adjacent cuts, the later part later in the clip. Planned cuts (s): t1 0–3.0 | t2 –5.7 | t3 –10.7 | t4 –16.0 | t1 (rest) –18.2 | t5 –19.7 | t2 (rest) –21.9 | t6 –26.2 | t7 –27.8 | t5 (rest) –29.4 | t7 (rest) –40.0 (end card from about 37.5 s over the live, blurred clip; t7 may run slower under it, as v010's x7 did). First 10 s: t1, t2, t3, all moving; the opening is the man's shocked face in close-up (playbook rec 3). Hook label 0–3 s: 'A borrowed ax head', with the series marker above. SERIES MARKER and END CARD overrides as in v012. Reference pictures: t2 (Elisha) is made first and passed to t3, t6 and t7; t1 (the man) is passed to t4 and t7. Labels: 2KI 6:5 (first part), 6:6 (both), 6:7; full card only for 2KI 6:5 'Alas, my master! For it was borrowed.' (THE VERSE), over t5, so the splash (t4) stays clear. Estimated cost: 7 pictures $0.56 + 6 × $0.21 + 1 × $0.42 = $2.24."
+}
