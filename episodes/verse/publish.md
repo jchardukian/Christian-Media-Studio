@@ -296,3 +296,18 @@ A one-time check-in (Dec 31, 10:17 AM CT) confirms all 8 posts were sent. Only i
 
 **Owner steps once the posts are live:**
 - Pin the v012 crisis-line comment (the text is `publish.pinned_comment` in v012.json) on YouTube and TikTok.
+
+## Date swap: proven-topic Shorts moved earlier (2026-12-10, owner: "Yes do that")
+
+Two of the proven-topic Shorts traded slots with two older Verse in Context Shorts. Nothing was added or removed, and the cadence is unchanged. Every edit came back `scheduled` with the new time. All times are Central.
+
+| Short | Was | Now: YouTube | Now: TikTok |
+|---|---|---|---|
+| v007, David's brother | Dec 27 | Sat Dec 12, 12 PM | 7 PM |
+| v008, the leper | Dec 29 | Tue Dec 15, 5:30 PM | 12 PM |
+| v005, Romans 8:28 | Dec 12 | Sun Dec 27, 12 PM | 9:30 PM |
+| v001, Jeremiah 29:11 | Dec 15 | Tue Dec 29, 8:30 PM | 6:30 AM |
+
+The R2 cleanup check-ins were updated to match:
+- **Dec 20 check-in:** now covers only v002, v003 and v006.
+- **Jan 5 check-in:** now also checks v001 and v005 before deleting their files.
