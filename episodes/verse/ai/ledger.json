@@ -1,5 +1,5 @@
 {
- "cap": 20.49,
+ "cap": 30.36,
  "total": 30.36,
  "reserved": 0.0,
  "items": [
@@ -2075,5 +2075,5 @@
    "time": "2026-12-10T04:51:41Z"
   }
  ],
- "cap_note": "Informational only. The enforced guard is CAP in fal.py (20.49 since 2026-12-09)."
+ "cap_note": "Informational; fal.py CAP is the guard. Set to the spend total on 2026-12-10 after v011-v014 ($10.02 of the $10.10 approved), so no further paid call runs without a new owner approval."
 }

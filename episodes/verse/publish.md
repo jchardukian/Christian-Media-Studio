@@ -257,3 +257,33 @@ Checked on 2026-12-08 before sending to the owner.
 - v011 posts Dec 18–24, not Dec 21.
 - v012 ("asked to die") does not post Dec 24–25.
 - The series runs in text order: v012 Elijah, then v014 Naaman, then v013 the ax head.
+
+## v011–v014: built, QC'd, uploaded; Buffer posts waiting on the owner's tap (2026-12-10)
+
+All four passed QC. The reports are in docs/research/qc-v011-v012.md and qc-v013-v014.md.
+
+R2 copies were re-downloaded and their SHA256 checked; each matches its master:
+
+| Short | Topic | Part | R2 file | SHA256 | Length |
+|---|---|---|---|---|---|
+| v011 | wise men, Matthew 2 | — | verse_v011.mp4 | d962c313d003623c14d509da257b1dee72e508c420f5a702a51399748ad7abe2 | 44.25 s |
+| v012 | Elijah, 1 Kings 19 | 1 of 3 | verse_v012.mp4 | dd59633e6462f5a6475063af512104b10a39d1b57dbe0c9f10415463e6e62d01 | 44.81 s |
+| v014 | Naaman, 2 Kings 5 | 2 of 3 | verse_v014.mp4 | b3abdce7b04e882d89ace70ef429c78b66ac05b6ca2561394b9305c8603a1540 | 43.90 s |
+| v013 | ax head, 2 Kings 6 | 3 of 3 | verse_v013.mp4 | baf58eed9856897470573559c0379f377fe2903edead90fef92d1af57369177f | 35.77 s |
+
+**Planned slots** (Central time). These are chosen from the live queue, which was read on 2026-12-10, and keep every existing post:
+
+| Short | Date | YouTube | TikTok |
+|---|---|---|---|
+| v011 | Wed Dec 23 (inside Dec 18–24, not Dec 21) | 7:30 AM | 9:30 PM |
+| v012 | Sat Dec 26 (not Dec 24–25) | 12 PM | 6:30 AM |
+| v014 | Mon Dec 28 | 5:30 PM | 12 PM |
+| v013 | Wed Dec 30 | 8:30 PM | 7 PM |
+
+- Dec 25 stays empty; Dec 24 and Dec 26 both have posts, so the cadence rule holds.
+- The series is spaced every other day, in the order v012 → v014 → v013, and finishes before Jan 9.
+
+**Status: no Buffer post was created.** Each create call waits for a tap in this session. Both attempts timed out while the owner was asleep. Buffer was checked afterwards: nothing was created, so there are no duplicates.
+
+**Owner steps once the posts are live:**
+- Pin the v012 crisis-line comment (the text is `publish.pinned_comment` in v012.json) on YouTube and TikTok.
