@@ -1,7 +1,7 @@
 {
  "cap": 20.49,
- "total": 24.67,
- "reserved": 1.05,
+ "total": 25.09,
+ "reserved": 0.63,
  "items": [
   {
    "kind": "image",
@@ -1718,6 +1718,24 @@
    "request_id": "01a25e10-3195-7a72-88b9-8090af32b565",
    "cost": 0.21,
    "time": "2026-12-10T03:48:50Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "r6.mp4",
+   "tag": "r6",
+   "request_id": "01a25e10-aee6-7813-a2f5-f9b3279b497c",
+   "cost": 0.21,
+   "time": "2026-12-10T03:49:14Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "r5.mp4",
+   "tag": "r5",
+   "request_id": "01a25e10-902f-76d1-a4bf-aa437bed7609",
+   "cost": 0.21,
+   "time": "2026-12-10T03:49:14Z"
   }
  ],
  "cap_note": "Informational only. The enforced guard is CAP in fal.py (20.49 since 2026-12-09)."
