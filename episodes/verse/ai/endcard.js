@@ -28,8 +28,7 @@ body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:${ALPHA ? 't
 .pill{position:absolute;top:258px;left:50%;transform:translateX(-50%);padding:0 38px;height:76px;line-height:76px;border-radius:38px;background:rgba(11,16,34,.74);border:3px solid #f2c14e;box-sizing:border-box;font:700 46px Fr;color:#fbf3e4;white-space:nowrap}
 h1{position:absolute;top:760px;width:100%;text-align:center;margin:0;font:800 104px/1.08 Fr;color:#fbf3e4;text-shadow:0 4px 18px rgba(0,0,0,.6);animation:up .8s .2s ease both}
 h1 span{color:#f2c14e}
-h1.ec{${H1CSS}} .f{position:absolute;top:1060px;width:100%;text-align:center;font:800 64px N;color:#fbf3e4;text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .6s ease both}
-p{position:absolute;top:${FOLLOW ? 1190 : 1130}px;width:100%;text-align:center;margin:0;font:800 46px N;letter-spacing:2px;color:rgba(251,243,228,.85);text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .9s ease both}
+${EC ? `h1.ec{${H1CSS}} .f{position:absolute;top:1060px;width:100%;text-align:center;font:800 64px N;color:#fbf3e4;text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .6s ease both}\n` : ''}p{position:absolute;top:${FOLLOW ? 1190 : 1130}px;width:100%;text-align:center;margin:0;font:800 46px N;letter-spacing:2px;color:rgba(251,243,228,.85);text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .9s ease both}
 @keyframes drift{from{transform:scale(1.0)}to{transform:scale(1.08)}} @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 </style></head><body>${ALPHA ? '' : '<div class="bg"></div>'}
 <div class="k">${KICK}</div><div class="pill">${REF}</div>
