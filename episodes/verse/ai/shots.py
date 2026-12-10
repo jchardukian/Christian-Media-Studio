@@ -203,7 +203,10 @@ USABLE = {'g4': 3.40,
           'x4': 3.00,   # QC 2026-12-09: a staff appears in Moses' hand from frame 75 (3.13 s); the snake shot must have no staff
           'x3': 4.40,   # QC 2026-12-09: from ~4.4 s the flame spreads over the whole bush (reads as a flare-up); steady before
           'w5': 3.70,   # QC 2026-12-10: after ~3.8 s the scribe climbs the steps with a twisted leg; used only to 3.70 s
-          'r7': 5.20}   # QC 2026-12-10: from ~5.4 s a second body in a light robe appears lying where Elijah slept; used to 5.20 s
+          'r7': 5.20,   # QC 2026-12-10: from ~5.4 s a second body in a light robe appears lying where Elijah slept; used to 5.20 s
+          'z7': 3.00,   # QC 2026-12-10: from ~3.05 s Naaman's cream undertunic turns brown, his hair grows long and a vapour puff rises; used to 3.00 s
+          'z5': 3.20,
+          't6': 2.45}   # QC 2026-12-10: from ~2.5 s a whole ax with its wooden handle rises (6:6: only the iron); used to 2.45 s   # QC 2026-12-10: from ~3.3 s a hood grows on Naaman's cloak, then dust is kicked up and a pillar appears; used to 3.20 s
 EDIT = {
  '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
        (15.58, 'g5', 0.00, 1.0), (20.00, 'g4', 1.72, 0.96), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
@@ -228,6 +231,23 @@ EDIT = {
  '12': [(0.00, 'r1', 0.00, 1.0), (2.50, 'r2', 0.00, 0.93), (7.90, 'r3', 0.00, 0.97), (13.08, 'r1', 2.50, 0.97),
         (15.68, 'r4', 0.00, 0.97), (20.86, 'r5', 0.00, 0.97), (23.05, 'r6', 0.00, 0.975), (27.46, 'r7', 0.00, 0.97),
         (32.82, 'r5', 2.124, 0.92), (35.97, 'r8', 0.00, 1.0), (39.63, 'r8', 3.66, 0.50, True), (42.39, 'r8', None, 0, True)],
+ # v014 (2026-12-10): z2 is split (the cloak tug, then he looks up); z5 is a $0 cut-in cropped from z4's last frame; the close
+ # ('A captive girl. A messenger.') is a $0 callback on the unused tails of z3 and z4, then z8 (the servants stand behind him on
+ # the bank) carries 'Servants. None named.' at 1.0x; only its tail under the blurred end card runs at 0.78x.
+ '14': [(0.00, 'z1', 0.00, 0.951), (5.30, 'z2', 0.00, 0.85), (8.30, 'z3', 0.00, 1.0), (11.90, 'z2', 2.55, 1.0),
+        (14.38, 'z4', 0.00, 0.98), (18.00, 'z5', 0.00, 0.94), (21.40, 'z6', 0.00, 0.94), (26.75, 'z7', 0.00, 0.91),
+        (30.05, 'z8', 0.00, 1.0), (34.70, 'z3', 3.60, 1.0), (36.05, 'z4', 3.56, 0.85), (37.75, 'z8', 4.65, 1.0),
+        (40.27, 'z8', 7.17, 0.78, True)],
+ # v013 (2026-12-10): QC trims, all $0 (no clip-retake money left): t4 throws the WHOLE ax (head and handle) into the river
+ # from ~2.35 s, so it plays the swing to 2.25 s, cuts away to Elisha turning (t2's middle) and comes back for the splash
+ # only (from 3.40 s); t6 raises a whole ax WITH a handle from ~2.5 s, so it is used only to 2.45 s (the dark iron breaking
+ # the surface) and t7 (the floating iron head alone) carries 'made the iron float'; in t7 Elisha's staff grows an ax head
+ # from ~1.8 s, hidden by build_track MOVE['t7'] (a 1.5x push-in on the young prophet). t7 is a 5 s clip, so it ends in the
+ # opt-in hold under the blurred end card (2.1 s), as v012 does.
+ '13': [(0.00, 't1', 0.00, 0.90), (2.90, 't2', 0.00, 0.88), (5.45, 't3', 0.00, 0.95), (10.50, 't4', 0.00, 1.0),
+        (12.75, 't2', 2.244, 1.0), (13.55, 't4', 3.40, 0.95), (15.25, 't1', 2.61, 1.0), (17.45, 't5', 0.00, 1.0),
+        (19.10, 't2', 3.044, 0.86), (21.40, 't6', 0.00, 0.86), (24.25, 't7', 0.00, 0.88), (26.60, 't5', 1.65, 0.9417),
+        (30.20, 't7', 2.07, 0.87), (33.61, 't7', None, 0, True)],
 }
 # ---- v009 (Numbers 13-14) and v010 (Exodus 3-4), 2026-12-09, built exactly as v007/v008 (PHOTO, LIVE, forward-only EDIT).
 # 7 clips each (six 5 s + one 10 s). References: j3 = Caleb and Joshua (j7 shows them decades later, aged on purpose:
@@ -266,5 +286,57 @@ V12 = _story2(12, {'r1': ['raw/r1_take2_seam.png'], 'r2': ['r1.png'], 'r3': ['r1
 # $0 picture fixes 2026-12-10 (no retake money left): w5 and r5 came back as a sharp band (an inset) between blurred bands;
 # both are cropped to 9:16 from the sharp band and upscaled (w5: x 230-662, y 304-1072; r5: x 220-546, y 398-977 of the 768x1376
 # originals in img/raw/*_take1_inset.png) before animating.
+# ---- v014 (2 Kings 5, Naaman; Elijah & Elisha 2 of 3) and v013 (2 Kings 6, the ax head; 3 of 3), 2026-12-10, built exactly
+# as v011/v012. References: z1 = Naaman (an Aramean commander, foreign court look, not Israelite), passed to z2, z4, z6-z8;
+# t2 = Elisha (copied to img/R_elisha.png for the series and the long-form; bald on top, 2 Kings 2:23; Elijah's mantle, plain
+# staff), passed to t3, t6, t7; t1 = the young prophet who lost the ax head, passed to t4 and t7. Elisha is not shown in v014
+# (the point of 5:10-11 is that he doesn't come out). Budget (owner total $30.44 for v011-v014): z5's picture is a $0 crop of
+# z4's clip (a cut-in on Naaman at the chariot), and t7 is a 5 s clip (not 10 s): v013 is 35.8 s, so the last shot ends in the
+# opt-in tail/hold under the blurred end card, as in v012.
+REFNOTE.update({'z1': "Naaman looks exactly like the Aramean general in the {w} reference picture (same face, hair and beard; the same armour and cloak wherever he wears them). ",
+                't1': "The young prophet who lost the ax head looks exactly like the young man in the {w} reference picture (same face, curly dark hair, short dark beard, brown tunic). ",
+                't2': "Elisha looks exactly like the prophet in the {w} reference picture (same face, bald crown, short greying beard, dark-brown hair-cloth mantle, grey-blue tunic, plain staff). "})
+_NAAMAN = ("Naaman is clearly a foreign Aramean (Syrian) commander, not an Israelite: his black hair and short beard are neatly "
+           "trimmed and oiled in the Aramean court fashion, a gold band on his upper arm, a broad bronze-studded leather belt; no "
+           "prayer shawl, no fringes, no helmet. ")
+_ELISHA = ("Elisha is visibly older than the young prophets around him: late forties, a weathered face, the top of his head bald "
+           "and bare (no head covering, no hood), short dark hair only at the sides, his short dark beard touched with grey. ")
+_FULL = ("One single full-frame vertical photograph that fills the whole tall frame from top to bottom; no blurred or blank "
+         "bands above or below, no inset picture. ")
+# z1 take 1 (2026-12-10) came back as a sharp band (y 302-1074) between blurred bands: $0 fix, cropped to 9:16 from the band
+# (x 170-604; original in img/raw/z1_take1_inset.png) and upscaled; that crop is the hook shot and the Naaman reference.
+# z4 take 1 came back as a sharp band between blurred bands (img/raw/z4_take1_inset.png); take 2 re-frames it (edit).
+REFNOTE['raw/z4_take1_inset'] = ''
+_Z4 = ("Re-frame the scene in the first reference picture as one full-bleed tall vertical photograph that fills the whole frame "
+       "edge to edge: extend it upward (the stone house wall, the doorway's lintel and clear sky) and downward (the dusty street, "
+       "both men's legs and feet, sandals); no blank, blurred or repeated bands, no inset picture, no seams. Same two men, same "
+       "faces, same poses (Naaman standing beside his horses), same horses and chariot. ")
+V14 = _story2(14, {'z2': ['z1.png'], 'z4': ['raw/z4_take1_inset.png', 'z1.png'], 'z6': ['z1.png'], 'z7': ['z1.png'], 'z8': ['z1.png']},
+              {'z1': _NAAMAN, **{z: _FULL for z in ('z2', 'z6', 'z7', 'z8')}, 'z4': _Z4})   # 2 Kings 5:1-14
+# z4 take 2 still had a repeated band with a hard seam across the top (y 0-398; img/raw/z4_take2_seam.png): $0 fix, cropped
+# below the seam to 9:16 (x 86-634, y 402-1376) and upscaled. Naaman stands beside his horses (5:9 'stood at the door'), not in
+# the chariot, so the z4 and z5 clip prompts say so (z5 is a $0 cut-in cropped from z4's clip).
+_CP = {'z4': "The messenger steps forward from the doorway toward Naaman and begins to speak calmly; Naaman listens, frowning, and "
+             "glances past him at the empty doorway; the horses shift and toss their heads.",
+       'z1': "Naaman slowly turns his raised hand and looks at the faint pale patches on it and on his forearm, his jaw tightening; "
+             "then he lifts his eyes and stares ahead, proud but troubled, and lowers his hand under the edge of his cloak; the camera "
+             "pushes in slowly. No sores appear; the patches stay faint.",
+       'z7': "Naaman wades one step deeper, then kneels down into the river so the water closes over him, dips completely under, "
+             "and rises again, water streaming from his hair; the servants on the bank watch quietly; the river flows gently; reeds "
+             "sway. No splashing frenzy.",
+       'z5': "Naaman's face hardens into anger; he throws up one hand in disgust and turns sharply away toward his horses, his cloak "
+             "swinging. No shouting into the camera."}
+V14 = [s if s[0] not in _CP else s[:5] + (_CP[s[0]] + LIVE,) for s in V14]
+# z5: no picture call; img/z5.png is cropped from z4's clip (see qc notes), so its picture prompt is unused
+# t1 take 1 came back as a sharp band (y 174-1202) between blurred bands: $0 fix, cropped to 9:16 from the band (x 0-576;
+# original in img/raw/t1_take1_inset.png) and upscaled; the crop is the hook shot and the reference for t4 and t7.
+V13 = _story2(13, {'t3': ['t2.png'], 't4': ['t1.png'], 't6': ['t2.png'], 't7': ['t1.png', 't2.png']}, {'t1': _FULL, 't2': _FULL + _ELISHA, 't3': _FULL + _ELISHA, **{t: _FULL for t in ('t4', 't5', 't6', 't7')}})   # 2 Kings 6:1-7
+# t6 take 1 came back as three stacked panels (river / Elisha / the stick in the water; img/raw/t6_take1_panels.png); take 2
+# asks for one continuous shot, Elisha on the bank in the upper half and the stick on the water below him.
+_T6 = ("ONE single continuous photograph, NOT a collage: no panels, no split screen, no stacked pictures, no dividing lines. One "
+       "camera looking down the riverbank from a slightly high angle: Elisha stands on the muddy bank in the upper half of the "
+       "frame, and the calm river fills the lower half, with the short stick floating on it just below him. ")
+V13 = [s if s[0] != 't6' else s[:4] + (s[4].replace(_FULL, _FULL + _T6),) + s[5:] for s in V13]
+V13 = [s if s[0] != 't7' else s[:2] + ('clip',) + s[3:] for s in V13]   # 5 s, not 10 s (budget; see above)
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14}

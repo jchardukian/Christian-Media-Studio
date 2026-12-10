@@ -1,6 +1,6 @@
 {
  "cap": 20.49,
- "total": 25.72,
+ "total": 30.36,
  "reserved": 0.0,
  "items": [
   {
@@ -1754,6 +1754,325 @@
    "request_id": "01a25e11-2cf9-7261-bb58-f7d3ca86f448",
    "cost": 0.42,
    "time": "2026-12-10T03:50:10Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "z3.png",
+   "tag": "z3",
+   "request_id": "01a25e36-cd40-7053-b25b-2d358bf897d0",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-10T04:29:56Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "z1.png",
+   "tag": "z1",
+   "request_id": "01a25e36-cca2-7681-bd62-f88a492aa6c2",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-10T04:29:56Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "z7.png",
+   "tag": "z7",
+   "request_id": "01a25e37-7361-7f71-a772-be4d60429ad9",
+   "refs": [
+    "z1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:30:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "z4.png",
+   "tag": "z4",
+   "request_id": "01a25e37-73ac-7623-b539-bf972bbbff70",
+   "refs": [
+    "z1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:30:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "z2.png",
+   "tag": "z2",
+   "request_id": "01a25e37-73d4-7083-b35e-dc8f1b56bb0e",
+   "refs": [
+    "z1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:30:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "z6.png",
+   "tag": "z6",
+   "request_id": "01a25e37-73c7-76e2-b3ff-0211edc416c6",
+   "refs": [
+    "z1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:30:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "z8.png",
+   "tag": "z8",
+   "request_id": "01a25e37-73a1-7490-a653-1b845b41e0a0",
+   "refs": [
+    "z1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:30:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "z4.png",
+   "tag": "z4",
+   "request_id": "01a25e38-2ce6-7562-8bfc-749fc6069984",
+   "refs": [
+    "z4_take1_inset.png",
+    "z1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:31:26Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z4.mp4",
+   "tag": "z4",
+   "request_id": "01a25e38-e7ee-7233-91a2-d4077f9159ae",
+   "cost": 0.21,
+   "time": "2026-12-10T04:34:23Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z1.mp4",
+   "tag": "z1",
+   "request_id": "01a25e38-e805-7c40-8e90-b1a2ffc4f400",
+   "cost": 0.21,
+   "time": "2026-12-10T04:34:23Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z3.mp4",
+   "tag": "z3",
+   "request_id": "01a25e38-e7f8-7612-abf5-5e23dbb7803d",
+   "cost": 0.21,
+   "time": "2026-12-10T04:34:31Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z2.mp4",
+   "tag": "z2",
+   "request_id": "01a25e38-e7f7-7a72-96c1-500aa7a77c6d",
+   "cost": 0.21,
+   "time": "2026-12-10T04:34:47Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z6.mp4",
+   "tag": "z6",
+   "request_id": "01a25e38-e7fb-7980-95e9-5a439e2e148c",
+   "cost": 0.21,
+   "time": "2026-12-10T04:34:47Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z7.mp4",
+   "tag": "z7",
+   "request_id": "01a25e3b-2163-7490-a5b2-a1af145643b3",
+   "cost": 0.21,
+   "time": "2026-12-10T04:38:09Z"
+  },
+  {
+   "kind": "std10",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z8.mp4",
+   "tag": "z8",
+   "request_id": "01a25e3b-21b2-7710-856e-3f046adfb073",
+   "cost": 0.42,
+   "time": "2026-12-10T04:38:09Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "z5.mp4",
+   "tag": "z5",
+   "request_id": "01a25e3e-af1c-73e0-817c-d4a09a6a1906",
+   "cost": 0.21,
+   "time": "2026-12-10T04:41:54Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "t1.png",
+   "tag": "t1",
+   "request_id": "01a25e48-175d-7810-8a13-2be8b9f5dcfa",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-10T04:48:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "t2.png",
+   "tag": "t2",
+   "request_id": "01a25e48-175a-7502-939b-ae2e158dd67c",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-10T04:48:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "t5.png",
+   "tag": "t5",
+   "request_id": "01a25e48-1766-7361-a6e6-3643486dcadb",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-10T04:48:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "t6.png",
+   "tag": "t6",
+   "request_id": "01a25e48-93fc-79c1-918c-bee4f2c752b7",
+   "refs": [
+    "t2.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:49:20Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "t4.png",
+   "tag": "t4",
+   "request_id": "01a25e48-93e8-7110-9b36-f392f191ec5f",
+   "refs": [
+    "t1.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:49:21Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "t3.png",
+   "tag": "t3",
+   "request_id": "01a25e48-93ee-77e2-af74-67d6e09fdb49",
+   "refs": [
+    "t2.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:49:21Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "t7.png",
+   "tag": "t7",
+   "request_id": "01a25e48-946c-70c2-93a5-32b32b5876d5",
+   "refs": [
+    "t1.png",
+    "t2.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:49:21Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "t6.png",
+   "tag": "t6",
+   "request_id": "01a25e48-ff95-7930-a6bf-5363375bad6a",
+   "refs": [
+    "t2.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-10T04:49:48Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "t1.mp4",
+   "tag": "t1",
+   "request_id": "01a25e49-5843-77b3-b545-dd97bdde0180",
+   "cost": 0.21,
+   "time": "2026-12-10T04:50:51Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "t5.mp4",
+   "tag": "t5",
+   "request_id": "01a25e49-5878-71d3-b8f2-6e240e99be72",
+   "cost": 0.21,
+   "time": "2026-12-10T04:50:51Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "t2.mp4",
+   "tag": "t2",
+   "request_id": "01a25e49-577c-7b60-a027-926aaa3e0064",
+   "cost": 0.21,
+   "time": "2026-12-10T04:50:59Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "t3.mp4",
+   "tag": "t3",
+   "request_id": "01a25e49-5870-7342-a09d-f2a0dbdb7855",
+   "cost": 0.21,
+   "time": "2026-12-10T04:51:00Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "t4.mp4",
+   "tag": "t4",
+   "request_id": "01a25e49-5899-72c2-b820-071c22dd87c1",
+   "cost": 0.21,
+   "time": "2026-12-10T04:51:07Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "t6.mp4",
+   "tag": "t6",
+   "request_id": "01a25e4a-35b3-7b92-9621-4a85569aa759",
+   "cost": 0.21,
+   "time": "2026-12-10T04:51:40Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "t7.mp4",
+   "tag": "t7",
+   "request_id": "01a25e4a-3698-71a1-9749-ba7ca067da44",
+   "cost": 0.21,
+   "time": "2026-12-10T04:51:41Z"
   }
  ],
  "cap_note": "Informational only. The enforced guard is CAP in fal.py (20.49 since 2026-12-09)."
