@@ -373,3 +373,19 @@ Each item gives the evidence, the expected effect, the cost and how the weekly r
 - **Weekly:** `python3 tools/channel_tracker.py`, which appends a snapshot and prints the summary. Use `--no-subs` to skip the yt-dlp subscriber lookups.
 - **Adding a channel:** edit `data/research/channels.json`. Get the channel ID with `yt-dlp --flat-playlist --playlist-items 1 -J https://www.youtube.com/@handle/shorts` (field `channel_id`), or from a Short's oEmbed `author_url`.
 - **Monthly:** re-run the hashtag discovery (see §1) to find new small channels, and refresh this playbook.
+
+
+## Owner-shared example (2026-12-10): stick-figure "X vs Y" explainer format
+Screenshot: `img/owner-example-gym-stickfigure-2026-12-10.png`. It is an X post about a fitness-app account. The post's claims are unverified: an average of 1.2M views per video, and reels at 4.6M, 3.7M, 2.5M and 1.3M.
+
+**What the format does:**
+- **Comparison titles:** one short "X vs Y" line on screen ("Full vs half squat", "Failure vs 2 in the tank", "No days off vs 6 weeks off").
+- **Visuals:** clean minimal 3D figures on a dark background, one idea per video, with simple animated bars and diagrams.
+- **Series counter:** a visible "Week 7 of 8" style marker.
+
+**Lessons we can test (our own content, nothing copied):**
+1. **"X vs Y" Bible comparisons:** two figures side by side, each facing the same moment. Examples: Peter vs Judas (both failed Jesus the same night), Saul vs David (both sinned and were confronted), Cain's offering vs Abel's, the ten scouts vs the two. These use the Bible's own pairings, so the comparison is in the text.
+2. **Simple on-screen diagrams for numbers:** for example, Noah's ark to scale, or a "164,000 years" debt bar. They are cheap: drawn in code at $0.
+3. **Visible series counters** ("Elijah, part 1 of 3") to drive follow-through.
+
+**Status:** idea logged; to test after the Elijah/Elisha set.

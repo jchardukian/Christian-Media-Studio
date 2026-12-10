@@ -133,6 +133,7 @@ Checked on 2026-12-07 before sending to the owner.
 
 - **Hosting:** `<prefix>/verse_v0{07,08,09,10}.mp4` on R2; each hosted SHA256 matches its master. Buffer reads 44.938 s, 41.300 s, 44.933 s and 44.736 s, matching the files.
 - **Dates:** the open days in the calendar before the Jan 9 review limit (no other Bible post that day, America/Chicago).
+- **Title test (owner: "yes", 2026-12-10):** two YouTube titles changed in Buffer to the question + reference form from the channel playbook. v008 is now "Why Did Jesus Touch Him Before Healing Him? | Mark 1 #shorts", and v010 is now "Why Did Moses' Fifth Excuse Make God Angry? | Exodus 4 #shorts". v007 and v009 keep their statement titles. Compare at 48 h in the weekly review. Small sample, and topic is confounded.
 - **Known minor flaw (owner informed):** v010 runs at 0.85–0.88x on most shots and ends on one long shot; a fix needs about $0.21, not authorized.
 - QC: `docs/research/qc-v007-v008-final.md`, `docs/research/qc-v009-v010.md`. Review: `docs/research/review-v007-v010.md`.
 

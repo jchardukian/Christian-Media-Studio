@@ -114,6 +114,12 @@ Owner, 2026-12-09, choosing "approve now" over waiting for the Dec 14 review: "A
 | 2026-12-09 | v007/v008 run 3: the 14 missing clips (13 × 5 s, 1 × 10 s) | fal | 14 | $0.21 / $0.42 | $3.15 | $15.86 | same approval; cap $20.49 after the owner OK'd an extra $2.50 |
 | 2026-12-09 | v009/v010: 14 pictures, 12 clips of 5 s, 2 clips of 10 s | fal | 28 | $0.08 / $0.21 / $0.42 | $4.48 | $20.34 | same approval (cap $20.49); no retakes |
 
+### Christmas Short + Elijah/Elisha Shorts (up to $10.10)
+Owner, 2026-12-10, answering "Do you want the Christmas Short (about $2.40) or the Elijah/Elisha set?": "yes and yes". Read as both: one Christmas Short (Matthew 2, the Magi) and 3 Elijah/Elisha Shorts at about $2.40 each. The long-form that would be built from them is not included; it gets its own ask. `fal.py` CAP is $30.59 ($20.49 + $10.10).
+
+| Date | What | Kind | Calls | Unit | Cost | Running | Authorization |
+|---|---|---|---|---|---|---|---|
+
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
