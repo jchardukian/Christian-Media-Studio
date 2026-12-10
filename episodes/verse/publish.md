@@ -258,7 +258,7 @@ Checked on 2026-12-08 before sending to the owner.
 - v012 ("asked to die") does not post Dec 24–25.
 - The series runs in text order: v012 Elijah, then v014 Naaman, then v013 the ax head.
 
-## v011–v014: built, QC'd, uploaded; Buffer posts waiting on the owner's tap (2026-12-10)
+## v011–v014: built, QC'd, uploaded and SCHEDULED (2026-12-10)
 
 All four passed QC. The reports are in docs/research/qc-v011-v012.md and qc-v013-v014.md.
 
@@ -283,7 +283,16 @@ R2 copies were re-downloaded and their SHA256 checked; each matches its master:
 - Dec 25 stays empty; Dec 24 and Dec 26 both have posts, so the cadence rule holds.
 - The series is spaced every other day, in the order v012 → v014 → v013, and finishes before Jan 9.
 
-**Status: no Buffer post was created.** Each create call waits for a tap in this session. Both attempts timed out while the owner was asleep. Buffer was checked afterwards: nothing was created, so there are no duplicates.
+**Status: scheduled 2026-12-10 after the owner's "Go. Approved".** The queue was re-checked immediately before creating: no posts for v011–v014 existed, so there are no duplicates. Each create returned status `scheduled`, the right R2 source, and the right time, title and AI label.
+
+| Short | YouTube (CT) | YouTube post ID | TikTok (CT) | TikTok post ID |
+|---|---|---|---|---|
+| v011 | Dec 23, 7:30 AM | 6b1aada659c3064330a58d81 | Dec 23, 9:30 PM | 6b1aada9c25757311ffd322d |
+| v012 | Dec 26, 12 PM | 6b1aadad10743a008f03e1cc | Dec 26, 6:30 AM | 6b1aadafc25757311ffd3246 |
+| v014 | Dec 28, 5:30 PM | 6b1aadb3619aa8b764fe1c0e | Dec 28, 12 PM | 6b1aadb6c25757311ffd3665 |
+| v013 | Dec 30, 8:30 PM | 6b1aadb959c3064330a597f6 | Dec 30, 7 PM | 6b1aadbd619aa8b764fe2426 |
+
+A one-time check-in (Dec 31, 10:17 AM CT) confirms all 8 posts were sent. Only if all 8 were sent does it delete the 4 R2 files verse_v011–v014.mp4, and nothing else.
 
 **Owner steps once the posts are live:**
 - Pin the v012 crisis-line comment (the text is `publish.pinned_comment` in v012.json) on YouTube and TikTok.
