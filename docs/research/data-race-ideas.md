@@ -20,6 +20,14 @@ The owner shared an example (a sports "all-time leaders" race, about 8 minutes) 
 
 Owner: "I'd like to post one of these shorts twice per week." Race Shorts post **Sundays and Wednesdays**, on top of the daily story/verse Shorts. race001 posts Sun Dec 13. Each new race is sent to the owner for review before it is scheduled. Next in production: race002, women named most (A2).
 
+### Production rules for every race (from owner direction and the PR #1 review, 2026-12-11)
+- Chart on screen from frame 0, no title card, rank swaps within 1–2 s.
+- Faces or images instead of plain names. Reuse the existing portraits first ($0); new portraits only with the owner's yes.
+- A bar that groups several people under one name (Mary, Tamar, Saul, John) gets a neutral group image or a clearly labelled "every X" subtitle, not one person's face presented as all of them.
+- Between verse states the bars animate. In the method note, call those in-between values animation; only the keyframe values are exact counts.
+- The description states the translation (WEB), 66 books, canonical order, the counting rules and any aliases.
+- A recount script must PASS before release.
+
 ## Weekly rhythm (earlier proposal)
 
 | Slot | What | Length | Source |
