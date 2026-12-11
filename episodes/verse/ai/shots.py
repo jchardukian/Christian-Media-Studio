@@ -251,9 +251,11 @@ EDIT = {
  # v015 (2026-12-11): 7 x 5 s clips cover 0-35.65 s (35.3 s of footage), so n3 (0.85x), n5 (0.87x), n6 (0.93x) and n7 (0.89x)
  # run slightly slow; n2's unused tail (the quiet fold) bridges the baby and the heavenly army ('Then a multitude...'); n6 (the
  # baby) starts under the end of the 2:11 card ('a Savior, who is Christ the Lord'); n8 plays at 1.0x to the end.
+ # Independent review fix (2026-12-11): h6 now speaks the full 2:13 excerpt ('Suddenly, ... praising God and saying,'), +1.9 s;
+ # absorbed at $0 by n6 at 0.85x and n2's whole unused tail at 0.9x, n7 unchanged at 0.89x.
  '15': [(0.00, 'n1', 0.00, 1.0), (4.04, 'n2', 0.00, 1.0), (6.70, 'n3', 0.00, 0.85), (12.60, 'n4', 0.00, 0.985),
-        (17.70, 'n5', 0.00, 0.87), (23.40, 'n6', 0.00, 0.93), (28.80, 'n2', 2.66, 1.0), (30.00, 'n7', 0.00, 0.89),
-        (35.65, 'n8', 0.00, 1.0)],
+        (17.70, 'n5', 0.00, 0.87), (23.40, 'n6', 0.00, 0.85), (29.30, 'n2', 2.66, 0.9), (31.94, 'n7', 0.00, 0.89),
+        (37.53, 'n8', 0.00, 1.0)],
 }
 # ---- v009 (Numbers 13-14) and v010 (Exodus 3-4), 2026-12-09, built exactly as v007/v008 (PHOTO, LIVE, forward-only EDIT).
 # 7 clips each (six 5 s + one 10 s). References: j3 = Caleb and Joshua (j7 shows them decades later, aged on purpose:

@@ -39,3 +39,21 @@
 - **Hook strength:** the first spoken line is the hook ("Jesus' birth was announced first to shepherds on the night shift"), with a matching white label. The first shot is a moving face close-up.
 - **Theology:** every claim about who Jesus is ("a Savior, who is Christ the Lord") is quoted from the WEB, not asserted in commentary. The close ("Good news for all the people, told first to the night shift") echoes 2:10. There are no promises to the viewer.
 - **Length:** 43.4 s narrated. That is inside 35–50 s and in line with v011 (44.25 s).
+
+## Independent review (separate reviewer, 2026-12-11)
+A separate reviewer, arranged by the coordinating session, read v015 after the v1 build. It found **no must-fix items**. Everything below is applied at $0: no paid calls, and the fal cap stays at $36.78.
+
+**Should-fix**
+1. **h6: applied.** The line "Then [[LUK 2:13|a multitude of the heavenly army]]: …" now reads "Suddenly, [[LUK 2:13|a multitude of the heavenly army praising God and saying,]] [[LUK 2:14]]".
+   - This is the verbatim WEB 2:13 excerpt, and the captions follow the narration.
+   - The beat is 1.9 s longer. The edit absorbs it at $0: n6 runs at 0.85x and n2's unused tail at 0.9x, and n7 and the 2:14 card keep their timing against the words.
+2. **n8, the kneeling and the head-cloth gesture: noted, not retaken.** Luke 2:16 says only that they came and found Mary, Joseph and the baby. Taking off a head covering is a Western custom.
+   - A retake of the 10 s clip would cost $0.42, which is over the approved cap.
+   - `sensitivity_note` now says the kneeling and the gesture are illustration.
+3. **TikTok qualifier: applied** in v015.json and publish.md.
+   - The caption now opens "In Luke's account, the first people told Jesus was born? Shepherds on the night shift."
+   - The quote is lowercased: "…good news of great joy which will be to all the people."
+
+**Nits: handled**
+- **n8 head count:** the picture prompt's "Exactly five people" disagreed with what the clip shows. There is now an n8 `qc_note`, and `sensitivity_note` says the built clip shows more men arriving.
+- **Spelling:** "Zechariah" is now "Zacharias" (the WEB spelling) in the h1 source_note.

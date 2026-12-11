@@ -25,7 +25,7 @@
      "style": "label"
     }
    ],
-   "source_note": "'announced first to shepherds': in Luke's account the shepherds are the first people told that the birth has happened (2:8-12); earlier announcements (to Zechariah, 1:13; to Mary, 1:31) are of births still to come. 'night shift' paraphrases 'keeping watch by night' (2:8)."
+   "source_note": "'announced first to shepherds': in Luke's account the shepherds are the first people told that the birth has happened (2:8-12); earlier announcements (to Zacharias, 1:13; to Mary, 1:31) are of births still to come. 'night shift' paraphrases 'keeping watch by night' (2:8)."
   },
   {
    "id": "h2",
@@ -89,7 +89,7 @@
   {
    "id": "h6",
    "scene": "army",
-   "text": "Then [[LUK 2:13|a multitude of the heavenly army]]: [[LUK 2:14]]",
+   "text": "Suddenly, [[LUK 2:13|a multitude of the heavenly army praising God and saying,]] [[LUK 2:14]]",
    "kind": "scripture",
    "cards": [
     {
@@ -97,7 +97,7 @@
      "text": "Glory to God in the highest, on earth peace, good will toward men."
     }
    ],
-   "source_note": "2:13 (excerpt, spoken only; 2:13 says they were 'praising God and saying'); 2:14 in full on a card. Luke says 'saying', so the narration does not say 'sang'."
+   "source_note": "2:13 excerpt spoken verbatim ('Suddenly,' opens the WEB verse), 2:14 in full on a card. Luke says 'saying', so the narration does not say 'sang' (independent review should-fix 1)."
   },
   {
    "id": "h7",
@@ -186,7 +186,8 @@
    "kind": "clip10",
    "covers": "10 s clip: \"They came with haste.\" (LUK 2:16 label), \"Good news for all the people, told first to the night shift.\" and the send line, end card over the live, blurred clip",
    "picture_prompt": "Inside the lower room of a simple stone house in Bethlehem, built against the rock of the hillside, lit by a single oil lamp: Mary (a young Jewish mother of about eighteen, dark hair under a plain blue-grey head covering, simple wool dress) sits on the floor beside a rough-hewn stone feeding trough in which the newborn baby lies wrapped in strips of plain cloth on straw; Joseph (about thirty, short dark beard, plain brown wool tunic and cloak) stands beside her; in the low doorway on the left the three shepherds (the young shepherd with the short dark beard and undyed wool head-cloth, the old grey-bearded shepherd, the boy) have just arrived, out of breath, beginning to kneel. Exactly five people (Mary, Joseph and three shepherds) and one baby, all fully inside the frame; no animals in the foreground. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
-   "clip_prompt": "The shepherds step in from the doorway and kneel down slowly before the trough, the old one taking off his head-cloth; Mary looks up at them and smiles softly; Joseph nods in welcome; the baby sleeps; the lamp flame flickers; the camera pushes in very slowly. Hands and faces stay natural."
+   "clip_prompt": "The shepherds step in from the doorway and kneel down slowly before the trough, the old one taking off his head-cloth; Mary looks up at them and smiles softly; Joseph nods in welcome; the baby sleeps; the lamp flame flickers; the camera pushes in very slowly. Hands and faces stay natural.",
+   "qc_note": "As built: the picture prompt asks for exactly five people, but the clip shows more men arriving at the doorway and coming in (read as more shepherds; Luke gives no number), and the boy drifts out of frame. Kept: a retake ($0.42) was over the approval."
   }
  ],
  "publish": {
@@ -204,10 +205,10 @@
    "#Shepherds",
    "#VerseInContext"
   ],
-  "tiktok_caption": "The first people told Jesus was born? Shepherds on the night shift. \"Good news of great joy which will be to all the people.\" Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "tiktok_caption": "In Luke's account, the first people told Jesus was born? Shepherds on the night shift. \"…good news of great joy which will be to all the people.\" Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
   "pinned_comment": "Read the whole scene in Luke 2:1–20. Luke says the shepherds came \"with haste\", found Mary, Joseph and the baby, then returned \"glorifying and praising God\" (2:16, 2:20). Merry Christmas from Verse in Context.",
   "post_window": "Awaiting owner review; intended slot Dec 25, ~9 AM CT YouTube / ~11 AM CT TikTok. Not scheduled."
  },
- "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py (15 OK). The hook's 'announced first to shepherds' holds within Luke (the first people told the birth has happened; Zechariah and Mary were told of births to come) and the description says 'In Luke's account'. Not narrated: 'no room at the inn', a star (Matthew), 'sang' (Luke: 'saying'), any number of shepherds or angels, any claim that shepherds were despised or outcasts. Claims about who Jesus is are quoted (2:11), not asserted. Visuals: the angel is a clean-shaven man with short hair in a plain white linen robe, no wings, no halo (unlike a stock Jesus figure); the 'glory of the Lord' is a soft light over the field. n3's first clip take grew wings, rays and smoke and was retaken. The heavenly army is shown as a distant multitude in white robes, no armour or weapons. The birthplace is the lower room of a stone house built against the hillside (one plausible reading, said so in the description), with a stone feeding trough. The baby's face is shown (owner-approved), sleeping. Three shepherds are shown in the field (an illustration; Luke gives no number); in the closing shot more men appear at the doorway, read as more shepherds arriving. No star: n7's clip drifts a bright star into the top edge from ~1.5 s; build_track MOVE['n7'] frames it out.",
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py (15 OK). The hook's 'announced first to shepherds' holds within Luke (the first people told the birth has happened; Zechariah and Mary were told of births to come) and the description says 'In Luke's account'. Not narrated: 'no room at the inn', a star (Matthew), 'sang' (Luke: 'saying'), any number of shepherds or angels, any claim that shepherds were despised or outcasts. Claims about who Jesus is are quoted (2:11), not asserted. Visuals: the angel is a clean-shaven man with short hair in a plain white linen robe, no wings, no halo (unlike a stock Jesus figure); the 'glory of the Lord' is a soft light over the field. n3's first clip take grew wings, rays and smoke and was retaken. The heavenly army is shown as a distant multitude in white robes, no armour or weapons. The birthplace is the lower room of a stone house built against the hillside (one plausible reading, said so in the description), with a stone feeding trough. The baby's face is shown (owner-approved), sleeping. Three shepherds are shown in the field (an illustration; Luke gives no number); in the closing shot (n8, whose picture prompt asked for exactly five people) the built clip shows more men arriving at the doorway and coming in, read as more shepherds arriving; the kneeling and the head-cloth gesture are illustration (2:16 says only that they came and found them). No star: n7's clip drifts a bright star into the top edge from ~1.5 s; build_track MOVE['n7'] frames it out.",
  "shot_timing_note": "AS BUILT: EDIT['15'] in episodes/verse/ai/shots.py, on build/v015_words.json. 8 Kling clips (n1-n7 5 s, n8 10 s), forward only, 9 shots. n3 0.85x, n4 0.985x, n5 0.87x, n6 0.93x, n7 0.89x; n2's unused tail bridges the baby and the heavenly army; n8 at 1.0x to the end, under the blurred live end card from 40.80 s. Actual cost $2.90: 10 pictures (8 + 2 re-frames) $0.80, 8 clips $1.89, 1 clip retake (n3) $0.21."
 }

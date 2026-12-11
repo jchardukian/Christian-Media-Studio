@@ -344,4 +344,4 @@ Alternatives:
 
 **Pinned comment (YouTube and TikTok):** Read the whole scene in Luke 2:1–20. Luke says the shepherds came "with haste", found Mary, Joseph and the baby, then returned "glorifying and praising God" (2:16, 2:20). Merry Christmas from Verse in Context.
 
-**TikTok caption:** The first people told Jesus was born? Shepherds on the night shift. "Good news of great joy which will be to all the people." Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+**TikTok caption:** In Luke's account, the first people told Jesus was born? Shepherds on the night shift. "…good news of great joy which will be to all the people." Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
