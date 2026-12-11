@@ -1,33 +1,48 @@
 {
- "status": "Short v1 ready for owner review (not scheduled). Planned slot: Sun Dec 20 (4th Sunday of Advent, the candle of love).",
- "youtube_short": {
-  "file": "deliverables/review/videos/race003_short_v1.mp4",
-  "title_question": "Faith, Hope or Love: Which Does the New Testament Say Most? #shorts",
-  "title_statement": "John's Gospel Never Says \"Faith\" #shorts",
-  "title_note": "Both are true for the WEB as counted (John: love 49, faith 0; the Greek noun pistis is also absent from John's Gospel, so this holds across translations). The question title matches the video's opening question and is the default.",
-  "description": "Faith, hope and love (1 Corinthians 13:13): which one does the New Testament say most? We raced the three words verse by verse, Matthew to Revelation. They swap first place four times in the Gospels; John's Gospel says love 49 times and faith not once; faith takes first place at Hebrews 11 and keeps it through James; love wins it back in 1 John 4. Final count: love 278 · faith 247 · hope 86.\n\nHow we counted: World English Bible New Testament (WEB; 27 books of the 66-book canon), in canonical order, verse by verse. Whole words, any capitalisation, possessives included. Each word with its own forms only: love = love, loves, loved, loving; faith = faith; hope = hope, hopes, hoped, hoping. Every use counts, whatever the sense. Derived words are not counted (beloved 66, faithful 53, lovers 6 ...); with them love still leads, 352 to 305. Numbers on screen are the real running count at the verse shown; movement between counted verses is animation. A word count, not a ranking of importance: Paul says these three belong together (1 Corinthians 13:13).\n\nWhich word surprised you? What should we race next?\n\nNarration: synthetic (AI) voice. Chart, animation and emblems drawn in code by us; no AI images. Music: original. Scripture text: World English Bible (WEB), public domain.\n\n#Bible #BibleFacts #FaithHopeLove #Advent #Shorts",
-  "tags": [
-   "bible",
-   "bible facts",
-   "faith hope love",
-   "1 corinthians 13",
-   "new testament",
-   "love",
-   "faith",
-   "hope",
-   "bar chart race",
-   "advent"
-  ],
-  "category": "Education",
-  "made_for_kids": false,
-  "altered_or_synthetic_content": "yes (synthetic voice)"
- },
- "tiktok_caption": "Faith, hope or love: which does the New Testament say most? John's Gospel: love 49, faith 0. Hebrews 11 puts faith on top, 1 John 4 gives it back to love. Final: love 278 · faith 247 · hope 86. Words as written, WEB New Testament, each word with its own forms. A word count, not a ranking of importance. #Bible #BibleFacts #FaithHopeLove #BibleTok #Christian (Synthetic voice; chart and emblems drawn in code; Scripture: WEB, public domain.)",
- "pinned_comment": "John's Gospel never says \"faith\". It says believe / believed / believing 100 times instead. And if you add the derived words (beloved 66, faithful 53 ...), love still wins: 352 to 305. Which should we race next?",
- "ai_disclosure": "Synthetic narration voice (Kokoro, bm_george). Chart, animation and emblems drawn in code; no AI-generated images. Music original. Scripture: WEB, public domain.",
- "method_note": "docs/research/race-faith-hope-love-method.md",
- "check_script": "python3 tools/race/check_fhl_counts.py  (PASS)",
- "video_files": {
-  "short": "deliverables/review/videos/race003_short_v1.mp4"
- }
+  "status": "SCHEDULED",
+  "youtube_short": {
+    "file": "deliverables/review/videos/race003_short_v1.mp4",
+    "title_question": "Faith, Hope or Love: Which Does the New Testament Say Most? #shorts",
+    "title_statement": "John's Gospel Never Says \"Faith\" #shorts",
+    "title_note": "Both are true for the WEB as counted (John: love 49, faith 0; the Greek noun pistis is also absent from John's Gospel, so this holds across translations). The question title matches the video's opening question and is the default.",
+    "description": "Faith, hope and love (1 Corinthians 13:13): which one does the New Testament say most? We raced the three words verse by verse, Matthew to Revelation. They swap first place four times in the Gospels; John's Gospel says love 49 times and faith not once; faith takes first place at Hebrews 11 and keeps it through James; love wins it back in 1 John 4. Final count: love 278 · faith 247 · hope 86.\n\nHow we counted: World English Bible New Testament (WEB; 27 books of the 66-book canon), in canonical order, verse by verse. Whole words, any capitalisation, possessives included. Each word with its own forms only: love = love, loves, loved, loving; faith = faith; hope = hope, hopes, hoped, hoping. Every use counts, whatever the sense. Derived words are not counted (beloved 66, faithful 53, lovers 6 ...); with them love still leads, 352 to 305. Numbers on screen are the real running count at the verse shown; movement between counted verses is animation. A word count, not a ranking of importance: Paul says these three belong together (1 Corinthians 13:13).\n\nWhich word surprised you? What should we race next?\n\nNarration: synthetic (AI) voice. Chart, animation and emblems drawn in code by us; no AI images. Music: original. Scripture text: World English Bible (WEB), public domain.\n\n#Bible #BibleFacts #FaithHopeLove #Advent #Shorts",
+    "tags": [
+      "bible",
+      "bible facts",
+      "faith hope love",
+      "1 corinthians 13",
+      "new testament",
+      "love",
+      "faith",
+      "hope",
+      "bar chart race",
+      "advent"
+    ],
+    "category": "Education",
+    "made_for_kids": false,
+    "altered_or_synthetic_content": "yes (synthetic voice)"
+  },
+  "tiktok_caption": "Faith, hope or love: which does the New Testament say most? John's Gospel: love 49, faith 0. Hebrews 11 puts faith on top, 1 John 4 gives it back to love. Final: love 278 · faith 247 · hope 86. Words as written, WEB New Testament, each word with its own forms. A word count, not a ranking of importance. #Bible #BibleFacts #FaithHopeLove #BibleTok #Christian (Synthetic voice; chart and emblems drawn in code; Scripture: WEB, public domain.)",
+  "pinned_comment": "John's Gospel never says \"faith\". It says believe / believed / believing 100 times instead. And if you add the derived words (beloved 66, faithful 53 ...), love still wins: 352 to 305. Which should we race next?",
+  "ai_disclosure": "Synthetic narration voice (Kokoro, bm_george). Chart, animation and emblems drawn in code; no AI-generated images. Music original. Scripture: WEB, public domain.",
+  "method_note": "docs/research/race-faith-hope-love-method.md",
+  "check_script": "python3 tools/race/check_fhl_counts.py  (PASS)",
+  "video_files": {
+    "short": "deliverables/review/videos/race003_short_v1.mp4"
+  },
+  "scheduled": {
+    "approved_by_owner": "2026-12-11 (\"Yes\")",
+    "r2_url": "https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/race003_short_v1.mp4",
+    "sha256_prefix": "7e9255c08eaf1829",
+    "youtube": {
+      "buffer_post_id": "6b1bfb5d36ed94699250e9eb",
+      "dueAt": "2026-12-20T15:00:00-06:00",
+      "title": "Faith, Hope or Love: Which Does the New Testament Say Most? #shorts"
+    },
+    "tiktok": {
+      "buffer_post_id": "6b1bfb67eadb57b0699af487",
+      "dueAt": "2026-12-20T16:00:00-06:00"
+    },
+    "note": "YouTube moved from 12 PM to 3 PM CT: the 12 PM slot already holds the ep003 Short. Question title used (safer than the statement title)."
+  }
 }
