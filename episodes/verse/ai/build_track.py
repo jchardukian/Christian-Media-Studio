@@ -26,7 +26,8 @@ STILLMAX = 5.0
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42),
         'x2': ('gentle', 1.10, 1.13, .56, .5, .56, .5),
-        't7': ('gentle', 1.50, 1.53, .35, .62, .35, .62)}   # v013 t7: Elisha's staff grows an ax head from ~1.8 s (top right); the push-in on the young prophet keeps it out   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame
+        't7': ('gentle', 1.50, 1.53, .35, .62, .35, .62),
+        'n7': ('gentle', 1.12, 1.14, .5, .56, .5, .56)}   # v015 n7: a bright star drifts in at the very top from ~1.5 s (Luke 2 has no star); framed low, it stays out   # v013 t7: Elisha's staff grows an ax head from ~1.8 s (top right); the push-in on the young prophet keeps it out   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame
 
 def src(sid):
     b = base(sid); k = byid[b][2]

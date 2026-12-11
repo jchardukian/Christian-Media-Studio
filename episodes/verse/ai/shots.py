@@ -248,6 +248,12 @@ EDIT = {
         (12.75, 't2', 2.244, 1.0), (13.55, 't4', 3.40, 0.95), (15.25, 't1', 2.61, 1.0), (17.45, 't5', 0.00, 1.0),
         (19.10, 't2', 3.044, 0.86), (21.40, 't6', 0.00, 0.86), (24.25, 't7', 0.00, 0.88), (26.60, 't5', 1.65, 0.9417),
         (30.20, 't7', 2.07, 0.87), (33.61, 't7', None, 0, True)],
+ # v015 (2026-12-11): 7 x 5 s clips cover 0-35.65 s (35.3 s of footage), so n3 (0.85x), n5 (0.87x), n6 (0.93x) and n7 (0.89x)
+ # run slightly slow; n2's unused tail (the quiet fold) bridges the baby and the heavenly army ('Then a multitude...'); n6 (the
+ # baby) starts under the end of the 2:11 card ('a Savior, who is Christ the Lord'); n8 plays at 1.0x to the end.
+ '15': [(0.00, 'n1', 0.00, 1.0), (4.04, 'n2', 0.00, 1.0), (6.70, 'n3', 0.00, 0.85), (12.60, 'n4', 0.00, 0.985),
+        (17.70, 'n5', 0.00, 0.87), (23.40, 'n6', 0.00, 0.93), (28.80, 'n2', 2.66, 1.0), (30.00, 'n7', 0.00, 0.89),
+        (35.65, 'n8', 0.00, 1.0)],
 }
 # ---- v009 (Numbers 13-14) and v010 (Exodus 3-4), 2026-12-09, built exactly as v007/v008 (PHOTO, LIVE, forward-only EDIT).
 # 7 clips each (six 5 s + one 10 s). References: j3 = Caleb and Joshua (j7 shows them decades later, aged on purpose:
@@ -338,5 +344,36 @@ _T6 = ("ONE single continuous photograph, NOT a collage: no panels, no split scr
        "frame, and the calm river fills the lower half, with the short stick floating on it just below him. ")
 V13 = [s if s[0] != 't6' else s[:4] + (s[4].replace(_FULL, _FULL + _T6),) + s[5:] for s in V13]
 V13 = [s if s[0] != 't7' else s[:2] + ('clip',) + s[3:] for s in V13]   # 5 s, not 10 s (budget; see above)
+# ---- v015 (Luke 2:8-16, the shepherds; Christmas Day), 2026-12-11, built exactly as v011 (PHOTO, LIVE, forward-only EDIT).
+# 8 clips (seven 5 s + one 10 s). References: n1 = the young shepherd (passed to n2, n3, n5, n7, n8); n3 = the angel (passed
+# to n4: clean-shaven, short dark hair, plain white linen robe, no wings, no halo, so he doesn't read as a stock Jesus figure).
+REFNOTE.update({'n1': "The young shepherd looks exactly like the young man in the {w} reference picture (same face, short dark beard, undyed wool head-cloth, brown wool cloak). ",
+                'n3': "The angel looks exactly like the tall clean-shaven man in the plain white linen robe in the {w} reference picture (same face, short dark hair, robe; no wings, no halo). "})
+V15 = _story2(15, {'n2': ['n1.png'], 'n3': ['n1.png'], 'n5': ['n1.png'], 'n7': ['n1.png'], 'n8': ['n1.png'], 'n4': ['n3.png']},
+              {s: _FULL for s in ('n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'n7', 'n8')})                                  # Luke 2:8-16
+# n6 take 1 came back as three stacked panels (img/raw/n6_take1_panels.png); take 2 re-frames its sharp middle panel
+# (img/raw/n6_take1_mid.png: the baby in the stone trough, Mary's hand) as one full-frame vertical photograph.
+REFNOTE['raw/n6_take1_mid'] = ''
+_N6 = ("Re-frame the scene in the reference picture as ONE single continuous full-bleed tall vertical photograph that fills the "
+       "whole frame edge to edge, NOT a collage: no panels, no stacked pictures, no dividing lines, no blank or blurred bands. "
+       "Keep the same sleeping baby, the same stone trough, straw and cloth, and the same hand; seen from slightly above, the "
+       "trough fills the middle of the frame, with the rough stone floor and straw below it and the dim stone wall with a small "
+       "clay oil lamp on a ledge above it. ")
+V15 = [s if s[0] != 'n6' else s[:3] + (['raw/n6_take1_mid.png'], s[4].replace(_FULL, _N6)) + s[5:] for s in V15]
+# n8 take 1 came back as a sharp band (y 302-1074) between two bands of plain stone wall (img/raw/n8_take1_inset.png); too wide
+# to crop to 9:16 without losing people, so take 2 re-frames the band (img/raw/n8_take1_mid.png) as one full-frame photograph.
+REFNOTE['raw/n8_take1_mid'] = ''
+_N8 = ("Re-frame the scene in the first reference picture as ONE single continuous full-bleed tall vertical photograph that fills "
+       "the whole frame edge to edge: extend it upward (the low rough rock ceiling of the room, dim lamplight on the stone) and "
+       "downward (the earth floor with scattered straw, the shepherds' knees and sandals); no repeated wall bands, no blank or "
+       "blurred bands, no inset picture, no seams. Same people, same faces, same poses, same trough and baby, same doorway. ")
+V15 = [s if s[0] != 'n8' else s[:3] + (['raw/n8_take1_mid.png', 'n1.png'], s[4].replace(_FULL, _N8)) + s[5:] for s in V15]
+# n3 clip take 1 grew wings from ~1.8 s, then light rays and a smoke plume, and the shepherds dissolved into the flock
+# (clip/raw/n3_take1_wings.mp4); take 2 ($0.21, the one clip retake the $3.00 approval allowed) asks for a locked-off camera.
+V15 = [s if s[0] != 'n3' else s[:5] + ("Locked-off camera, no camera movement. The shepherds shrink back in fear where they are: the young one keeps "
+       "his arm raised against the light, the old one stays on his knees, the boy clings to his cloak; the sheep shuffle and "
+       "bunch together. The angel stands perfectly still with his arms at his sides; his plain white robe does not change. "
+       "The soft white-gold light over the field stays steady. No wings appear at any time, no light rays, no flashes, no "
+       "smoke, no new people." + LIVE,) for s in V15]
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15}

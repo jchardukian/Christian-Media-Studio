@@ -13,7 +13,8 @@ HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'
       '11': r'^(directions|scholars|anyone|worship|bethlehem|joy|answer|court|strangers)$',
       '12': r'^(die|carmel|jezebel|enough|lecture|angel|touched|eat|bread|twice|forty)$',
       '13': r'^(borrowed|float|sank|alas|master|stick|iron|king|army|cared)$',
-      '14': r'^(names|naaman|leper|girl|messenger|seven|rage|servants|clean|named|right)$'}[n]
+      '14': r'^(names|naaman|leper|girl|messenger|seven|rage|servants|clean|named|right)$',
+      '15': r'^(shepherds|night|shift|angel|glory|terrified|afraid|joy|savior|sign|baby|trough|army|haste|first)$'}[n]
 W = json.load(open(B / f'v{int(n):03d}_words.json'))
 for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip('.,!?:;\'"')))
 json.dump({'words': W}, open(B / f'v{int(n):03d}_extra.json', 'w'))
