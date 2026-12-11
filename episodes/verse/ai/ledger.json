@@ -1,5 +1,5 @@
 {
- "cap": 32.92,
+ "cap": 33.88,
  "total": 32.92,
  "reserved": 0.0,
  "items": [
@@ -2399,5 +2399,5 @@
    "time": "2026-12-11T01:20:36Z"
   }
  ],
- "cap_note": "Informational; fal.py CAP is the guard. race001 portraits used $2.56 of the $3.50 approved on 2026-12-11; CAP set to the spend total 32.92."
+ "cap_note": "Informational; fal.py CAP is the guard. race002 portraits: owner approved under $1 (2026-12-11); cap = 32.92 + 0.96."
 }
