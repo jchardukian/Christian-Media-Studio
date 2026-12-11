@@ -41,5 +41,6 @@
   "r2": "https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/race002_short_v2.mp4",
   "sha256_prefix": "08b16df7ecd27448",
   "cleanup": "Dec 20 check-in deletes the R2 copy once both posts are sent"
- }
+ },
+ "title_decision": "Owner 2026-12-11: \"Keep the current title\" (after the PR #1 reviewer suggested a metadata-only alternative)."
 }
