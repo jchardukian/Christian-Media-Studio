@@ -4,7 +4,8 @@ All effects are synthesized here (no samples, no licences). Event times come fro
 narration timings so they stay in sync with the picture.
 Mix: narration (priority) + music ducked by sidechain + SFX -> -14 LUFS, -1.5 dBTP.
 
-usage: python3 tools/sfx_mix.py episodes/ep001 [--events ep_events.py] [--prefix ""]
+usage: python3 tools/sfx_mix.py episodes/ep001 [--events ep001] [--max_chimes 3] [--cap_chimes auto|on|off] [--count_only]
+Chime cap (2026-12-11): Shorts keep at most 3 chimes (verse/episode Shorts 2 by default); long-forms are not capped.
 """
 import json, sys, re, pathlib, subprocess, argparse
 import numpy as np, soundfile as sf
@@ -38,11 +39,15 @@ def whoosh(d=1.1):
     return y / np.abs(y).max() * 0.35
 
 
+class Chime(np.ndarray):
+    """Marks a chime clip, so main() can count and cap chimes whatever events function made it."""
+
+
 def chime(f=880, d=2.8):
     n = int(d * SR); t = np.arange(n) / SR
     y = sum(a * np.sin(2 * np.pi * f * m * t) * np.exp(-t / (d * dec)) for m, a, dec in [(1, 1, 0.35), (2.76, 0.35, 0.16), (5.4, 0.15, 0.08), (2, 0.25, 0.25)])
     y *= np.minimum(1, t / 0.004)
-    return y / np.abs(y).max() * 0.22
+    return (y / np.abs(y).max() * 0.22).view(Chime)
 
 
 def clink(n_hits=6, spread=0.8):
@@ -119,14 +124,19 @@ def norm(s):
     return re.sub(r"\s+", " ", re.sub(r"[“”‘’\"']", "", s)).lower()
 
 
-def card_times(T):
+def card_list(T):
+    # [(time, card)] for every scripture card, by time (the card's sentence start - 0.25 s)
     out = []
     for b in T["beats"]:
         for c in b.get("cards", []):
             head = norm(c["text"])[:22]
             s0 = next((s for s in b["sentences"] if head in norm(s["text"])), b["sentences"][0])
-            out.append(s0["start"] - 0.25)
-    return sorted(out)
+            out.append((s0["start"] - 0.25, c))
+    return sorted(out, key=lambda x: x[0])
+
+
+def card_times(T):
+    return [t for t, _ in card_list(T)]
 
 
 def ep001_events(T):
@@ -229,12 +239,76 @@ def race_events(T):
     return ev
 
 
+# Chime cap (owner 2026-12-11: "The chime bell is fucking annoying. Maybe 2-3 times max per short"). The events
+# functions still make a chime per card / overtake (so the random draws, and every other effect, stay exactly as before);
+# cap_chimes() then keeps at most --max_chimes of them. It applies only to Shorts: the Short-only event sets, and any
+# set run on a Short's timings (file name starting "short", e.g. ep00N short*_narration_timings.json, raceNNN
+# short_timings_sfx.json). Long-form mixes are untouched unless --cap_chimes on is given.
+SHORT_SETS = {"short", "shortn", "versen", "versen2"}
+CHIME_MIN_GAP = 8.0   # a third chime must be this far from the other kept chimes
+
+
+def chime_events(ev):
+    return sorted((e for e in ev if isinstance(e[1], Chime)), key=lambda e: e[0])
+
+
+def pick_chimes(T, chimes, max_chimes, race):
+    """Which chime events to keep. Verse/episode Shorts: the open chime (t < 1 s) and the chime on the main verse card
+    ("main": true, else the last card); a third only on a card marked "climax": true that is >= 8 s from both (so the
+    default is 2). Races: the open chime, the last (final, biggest) overtake and one mid-race overtake (the one nearest
+    the midpoint between them, >= 8 s from both), i.e. 3 at most."""
+    if max_chimes <= 0 or len(chimes) <= max_chimes:
+        return list(chimes)
+    near = lambda t: min(chimes, key=lambda e: abs(e[0] - t))
+    opens = [e for e in chimes if e[0] < 1.0]
+    keep = [min(opens, key=lambda e: abs(e[0] - 0.3))] if opens else []   # the open chime is added at 0.3 s
+    has = lambda e: any(e is k for k in keep)
+    rest = [e for e in chimes if not has(e)]
+    if race:
+        if rest:
+            last = rest[-1]; keep.append(last)
+            t0 = keep[0][0] if len(keep) > 1 else 0.0
+            mid = [e for e in rest[:-1] if all(abs(e[0] - k[0]) >= CHIME_MIN_GAP for k in keep)]
+            if mid and len(keep) < max_chimes:
+                keep.append(min(mid, key=lambda e: abs(e[0] - (t0 + last[0]) / 2)))
+    else:
+        cards = card_list(T)
+        if cards:
+            main = next((t for t, c in cards if c.get("main")), cards[-1][0])
+            m = near(main + 0.1)
+            if not has(m): keep.append(m)
+            for t, c in cards:
+                e = near(t + 0.1)
+                if c.get("climax") and not has(e) and len(keep) < min(3, max_chimes) and all(abs(e[0] - k[0]) >= CHIME_MIN_GAP for k in keep):
+                    keep.append(e)
+        elif rest:
+            keep.append(rest[-1])
+    return sorted(keep, key=lambda e: e[0])[:max_chimes]
+
+
+def cap_chimes(T, events, max_chimes, race):
+    ch = chime_events(events)
+    kept = pick_chimes(T, ch, max_chimes, race)
+    drop = {id(e) for e in ch} - {id(e) for e in kept}
+    out = [e for e in events if id(e) not in drop]
+    if race:   # an overtake cue whose chime is dropped loses its own whoosh too (0.35 s before it), so the race does not
+        #        turn into a steady drumbeat; lead-change whoosh + thud pairs are kept
+        dropped_t = [e[0] for e in ch if id(e) in drop]
+        out = [e for e in out if not (isinstance(e[1], np.ndarray) and not isinstance(e[1], Chime) and e[2] == 0.3
+                                      and any(abs(e[0] - (t - 0.35)) < 1e-6 for t in dropped_t))]
+    return out, len(ch), len(kept)
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--timings", default="narration_timings.json"); ap.add_argument("--narration", default="narration.wav")
     ap.add_argument("--music", default="music.wav"); ap.add_argument("--out", default="mix.wav")
     ap.add_argument("--events", default="ep001"); ap.add_argument("--music_db", type=float, default=-17)
     ap.add_argument("--hook", default="", help="tick, buzz or tick,buzz: a sound cue at 0:00")
+    ap.add_argument("--max_chimes", type=int, default=3, help="chime cap for Shorts (0 = no cap); see cap_chimes()")
+    ap.add_argument("--cap_chimes", default="auto", choices=["auto", "on", "off"],
+                    help="auto: cap only Shorts (Short-only event sets, or timings named short*); on/off: force")
+    ap.add_argument("--count_only", action="store_true", help="print the chime count before/after the cap, mix nothing")
     a = ap.parse_args()
     build = ROOT / a.episode / "build"
     T = json.loads((build / a.timings).read_text())
@@ -242,6 +316,17 @@ def main():
     sfx = np.zeros(n)
     HOOK.update(a.hook.split(',') if a.hook else [])
     events = globals()[f"{a.events}_events"](T) + hook_events()
+    is_short = a.events in SHORT_SETS or pathlib.Path(a.timings).name.startswith("short")
+    capped = a.cap_chimes == "on" or (a.cap_chimes == "auto" and is_short)
+    n_before = len(chime_events(events))
+    if capped:
+        events, n_before, n_after = cap_chimes(T, events, a.max_chimes, a.events == "race")
+    else:
+        n_after = n_before
+    print(f"chimes: {n_before} -> {n_after}" + ("" if capped else " (no cap: not a Short)"),
+          "at", ", ".join(f"{e[0]:.2f}" for e in chime_events(events)))
+    if a.count_only:
+        return
     for t, clip, g in events:
         i = int(max(0, t) * SR); j = min(n, i + len(clip)); sfx[i:j] += clip[: j - i] * g
     stereo = np.stack([sfx, sfx], 1) * 0.9
