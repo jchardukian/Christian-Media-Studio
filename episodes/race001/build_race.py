@@ -162,7 +162,7 @@ def build(kind):
     (B / f"{kind}_race.json").write_text(json.dumps(cfg, indent=1, ensure_ascii=False))
     # timings copy with race sound cues for tools/sfx_mix.py --events race
     import race as RR   # the renderer's own debounced leader, so the sound lands on the spotlight change
-    RC = RR.Race(cfg, sprites=False); t_hook = cfg["hook"]["t1"] + 0.4
+    RC = RR.Race(cfg, sprites=False); t_hook = cfg["hook"]["t1"] + 0.4 if cfg["hook"].get("card", True) else 0.0
     lcs = [{"t": round(max(f / RC.fps, t_hook), 3), "who": RC.ents[RC.leader[f]]} for f in RC.lead_changes]
     T2 = dict(T, race_sfx=sfx, race_lead_changes=lcs)
     (B / f"{kind}_timings_sfx.json").write_text(json.dumps(T2, indent=1, ensure_ascii=False))

@@ -9,8 +9,24 @@
    "text": "Who's named most in the Bible? We counted people's names, from Genesis to Revelation.",
    "sync": [
     [
+     "named",
+     "GEN 4:1"
+    ],
+    [
+     "in",
+     "GEN 4:10"
+    ],
+    [
+     "Bible?",
+     "GEN 5:1"
+    ],
+    [
+     "names,",
+     "GEN 6:9"
+    ],
+    [
      "Revelation.",
-     "GEN 4:3"
+     "GEN 8:1"
     ]
    ]
   },
@@ -22,15 +38,11 @@
    "sync": [
     [
      "Adam,",
-     "GEN 4:6"
-    ],
-    [
-     "Cain",
-     "GEN 4:20"
+     "GEN 11:10"
     ],
     [
      "Noah",
-     "GEN 7:10"
+     "GEN 14:1"
     ],
     [
      "Abraham.",
@@ -188,5 +200,6 @@
    "endcard": true
   }
  ],
- "race_start": "GEN 4:1"
+ "race_start": "GEN 4:1",
+ "opening_note": "Owner 2026-12-11: movement and rank swaps from the first second, so the race runs Genesis 4-7 under the opening question; Adam, Cain and Noah have all led by the time they are named."
 }

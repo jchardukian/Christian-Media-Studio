@@ -1,7 +1,7 @@
 {
- "cap": 30.36,
- "total": 30.36,
- "reserved": 0.0,
+ "cap": 33.86,
+ "total": 30.84,
+ "reserved": 0.32,
  "items": [
   {
    "kind": "image",
@@ -2073,7 +2073,69 @@
    "request_id": "01a25e4a-3698-71a1-9749-ba7ca067da44",
    "cost": 0.21,
    "time": "2026-12-10T04:51:41Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Abraham.png",
+   "tag": "race001_Abraham",
+   "request_id": "01a262ad-1e7a-7473-9e9c-bb2097a428f6",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:17:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Noah.png",
+   "tag": "race001_Noah",
+   "request_id": "01a262ad-1e71-7dd0-b029-8719684510bb",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:17:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Cain.png",
+   "tag": "race001_Cain",
+   "request_id": "01a262ad-1ea6-7c70-9617-b0ec3bc76108",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:17:38Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Adam.png",
+   "tag": "race001_Adam",
+   "request_id": "01a262ad-1e7b-7381-8e51-4d641fc5cf6c",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:17:39Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Jacob.png",
+   "tag": "race001_Jacob",
+   "request_id": "01a262ad-5ec1-7590-84da-176d969996d5",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:17:55Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "Abram.png",
+   "tag": "race001_Abram",
+   "request_id": "01a262ad-c927-7482-a8a4-c4def797ea4c",
+   "refs": [
+    "Abraham.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:22Z"
   }
  ],
- "cap_note": "Informational; fal.py CAP is the guard. Set to the spend total on 2026-12-10 after v011-v014 ($10.02 of the $10.10 approved), so no further paid call runs without a new owner approval."
+ "cap_note": "Informational; fal.py CAP is the guard. Raised by $3.50 on 2026-12-11 for race001 portraits (owner: \"I'm fine with the $3.50 spend\")."
 }

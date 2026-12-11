@@ -230,6 +230,10 @@ class Race:
             c = raw[f]
             if c != cur and c >= 0 and (raw[f:f + hold] == c).all(): cur = c
             self.leader[f] = cur
+        first = next((x for x in self.leader if x >= 0), -1)   # whoever leads first is in the spotlight from frame 0
+        for f in range(self.N):
+            if self.leader[f] >= 0: break
+            self.leader[f] = first
         self.lead_changes = [f for f in range(1, self.N) if self.leader[f] != self.leader[f - 1] and self.leader[f] >= 0]
         # camera breathing where the chart barely moves
         Lb = cfg["layout"]; br = cfg.get("breathe"); self.zb = np.ones(self.N)
@@ -458,7 +462,7 @@ class Race:
             fl = radial(S(260), rgb("#fff1c8"), int(200 * math.exp(-since * 3.5) * vis), 2.5)
             im.paste(fl, (S(cx + Hc["size"] * 0.33) - fl.width // 2, S(cy - Hc["size"] * 0.33) - fl.height // 2), fl)
         # ribbon: NEW LEADER (or LEADER for the first) for ~2 s
-        rs = (f - max(lc, int(((self.cfg.get("hook") or {}).get("t1", 0) + 0.4) * self.fps))) / self.fps   # ribbon clock starts after the hook
+        rs = (f - max(lc, int(((hk or {}).get("t1", -0.4) + 0.4) * self.fps))) / self.fps   # ribbon clock starts after the hook
         if 0 <= rs < 2.2 and vis > 0.5:
             ra = ease_back(ramp(rs, 0.1, 0.5)) * (1 - ramp(rs, 1.8, 2.2))
             if ra > 0.01:
