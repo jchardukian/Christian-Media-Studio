@@ -48,6 +48,8 @@ PROMPTS = {
 
 AI_SIZE = 700   # square side cut from each 1024x1024 raw file, eyes placed 40% from the top (as race001)
 AI = {  # name: eye-centre (x, y) in raw/<name>.png, picked by eye
+    "Esther": (524, 370), "Adah": (526, 354), "Mary": (514, 356), "Zeruiah": (518, 340), "Tamar": (520, 330), "Jezebel": (512, 310),
+    "Naomi": (518, 390), "Milcah": (522, 360), "Hagar": (508, 390), "Zillah": (496, 320), "Naamah": (516, 330), "Iscah": (510, 415),
 }
 
 

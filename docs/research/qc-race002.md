@@ -153,3 +153,12 @@ All key text sits between y 250 and 1600.
 - Removed the no-audio intermediate (episodes/race002/build/short_noaudio.mp4) and the temporary still folders from this task.
 - No .parts folders are left.
 - Nothing I did not create was deleted.
+
+
+## v2 (2026-12-11): 12 new portraits
+- Same config and audio mix as v1; only the faces changed.
+- 1080x1920, 30 fps, 52.0 s, 1,560 frames, 0 decode errors, no frozen stretches.
+- −14.1 LUFS, −1.6 dBTP, LRA 1.6. ASR 115/116.
+- check_women_counts.py: PASS.
+- 18 of 28 women now have a portrait. The 10 cameos each stay in the top 10 for 6.8 s or less.
+- Mary's bar (every Mary) shows Mary of Nazareth, and its subtitle reads "Every Mary, grouped". Tamar's and Milcah's bars group several women, and each shows one of them.

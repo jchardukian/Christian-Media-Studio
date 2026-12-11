@@ -1,11 +1,11 @@
 {
- "status": "v1 test, not scheduled. Owner approval required before publishing.",
+ "status": "v2 test (AI portraits for 18 of the 28 women; 10 brief appearances keep the cameo emblem), not scheduled. Owner approval required before publishing.",
  "youtube_short": {
-  "file": "deliverables/review/videos/race002_short_v1.mp4",
+  "file": "deliverables/review/videos/race002_short_v2.mp4",
   "title_statement": "The Most-Named Woman in the Bible Isn't Mary #shorts",
   "title_question": "Which Woman Is Named Most in the Bible? #shorts",
   "title_note": "Both are true for the WEB as counted: by name Esther 55 vs Mary 54; by woman Sarah (incl. Sarai) 59. The statement title is the stronger hook and stays true either way.",
-  "description": "Which woman is named most in the Bible? We raced every woman's name, Genesis to Revelation (World English Bible, 66 books). Esther 55 · Mary 54 · Rachel 48 · Sarah 42 · Leah 35 · Rebekah 31 · Zeruiah 26 · Tamar 23 · Jezebel 23 · Naomi 22. Count Sarai and Sarah as one woman and Sarah leads with 59.\n\nHow we counted: women's names as written in the World English Bible, 66-book Protestant canon, Genesis to Revelation in canonical order; whole words, case-sensitive, possessives included. One bar per NAME, not per woman: \"Mary\" is every Mary together (at least six women: the mother of Jesus 19, Mary Magdalene 14, Mary of Bethany 11 and others), \"Tamar\" is three women. Different names for one woman stay separate (Sarai/Sarah, Hadassah/Esther). Places, men and monsters with the same spelling are left out (e.g. Tamar the town, Rahab the sea monster). Titles and descriptions (\"the queen\", \"his mother\") are not counted.\n\nWho surprised you? Which race should we do next?\n\nNarration: synthetic (AI) voice. Chart and animation drawn in code by us. Portraits of biblical women are AI-generated illustrations (artistic impressions, not likenesses); women without a portrait yet are shown as a cameo emblem. Music: original. Scripture text: World English Bible (WEB), public domain.\n\n#Bible #BibleFacts #WomenOfTheBible #Shorts",
+  "description": "Which woman is named most in the Bible? We raced every woman's name, Genesis to Revelation (World English Bible, 66 books). Esther 55 · Mary 54 · Rachel 48 · Sarah 42 · Leah 35 · Rebekah 31 · Zeruiah 26 · Tamar 23 · Jezebel 23 · Naomi 22. Count Sarai and Sarah as one woman and Sarah leads with 59.\n\nHow we counted: women's names as written in the World English Bible, 66-book Protestant canon, Genesis to Revelation in canonical order; whole words, case-sensitive, possessives included. One bar per NAME, not per woman: \"Mary\" is every Mary together (at least six women: the mother of Jesus 19, Mary Magdalene 14, Mary of Bethany 11 and others), \"Tamar\" is three women. Different names for one woman stay separate (Sarai/Sarah, Hadassah/Esther). Places, men and monsters with the same spelling are left out (e.g. Tamar the town, Rahab the sea monster). Titles and descriptions (\"the queen\", \"his mother\") are not counted.\n\nWho surprised you? Which race should we do next?\n\nNarration: synthetic (AI) voice. Chart and animation drawn in code by us. Portraits of biblical women are AI-generated illustrations (artistic impressions, not likenesses); a few women shown only briefly appear as a cameo emblem. Mary's portrait shows Mary of Nazareth, but her bar counts every Mary. Music: original. Scripture text: World English Bible (WEB), public domain.\n\n#Bible #BibleFacts #WomenOfTheBible #Shorts",
   "tags": [
    "bible",
    "bible facts",
@@ -26,6 +26,6 @@
  "pinned_comment": "Mary is at least six women sharing one name: the mother of Jesus is named 19 times, Mary Magdalene 14, Mary of Bethany 11. Esther is one woman, 55 times (56 with her Hebrew name Hadassah). Counted by woman, Sarah wins: 42 as Sarah + 17 as Sarai = 59. Who should we race next?",
  "method_note": "docs/research/race-women-method.md",
  "video_files": {
-  "short": "deliverables/review/videos/race002_short_v1.mp4"
+  "short": "deliverables/review/videos/race002_short_v2.mp4"
  }
 }

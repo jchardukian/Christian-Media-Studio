@@ -122,12 +122,13 @@ Owner, 2026-12-10, answering "Do you want the Christmas Short (about $2.40) or t
 | 2026-12-10 | v011 (wise men) + v012 (Elijah, 1 of 3): 20 pictures (16 + 4 retakes), 14 × 5 s clips, 2 × 10 s clips | fal.ai | 36 | $0.08 / $0.21 / $0.42 | $5.38 | $25.72 | "Yes both, go ahead" (2026-12-10); run under FAL_CAP=25.74 |
 | 2026-12-10 | v014 (Naaman, 2 of 3) + v013 (ax head, 3 of 3): 17 pictures (incl. 2 retakes), 13 × 5 s clips, 1 × 10 s clip | fal.ai | 31 | $0.08 / $0.21 / $0.42 | $4.64 | $30.36 | same approval; run under FAL_CAP=30.44 (= $20.34 + the $10.10 approved for the four) |
 | 2026-12-11 | race001 (bar-chart race) portraits: 32 photoreal head-and-shoulders pictures (29 missing names + adult King David + Peter + Paul), no retakes | fal.ai | 32 | $0.08 | $2.56 | $32.92 | owner: "I'm fine with the $3.50 spend" (2026-12-11) |
+| 2026-12-11 | race002 (women named most) portraits: 12 photoreal pictures (Esther, Adah, Mary, Zeruiah, Tamar, Jezebel, Naomi, Milcah, Hagar, Zillah, Naamah, Iscah), no retakes | fal.ai | 12 | $0.08 | $0.96 | $33.88 | owner: "Approved for all faces if it's under a dollar" (2026-12-11) |
 
 Total for the four Shorts: **$10.02** of the $10.10 approved. Owner approvals, both 2026-12-10: the spend ("yes and yes", then "Yes both, go ahead" for about $9.60–$10.10) and scheduling after QC ("I approve for you to schedule them once they're done").
 
 ## Monthly record (fal.ai pay-as-you-go only; subscriptions are billed to the owner directly and are not tracked here)
 | Month | Spent | What | Owner's monthly target |
 |---|---|---|---|
-| Dec 2026 (to Dec 11) | **$132.07** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix), verse batch 2 v004–v006 ($4.72), proven-topic v007–v010 ($12.35, $2.94 of it lost to a full disk), Christmas + Elijah/Elisha v011–v014 ($10.02), race001 portraits ($2.56) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
+| Dec 2026 (to Dec 11) | **$133.03** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix), verse batch 2 v004–v006 ($4.72), proven-topic v007–v010 ($12.35, $2.94 of it lost to a full disk), Christmas + Elijah/Elisha v011–v014 ($10.02), race001 portraits ($2.56), race002 portraits ($0.96) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
 
 ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.
