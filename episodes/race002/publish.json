@@ -1,5 +1,5 @@
 {
- "status": "v2 test (AI portraits for 18 of the 28 women; 10 brief appearances keep the cameo emblem), not scheduled. Owner approval required before publishing.",
+ "status": "Short v2 SCHEDULED (owner: \"Yip looks good\", 2026-12-11).",
  "youtube_short": {
   "file": "deliverables/review/videos/race002_short_v2.mp4",
   "title_statement": "The Most-Named Woman in the Bible Isn't Mary #shorts",
@@ -27,5 +27,19 @@
  "method_note": "docs/research/race-women-method.md",
  "video_files": {
   "short": "deliverables/review/videos/race002_short_v2.mp4"
+ },
+ "scheduled": {
+  "youtube": {
+   "id": "6b1b698d8c76380bdda88291",
+   "due": "2026-12-16 12:00 CT",
+   "title": "The Most-Named Woman in the Bible Isn't Mary #shorts"
+  },
+  "tiktok": {
+   "id": "6b1b69988c76380bdda88b13",
+   "due": "2026-12-16 16:00 CT"
+  },
+  "r2": "https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/race002_short_v2.mp4",
+  "sha256_prefix": "08b16df7ecd27448",
+  "cleanup": "Dec 20 check-in deletes the R2 copy once both posts are sent"
  }
 }
