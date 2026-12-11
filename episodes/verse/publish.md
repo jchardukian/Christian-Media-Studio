@@ -311,3 +311,37 @@ Two of the proven-topic Shorts traded slots with two older Verse in Context Shor
 The R2 cleanup check-ins were updated to match:
 - **Dec 20 check-in:** now covers only v002, v003 and v006.
 - **Jan 5 check-in:** now also checks v001 and v005 before deleting their files.
+
+
+# v015: Christmas Day Short, Luke 2:8–16 (the shepherds), DRAFT publish pack
+
+**Status: awaiting owner review. Intended slot: Dec 25, about 9 AM CT on YouTube and about 11 AM CT on TikTok. Not scheduled, not uploaded.** This was approved for production only (up to $3.00, owner, 2026-12-11). Scheduling needs the owner's OK after review. Dec 25 is currently empty (see the v011–v014 slots above).
+
+**Files:**
+- Review copy: `deliverables/review/videos/verse_v015_v1_review.mp4`, 44.14 s.
+- Contact sheet: `deliverables/review/verse_v015_contact.png`.
+- Script: `episodes/verse/v015.json`.
+- Review: `docs/research/review-v015.md`.
+- QC: `docs/research/qc-v015.md`.
+
+**YouTube title:** Jesus' Birth Was Announced First to Shepherds | Luke 2 #shorts
+
+Alternatives:
+- The First Christmas Announcement Went to the Night Shift | Luke 2 #shorts
+- Good News of Great Joy Came to the Night Shift | Luke 2 #shorts
+
+**YouTube description:**
+> On a night shift in the fields near Bethlehem, shepherds were "keeping watch by night over their flock". In Luke's account they are the first people told that Jesus has been born: "good news of great joy which will be to all the people." The sign they were given: "a baby wrapped in strips of cloth, lying in a feeding trough."
+>
+> Read the context: Luke 2:1–20 (the census and the birth, 2:1–7; the shepherds and the angel, 2:8–12; the heavenly army, 2:13–14; the shepherds go "with haste" and find Mary, Joseph and the baby, 2:15–16; they spread the news and return praising God, 2:17–20). Luke doesn't say how many shepherds there were, or that the angels sang (2:13 says "praising God and saying"). The "inn" of 2:7 translates a Greek word (kataluma) that can also mean a guest room; many readers picture the baby laid in the lower room of a house where animals were kept, or in a cave, as early tradition says. The video shows one such reading. The star belongs to Matthew's account of the wise men (Matthew 2), not to Luke's shepherds.
+>
+> Verse in Context explains one well-known Bible passage at a time. Follow for more. Merry Christmas.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Christmas #Luke2 #Shepherds #VerseInContext
+
+**Pinned comment (YouTube and TikTok):** Read the whole scene in Luke 2:1–20. Luke says the shepherds came "with haste", found Mary, Joseph and the baby, then returned "glorifying and praising God" (2:16, 2:20). Merry Christmas from Verse in Context.
+
+**TikTok caption:** The first people told Jesus was born? Shepherds on the night shift. "Good news of great joy which will be to all the people." Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)

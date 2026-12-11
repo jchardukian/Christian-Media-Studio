@@ -1,7 +1,7 @@
 {
  "episode": "verse-v015",
  "working_title": "Jesus' Birth Was Announced First to Shepherds on the Night Shift",
- "status": "DRAFT 2 (2026-12-11): review fixes applied (docs/research/review-v015.md R1-R7); producing.",
+ "status": "v1 BUILT (2026-12-11): review fixes applied (docs/research/review-v015.md R1-R7), produced and QC'd (docs/research/qc-v015.md); awaiting the owner's review. Not scheduled.",
  "format": "story Short (Verse in Context frame), Christmas Day: Luke 2:8-16 (the shepherds), a different angle from v011 (Matthew 2, the wise men)",
  "reference_pill": "Luke 2:8–16",
  "hook_title": {
@@ -189,7 +189,25 @@
    "clip_prompt": "The shepherds step in from the doorway and kneel down slowly before the trough, the old one taking off his head-cloth; Mary looks up at them and smiles softly; Joseph nods in welcome; the baby sleeps; the lamp flame flickers; the camera pushes in very slowly. Hands and faces stay natural."
   }
  ],
- "publish": {},
- "sensitivity_note": "",
- "shot_timing_note": "PLAN (real cuts from build/v015_words.json after narration; final cut list in episodes/verse/ai/shots.py EDIT['15']). 8 Kling clips: n1-n7 5 s and n8 10 s, every clip forward only. First 10 s: moving clips only. Reference picture n1 (the young shepherd), used for n2, n3, n5, n7, n8; n3 (the angel) is the reference for n4. Estimated cost: 8 pictures $0.64 + 7 x $0.21 + 1 x $0.42 = $2.53, leaving $0.47 of the $3.00 approval for QC retakes."
+ "publish": {
+  "youtube_title": "Jesus' Birth Was Announced First to Shepherds | Luke 2 #shorts",
+  "alt_titles": [
+   "The First Christmas Announcement Went to the Night Shift | Luke 2 #shorts",
+   "Good News of Great Joy Came to the Night Shift | Luke 2 #shorts"
+  ],
+  "alt_titles_note": "Statement titles, no 'why' (review R7: a 'why' title invites the debated 'shepherds were outcasts' claim, which the Short does not make). 'First' is true within Luke's account (review R6); the description says 'In Luke's account'.",
+  "youtube_description": "On a night shift in the fields near Bethlehem, shepherds were \"keeping watch by night over their flock\". In Luke's account they are the first people told that Jesus has been born: \"good news of great joy which will be to all the people.\" The sign they were given: \"a baby wrapped in strips of cloth, lying in a feeding trough.\"\n\nRead the context: Luke 2:1–20 (the census and the birth, 2:1–7; the shepherds and the angel, 2:8–12; the heavenly army, 2:13–14; the shepherds go \"with haste\" and find Mary, Joseph and the baby, 2:15–16; they spread the news and return praising God, 2:17–20). Luke doesn't say how many shepherds there were, or that the angels sang (2:13 says \"praising God and saying\"). The \"inn\" of 2:7 translates a Greek word (kataluma) that can also mean a guest room; many readers picture the baby laid in the lower room of a house where animals were kept, or in a cave, as early tradition says. The video shows one such reading. The star belongs to Matthew's account of the wise men (Matthew 2), not to Luke's shepherds.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more. Merry Christmas.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Christmas #Luke2 #Shepherds #VerseInContext",
+  "hashtags": [
+   "#Bible",
+   "#Christmas",
+   "#Luke2",
+   "#Shepherds",
+   "#VerseInContext"
+  ],
+  "tiktok_caption": "The first people told Jesus was born? Shepherds on the night shift. \"Good news of great joy which will be to all the people.\" Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "pinned_comment": "Read the whole scene in Luke 2:1–20. Luke says the shepherds came \"with haste\", found Mary, Joseph and the baby, then returned \"glorifying and praising God\" (2:16, 2:20). Merry Christmas from Verse in Context.",
+  "post_window": "Awaiting owner review; intended slot Dec 25, ~9 AM CT YouTube / ~11 AM CT TikTok. Not scheduled."
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py (15 OK). The hook's 'announced first to shepherds' holds within Luke (the first people told the birth has happened; Zechariah and Mary were told of births to come) and the description says 'In Luke's account'. Not narrated: 'no room at the inn', a star (Matthew), 'sang' (Luke: 'saying'), any number of shepherds or angels, any claim that shepherds were despised or outcasts. Claims about who Jesus is are quoted (2:11), not asserted. Visuals: the angel is a clean-shaven man with short hair in a plain white linen robe, no wings, no halo (unlike a stock Jesus figure); the 'glory of the Lord' is a soft light over the field. n3's first clip take grew wings, rays and smoke and was retaken. The heavenly army is shown as a distant multitude in white robes, no armour or weapons. The birthplace is the lower room of a stone house built against the hillside (one plausible reading, said so in the description), with a stone feeding trough. The baby's face is shown (owner-approved), sleeping. Three shepherds are shown in the field (an illustration; Luke gives no number); in the closing shot more men appear at the doorway, read as more shepherds arriving. No star: n7's clip drifts a bright star into the top edge from ~1.5 s; build_track MOVE['n7'] frames it out.",
+ "shot_timing_note": "AS BUILT: EDIT['15'] in episodes/verse/ai/shots.py, on build/v015_words.json. 8 Kling clips (n1-n7 5 s, n8 10 s), forward only, 9 shots. n3 0.85x, n4 0.985x, n5 0.87x, n6 0.93x, n7 0.89x; n2's unused tail bridges the baby and the heavenly army; n8 at 1.0x to the end, under the blurred live end card from 40.80 s. Actual cost $2.90: 10 pictures (8 + 2 re-frames) $0.80, 8 clips $1.89, 1 clip retake (n3) $0.21."
 }
