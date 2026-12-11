@@ -21,7 +21,7 @@ Motion (unchanged from v1): keyframed step position, Gaussian-eased; values inte
 critically damped spring; the axis scale lags the leader smoothly.
 
 Config keys: csv, meta_cols, label_col, sublabel_col, group_col, segment_col; w, h, fps, duration, timeline, top_n;
-pos_smooth, swap_time, scale_tau, min_scale, tie_order, row_label ("nearest"), hero_follow_highlights; entities {name: {color, label, subtitle, emblem}}; portraits_dir
+pos_smooth, swap_time, scale_tau, min_scale, tie_order, row_label ("nearest"), hero_follow_highlights, snaps, projection_row; entities {name: {color, label, subtitle, emblem}}; portraits_dir
 (a folder or a list of folders); panel.strip_labels / panel.strip_split = 0 (no testament divider);
 sections [[first_segment, title], ...]; backdrops [[first_segment, image_path], ...]; layout {...}; hero {...};
 header {...}; panel {...}; hook {...}; captions {...}; cards [...]; highlights [...]; extend {...}; endcard {...};
@@ -108,6 +108,25 @@ def gradient_text(d_img, xy, text, fo, top, bot, anchor="ls", shadow=True):
         sh = m.filter(ImageFilter.GaussianBlur(S(3))).point(lambda p: int(p * 0.65))
         d_img.paste((0, 0, 0), (x + S(2), y + S(3)), sh)
     d_img.paste(fill, (x, y), m)
+
+
+def _dtext(d, xy, s, f, fill, anchor, sw=0, sf=None):
+    """draw text honouring the fill's alpha: Pillow ignores a text fill's alpha with these fonts (it draws them opaque), so
+    translucent text is drawn opaque on a small layer whose alpha is then scaled (fixes text fades; race004 v2)"""
+    if len(fill) < 4 or fill[3] >= 255:
+        d.text(xy, s, font=f, fill=fill, anchor=anchor, stroke_width=sw, stroke_fill=sf); return
+    bb = d.textbbox(xy, s, font=f, anchor=anchor, stroke_width=sw)
+    x0, y0 = int(bb[0]) - 2, int(bb[1]) - 2; w, h = int(bb[2]) - x0 + 4, int(bb[3]) - y0 + 4
+    if w <= 0 or h <= 0: return
+    lay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    ImageDraw.Draw(lay).text((xy[0] - x0, xy[1] - y0), s, font=f, fill=tuple(fill[:3]) + (255,), anchor=anchor, stroke_width=sw,
+                             stroke_fill=(tuple(sf[:3]) + (255,)) if sf else None)
+    a = fill[3]; lay.putalpha(lay.getchannel("A").point(lambda p: p * a // 255))
+    im = d._image
+    cx0, cy0 = max(0, -x0), max(0, -y0)
+    if cx0 or cy0: lay = lay.crop((cx0, cy0, w, h)); x0 += cx0; y0 += cy0
+    if im.mode == "RGBA": im.alpha_composite(lay, (x0, y0))
+    else: im.paste(lay, (x0, y0), lay)
 
 
 # ---------------------------------------------------------------- sprites
@@ -355,6 +374,17 @@ class Race:
         kf = np.array(cfg["timeline"], float)
         pos = np.interp(t, kf[:, 0], kf[:, 1])
         self.pos = np.clip(gauss_smooth(pos, cfg.get("pos_smooth", 0.4) * self.fps), 0, len(rows) - 1)
+        # opt-in snaps (race004): jump from one data row straight to the next, never drawing the values or ranks in between.
+        # {"row_from", "row_to", "t_swap", "fade": [out0, out1, in0, in1], "dim"}: the chart dims, the rows swap while dim, it comes back.
+        self.snaps = cfg.get("snaps", []); self.chart_a = np.ones(self.N); self.snap_frames = set()
+        for sn in self.snaps:
+            fo0, fo1, fi0, fi1 = sn["fade"]
+            self.pos[(t >= fo0) & (t < sn["t_swap"])] = sn["row_from"]; self.pos[(t >= sn["t_swap"]) & (t <= fi1)] = sn["row_to"]
+            dip = np.array([smooth(ramp(x, fo0, fo1)) * (1 - smooth(ramp(x, fi0, fi1))) for x in t])
+            self.chart_a = np.minimum(self.chart_a, 1 - (1 - sn.get("dim", 0.1)) * dip)
+            self.snap_frames.add(int(round(sn["t_swap"] * self.fps)))
+        pr = cfg.get("projection_row")   # opt-in (race004): bars hatched and faded as the chart moves onto a projected row
+        self.proj_k = np.clip(self.pos - (pr - 1), 0, 1) if pr else np.zeros(self.N)
         i0 = np.clip(np.floor(self.pos).astype(int), 0, len(rows) - 2); fr = (self.pos - i0)[:, None]
         self.V = self.M[i0] * (1 - fr) + self.M[i0 + 1] * fr
         self.ext = cfg.get("extend"); self.ext_k = np.zeros(self.N)
@@ -373,13 +403,15 @@ class Race:
             v = self.V[f]; idx = np.lexsort((tie, -v)); rank = np.empty(E); rank[idx] = np.arange(E); rank_now[f] = rank
             target = np.where((v >= 0.5) & (rank < topn), rank, topn + 0.35)
             newly = (v >= 0.5) & ~alive; y[newly] = topn + 0.6; vy[newly] = 0; alive |= v >= 0.5
-            if f == 0: y[:] = target   # rows already on screen at frame 0 start in place (no slide-in)
+            if f == 0 or f in self.snap_frames: y[:] = target; vy[:] = 0   # frame 0 / a snap: rows start in place (no slide)
             for _ in range(4):
                 h = dt / 4; a = w0 * w0 * (target - y) - 2 * w0 * vy; vy += a * h; y += vy * h
             self.Y[f] = y; self.VY[f] = vy
         lead = self.V.max(1); sc = np.zeros(self.N); s = max(lead[0], cfg.get("min_scale", 5)); tau = cfg.get("scale_tau", 0.35)
         for f in range(self.N):
-            tgt = max(lead[f], cfg.get("min_scale", 5)); s += (tgt - s) * (1 - math.exp(-dt / tau)); s = max(s, lead[f] * 0.97); sc[f] = s
+            tgt = max(lead[f], cfg.get("min_scale", 5)); s += (tgt - s) * (1 - math.exp(-dt / tau)); s = max(s, lead[f] * 0.97)
+            if f in self.snap_frames: s = tgt
+            sc[f] = s
         self.scale = sc
         # debounced leader (the spotlight): a new #1 must hold for leader_hold seconds
         raw = np.where(self.V.max(1) >= 0.5, np.argmin(rank_now, 1), -1)
@@ -512,10 +544,10 @@ class Race:
             if anchor[0] == "m": x -= total / 2
             elif anchor[0] == "r": x -= total
             for c in s:
-                d.text((x, y), c, font=f, fill=fill, anchor="l" + anchor[1], stroke_width=S(stroke) if stroke else 0, stroke_fill=stroke_fill)
+                _dtext(d, (x, y), c, f, fill, "l" + anchor[1], S(stroke) if stroke else 0, stroke_fill)
                 x += f.getlength(c) + S(spacing)
             return
-        d.text((x, y), s, font=f, fill=fill, anchor=anchor, stroke_width=S(stroke) if stroke else 0, stroke_fill=stroke_fill)
+        _dtext(d, (x, y), s, f, fill, anchor, S(stroke) if stroke else 0, stroke_fill)
 
     # ------------------------------------------------------------ frame
     def frame(self, f, for_endcard=False):
@@ -655,21 +687,26 @@ class Race:
         if self.ext and e_new == self.ext["entity"] and self.ext_k[f] > 0.5: label, sub = self.ext.get("hero_label", label), self.ext.get("hero_sub", sub)
         if e_old is not None and k < 0.35:
             so = self.spec(e_old); oa = (1 - k / 0.35) * vis
-            self.text(d, Hc["name_xy"], so["label"], font("fraunces", Hc["name_size"], 800), rgb(CREAM, int(255 * oa)), anchor=Hc.get("anchor", "ls"))
+            of = font("fraunces", Hc["name_size"], 800)   # the old name shrinks to fit, as the new one does
+            while of.getlength(so["label"]) / SS > Hc.get("name_maxw", 520) and of.size > S(30): of = ImageFont.truetype(of.path, of.size - S(4)); of.set_variation_by_axes([144, 800, 0, 0])
+            self.text(d, Hc["name_xy"], so["label"], of, rgb(CREAM, int(255 * oa)), anchor=Hc.get("anchor", "ls"))
         nf = font("fraunces", Hc["name_size"], 800)
         while nf.getlength(label) / SS > Hc.get("name_maxw", 520) and nf.size > S(30): nf = ImageFont.truetype(nf.path, nf.size - S(4)); nf.set_variation_by_axes([144, 800, 0, 0])
         self.text(d, (Hc["name_xy"][0], Hc["name_xy"][1] + dy), label, nf, rgb(CREAM, int(255 * ta)), anchor=Hc.get("anchor", "ls"), shadow=4)
         if sub:
             self.text(d, (Hc["sub_xy"][0], Hc["sub_xy"][1] + dy), sub.upper(), font("nunito", Hc.get("sub_size", 24), 900), rgb(GOLD, int(235 * ta)), anchor=Hc.get("anchor", "ls"), spacing=4, shadow=2)
-        if vis > 0.05 and self.card_up(t) < 0.5:
+        nv = 1.0 if e_old is None else smooth(ramp(k, 0.3, 1))   # the number changes with the name, never under the old name
+        if vis > 0.05 and self.card_up(t) < 0.5 and nv > 0.01:
+            vis_n = vis * nv
             val = self.fmtv(self.V[f, self.hero[f]])
             nx, ny = Hc["num_xy"]; fo = font("fraunces", Hc["num_size"], 900)
-            if vis > 0.999: gradient_text(im, (S(nx), S(ny)), val, fo, "#fff1c8", "#e0a838", anchor=Hc.get("anchor", "ls"))
+            if vis_n > 0.999: gradient_text(im, (S(nx), S(ny)), val, fo, "#fff1c8", "#e0a838", anchor=Hc.get("anchor", "ls"))
             else:
                 lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
                 gradient_text(lay, (S(nx), S(ny)), val, fo, "#fff1c8", "#e0a838", anchor=Hc.get("anchor", "ls"))
-                lay.putalpha(lay.getchannel("A").point(lambda p: int(p * vis))); im.paste(lay, (0, 0), lay)
-            self.text(d, Hc["unit_xy"], Hc.get("unit", "mentions"), font("nunito", Hc.get("unit_size", 24), 800), rgb(CREAM, int(190 * vis)), anchor=Hc.get("anchor", "ls"), spacing=2)
+                lay.putalpha(lay.getchannel("A").point(lambda p: int(p * vis_n))); im.paste(lay, (0, 0), lay)
+            unit = Hc.get("unit_projection", Hc.get("unit", "mentions")) if self.proj_k[f] > 0.5 else Hc.get("unit", "mentions")
+            self.text(d, Hc["unit_xy"], unit, font("nunito", Hc.get("unit_size", 24), 800), rgb(CREAM, int(190 * vis)), anchor=Hc.get("anchor", "ls"), spacing=2)
 
     # ------------------------------------------------------------ section + timeline
     def draw_section(self, im, d, f, t):
@@ -750,7 +787,7 @@ class Race:
         L = self.cfg["layout"]; topn = self.cfg["top_n"]
         hk = self.cfg.get("hook"); hk = hk if hk and hk.get("card", True) else None; vis = 1.0 if not hk else ramp(t, hk["t1"], hk["t1"] + 0.5)
         x0, y0, pitch, bh, maxlen = L["bar_x"], L["top"], L["pitch"], L["bar_h"], L["bar_max"]
-        sc = self.scale[f]; Y = self.Y[f]; V = self.V[f]
+        sc = self.scale[f]; Y = self.Y[f]; V = self.V[f]; vis *= self.chart_a[f]; pk = self.proj_k[f]
         # gridlines that cross-fade between nice steps
         gf = font("nunito", L.get("tick_size", 18), 800)
         steps = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000]
@@ -804,7 +841,17 @@ class Race:
             tex = self.tex[e]; Lp = max(2, S(lb)); Hp = S(bh)
             crop = tex.crop((tex.width - Lp, 0, tex.width, Hp)) if Lp <= tex.width else tex.resize((Lp, Hp))
             m = Image.new("L", (Lp, Hp), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, Lp - 1, Hp - 1], radius=Hp // 2, fill=A)
+            if pk > 0: m = m.point(lambda p_: int(p_ * (1 - 0.45 * pk)))   # projection: the bar fades ...
             im.paste(crop, (S(x0), S(yt)), m)
+            if pk > 0:   # ... and gets a dashed outline and hatching
+                xa, xb = x0, x0 + lb
+                sx = xa + bh / 2
+                while sx < xb - bh / 2:
+                    d.line([(S(sx), S(yt + bh - 4)), (S(min(xb - bh / 2, sx + bh - 8)), S(yt + 4))], fill=(255, 255, 255, int(70 * pk * alpha)), width=S(2)); sx += 16
+                dx_ = xa + bh / 2
+                while dx_ < xb - bh / 2:
+                    for yy_ in (yt, yt + bh): d.line([(S(dx_), S(yy_)), (S(min(dx_ + 9, xb - bh / 2)), S(yy_))], fill=rgb("#fff1c8", int(200 * pk * alpha)), width=S(2))
+                    dx_ += 16
             if ext_len > 0:  # labelled extension: translucent gold with hatching
                 xa, xb = x0 + lb - bh / 2, x0 + length
                 d.rounded_rectangle([S(xa), S(yt), S(xb), S(yt + bh)], radius=S(bh / 2), fill=rgb(GOLD, int(90 * alpha)), outline=rgb(GOLD, A), width=S(2))
@@ -862,7 +909,7 @@ class Race:
             self.text(d, (cx, top + hgt - 22), c["ref"], font("nunito", 24, 900), rgb(GOLD, int(255 * a)), anchor="ms", spacing=2)
 
     def card_up(self, t):
-        return max([ramp(t, c["t0"], c["t0"] + 0.35) * (1 - ramp(t, c["t1"], c["t1"] + 0.35)) for c in self.cfg.get("cards", [])] or [0])
+        return max([ramp(t, c["t0"], c["t0"] + 0.35) * (1 - ramp(t, c["t1"], c["t1"] + 0.35)) for c in self.cfg.get("cards", []) if not c.get("keep_hero")] or [0])
 
     def draw_captions(self, d, t):
         C = self.cfg.get("captions")

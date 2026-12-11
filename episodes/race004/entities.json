@@ -1,12 +1,38 @@
 {
- "_note": "race004 entity style: no faces. Each continent is a code-drawn orthographic globe centred on it, the continent in gold (tools/race/continent_emblems.py, Natural Earth public-domain map data), stored as portraits/<Name>.png. Colours match the globes.",
+ "_note": "race004 entity style: no faces. Each continent is a code-drawn orthographic globe centred on it, the continent in gold (tools/race/continent_emblems.py, Natural Earth public-domain map data), stored as portraits/<Name>.png. Colours match the globes. Region names and subtitles follow the source's definitions (Europe incl. Russia; Latin America = Central America, Caribbean, South America).",
  "entities": {
-  "Africa": {"color": "#d08a2e", "subtitle": "Christians, est."},
-  "Latin America": {"color": "#2fa37a", "subtitle": "Christians, est."},
-  "Europe": {"color": "#3f6fd1", "subtitle": "Christians, est. · incl. Russia"},
-  "Asia": {"color": "#c2334d", "subtitle": "Christians, est."},
-  "Northern America": {"color": "#8a5cc9", "subtitle": "Christians, est."},
-  "Oceania": {"color": "#2a9bb0", "subtitle": "Christians, est."}
+  "Africa": {
+   "color": "#d08a2e",
+   "subtitle": "Christians, est."
+  },
+  "Latin America": {
+   "color": "#2fa37a",
+   "subtitle": "Christians, est. · incl. Central America & Caribbean"
+  },
+  "Europe": {
+   "color": "#3f6fd1",
+   "subtitle": "Christians, est.",
+   "label": "Europe (incl. Russia)"
+  },
+  "Asia": {
+   "color": "#c2334d",
+   "subtitle": "Christians, est."
+  },
+  "Northern America": {
+   "color": "#8a5cc9",
+   "subtitle": "Christians, est. · USA, Canada & more"
+  },
+  "Oceania": {
+   "color": "#2a9bb0",
+   "subtitle": "Christians, est."
+  }
  },
- "tie_order": ["Europe", "Latin America", "Northern America", "Africa", "Asia", "Oceania"]
+ "tie_order": [
+  "Europe",
+  "Latin America",
+  "Northern America",
+  "Africa",
+  "Asia",
+  "Oceania"
+ ]
 }

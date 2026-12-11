@@ -69,12 +69,23 @@ def build(kind):
         for c in sb.get("cards", []):   # fact cards (not quotes): shown from the word to the end of the beat
             cards.append({"t0": round(word_time(words, c["word"], t0, t1) - 0.2, 3), "t1": round(t1 - 0.1, 3), "text": c["text"], "ref": c["ref"],
                           "quote": False, "xy": [540, 600], "w": 900, "size": 44})
+    # 2000 -> 2020: no data between them, and a blend would show Africa passing Europe before Latin America does (the source
+    # dates Latin America passing Europe to 2014 and Africa passing Latin America to 2018). So the chart snaps: it dims on the
+    # 2000 figures, swaps to the 2020 figures while dim (no in-between values or ranks are ever drawn), and comes back, while
+    # an event card gives the source's dates.
+    s4 = next(b for b in T["beats"] if b["id"] == "s4")
+    t_from = word_time(words, "just", s4["start"], s4["end"]); t_to = word_time(words, "changes.", s4["start"], s4["end"])
+    snap = {"row_from": float(YEAR_ROW["2000"]), "row_to": float(YEAR_ROW["2020"]), "t_swap": round(t_to, 3),
+            "fade": [round(t_from - 0.35, 3), round(t_from + 0.05, 3), round(t_to + 1.95, 3), round(t_to + 2.45, 3)], "dim": 0.12}
+    cards.append({"t0": round(t_from - 0.05, 3), "t1": round(t_to + 1.6, 3), "quote": False, "keep_hero": True, "xy": [540, 1262], "w": 920, "size": 40,
+                  "text": "2014: Latin America passes Europe. 2018: Africa passes Latin America.",
+                  "ref": "DATES FROM THE SOURCE · CSGC / IBMR 2025"})
     dur = T["duration"]
     cfg = {
         "csv": CSV, "meta_cols": META, "label_col": "label", "group_col": "kind", "segment_col": "seg",
         "fps": 30, "duration": round(dur, 3), "timeline": kf, "top_n": 6, "min_scale": 20,
         "pos_smooth": 0.15, "row_label": "nearest", "swap_time": 0.5, "scale_tau": 0.35, "value_decimals_below": 100,
-        "entities": ENT["entities"], "tie_order": ENT["tie_order"], "highlights": highlights, "cards": cards, "extend": None,
+        "entities": ENT["entities"], "tie_order": ENT["tie_order"], "highlights": highlights, "cards": cards, "snaps": [snap], "projection_row": YEAR_ROW["2050"], "extend": None,
         "portraits_dir": "episodes/race004/portraits", "leader_hold": 0.5, "hero_follow_highlights": True,
         "swap_style": {"up_vy": 0.25, "down_vy": [0.2, 0.8], "down_fade": 1.0}, "particles": 70, "grain": True,
         "sections": SECTIONS, "backdrops": BACKDROPS,
@@ -85,11 +96,11 @@ def build(kind):
                    "title_xy": [540, 346], "size": 42},
         "hero": {"x": 292, "y": 590, "size": 320, "ribbon_xy": [292, 762], "ribbon_size": 22,
                  "name_xy": [500, 560], "name_size": 76, "name_maxw": 540, "sub_xy": [504, 606], "sub_size": 21,
-                 "num_xy": [500, 718], "num_size": 108, "unit_xy": [506, 760], "unit": "MILLION CHRISTIANS", "unit_size": 20},
+                 "num_xy": [500, 718], "num_size": 108, "unit_xy": [506, 760], "unit": "MILLION CHRISTIANS", "unit_projection": "MILLION · PROJECTED", "unit_size": 20},
         "panel": {"section_xy": [540, 836], "section_size": 22, "label_xy": [540, 908], "label_size": 64, "label_maxw": 860, "label_anim": 0.22,
                   "show_sublabel": False, "strip": [96, 930, 888, 12], "strip_split": 0, "strip_label_size": 15, "strip_labels": ["1900", "2050"],
                   "footnote": {"xy": [540, 384], "size": 18, "lines": ["Estimates in millions · World Christian Database (CSGC, 2025)",
-                                                                               "Only the source’s years are data · 2050 is a projection"]}},
+                                                                               "Regions as the source defines them · only its years are data"]}},
         "captions": {"words": None, "x": 540, "y": 1600, "size": 52, "max_chars": 20, "stroke": 7, "start": 0},
         "hook": {"t1": 2.9, "card": False, "y": 960, "size": 104, "lines": [""], "gold_lines": [], "scrim": 420},
         "endcard": {"t0": round(endc, 3), "dur": round(dur - endc, 3), "kicker": "THE BIBLE, LIVED", "kicker_y": 700, "y": 900, "size": 104,
@@ -109,7 +120,7 @@ def build(kind):
 
 
 IMG = "episodes/verse/ai/img/"
-SECTIONS = [[1, "The 20th century"], [3, "A new millennium"], [5, "Today"], [6, "Looking ahead"]]
+SECTIONS = [[1, "The 20th century"], [3, "A new millennium"], [5, "Today"], [6, "Projection, not data"]]
 BACKDROPS = [[1, IMG + "w6.png"], [3, IMG + "w1.png"], [5, IMG + "m1.png"], [6, IMG + "w7.png"]]
 
 if __name__ == "__main__":

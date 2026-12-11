@@ -20,11 +20,11 @@ This is a real-world statistics race (idea-bank kind C), not a Bible word count.
 
 ## What the numbers are
 - **Every figure is an estimate** of the World Christian Database.
-  - The 2025 column is labelled "(estimate)" on screen. The 2050 column is a projection and is labelled "(projection)" on screen, in the footnote ("2050 is a projection") and in the narration ("is projected to").
+  - The 2025 column is labelled "(estimate)" on screen. The 2050 column is a projection. On screen it is labelled "2050 (projection)", its section reads "Projection, not data", its bars are faded and hatched with a dashed outline, and the spotlight unit reads "MILLION · PROJECTED". The narration says "is projected to".
   - The spotlight subtitle says "Christians, est." The footnote says "Estimates in millions".
 - **Regions are the continents as the United Nations defines them.** The IBMR article says it uses "continents as defined by the United Nations". The table names how many UN regions each continent covers.
-  - Europe includes Russia (the source's own label, 4 regions). The spotlight says "incl. Russia" when Europe is shown.
-  - Latin America is 3 regions: Central America, the Caribbean and South America.
+  - Europe includes Russia (the source's own label, 4 regions). The bar and spotlight name it "Europe (incl. Russia)".
+  - Latin America is 3 regions: Central America, the Caribbean and South America. The spotlight subtitle says "incl. Central America & Caribbean".
   - Northern America is 1 region: the UN's "Northern America" (the United States, Canada, Greenland, Bermuda, and Saint Pierre and Miquelon).
   - Africa (5 regions), Asia (5) and Oceania (4) are as usual.
 - **"Christians"** is row 10 of the table: affiliated Christians (row 23) plus unaffiliated Christians (row 28), all traditions. For 1900, 522,440,000 + 35,906,000 = 558,346,000.
@@ -36,10 +36,14 @@ This is a real-world statistics race (idea-bank kind C), not a Bible word count.
 - **Only the source's years are data.** The chart has exactly six data rows: 1900, 1970, 2000, 2020, 2025 (estimate) and 2050 (projection).
   - The year label always names the nearest of those six (renderer option `row_label: "nearest"`). It never shows a year the source does not give.
   - While the chart moves from one source year to the next, the bars and numbers in between are animation; they are not data. The footnote says "Only the source's years are data". When the chart rests on a source year, every number on screen is that year's figure.
-- **The 2000 → 2020 jump.**
-  - A straight line between 2000 and 2020 would show Africa passing Europe before Latin America does, the reverse of the dated order. The source dates Latin America passing Europe to 2014 and Africa passing Latin America to 2018.
-  - So the chart makes that jump quickly (about 1.7 s, while the narration says "in just twenty years, everything changes"). The dated overtakes are then spoken over the 2020 figures.
+- **The 2000 → 2020 snapshot (v2).**
+  - Between 2000 and 2020 the source has no row. A blend between the two would show Africa passing Europe before Latin America does, the reverse of the source's dates: Latin America passed Europe in 2014, and Africa passed Latin America in 2018.
+  - So the chart does not animate across this gap. It holds the exact 2000 figures, dims (to 12%), and cuts straight to the exact 2020 figures and ranks while dim, at the word "changes" (renderer option `snaps`). Then it comes back up.
+  - No value or rank between 2000 and 2020 is ever drawn. A check over every frame from 19.6 s to 24.6 s confirms that the values equal the 2000 or 2020 row and that the drawn order equals the value order.
+  - While the chart is dim, an event card gives the source's dates with no counts: "2014: Latin America passes Europe. 2018: Africa passes Latin America. Dates from the source · CSGC / IBMR 2025".
+  - v1 instead blended 2000 → 2020 in 1.7 s, which drew made-up in-between ranks. v1 is superseded.
 - **Opening.** The chart is on screen from frame 0 at 1900, with Europe leading. It moves to 1970 while the opening question is spoken, so ranks swap in the first two seconds: Latin America passes Northern America, and Africa passes Asia.
+- **Footnote.** "Estimates in millions · World Christian Database (CSGC, 2025)" / "Regions as the source defines them · only its years are data".
 - **Spotlight.** It shows the leader, or the continent being talked about while its bar is highlighted. The "NEW LEADER" ribbon appears only when first place really changes (Africa, at 2020).
 
 **Rankings by source year (millions):**
