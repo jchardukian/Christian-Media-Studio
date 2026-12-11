@@ -215,6 +215,7 @@ class Race:
             v = self.V[f]; idx = np.lexsort((tie, -v)); rank = np.empty(E); rank[idx] = np.arange(E); rank_now[f] = rank
             target = np.where((v >= 0.5) & (rank < topn), rank, topn + 0.35)
             newly = (v >= 0.5) & ~alive; y[newly] = topn + 0.6; vy[newly] = 0; alive |= v >= 0.5
+            if f == 0: y[:] = target   # rows already on screen at frame 0 start in place (no slide-in)
             for _ in range(4):
                 h = dt / 4; a = w0 * w0 * (target - y) - 2 * w0 * vy; vy += a * h; y += vy * h
             self.Y[f] = y; self.VY[f] = vy
@@ -399,7 +400,7 @@ class Race:
     def draw_header(self, d, t):
         hd = self.cfg.get("header")
         if not hd: return
-        hk = self.cfg.get("hook"); a = 1.0 if not hk else ramp(t, hk["t1"] + 0.2, hk["t1"] + 0.7)
+        hk = self.cfg.get("hook"); hk = hk if hk and hk.get("card", True) else None; a = 1.0 if not hk else ramp(t, hk["t1"] + 0.2, hk["t1"] + 0.7)
         if a <= 0: return
         self.text(d, hd["kicker_xy"], hd["kicker"], font("nunito", hd.get("kicker_size", 24), 900), rgb(GOLD, int(235 * a)), anchor=hd.get("anchor", "ms"), spacing=hd.get("kicker_spacing", 6))
         x, y = hd["title_xy"]
@@ -410,7 +411,7 @@ class Race:
     def draw_hero(self, im, d, f, t):
         Hc = self.cfg.get("hero")
         if not Hc: return
-        hk = self.cfg.get("hook"); vis = 1.0 if not hk else ramp(t, hk["t1"] + 0.1, hk["t1"] + 0.6)
+        hk = self.cfg.get("hook"); hk = hk if hk and hk.get("card", True) else None; vis = 1.0 if not hk else ramp(t, hk["t1"] + 0.1, hk["t1"] + 0.6)
         ec = self.cfg.get("endcard")
         if vis <= 0 or self.leader[f] < 0: return
         lc = max([c for c in self.lead_changes if c <= f] or [0])
@@ -457,7 +458,7 @@ class Race:
             fl = radial(S(260), rgb("#fff1c8"), int(200 * math.exp(-since * 3.5) * vis), 2.5)
             im.paste(fl, (S(cx + Hc["size"] * 0.33) - fl.width // 2, S(cy - Hc["size"] * 0.33) - fl.height // 2), fl)
         # ribbon: NEW LEADER (or LEADER for the first) for ~2 s
-        rs = (f - max(lc, int(((hk or {}).get("t1", 0) + 0.4) * self.fps))) / self.fps   # ribbon clock starts after the hook
+        rs = (f - max(lc, int(((self.cfg.get("hook") or {}).get("t1", 0) + 0.4) * self.fps))) / self.fps   # ribbon clock starts after the hook
         if 0 <= rs < 2.2 and vis > 0.5:
             ra = ease_back(ramp(rs, 0.1, 0.5)) * (1 - ramp(rs, 1.8, 2.2))
             if ra > 0.01:
@@ -492,7 +493,7 @@ class Race:
     # ------------------------------------------------------------ section + timeline
     def draw_section(self, im, d, f, t):
         P = self.cfg["panel"]; r = self.row_at[f]
-        hk = self.cfg.get("hook"); vis = 1.0 if not hk else ramp(t, hk["t1"] + 0.1, hk["t1"] + 0.6)
+        hk = self.cfg.get("hook"); hk = hk if hk and hk.get("card", True) else None; vis = 1.0 if not hk else ramp(t, hk["t1"] + 0.1, hk["t1"] + 0.6)
         # section kicker
         sec = self.sec_of(self.segs[r]); sf = self.sec_change[f]; sp = self.sec_prev[f]
         k = clamp((f - sf) / (0.5 * self.fps)) if sp else 1.0
@@ -563,7 +564,7 @@ class Race:
 
     def draw_chart(self, im, d, f, t):
         L = self.cfg["layout"]; topn = self.cfg["top_n"]
-        hk = self.cfg.get("hook"); vis = 1.0 if not hk else ramp(t, hk["t1"], hk["t1"] + 0.5)
+        hk = self.cfg.get("hook"); hk = hk if hk and hk.get("card", True) else None; vis = 1.0 if not hk else ramp(t, hk["t1"], hk["t1"] + 0.5)
         x0, y0, pitch, bh, maxlen = L["bar_x"], L["top"], L["pitch"], L["bar_h"], L["bar_max"]
         sc = self.scale[f]; Y = self.Y[f]; V = self.V[f]
         # gridlines that cross-fade between nice steps
@@ -681,7 +682,7 @@ class Race:
 
     def draw_hook(self, im, d, t):
         hk = self.cfg.get("hook")
-        if not hk or t > hk["t1"] + 0.7: return
+        if not hk or not hk.get("card", True) or t > hk["t1"] + 0.7: return   # card: false = chart on screen from frame 0
         k = smooth(ramp(t, hk["t1"], hk["t1"] + 0.6)); a = 1 - k; cy = hk["y"]
         g = radial(S(900), rgb(NAVY), int(200 * a), 1.0)
         im.paste(g, (S(self.W / 2) - g.width // 2, S(cy) - g.height // 2), g)

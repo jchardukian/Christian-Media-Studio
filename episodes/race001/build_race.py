@@ -126,8 +126,8 @@ def build(kind):
             "panel": {"section_xy": [540, 836], "section_size": 22, "label_xy": [540, 908], "label_size": 64, "label_maxw": 860, "label_anim": 0.22,
                       "show_sublabel": False, "strip": [96, 930, 888, 12], "strip_split": 39, "strip_label_size": 15,
                       "footnote": {"xy": [540, 386], "size": 19, "lines": ["People’s names as written · World English Bible · 66 books"]}},
-            "captions": {"words": None, "x": 540, "y": 1600, "size": 52, "max_chars": 20, "stroke": 7, "start": 3.0},
-            "hook": {"t1": 2.9, "y": 960, "size": 104, "lines": ["Who’s named", "most in", "the Bible?"], "gold_lines": [1], "scrim": 420},
+            "captions": {"words": None, "x": 540, "y": 1600, "size": 52, "max_chars": 20, "stroke": 7, "start": 0},
+            "hook": {"t1": 2.9, "card": False, "y": 960, "size": 104, "lines": ["Who’s named", "most in", "the Bible?"], "gold_lines": [1], "scrim": 420},
             "endcard": {"t0": round(endc, 3), "dur": round(dur - endc, 3), "kicker": "THE BIBLE, LIVED", "kicker_y": 700, "y": 900, "size": 104,
                         "lines": ["Follow", "for more"], "brand": "Who’s named most? · Genesis to Revelation", "brand_size": 34, "brand_gap": 140}})
         for c in cfg["cards"]: c.update(xy=[540, 640], w=920)
