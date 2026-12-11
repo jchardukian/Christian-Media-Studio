@@ -1,56 +1,55 @@
 #!/usr/bin/env python3
-"""Bar chart race renderer (Pillow + numpy -> ffmpeg), reusable for any "entities over time" race.
+"""Bar chart race renderer v2 ("premium" look): Pillow + numpy -> ffmpeg, reusable for any entities-over-time race.
 
 Input
-  * a CSV of time steps x entities: one row per step (row 0 = the starting state), some meta columns (named in the
-    config: a big label such as the book, a group such as the testament, a segment index for the progress strip, an
-    optional sub-label such as the chapter) and one numeric column per entity;
-  * a JSON config: canvas, layout, style, entity colours/emblems, the timeline (keyframes [time_s, step_position]),
-    and optional overlays (hook title, word captions, quote cards, row highlights, a labelled value extension, end card).
-Config keys (see episodes/race001/build_race.py for a complete example that writes one):
-  csv, meta_cols, label_col, sublabel_col, group_col, segment_col   data file and its non-entity columns
-  w, h, fps, duration, timeline [[t, pos], ...], top_n              canvas, length, keyframes (pos = row index, fractional)
-  pos_smooth, swap_time, scale_tau, min_scale, tie_order            motion feel (seconds) and tie-break order
-  entities {name: {color, emblem, label, initials}}                 emblem: crown cross tablets stairs star sheaf staff
-                                                                     horn key scroll ark leaf flame dove, else the initial
-  layout {top, pitch, bar_h, bar_x, bar_max, avatar_x, avatar, rank_x, name_size, value_size, tick_size, rank_size}
-  header {kicker, kicker_xy, lines, title_xy, size}; panel {label_xy, label_size, strip [x,y,w,h], strip_labels, footnote ...}
-  hook {t1, y, size, lines, gold_lines}; captions {words, x, y, size, max_chars, start, end}
-  cards [{t0, t1, text, ref, xy, w}]; highlights [{entity, t0, t1}]; extend {entity, t0, value, label, note}
-  endcard {t0, dur, kicker, lines, follow, brand}
+  * a CSV of time steps x entities (one row per step, row 0 = the starting state) with a few meta columns named in the
+    config (a big label such as the book, a group such as the testament, a segment index for the timeline strip);
+  * a JSON config (see episodes/race001/build_race.py, which writes a complete one).
 
-Motion
-  * the step position follows the keyframes (piecewise linear) and is then Gaussian-smoothed (eased) in time;
-  * values are linearly interpolated between steps, so numbers count up continuously;
-  * each bar's row is a critically damped spring towards its rank, so overtakes slide smoothly, entries rise
-    from below and exits sink and fade;
-  * the axis scale follows the leader with a smoothed (causal) lag; gridlines cross-fade between nice steps;
-  * the background drifts slowly and the leader bar carries a light sweep, so no frame is ever frozen.
+Look (v2, 2026-12-10, after the owner asked for "polished and expensive", faces instead of letters)
+  * cinematic backdrop: a heavily blurred, darkened, warm-graded photograph per section (crossfaded), with vignette,
+    soft light rays, film grain and drifting dust, all moving slowly (parallax);
+  * a LEADER SPOTLIGHT: a large portrait of the current #1 (debounced), name, an accurate one-line subtitle and a big
+    counting number; on a lead change a light sweep + flare, a push/crossfade to the new leader and a "NEW LEADER"
+    ribbon; the portrait keeps a slow push-in and the light particles keep drifting, so it is never a still;
+  * bars: jewel-tone gradients with gloss, bevel and soft shadow, rounded ends, each ending in a circular portrait with
+    a thin gold ring (portraits from <portraits_dir>/<Name>.png, else a bronze medallion with the initial);
+  * section kicker + big book name with animated transitions, a glowing OT->NT timeline marker, refined rank numerals,
+    ticking numbers, motion ghosts on fast swaps and a subtle whole-frame camera drift.
+
+Motion (unchanged from v1): keyframed step position, Gaussian-eased; values interpolated between steps; ranks follow a
+critically damped spring; the axis scale lags the leader smoothly.
+
+Config keys: csv, meta_cols, label_col, sublabel_col, group_col, segment_col; w, h, fps, duration, timeline, top_n;
+pos_smooth, swap_time, scale_tau, min_scale, tie_order; entities {name: {color, label, subtitle}}; portraits_dir;
+sections [[first_segment, title], ...]; backdrops [[first_segment, image_path], ...]; layout {...}; hero {...};
+header {...}; panel {...}; hook {...}; captions {...}; cards [...]; highlights [...]; extend {...}; endcard {...};
+breathe {...}; hold_zoom {...}; leader_hold (s).
 
 usage: python3 tools/race/race.py CONFIG.json OUT.mp4 [--workers 4] [--from S] [--to S] [--stills 1,5,9 --stilldir D]
 """
-import argparse, csv, json, math, os, pathlib, subprocess, sys, colorsys
+import argparse, csv, json, math, os, pathlib, subprocess
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops, ImageEnhance
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 FONTS = ROOT / "assets/fonts"
 NAVY, NAVY2, GOLD, CREAM, INK = "#0b1022", "#141a33", "#f2c14e", "#fbf3e4", "#141a33"
-SS = 2  # supersampling factor (all drawing happens at SS x the output size, then reduced)
+BRONZE = "#8a5a2b"
+SS = 2  # supersampling factor: everything is drawn at SS x the output size, then reduced
 
-# ---------------------------------------------------------------- helpers
 _fc = {}
 
 
 def font(kind, size, wght=None):
-    """kind: fraunces | nunito | garamond_i | nunito_black. size in OUTPUT px (scaled by SS here)."""
     key = (kind, int(round(size * SS)), wght)
     if key in _fc: return _fc[key]
     files = {"fraunces": "Fraunces[SOFT,WONK,opsz,wght].ttf", "nunito": "Nunito[wght].ttf",
-             "garamond_i": "EBGaramond-Italic[wght].ttf", "nunito_black": "NunitoBlack-static.ttf"}
+             "garamond_i": "EBGaramond-Italic[wght].ttf", "nunito_black": "NunitoBlack-static.ttf",
+             "fraunces_i": "Fraunces-Italic[SOFT,WONK,opsz,wght].ttf"}
     f = ImageFont.truetype(str(FONTS / files[kind]), key[1])
     try:
-        if kind == "fraunces": f.set_variation_by_axes([min(144, max(9, size)), wght or 700, 0, 0])
+        if kind.startswith("fraunces"): f.set_variation_by_axes([min(144, max(9, size)), wght or 700, 0, 0])
         elif kind == "nunito": f.set_variation_by_axes([wght or 800])
         elif kind == "garamond_i": f.set_variation_by_axes([wght or 500])
     except Exception:
@@ -63,19 +62,17 @@ def rgb(h, a=255):
     h = h.lstrip("#"); return (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16), a)
 
 
-def lum(h):
-    r, g, b, _ = rgb(h)
-    f = lambda c: (c / 255) / 12.92 if c / 255 <= 0.03928 else ((c / 255 + 0.055) / 1.055) ** 2.4
-    return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b)
+def mix(c1, c2, k):
+    a, b = rgb(c1), rgb(c2); return tuple(int(a[i] * (1 - k) + b[i] * k) for i in range(3))
 
 
 def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
 def ramp(t, a, b): return clamp((t - a) / (b - a)) if b != a else float(t >= a)
 def smooth(x): x = clamp(x); return x * x * (3 - 2 * x)
 def ease_out(x): x = clamp(x); return 1 - (1 - x) ** 3
-
-
+def ease_back(x, s=1.4): x = clamp(x); return 1 + (s + 1) * (x - 1) ** 3 + s * (x - 1) ** 2
 def fmt(v): return f"{int(round(v)):,}"
+def S(v): return int(round(v * SS))
 
 
 def gauss_smooth(x, sigma_frames):
@@ -85,98 +82,102 @@ def gauss_smooth(x, sigma_frames):
     return np.convolve(pad, k, mode="valid")
 
 
-def S(v): return int(round(v * SS))
+def radial(size, inner, outer, power=1.6):
+    """RGBA radial glow (centre colour/alpha -> transparent)."""
+    yy, xx = np.mgrid[0:size, 0:size]; d = np.sqrt((xx - size / 2) ** 2 + (yy - size / 2) ** 2) / (size / 2)
+    a = np.clip(1 - d, 0, 1) ** power
+    out = np.zeros((size, size, 4), np.uint8); out[..., :3] = inner[:3]; out[..., 3] = (a * outer).astype(np.uint8)
+    return Image.fromarray(out, "RGBA")
 
 
-# ---------------------------------------------------------------- emblems (simple code-drawn symbols, no pictures)
-def _poly(d, pts, box, fill):
-    x0, y0, s = box; d.polygon([(x0 + px * s, y0 + py * s) for px, py in pts], fill=fill)
+def circle_mask(d, feather=1.5):
+    m = Image.new("L", (d * 4, d * 4), 0); ImageDraw.Draw(m).ellipse([0, 0, d * 4 - 1, d * 4 - 1], fill=255)
+    return m.resize((d, d), Image.LANCZOS)
 
 
-def _rect(d, r, box, fill, rad=0):
-    x0, y0, s = box; xy = [x0 + r[0] * s, y0 + r[1] * s, x0 + r[2] * s, y0 + r[3] * s]
-    d.rounded_rectangle(xy, radius=rad * s, fill=fill) if rad else d.rectangle(xy, fill=fill)
+def gradient_text(d_img, xy, text, fo, top, bot, anchor="ls", shadow=True):
+    """Text filled with a vertical gradient (top -> bottom colour), with a soft drop shadow. xy in SS pixels."""
+    l, t, r, b = fo.getbbox(text, anchor=anchor); w, h = r - l + 4, b - t + 4
+    m = Image.new("L", (w, h), 0); ImageDraw.Draw(m).text((-l + 2, -t + 2), text, font=fo, fill=255, anchor=anchor)
+    g = np.linspace(0, 1, h)[:, None, None]
+    col = (np.array(rgb(top)[:3]) * (1 - g) + np.array(rgb(bot)[:3]) * g).repeat(w, 1).astype(np.uint8)
+    fill = Image.fromarray(col, "RGB")
+    x, y = int(xy[0] + l - 2), int(xy[1] + t - 2)
+    if shadow:
+        sh = m.filter(ImageFilter.GaussianBlur(S(3))).point(lambda p: int(p * 0.65))
+        d_img.paste((0, 0, 0), (x + S(2), y + S(3)), sh)
+    d_img.paste(fill, (x, y), m)
 
 
-def _ell(d, r, box, fill=None, outline=None, width=0):
-    x0, y0, s = box; d.ellipse([x0 + r[0] * s, y0 + r[1] * s, x0 + r[2] * s, y0 + r[3] * s], fill=fill, outline=outline, width=int(width * s) if width else 0)
+# ---------------------------------------------------------------- sprites
+def medallion(name, d, accent):
+    """Bronze medallion with an embossed initial: the placeholder for names with no portrait yet."""
+    D = d
+    yy, xx = np.mgrid[0:D, 0:D]; r = np.sqrt((xx - D * 0.38) ** 2 + (yy - D * 0.32) ** 2) / D
+    base = np.array(rgb("#6b4422")[:3], float); hi = np.array(rgb("#c48a4a")[:3], float); lo = np.array(rgb("#2a170b")[:3], float)
+    k = np.clip(r * 1.25, 0, 1)[..., None]
+    img = (hi * (1 - k) + base * k) * (1 - np.clip(r - 0.55, 0, 1)[..., None] * 1.2) + lo * np.clip(r - 0.55, 0, 1)[..., None] * 1.2
+    # brushed-metal grain
+    rng = np.random.default_rng(sum(map(ord, name))); img += rng.normal(0, 5, (D, D, 1))
+    im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+    dr = ImageDraw.Draw(im)
+    for w_, a_, inset in ((max(2, D // 40), 150, D * 0.08), (max(1, D // 90), 110, D * 0.115)):
+        dr.ellipse([inset, inset, D - inset, D - inset], outline=(240, 200, 140, a_), width=w_)
+    fo = ImageFont.truetype(str(FONTS / "Fraunces[SOFT,WONK,opsz,wght].ttf"), int(D * 0.5))
+    try: fo.set_variation_by_axes([144, 800, 0, 0])
+    except Exception: pass
+    ini = name[:1]
+    dr.text((D / 2 + D * 0.012, D * 0.53 + D * 0.014), ini, font=fo, fill=(30, 15, 5, 200), anchor="mm")
+    dr.text((D / 2 - D * 0.008, D * 0.53 - D * 0.01), ini, font=fo, fill=(255, 225, 170, 120), anchor="mm")
+    dr.text((D / 2, D * 0.53), ini, font=fo, fill=(214, 160, 92, 255), anchor="mm")
+    return im
 
 
-def _line(d, pts, box, fill, w):
-    x0, y0, s = box; d.line([(x0 + px * s, y0 + py * s) for px, py in pts], fill=fill, width=max(1, int(w * s)), joint="curve")
+def load_face(e, pdir, d):
+    p = pdir / f"{e}.png" if pdir else None
+    if p and p.exists():
+        im = Image.open(p).convert("RGB").resize((d, d), Image.LANCZOS)
+        im = ImageEnhance.Contrast(im).enhance(1.05)
+        # gentle warm grade + vignette so every face sits in the same light
+        arr = np.asarray(im).astype(float); yy, xx = np.mgrid[0:d, 0:d]
+        v = 1 - 0.35 * np.clip(np.sqrt((xx - d / 2) ** 2 + (yy - d * 0.45) ** 2) / (d * 0.62) - 0.45, 0, 1)
+        arr = arr * v[..., None] * np.array([1.03, 1.0, 0.94])
+        return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA"), True
+    return medallion(e, d, None), False
 
 
-def draw_symbol(d, kind, box, ink, bgc=(0, 0, 0, 0)):
-    if kind == "crown":
-        _poly(d, [(.2, .70), (.18, .34), (.36, .52), (.5, .26), (.64, .52), (.82, .34), (.8, .70)], box, ink)
-        _rect(d, (.2, .72, .8, .8), box, ink, .02)
-        for cx in (.18, .5, .82): _ell(d, (cx - .05, (.34 if cx != .5 else .26) - .07, cx + .05, (.34 if cx != .5 else .26) + .03), box, ink)
-    elif kind == "cross":
-        _rect(d, (.44, .18, .56, .84), box, ink, .02); _rect(d, (.26, .34, .74, .46), box, ink, .02)
-    elif kind == "tablets":
-        for x in (.2, .52):
-            _rect(d, (x, .26, x + .28, .8), box, ink, .1)
-        for x in (.2, .52):
-            for y in (.44, .54, .64): _rect(d, (x + .06, y, x + .22, y + .04), box, bgc)
-    elif kind == "stairs":
-        pts = [(.18, .82), (.18, .66), (.34, .66), (.34, .5), (.5, .5), (.5, .34), (.66, .34), (.66, .18), (.82, .18), (.82, .82)]
-        _poly(d, pts, box, ink)
-    elif kind == "star":
-        pts = []
-        for k in range(10):
-            a = -math.pi / 2 + k * math.pi / 5; r = .34 if k % 2 == 0 else .14
-            pts.append((.5 + r * math.cos(a), .53 + r * math.sin(a)))
-        _poly(d, pts, box, ink)
-    elif kind == "sheaf":
-        for dx, ang in ((0, 0), (-.13, -.25), (.13, .25)):
-            _line(d, [(.5, .82), (.5 + dx + ang * .1, .4)], box, ink, .045)
-            cx, cy = .5 + dx + ang * .12, .32
-            _ell(d, (cx - .06, cy - .12, cx + .06, cy + .1), box, ink)
-        _rect(d, (.38, .6, .62, .66), box, ink, .02)
-    elif kind == "staff":
-        _line(d, [(.5, .84), (.5, .3)], box, ink, .07)
-        for cx, cy in ((.5, .22), (.38, .3), (.62, .3), (.42, .16), (.58, .16)): _ell(d, (cx - .07, cy - .07, cx + .07, cy + .07), box, ink)
-    elif kind == "horn":
-        _poly(d, [(.16, .62), (.2, .5), (.5, .44), (.74, .3), (.86, .26), (.84, .4), (.74, .5), (.5, .58)], box, ink)
-        _ell(d, (.76, .2, .9, .46), box, ink)
-    elif kind == "key":
-        _ell(d, (.16, .32, .44, .6), box, None, ink, .08)
-        _rect(d, (.42, .42, .84, .5), box, ink); _rect(d, (.7, .5, .76, .64), box, ink); _rect(d, (.78, .5, .84, .6), box, ink)
-    elif kind == "scroll":
-        _rect(d, (.24, .28, .76, .72), box, ink, .04)
-        _ell(d, (.16, .24, .32, .76), box, ink); _ell(d, (.68, .24, .84, .76), box, ink)
-        for y in (.4, .5, .6): _rect(d, (.34, y, .66, y + .045), box, bgc)
-    elif kind == "ark":
-        _poly(d, [(.12, .56), (.88, .56), (.76, .76), (.24, .76)], box, ink); _rect(d, (.34, .38, .66, .56), box, ink)
-        _poly(d, [(.3, .4), (.5, .26), (.7, .4)], box, ink)
-    elif kind == "leaf":
-        _poly(d, [(.5, .16), (.72, .36), (.74, .58), (.5, .84), (.26, .58), (.28, .36)], box, ink)
-        _line(d, [(.5, .3), (.5, .84)], box, bgc, .04)
-    elif kind == "flame":
-        _poly(d, [(.5, .14), (.66, .4), (.72, .62), (.62, .8), (.5, .84), (.38, .8), (.28, .62), (.36, .42), (.44, .5)], box, ink)
-    elif kind == "dove":
-        _poly(d, [(.14, .5), (.42, .44), (.62, .2), (.6, .46), (.86, .5), (.6, .62), (.4, .78), (.42, .6)], box, ink)
+def ring_avatar(face, d, ring=GOLD, ring_w=0.045, shadow=True):
+    """Circular face with a thin gold ring and a soft shadow; returned with padding for the shadow."""
+    pad = int(d * 0.18); D = d + 2 * pad
+    out = Image.new("RGBA", (D, D), (0, 0, 0, 0))
+    if shadow:
+        sh = Image.new("L", (D, D), 0); ImageDraw.Draw(sh).ellipse([pad, pad + d * 0.05, pad + d, pad + d * 1.05], fill=170)
+        sh = sh.filter(ImageFilter.GaussianBlur(d * 0.07)); out.paste((0, 0, 0, 255), (0, 0), sh)
+    m = circle_mask(d)
+    f2 = face.resize((d, d), Image.LANCZOS); out.paste(f2, (pad, pad), m)
+    dr = ImageDraw.Draw(out); w = max(2, int(d * ring_w))
+    big = Image.new("RGBA", (D * 3, D * 3), (0, 0, 0, 0)); bd = ImageDraw.Draw(big)
+    bd.ellipse([pad * 3, pad * 3, (pad + d) * 3 - 1, (pad + d) * 3 - 1], outline=rgb(ring), width=w * 3)
+    bd.arc([pad * 3 + w * 3, pad * 3 + w * 3, (pad + d) * 3 - w * 3, (pad + d) * 3 - w * 3], 200, 340, fill=(255, 240, 200, 120), width=max(3, w * 2))
+    out.alpha_composite(big.resize((D, D), Image.LANCZOS))
+    return out
 
 
-def make_emblem(name, spec, diam):
-    """A round avatar: the entity colour, a cream rim, and a symbol (or the initial) in navy. diam in output px."""
-    D = S(diam); im = Image.new("RGBA", (D * 2, D * 2), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    col = spec["color"]
-    d.ellipse([0, 0, 2 * D - 1, 2 * D - 1], fill=rgb(CREAM, 235))
-    pad = int(D * 0.1); d.ellipse([pad, pad, 2 * D - 1 - pad, 2 * D - 1 - pad], fill=rgb(col))
-    ink = rgb(NAVY) if lum(col) > 0.18 else rgb(CREAM)
-    sym = spec.get("emblem")
-    if sym and sym != "initial":
-        m = int(D * 0.32); draw_symbol(d, sym, (m, m, 2 * D - 2 * m), ink, rgb(col))
-    else:
-        f = ImageFont.truetype(str(FONTS / "NunitoBlack-static.ttf"), int(D * 0.95))
-        d.text((D, D * 1.04), spec.get("initials", name[:1]), font=f, fill=ink, anchor="mm")
-    return im.resize((D, D), Image.LANCZOS)
+def bar_texture(col, L, h):
+    """A long bar body: horizontal jewel gradient (deep -> bright at the tip), top gloss, bevel lines."""
+    x = np.linspace(0, 1, L)[None, :, None]; y = np.linspace(0, 1, h)[:, None, None]
+    c = np.array(rgb(col)[:3], float); deep = c * 0.55; bright = np.minimum(255, c * 1.12 + 10)
+    body = deep * (1 - x ** 0.7) + bright * x ** 0.7
+    shade = 1.0 + 0.28 * np.exp(-((y - 0.22) / 0.16) ** 2) - 0.30 * np.clip((y - 0.55) / 0.45, 0, 1)
+    img = np.clip(body * shade, 0, 255)
+    img[:max(1, h // 18)] = np.minimum(255, img[:max(1, h // 18)] * 1.25 + 25)   # top bevel
+    img[-max(1, h // 22):] *= 0.6                                               # bottom bevel
+    return Image.fromarray(img.astype(np.uint8), "RGB")
 
 
-# ---------------------------------------------------------------- data + precomputed motion
+# ---------------------------------------------------------------- race
 class Race:
-    def __init__(self, cfg):
+    def __init__(self, cfg, sprites=True):
         self.cfg = cfg
         self.W, self.H, self.fps = cfg["w"], cfg["h"], cfg.get("fps", 30)
         rows = list(csv.DictReader(open(ROOT / cfg["csv"] if not os.path.isabs(cfg["csv"]) else cfg["csv"])))
@@ -185,57 +186,52 @@ class Race:
         self.M = np.array([[float(r[e]) for e in self.ents] for r in rows])
         self.labels = [r[cfg["label_col"]] for r in rows]
         self.sublabels = [r.get(cfg.get("sublabel_col", ""), "") for r in rows]
-        self.groups = [r.get(cfg.get("group_col", ""), "") for r in rows]
         self.segs = [int(r[cfg["segment_col"]]) for r in rows] if cfg.get("segment_col") else [0] * len(rows)
         self.nseg = max(self.segs)
-        # first and last row of each segment (for progress within a segment)
         self.seg_rows = {}
         for i, s in enumerate(self.segs):
             if i == 0: continue
             a, b = self.seg_rows.get(s, (i, i)); self.seg_rows[s] = (min(a, i), max(b, i))
         self.dur = cfg["duration"]; self.N = int(round(self.dur * self.fps))
-        t = np.arange(self.N) / self.fps
+        t = np.arange(self.N) / self.fps; dt = 1 / self.fps
         kf = np.array(cfg["timeline"], float)
         pos = np.interp(t, kf[:, 0], kf[:, 1])
         self.pos = np.clip(gauss_smooth(pos, cfg.get("pos_smooth", 0.4) * self.fps), 0, len(rows) - 1)
         i0 = np.clip(np.floor(self.pos).astype(int), 0, len(rows) - 2); fr = (self.pos - i0)[:, None]
         self.V = self.M[i0] * (1 - fr) + self.M[i0 + 1] * fr
-        # labelled value extension (e.g. Jesus incl. 'Christ'): the entity's value eases up to a new total
-        self.ext = cfg.get("extend")
-        self.ext_k = np.zeros(self.N)
+        self.ext = cfg.get("extend"); self.ext_k = np.zeros(self.N)
         if self.ext:
             ei = self.ents.index(self.ext["entity"])
             k = np.array([smooth(ramp(x, self.ext["t0"], self.ext["t0"] + self.ext.get("grow", 1.6))) for x in t])
             self.ext_k = k; self.ext_base = self.V[:, ei].copy()
             self.V[:, ei] = self.V[:, ei] + k * (self.ext["value"] - self.V[:, ei])
-        # ranks -> spring-smoothed rows
         topn = cfg["top_n"]; E = len(self.ents)
         order_key = {e: i for i, e in enumerate(cfg.get("tie_order", self.ents))}
         tie = np.array([order_key.get(e, 999) for e in self.ents]) * 1e-6
-        self.Y = np.zeros((self.N, E)); y = np.full(E, topn + 1.0); vy = np.zeros(E)
-        w0 = 2 * math.pi / cfg.get("swap_time", 0.55); dt = 1 / self.fps
-        alive = np.zeros(E, bool)
+        self.Y = np.zeros((self.N, E)); y = np.full(E, topn + 1.0); vy = np.zeros(E); self.VY = np.zeros((self.N, E))
+        w0 = 2 * math.pi / cfg.get("swap_time", 0.55); alive = np.zeros(E, bool)
+        rank_now = np.zeros((self.N, E))
         for f in range(self.N):
-            v = self.V[f]
-            idx = np.lexsort((tie, -v))
-            rank = np.empty(E); rank[idx] = np.arange(E)
+            v = self.V[f]; idx = np.lexsort((tie, -v)); rank = np.empty(E); rank[idx] = np.arange(E); rank_now[f] = rank
             target = np.where((v >= 0.5) & (rank < topn), rank, topn + 0.35)
             newly = (v >= 0.5) & ~alive; y[newly] = topn + 0.6; vy[newly] = 0; alive |= v >= 0.5
-            # critically damped spring, sub-stepped for stability
             for _ in range(4):
                 h = dt / 4; a = w0 * w0 * (target - y) - 2 * w0 * vy; vy += a * h; y += vy * h
-            self.Y[f] = y
-        # axis scale: follows the leader (causal smoothing, never below the value of any shown bar)
-        lead = self.V.max(1); sc = np.zeros(self.N); s = max(lead[0], cfg.get("min_scale", 5))
-        tau = cfg.get("scale_tau", 0.35)
+            self.Y[f] = y; self.VY[f] = vy
+        lead = self.V.max(1); sc = np.zeros(self.N); s = max(lead[0], cfg.get("min_scale", 5)); tau = cfg.get("scale_tau", 0.35)
         for f in range(self.N):
-            tgt = max(lead[f], cfg.get("min_scale", 5)); s += (tgt - s) * (1 - math.exp(-dt / tau)); s = max(s, lead[f] * 0.97)
-            sc[f] = s
+            tgt = max(lead[f], cfg.get("min_scale", 5)); s += (tgt - s) * (1 - math.exp(-dt / tau)); s = max(s, lead[f] * 0.97); sc[f] = s
         self.scale = sc
-        # "breathing" camera: where the chart barely moves (bars change < breathe_px per frame), a gentle push in and out
-        # (Gaussian-smoothed, so it never holds still), keeping every stretch in motion
-        Lb = cfg["layout"]; br = cfg.get("breathe")
-        self.zb = np.ones(self.N)
+        # debounced leader (the spotlight): a new #1 must hold for leader_hold seconds
+        raw = np.where(self.V.max(1) >= 0.5, np.argmin(rank_now, 1), -1)
+        hold = int(cfg.get("leader_hold", 0.5) * self.fps); self.leader = np.full(self.N, -1); cur = -1
+        for f in range(self.N):
+            c = raw[f]
+            if c != cur and c >= 0 and (raw[f:f + hold] == c).all(): cur = c
+            self.leader[f] = cur
+        self.lead_changes = [f for f in range(1, self.N) if self.leader[f] != self.leader[f - 1] and self.leader[f] >= 0]
+        # camera breathing where the chart barely moves
+        Lb = cfg["layout"]; br = cfg.get("breathe"); self.zb = np.ones(self.N)
         if br:
             px = np.zeros(self.N)
             px[1:] = np.maximum(np.abs(np.diff(self.V / self.scale[:, None] * Lb["bar_max"], axis=0)).max(1),
@@ -245,86 +241,92 @@ class Race:
             ph = np.arange(self.N) / self.fps * 2 * np.pi / br.get("period", 7.0)
             self.zb = 1 + br.get("amount", 0.02) * g * (0.55 - 0.45 * np.cos(ph))
         self.row_at = np.clip(np.ceil(self.pos - 1e-9).astype(int), 1, len(rows) - 1)
-        # label change bookkeeping (for the book-name transition)
         self.lab_change = np.zeros(self.N, int); self.lab_prev = [""] * self.N
         last, lf, prev = None, 0, ""
         for f in range(self.N):
             L = self.labels[self.row_at[f]]
-            if L != last:
-                prev, lf, last = (last or ""), f, L
+            if L != last: prev, lf, last = (last or ""), f, L
             self.lab_change[f] = lf; self.lab_prev[f] = prev
-        self.emb = {e: make_emblem(e, self.spec(e), cfg["layout"]["avatar"]) for e in self.ents}
+        self.sec_of = lambda seg: max([s_ for s_ in cfg.get("sections", [[1, ""]]) if s_[0] <= seg], key=lambda x: x[0])[1]
+        self.sec_change = np.zeros(self.N, int); self.sec_prev = [""] * self.N; last, lf, prev = None, 0, ""
+        for f in range(self.N):
+            L = self.sec_of(self.segs[self.row_at[f]])
+            if L != last: prev, lf, last = (last or ""), f, L
+            self.sec_change[f] = lf; self.sec_prev[f] = prev
         words = cfg.get("captions", {}).get("words")
         self.words = json.load(open(words)) if words else []
         self.cap_groups = self._groups([w for w in self.words if not w.get("hide")]) if self.words else []
-        self.bg = self._background()
+        if sprites: self._build_sprites()
 
+    # ------------------------------------------------------------ assets
     def spec(self, e):
         s = dict(self.cfg.get("entities", {}).get(e, {}))
-        if "color" not in s:
-            pal = self.cfg.get("fallback_palette", ["#8fb3a8", "#c9a27a", "#a99ccc", "#c98f8f", "#8fa9c9", "#b8b878", "#d0a0b8", "#7fb8c4"])
-            s["color"] = pal[sum(map(ord, e)) % len(pal)]
-        s.setdefault("label", e)
+        s.setdefault("color", "#9a8f7a"); s.setdefault("label", e); s.setdefault("subtitle", "")
         return s
 
     def _groups(self, words):
         mc = self.cfg["captions"].get("max_chars", 18); groups, cur = [], []
         for w in words:
             ln = len(" ".join(c["w"] for c in cur)) + len(w["w"])
-            brk = cur and (ln > mc or cur[-1]["w"][-1:] in ".!?,;:" or w["s"] - cur[-1]["e"] > 0.35)
-            if brk: groups.append(cur); cur = []
+            if cur and (ln > mc or cur[-1]["w"][-1:] in ".!?,;:" or w["s"] - cur[-1]["e"] > 0.35): groups.append(cur); cur = []
             cur.append(w)
         if cur: groups.append(cur)
         return groups
 
-    def _background(self):
-        """A navy gradient with soft warm/plum glows, 12% larger than the frame so it can drift."""
-        W, H = S(self.W * 1.12), S(self.H * 1.12)
-        sw, sh = max(8, W // 16), max(8, H // 16)
-        yy, xx = np.mgrid[0:sh, 0:sw] / np.array([sh, sw])[:, None, None]
-        top, bot = np.array(rgb(NAVY)[:3], float), np.array(rgb(NAVY2)[:3], float)
-        img = top[None, None] * (1 - yy[..., None]) + bot[None, None] * yy[..., None]
-        for (cx, cy, r, col, a) in self.cfg.get("glows", [(0.78, 0.22, 0.45, GOLD, 0.10), (0.18, 0.85, 0.5, "#5b3f5e", 0.22), (0.5, 0.5, 0.7, "#2a2438", 0.25)]):
-            d = np.sqrt(((xx - cx) * sw / sh) ** 2 + (yy - cy) ** 2) / r
-            k = np.clip(1 - d, 0, 1) ** 2 * a
-            img = img * (1 - k[..., None]) + np.array(rgb(col)[:3], float)[None, None] * k[..., None]
-        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)
-        return im.filter(ImageFilter.GaussianBlur(S(6)))
-
-    # ------------------------------------------------------------ drawing
-    def frame(self, f, for_endcard=False):
-        cfg, L = self.cfg, self.cfg["layout"]; t = f / self.fps
-        W, H = S(self.W), S(self.H)
-        # drifting background
-        ox = (self.bg.width - W) / 2 * (1 + 0.8 * math.sin(t * 0.11)); oy = (self.bg.height - H) / 2 * (1 + 0.8 * math.cos(t * 0.083))
-        im = self.bg.crop((int(ox), int(oy), int(ox) + W, int(oy) + H)).convert("RGB")
-        d = ImageDraw.Draw(im, "RGBA")
-        ec = cfg.get("endcard")
-        if ec and t >= ec["t0"] + 0.45 and not for_endcard:
-            return self.endcard(f)
-        self.draw_header(d, t)
-        self.draw_chart(im, d, f, t)
-        self.draw_panel(d, f, t)
-        zm = cfg.get("hold_zoom")  # a slow camera push while the finished chart is held, so the frame never freezes
-        z = self.zb[min(f, self.N - 1)]
-        if zm and t > zm["t0"]:
-            z *= 1 + zm["amount"] * smooth(ramp(t, zm["t0"], zm["t1"])) if zm.get("ease", True) else 1 + zm["amount"] * ramp(t, zm["t0"], zm["t1"])
-        if z > 1.0002:
-            c = (zm or cfg.get("breathe"))["center"]
-            cx, cy = S(c[0]), S(c[1]); W2, H2 = im.size
-            box = (cx - cx / z, cy - cy / z, cx + (W2 - cx) / z, cy + (H2 - cy) / z)
-            im = im.transform(im.size, Image.EXTENT, box, Image.BILINEAR); d = ImageDraw.Draw(im, "RGBA")
-        self.draw_cards(d, t)
-        self.draw_captions(d, t)
-        self.draw_hook(im, d, t)
-        if ec and t >= ec["t0"] and not for_endcard:
-            a = ramp(t, ec["t0"], ec["t0"] + 0.45)
-            im = Image.blend(im, self.endcard(f), a)
+    def _backdrop(self, path):
+        """Blurred, darkened, warm-graded photograph + vignette, rays and grain; 14% larger than the frame for parallax."""
+        W, H = S(self.W * 1.14), S(self.H * 1.14)
+        src = Image.open(ROOT / path).convert("RGB")
+        k = max(W / src.width, H / src.height); src = src.resize((int(src.width * k) + 1, int(src.height * k) + 1), Image.BICUBIC)
+        src = src.crop(((src.width - W) // 2, (src.height - H) // 2, (src.width - W) // 2 + W, (src.height - H) // 2 + H))
+        small = src.resize((W // 10, H // 10), Image.BILINEAR).filter(ImageFilter.GaussianBlur(5))
+        a = np.asarray(small).astype(float) / 255
+        a = a * 0.44; a = a * np.array([1.05, 0.93, 0.80]) + np.array([0.035, 0.03, 0.05])   # dark warm grade
+        hh, ww = a.shape[:2]; yy, xx = np.mgrid[0:hh, 0:ww]
+        vig = 1 - 0.75 * np.clip(np.sqrt(((xx - ww / 2) / (ww * 0.62)) ** 2 + ((yy - hh * 0.42) / (hh * 0.7)) ** 2) - 0.35, 0, 1)
+        a = a * vig[..., None]
+        # soft light rays from the upper right
+        ang = np.arctan2(yy + hh * 0.25, xx - ww * 0.85)
+        rays = (0.5 + 0.5 * np.sin(ang * 23)) ** 6 * np.clip(1 - np.sqrt((xx - ww * 0.85) ** 2 + (yy + hh * 0.25) ** 2) / (hh * 1.2), 0, 1)
+        a += rays[..., None] * np.array([0.10, 0.08, 0.045])
+        im = Image.fromarray(np.clip(a * 255, 0, 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)
         return im
 
-    def text(self, d, xy, s, f, fill, anchor="ls", stroke=0, stroke_fill=None, spacing=0):
+    def _build_sprites(self):
+        cfg, L = self.cfg, self.cfg["layout"]
+        self.backdrops = [(s_, self._backdrop(p)) for s_, p in cfg.get("backdrops", [])]
+        if not self.backdrops:
+            self.backdrops = [(1, Image.new("RGB", (S(self.W * 1.14), S(self.H * 1.14)), rgb(NAVY)[:3]))]
+        rng = np.random.default_rng(5)
+        g = (rng.normal(0, 7, (S(self.H) // 2, S(self.W) // 2)) + 128).clip(0, 255).astype(np.uint8)
+        self.grain = Image.fromarray(g, "L").resize((S(self.W), S(self.H)), Image.NEAREST)
+        n = cfg.get("particles", 70)
+        self.parts = [(rng.uniform(0, 1), rng.uniform(0, 1), rng.uniform(-0.004, 0.004), -rng.uniform(0.004, 0.016),
+                       rng.uniform(1.2, 3.6), rng.uniform(0, 6.28), rng.uniform(0.25, 0.8)) for _ in range(n)]
+        pdir = ROOT / cfg["portraits_dir"] if cfg.get("portraits_dir") else None
+        self.has_face = {}; self.faces = {}
+        for e in self.ents:
+            face, ok = load_face(e, pdir, 512); self.faces[e] = face; self.has_face[e] = ok
+        av = S(L["bar_h"] * L.get("avatar_scale", 1.36))
+        self.av = {e: ring_avatar(self.faces[e], av) for e in self.ents}
+        bh = S(L["bar_h"]); BL = S(L["bar_max"] + 40)
+        self.tex = {e: bar_texture(self.spec(e)["color"], BL, bh) for e in self.ents}
+        sh = Image.new("L", (BL + S(40), bh + S(40)), 0)
+        ImageDraw.Draw(sh).rounded_rectangle([S(20), S(24), BL + S(20), bh + S(24)], radius=bh // 2, fill=150)
+        self.shadow = sh.filter(ImageFilter.GaussianBlur(S(7)))
+        Hc = cfg.get("hero")
+        if Hc:
+            D = S(Hc["size"]); self.hero_mask = circle_mask(D); self.hero_D = D
+            self.hero_glow = radial(int(D * 1.9), rgb(GOLD), 120, 2.2)
+        self.marker_glow = radial(S(70), rgb(GOLD), 220, 1.8)
+
+    # ------------------------------------------------------------ helpers
+    def text(self, d, xy, s, f, fill, anchor="ls", stroke=0, stroke_fill=None, spacing=0, shadow=0):
+        if len(fill) > 3 and fill[3] <= 0: return   # PIL draws alpha-0 text opaque in blend mode
         x, y = S(xy[0]), S(xy[1])
-        if spacing:  # letter-spaced kicker
+        if shadow:
+            self.text(d, (xy[0] + shadow * 0.6, xy[1] + shadow), s, f, (0, 0, 0, int(fill[3] * 0.55) if len(fill) > 3 else 140), anchor, spacing=spacing)
+        if spacing:
             total = sum(f.getlength(c) for c in s) + S(spacing) * (len(s) - 1)
             if anchor[0] == "m": x -= total / 2
             elif anchor[0] == "r": x -= total
@@ -334,107 +336,224 @@ class Race:
             return
         d.text((x, y), s, font=f, fill=fill, anchor=anchor, stroke_width=S(stroke) if stroke else 0, stroke_fill=stroke_fill)
 
+    # ------------------------------------------------------------ frame
+    def frame(self, f, for_endcard=False):
+        cfg = self.cfg; t = f / self.fps
+        ec = cfg.get("endcard")
+        if ec and t >= ec["t0"] + 0.45 and not for_endcard: return self.endcard(f)
+        im = self.draw_background(f, t)
+        d = ImageDraw.Draw(im, "RGBA")
+        self.draw_particles(d, t, layer=0)
+        self.draw_header(d, t)
+        self.draw_hero(im, d, f, t)
+        d = ImageDraw.Draw(im, "RGBA")
+        self.draw_section(im, d, f, t)
+        self.draw_chart(im, d, f, t)
+        self.draw_particles(d, t, layer=1)
+        self.draw_cards(d, t)
+        self.draw_hook(im, d, t)
+        if ec and t >= ec["t0"] and not for_endcard:
+            im = Image.blend(im, self.endcard(f), ramp(t, ec["t0"], ec["t0"] + 0.45))
+        return im
+
+    def camera(self, im, f, t):
+        """Whole-frame camera at output resolution: a slow drift + the breathing / end-of-race push."""
+        z = 1.012 + 0.006 * math.sin(t * 0.21)
+        z *= self.zb[min(f, self.N - 1)]
+        zm = self.cfg.get("hold_zoom")
+        if zm and t > zm["t0"]: z *= 1 + zm["amount"] * ramp(t, zm["t0"], zm["t1"])
+        c = (zm or {}).get("center", [self.W / 2, self.H / 2])
+        cx, cy = c[0] + 6 * math.sin(t * 0.13), c[1] + 5 * math.cos(t * 0.17)
+        W2, H2 = im.size
+        box = (cx - cx / z, cy - cy / z, cx + (W2 - cx) / z, cy + (H2 - cy) / z)
+        return im.transform(im.size, Image.EXTENT, box, Image.BICUBIC)
+
+    def draw_background(self, f, t):
+        W, H = S(self.W), S(self.H)
+        seg = self.segs[self.row_at[f]]
+        cur = [b for b in self.backdrops if b[0] <= seg][-1]
+        def crop(img, k=1.0):
+            ox = (img.width - W) / 2 * (1 + 0.85 * math.sin(t * 0.07 * k)); oy = (img.height - H) / 2 * (1 + 0.85 * math.cos(t * 0.053 * k))
+            return img.crop((int(ox), int(oy), int(ox) + W, int(oy) + H))
+        im = crop(cur[1])
+        # crossfade over ~1.2 s when a new backdrop's section begins
+        idx = self.backdrops.index(cur)
+        if idx > 0:
+            a, _ = self.seg_rows[cur[0]]; f_in = np.argmax(self.row_at >= a)
+            k = (f - f_in) / (1.2 * self.fps)
+            if 0 <= k < 1: im = Image.blend(crop(self.backdrops[idx - 1][1]), im, smooth(k))
+        im = ImageChops.overlay(im, Image.merge("RGB", [self.grain] * 3)) if self.cfg.get("grain", True) else im
+        return im
+
+    def draw_particles(self, d, t, layer):
+        W, H = S(self.W), S(self.H); n = len(self.parts)
+        for i, (x0, y0, vx, vy, sz, ph, a) in enumerate(self.parts):
+            if (i % 2) != layer: continue
+            k = 1.0 if layer == 0 else 1.7
+            x = ((x0 + vx * t * k) % 1) * W; y = ((y0 + vy * t * k) % 1) * H
+            al = a * (0.55 + 0.45 * math.sin(t * 1.3 + ph)) * (0.6 if layer == 0 else 1.0)
+            r = S(sz * (1.0 if layer == 0 else 1.4))
+            d.ellipse([x - r * 2.4, y - r * 2.4, x + r * 2.4, y + r * 2.4], fill=(255, 214, 150, int(22 * al)))
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 232, 190, int(150 * al)))
+
     def draw_header(self, d, t):
-        hd = self.cfg.get("header");
+        hd = self.cfg.get("header")
         if not hd: return
-        hk = self.cfg.get("hook"); a = 1.0 if not hk else ramp(t, hk["t1"] + 0.2, hk["t1"] + 0.6)
+        hk = self.cfg.get("hook"); a = 1.0 if not hk else ramp(t, hk["t1"] + 0.2, hk["t1"] + 0.7)
         if a <= 0: return
-        self.text(d, hd["kicker_xy"], hd["kicker"], font("nunito", hd.get("kicker_size", 26), 900), rgb(GOLD, int(255 * a)), anchor=hd.get("anchor", "ms"), spacing=hd.get("kicker_spacing", 5))
+        self.text(d, hd["kicker_xy"], hd["kicker"], font("nunito", hd.get("kicker_size", 24), 900), rgb(GOLD, int(235 * a)), anchor=hd.get("anchor", "ms"), spacing=hd.get("kicker_spacing", 6))
+        x, y = hd["title_xy"]
         for i, ln in enumerate(hd["lines"]):
-            x, y = hd["title_xy"]; self.text(d, (x, y + i * hd["size"] * 1.12), ln, font("fraunces", hd["size"], 800), rgb(CREAM, int(255 * a)), anchor=hd.get("anchor", "ms"))
+            self.text(d, (x, y + i * hd["size"] * 1.1), ln, font("fraunces", hd["size"], 700), rgb(CREAM, int(255 * a)), anchor=hd.get("anchor", "ms"), shadow=3)
 
-    def draw_chart(self, im, d, f, t):
-        L = self.cfg["layout"]; topn = self.cfg["top_n"]
-        x0, y0, pitch, bh = L["bar_x"], L["top"], L["pitch"], L["bar_h"]; maxlen = L["bar_max"]
-        sc = self.scale[f]; Y = self.Y[f]; V = self.V[f]
-        # gridlines + tick labels
-        gf = font("nunito", L.get("tick_size", 20), 700)
-        steps = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000]
-        ideal = sc / 4.2; j = max(0, min(len(steps) - 2, int(np.searchsorted(steps, ideal)) - 1))
-        lo, hi = steps[j], steps[j + 1]
-        u = smooth(ramp(math.log10(max(ideal, 1e-6)), math.log10(lo), math.log10(hi)))
-        lines = {}
-        for step, w in ((lo, 1 - u), (hi, u)):
-            k = 1
-            while k * step <= sc * 1.02:
-                lines[k * step] = max(lines.get(k * step, 0), w); k += 1
-        for val, w in lines.items():
-            x = x0 + val / sc * maxlen
-            fade = w * (1 - ramp(x, x0 + maxlen * 0.98, x0 + maxlen * 1.04))
-            if fade > 0.02:
-                d.line([(S(x), S(y0 - 18)), (S(x), S(y0 + topn * pitch - 8))], fill=rgb(CREAM, int(34 * fade)), width=S(1.5))
-                self.text(d, (x, y0 - 26), fmt(val), gf, rgb(CREAM, int(130 * fade)), anchor="ms")
-        d.line([(S(x0), S(y0 - 18)), (S(x0), S(y0 + topn * pitch - 8))], fill=rgb(CREAM, 70), width=S(2))
-        # rank numbers
-        rf = font("nunito", L.get("rank_size", 22), 800)
-        for r in range(topn):
-            self.text(d, (L["rank_x"], y0 + r * pitch + bh / 2 + 8), str(r + 1), rf, rgb(CREAM, 110), anchor="ms")
-        hl = self.highlight_amounts(t)
-        nf = font("nunito", L.get("name_size", 26), 800); vf = font("nunito", L.get("value_size", 26), 900)
-        order = np.argsort(-Y)  # draw lower rows first so a rising bar passes over
-        leader = int(np.argmax(V))
-        for ei in order:
-            y = Y[ei]
-            if V[ei] < 0.5 or y > topn + 0.45: continue
-            alpha = 1 - ramp(y, topn - 0.7, topn + 0.15)
-            if alpha <= 0.01: continue
-            e = self.ents[ei]; sp = self.spec(e); A = int(255 * alpha)
-            yt = y0 + y * pitch; length = max(4, V[ei] / sc * maxlen)
-            h = hl.get(e, 0)
-            if h > 0:  # highlight: a soft gold frame around the row
-                d.rounded_rectangle([S(L["rank_x"] - 24), S(yt - 7), S(x0 + length + L.get("value_gap", 14) + 120), S(yt + bh + 7)], radius=S(14),
-                                    fill=rgb(GOLD, int(40 * h * alpha)), outline=rgb(GOLD, int(220 * h * alpha)), width=S(2.5))
-            col = sp["color"]
-            ext_len = 0
-            if self.ext and e == self.ext["entity"] and self.ext_k[f] > 0:
-                base = self.ext_base[f]; ext_len = length - max(4, base / sc * maxlen); length_base = length - ext_len
-            else:
-                length_base = length
-            # shadow + bar
-            d.rounded_rectangle([S(x0), S(yt + 4), S(x0 + length_base + 3), S(yt + bh + 4)], radius=S(8), fill=(0, 0, 0, int(70 * alpha)))
-            d.rounded_rectangle([S(x0), S(yt), S(x0 + length_base), S(yt + bh)], radius=S(8), fill=rgb(col, A))
-            d.rectangle([S(x0), S(yt), S(x0 + min(10, length_base)), S(yt + bh)], fill=rgb(col, A))
-            d.rounded_rectangle([S(x0 + 2), S(yt + 3), S(x0 + max(4, length_base - 4)), S(yt + bh * 0.42)], radius=S(6), fill=(255, 255, 255, int(28 * alpha)))
-            if ext_len > 0:  # the extension: striped, lighter, clearly a different part of the bar
-                xa, xb = x0 + length_base, x0 + length
-                d.rounded_rectangle([S(xa), S(yt), S(xb), S(yt + bh)], radius=S(8), fill=rgb(self.ext.get("color", GOLD), int(110 * alpha)),
-                                    outline=rgb(self.ext.get("color", GOLD), A), width=S(2))
-                sx = xa - bh
-                while sx < xb:
-                    p1, p2 = (max(xa, sx), yt + bh - (max(xa, sx) - sx)), (min(xb, sx + bh), yt + bh - (min(xb, sx + bh) - sx))
-                    d.line([(S(p1[0]), S(p1[1])), (S(p2[0]), S(p2[1]))], fill=rgb(self.ext.get("color", GOLD), int(200 * alpha)), width=S(3))
-                    sx += 16
-            if ei == leader and length_base > 60:  # light sweep on the leader
-                ph = (t * 0.45) % 1.6
-                sx = x0 + ph / 1.2 * (length_base + 120) - 60
-                for k2, wd in ((0, 26), (30, 10)):
-                    xa, xb = max(x0 + 2, sx + k2), min(x0 + length_base - 4, sx + k2 + wd)
-                    if xb > xa: d.rectangle([S(xa), S(yt + 2), S(xb), S(yt + bh - 2)], fill=(255, 255, 255, int(38 * alpha)))
-            # avatar
-            av = self.emb[e]; scale_av = 1 + 0.12 * h
-            ax = L["avatar_x"]; ay = yt + bh / 2
-            if scale_av != 1:
-                av = av.resize((int(av.width * scale_av), int(av.height * scale_av)), Image.LANCZOS)
-            if alpha < 0.999:
-                av = av.copy(); av.putalpha(av.getchannel("A").point(lambda p: int(p * alpha)))
-            im.paste(av, (S(ax) - av.width // 2, S(ay) - av.height // 2), av)
-            # name + value
-            label = sp["label"]
-            if self.ext and e == self.ext["entity"] and self.ext_k[f] > 0.5: label = self.ext["label"]
-            nw = nf.getlength(label) / SS
-            ink = NAVY if lum(col) > 0.18 else CREAM
-            ty = yt + bh / 2 + L.get("name_size", 26) * 0.36
-            if nw + 26 < length_base:
-                self.text(d, (x0 + 14, ty), label, nf, rgb(ink, A), anchor="ls")
-                vx = x0 + length + L.get("value_gap", 14)
-            else:
-                self.text(d, (x0 + length + 12, ty), label, nf, rgb(CREAM, A), anchor="ls", stroke=3, stroke_fill=rgb(NAVY, A))
-                vx = x0 + length + 12 + nw + 14
-            self.text(d, (vx, ty), fmt(V[ei]), vf, rgb(GOLD if h > 0 else CREAM, A), anchor="ls", stroke=3, stroke_fill=rgb(NAVY, A))
-            if ext_len > 0 and self.ext.get("note"):
-                self.text(d, (vx + vf.getlength(fmt(V[ei])) / SS + 14, ty), self.ext["note"], font("nunito", L.get("name_size", 26) * 0.72, 800),
-                          rgb(GOLD, int(A * self.ext_k[f])), anchor="ls", stroke=3, stroke_fill=rgb(NAVY, A))
+    # ------------------------------------------------------------ hero spotlight
+    def draw_hero(self, im, d, f, t):
+        Hc = self.cfg.get("hero")
+        if not Hc: return
+        hk = self.cfg.get("hook"); vis = 1.0 if not hk else ramp(t, hk["t1"] + 0.1, hk["t1"] + 0.6)
+        ec = self.cfg.get("endcard")
+        if vis <= 0 or self.leader[f] < 0: return
+        lc = max([c for c in self.lead_changes if c <= f] or [0])
+        k = ramp(f - lc, 0, 0.75 * self.fps) if lc else 1.0           # transition progress
+        e_new = self.ents[self.leader[f]]; e_old = self.ents[self.leader[lc - 1]] if lc and self.leader[lc - 1] >= 0 else None
+        cx, cy, D = Hc["x"], Hc["y"], self.hero_D
+        since = (f - lc) / self.fps if lc else t
+        # glow behind the portrait (pulses on a lead change)
+        pulse = 1 + 0.9 * math.exp(-since * 2.2) if lc else 1
+        gl = self.hero_glow
+        if pulse != 1:
+            gl = gl.copy(); gl.putalpha(gl.getchannel("A").point(lambda p: min(255, int(p * pulse))))
+        gl2 = gl.copy(); gl2.putalpha(gl2.getchannel("A").point(lambda p: int(p * vis)))
+        im.paste(gl2, (S(cx) - gl.width // 2, S(cy) - gl.height // 2), gl2)
 
+        def portrait(e, alpha, dx, scale):
+            if alpha <= 0.01: return
+            face = self.faces[e]
+            z = 1.04 + 0.05 * ramp(since, 0, 14)                     # slow push-in for as long as the leader holds
+            px, py = 0.012 * math.sin(t * 0.4), 0.01 * math.cos(t * 0.33)   # parallax wander
+            fw = face.width / z; x0 = (face.width - fw) / 2 + px * face.width; y0 = (face.height - fw) / 2 + py * face.height
+            Dd = max(8, int(D * scale))
+            img = face.crop((x0, y0, x0 + fw, y0 + fw)).resize((Dd, Dd), Image.BICUBIC)
+            m = self.hero_mask if Dd == D else circle_mask(Dd)
+            if alpha < 0.999: m = m.point(lambda p: int(p * alpha))
+            im.paste(img, (S(cx + dx) - Dd // 2, S(cy) - Dd // 2), m)
+        a_new = smooth(ramp(k, 0.15, 0.85)) * vis
+        if e_old is not None and k < 1:
+            portrait(e_old, (1 - smooth(ramp(k, 0, 0.6))) * vis, -40 * smooth(k), 1 - 0.06 * k)
+        portrait(e_new, a_new, 40 * (1 - smooth(ramp(k, 0.15, 0.85))), 0.94 + 0.06 * ease_out(ramp(k, 0.15, 1)))
+        # double gold ring
+        r = S(Hc["size"] / 2)
+        d.ellipse([S(cx) - r - S(3), S(cy) - r - S(3), S(cx) + r + S(3), S(cy) + r + S(3)], outline=rgb(GOLD, int(255 * vis)), width=S(4))
+        d.ellipse([S(cx) - r - S(13), S(cy) - r - S(13), S(cx) + r + S(13), S(cy) + r + S(13)], outline=rgb(GOLD, int(90 * vis)), width=S(1.5))
+        d.arc([S(cx) - r - S(13), S(cy) - r - S(13), S(cx) + r + S(13), S(cy) + r + S(13)], (t * 25) % 360, (t * 25) % 360 + 70, fill=rgb("#fff1c8", int(200 * vis)), width=S(2.5))
+        # light sweep + flare across the portrait on a lead change
+        if lc and since < 1.1:
+            u = since / 1.1; sx = cx - Hc["size"] * 0.9 + u * Hc["size"] * 1.8
+            band = Image.new("L", im.size, 0); bd = ImageDraw.Draw(band)
+            for w_, a_ in ((70, 40), (34, 90), (12, 160)):
+                bd.polygon([(S(sx - w_), S(cy - r / SS - 40)), (S(sx + w_), S(cy - r / SS - 40)), (S(sx + w_ - 120), S(cy + r / SS + 40)), (S(sx - w_ - 120), S(cy + r / SS + 40))], fill=int(a_ * (1 - u) * vis))
+            m = Image.new("L", im.size, 0); m.paste(circle_mask(D + S(30)), (S(cx) - (D + S(30)) // 2, S(cy) - (D + S(30)) // 2))
+            im.paste((255, 240, 205), (0, 0), ImageChops.multiply(band, m))
+            fl = radial(S(260), rgb("#fff1c8"), int(200 * math.exp(-since * 3.5) * vis), 2.5)
+            im.paste(fl, (S(cx + Hc["size"] * 0.33) - fl.width // 2, S(cy - Hc["size"] * 0.33) - fl.height // 2), fl)
+        # ribbon: NEW LEADER (or LEADER for the first) for ~2 s
+        rs = (f - max(lc, int(((hk or {}).get("t1", 0) + 0.4) * self.fps))) / self.fps   # ribbon clock starts after the hook
+        if 0 <= rs < 2.2 and vis > 0.5:
+            ra = ease_back(ramp(rs, 0.1, 0.5)) * (1 - ramp(rs, 1.8, 2.2))
+            if ra > 0.01:
+                txt = "NEW LEADER" if lc and e_old else "LEADER"
+                rf = font("nunito", Hc.get("ribbon_size", 26), 900); tw = sum(rf.getlength(c) for c in txt) / SS + 6 * (len(txt) - 1)
+                rx, ry = Hc["ribbon_xy"]; w2 = (tw + 56) / 2 * min(1, ra)
+                d.rounded_rectangle([S(rx - w2), S(ry - 24), S(rx + w2), S(ry + 24)], radius=S(24), fill=rgb(GOLD, int(255 * min(1, ra))))
+                ta_ = ramp(rs, 0.16, 0.3) * (1 - ramp(rs, 1.75, 1.95))
+                if ta_ > 0: self.text(d, (rx, ry + 9), txt, rf, rgb(NAVY, int(255 * ta_)), anchor="ms", spacing=6)
+        # name, subtitle, big number
+        sp = self.spec(e_new); ta = smooth(ramp(k, 0.3, 1)) * vis * (1 - self.card_up(t)); dy = 18 * (1 - ease_out(ramp(k, 0.3, 1)))
+        label = sp["label"]; sub = sp["subtitle"]
+        if self.ext and e_new == self.ext["entity"] and self.ext_k[f] > 0.5: label, sub = self.ext.get("hero_label", label), self.ext.get("hero_sub", sub)
+        if e_old is not None and k < 0.35:
+            so = self.spec(e_old); oa = (1 - k / 0.35) * vis
+            self.text(d, Hc["name_xy"], so["label"], font("fraunces", Hc["name_size"], 800), rgb(CREAM, int(255 * oa)), anchor=Hc.get("anchor", "ls"))
+        nf = font("fraunces", Hc["name_size"], 800)
+        while nf.getlength(label) / SS > Hc.get("name_maxw", 520) and nf.size > S(30): nf = ImageFont.truetype(nf.path, nf.size - S(4)); nf.set_variation_by_axes([144, 800, 0, 0])
+        self.text(d, (Hc["name_xy"][0], Hc["name_xy"][1] + dy), label, nf, rgb(CREAM, int(255 * ta)), anchor=Hc.get("anchor", "ls"), shadow=4)
+        if sub:
+            self.text(d, (Hc["sub_xy"][0], Hc["sub_xy"][1] + dy), sub.upper(), font("nunito", Hc.get("sub_size", 24), 900), rgb(GOLD, int(235 * ta)), anchor=Hc.get("anchor", "ls"), spacing=4, shadow=2)
+        if vis > 0.05 and self.card_up(t) < 0.5:
+            val = fmt(self.V[f, self.leader[f]])
+            nx, ny = Hc["num_xy"]; fo = font("fraunces", Hc["num_size"], 900)
+            if vis > 0.999: gradient_text(im, (S(nx), S(ny)), val, fo, "#fff1c8", "#e0a838", anchor=Hc.get("anchor", "ls"))
+            else:
+                lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
+                gradient_text(lay, (S(nx), S(ny)), val, fo, "#fff1c8", "#e0a838", anchor=Hc.get("anchor", "ls"))
+                lay.putalpha(lay.getchannel("A").point(lambda p: int(p * vis))); im.paste(lay, (0, 0), lay)
+            self.text(d, Hc["unit_xy"], Hc.get("unit", "mentions"), font("nunito", Hc.get("unit_size", 24), 800), rgb(CREAM, int(190 * vis)), anchor=Hc.get("anchor", "ls"), spacing=2)
+
+    # ------------------------------------------------------------ section + timeline
+    def draw_section(self, im, d, f, t):
+        P = self.cfg["panel"]; r = self.row_at[f]
+        hk = self.cfg.get("hook"); vis = 1.0 if not hk else ramp(t, hk["t1"] + 0.1, hk["t1"] + 0.6)
+        # section kicker
+        sec = self.sec_of(self.segs[r]); sf = self.sec_change[f]; sp = self.sec_prev[f]
+        k = clamp((f - sf) / (0.5 * self.fps)) if sp else 1.0
+        x, y = P["section_xy"]; kf_ = font("nunito", P.get("section_size", 24), 900)
+        if sp and k < 0.4: self.text(d, (x, y), sp.upper(), kf_, rgb(GOLD, int(230 * (1 - k / 0.4) * vis)), anchor=P.get("anchor", "ms"), spacing=7)
+        kn = ramp(k, 0.35, 1)
+        if kn > 0:
+            sp_ = 7 + 10 * (1 - ease_out(kn))
+            self.text(d, (x, y), sec.upper(), kf_, rgb(GOLD, int(235 * kn * vis)), anchor=P.get("anchor", "ms"), spacing=sp_)
+        # thin ornamental rules either side of the kicker
+        tw = sum(kf_.getlength(c) for c in sec.upper()) / SS + 7 * len(sec)
+        if P.get("anchor", "ms") == "ms":
+            for sgn in (-1, 1):
+                xa = x + sgn * (tw / 2 + 18); xb = x + sgn * (tw / 2 + 18 + 60 * kn)
+                d.line([(S(xa), S(y - 8)), (S(xb), S(y - 8))], fill=rgb(GOLD, int(150 * vis * kn)), width=S(1.5))
+        # book name
+        lab = self.labels[r]; lf = self.lab_change[f]; prev = self.lab_prev[f]
+        k = clamp((f - lf) / (P.get("label_anim", 0.3) * self.fps)) if prev else 1.0
+        size = P["label_size"]; maxw = P.get("label_maxw", 520)
+        def fit(s):
+            fo = font("fraunces", size, 800); sz = size
+            while fo.getlength(s) / SS > maxw and sz > 30: sz -= 4; fo = font("fraunces", sz, 800)
+            return fo
+        x, y = P["label_xy"]
+        if prev and k < 0.45:
+            self.text(d, (x, y - 26 * k), prev, fit(prev), rgb(CREAM, int(255 * (1 - k / 0.45) * vis)), anchor=P.get("anchor", "ms"), shadow=3)
+        kn = ramp(k, 0.4, 1.0)
+        if kn > 0: self.text(d, (x, y + 22 * (1 - kn)), lab, fit(lab), rgb(CREAM, int(255 * kn * vis)), anchor=P.get("anchor", "ms"), shadow=3)
+        if P.get("show_sublabel") and self.sublabels[r]:
+            self.text(d, P["sub_xy"], f"{P.get('sub_prefix', '')}{self.sublabels[r]}", font("nunito", P.get("sub_size", 22), 700), rgb(CREAM, int(170 * vis)), anchor=P.get("anchor", "ms"))
+        # timeline strip: a dark track, a gold->cream fill, testament divider, a glowing marker
+        sx, sy, sw, sh = P["strip"]; n = self.nseg
+        seg = self.segs[r]; a, b = self.seg_rows[seg]
+        frac = clamp((self.pos[f] - (a - 1)) / max(1e-6, (b - (a - 1))))
+        prog = ((seg - 1) + frac) / n; split = P.get("strip_split", n) / n
+        d.rounded_rectangle([S(sx), S(sy), S(sx + sw), S(sy + sh)], radius=S(sh / 2), fill=(0, 0, 0, int(120 * vis)), outline=rgb(GOLD, int(70 * vis)), width=S(1))
+        if sw * prog > sh + 4:
+            xe = sx + sw * prog
+            d.rounded_rectangle([S(sx + 1), S(sy + 1), S(xe), S(sy + sh - 1)], radius=S(sh / 2), fill=rgb(GOLD, int(225 * vis)))
+            if sw * (prog - split) > sh + 2:
+                d.rounded_rectangle([S(sx + sw * split), S(sy + 1), S(xe), S(sy + sh - 1)], radius=S(sh / 2), fill=rgb("#fff1c8", int(230 * vis)))
+            d.rectangle([S(sx + 2), S(sy + 1.5), S(xe - 2), S(sy + sh * 0.4)], fill=(255, 255, 255, int(60 * vis)))
+        for i in range(1, n):  # book ticks
+            xt = sx + sw * i / n
+            d.line([(S(xt), S(sy + sh * 0.25)), (S(xt), S(sy + sh * 0.75))], fill=(0, 0, 0, int(55 * vis)), width=S(1))
+        xd = sx + sw * split; d.line([(S(xd), S(sy - 6)), (S(xd), S(sy + sh + 6))], fill=rgb(CREAM, int(160 * vis)), width=S(2))
+        mx = sx + sw * prog; g = self.marker_glow
+        if vis > 0.02:
+            gg = g if vis > 0.99 else g.copy()
+            if vis <= 0.99: gg.putalpha(g.getchannel("A").point(lambda p: int(p * vis)))
+            im.paste(gg, (S(mx) - g.width // 2, S(sy + sh / 2) - g.height // 2), gg)
+            d.ellipse([S(mx - 7), S(sy + sh / 2 - 7), S(mx + 7), S(sy + sh / 2 + 7)], fill=rgb("#fffaf0", int(255 * vis)))
+        lf2 = font("nunito", P.get("strip_label_size", 15), 900)
+        self.text(d, (sx, sy + sh + 26), "OLD TESTAMENT", lf2, rgb(GOLD, int(200 * vis)), anchor="ls", spacing=3)
+        self.text(d, (sx + sw, sy + sh + 26), "NEW TESTAMENT", lf2, rgb(CREAM, int(200 * vis)), anchor="rs", spacing=3)
+        if P.get("footnote"):
+            fn = P["footnote"]
+            for i, ln in enumerate(fn["lines"]):
+                self.text(d, (fn["xy"][0], fn["xy"][1] + i * fn.get("size", 18) * 1.35), ln, font("nunito", fn.get("size", 18), 700), rgb(CREAM, int(150 * vis)), anchor=fn.get("anchor", "ms"))
+
+    # ------------------------------------------------------------ chart
     def highlight_amounts(self, t):
         out = {}
         for h in self.cfg.get("highlights", []):
@@ -442,82 +561,118 @@ class Race:
             if a > 0: out[h["entity"]] = max(out.get(h["entity"], 0), a * (0.85 + 0.15 * math.sin(t * 6)))
         return out
 
-    def draw_panel(self, d, f, t):
-        P = self.cfg["panel"]; r = self.row_at[f]
-        lab = self.labels[r]; lf = self.lab_change[f]; prev = self.lab_prev[f]
-        k = clamp((f - lf) / (P.get("label_anim", 0.3) * self.fps)) if prev else 1.0
-        bf = font("fraunces", P["label_size"], 800)
-        size = P["label_size"]
-        # shrink long names to fit
-        maxw = P.get("label_maxw", 520)
-        def fit(s):
-            fo = bf; sz = size
-            while fo.getlength(s) / SS > maxw and sz > 30: sz -= 4; fo = font("fraunces", sz, 800)
-            return fo
-        x, y = P["label_xy"]
-        if prev and k < 0.45:  # the old name lifts away first, then the new one rises in (no double-printed names)
-            self.text(d, (x, y - 30 * k), prev, fit(prev), rgb(CREAM, int(255 * (1 - k / 0.45))), anchor=P.get("anchor", "ms"))
-        kn = ramp(k, 0.4, 1.0)
-        if kn > 0: self.text(d, (x, y + 24 * (1 - kn)), lab, fit(lab), rgb(CREAM, int(255 * kn)), anchor=P.get("anchor", "ms"))
-        g = self.groups[r]
-        if P.get("group_names"):
-            self.text(d, P["group_xy"], P["group_names"].get(g, g), font("nunito", P.get("group_size", 24), 900), rgb(GOLD), anchor=P.get("anchor", "ms"), spacing=4)
-        if P.get("show_sublabel") and self.sublabels[r]:
-            self.text(d, P["sub_xy"], f"{P.get('sub_prefix', '')}{self.sublabels[r]}", font("nunito", P.get("sub_size", 24), 700), rgb(CREAM, 170), anchor=P.get("anchor", "ms"))
-        # progress strip: one cell per segment, filled up to the current position
-        sx, sy, sw, sh = P["strip"]; n = self.nseg; gap = P.get("strip_gap", 2); cw = (sw - gap * (n - 1)) / n
-        seg = self.segs[r]; a, b = self.seg_rows[seg]
-        frac = clamp((self.pos[f] - (a - 1)) / max(1e-6, (b - (a - 1))))
-        split = P.get("strip_split", n)
-        for i in range(1, n + 1):
-            cx = sx + (i - 1) * (cw + gap)
-            base = GOLD if i <= split else CREAM
-            d.rectangle([S(cx), S(sy), S(cx + cw), S(sy + sh)], fill=rgb(base, 50))
-            fill = 1 if i < seg else (frac if i == seg else 0)
-            if fill > 0: d.rectangle([S(cx), S(sy), S(cx + cw * fill), S(sy + sh)], fill=rgb(base, 235))
-        mx = sx + (seg - 1) * (cw + gap) + cw * frac
-        d.polygon([(S(mx), S(sy - 3)), (S(mx - 9), S(sy - 17)), (S(mx + 9), S(sy - 17))], fill=rgb(CREAM))
-        lf2 = font("nunito", P.get("strip_label_size", 18), 900)
-        for txt, x0r, x1r, colr in P.get("strip_labels", []):
-            xa = sx + (x0r) * (cw + gap); xb = sx + (x1r) * (cw + gap) - gap
-            self.text(d, ((xa + xb) / 2, sy + sh + P.get("strip_label_dy", 26)), txt, lf2, rgb(colr, 200), anchor="ms", spacing=3)
-        if P.get("footnote"):
-            for i, ln in enumerate(P["footnote"]["lines"]):
-                fx, fy = P["footnote"]["xy"]
-                self.text(d, (fx, fy + i * P["footnote"].get("size", 18) * 1.35), ln, font("nunito", P["footnote"].get("size", 18), 700), rgb(CREAM, 150), anchor=P["footnote"].get("anchor", "ms"))
+    def draw_chart(self, im, d, f, t):
+        L = self.cfg["layout"]; topn = self.cfg["top_n"]
+        hk = self.cfg.get("hook"); vis = 1.0 if not hk else ramp(t, hk["t1"], hk["t1"] + 0.5)
+        x0, y0, pitch, bh, maxlen = L["bar_x"], L["top"], L["pitch"], L["bar_h"], L["bar_max"]
+        sc = self.scale[f]; Y = self.Y[f]; V = self.V[f]
+        # gridlines that cross-fade between nice steps
+        gf = font("nunito", L.get("tick_size", 18), 800)
+        steps = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000]
+        ideal = sc / 4.0; j = max(0, min(len(steps) - 2, int(np.searchsorted(steps, ideal)) - 1)); lo, hi = steps[j], steps[j + 1]
+        u = smooth(ramp(math.log10(max(ideal, 1e-6)), math.log10(lo), math.log10(hi))); lines = {}
+        for step, w in ((lo, 1 - u), (hi, u)):
+            k = 1
+            while k * step <= sc * 1.02: lines[k * step] = max(lines.get(k * step, 0), w); k += 1
+        for val, w in lines.items():
+            x = x0 + val / sc * maxlen; fade = w * (1 - ramp(x, x0 + maxlen * 0.96, x0 + maxlen * 1.02)) * vis
+            if fade > 0.02:
+                for yy in range(int(y0 - 10), int(y0 + topn * pitch - 10), 8):  # dotted
+                    d.line([(S(x), S(yy)), (S(x), S(yy + 3))], fill=rgb(CREAM, int(40 * fade)), width=S(1.2))
+                self.text(d, (x, y0 - 22), fmt(val), gf, rgb(CREAM, int(120 * fade)), anchor="ms")
+        # rank numerals
+        rf = font("fraunces", L.get("rank_size", 26), 700)
+        for r in range(topn):
+            yr = y0 + r * pitch + bh / 2
+            self.text(d, (L["rank_x"], yr + L.get("rank_size", 26) * 0.36), str(r + 1), rf, rgb(GOLD if r == 0 else CREAM, int((230 if r == 0 else 120) * vis)), anchor="ms")
+        hl = self.highlight_amounts(t)
+        nf = font("nunito", L.get("name_size", 24), 900); vf = font("nunito_black", L.get("value_size", 26))
+        order = np.argsort(-Y); leader = self.leader[f]
+        for ei in order:
+            y = Y[ei]
+            if V[ei] < 0.5 or y > topn + 0.45: continue
+            alpha = (1 - ramp(y, topn - 0.7, topn + 0.15)) * vis
+            if alpha <= 0.01: continue
+            e = self.ents[ei]; sp = self.spec(e); A = int(255 * alpha)
+            yt = y0 + y * pitch; length = max(bh * 0.9, V[ei] / sc * maxlen); h = hl.get(e, 0)
+            ext_len = 0
+            if self.ext and e == self.ext["entity"] and self.ext_k[f] > 0:
+                ext_len = length - max(bh * 0.9, self.ext_base[f] / sc * maxlen)
+            lb = length - ext_len
+            vy = self.VY[f, ei]
+            if h > 0:
+                d.rounded_rectangle([S(L["rank_x"] - 22), S(yt - 6), S(x0 + length + 150), S(yt + bh + 6)], radius=S(bh / 2 + 6),
+                                    fill=rgb(GOLD, int(36 * h * alpha)), outline=rgb(GOLD, int(220 * h * alpha)), width=S(2.5))
+            # shadow
+            shw = S(lb); sh = self.shadow
+            body = sh.crop((0, 0, max(1, shw - S(20)), sh.height)); end = sh.crop((sh.width - S(60), 0, sh.width, sh.height))
+            sha = int(255 * alpha * 0.8)
+            im.paste((0, 0, 0), (S(x0) - S(20), S(yt) - S(14)), body.point(lambda p: p * sha // 255))
+            im.paste((0, 0, 0), (S(x0) + shw - S(40) - S(0), S(yt) - S(14)), end.point(lambda p: p * sha // 255))
+            # body (gradient texture, bright end at the tip) through a rounded mask
+            tex = self.tex[e]; Lp = max(2, S(lb)); Hp = S(bh)
+            crop = tex.crop((tex.width - Lp, 0, tex.width, Hp)) if Lp <= tex.width else tex.resize((Lp, Hp))
+            m = Image.new("L", (Lp, Hp), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, Lp - 1, Hp - 1], radius=Hp // 2, fill=A)
+            im.paste(crop, (S(x0), S(yt)), m)
+            if ext_len > 0:  # labelled extension: translucent gold with hatching
+                xa, xb = x0 + lb - bh / 2, x0 + length
+                d.rounded_rectangle([S(xa), S(yt), S(xb), S(yt + bh)], radius=S(bh / 2), fill=rgb(GOLD, int(90 * alpha)), outline=rgb(GOLD, A), width=S(2))
+                sx = xa
+                while sx < xb - 6:
+                    d.line([(S(max(xa + 4, sx)), S(yt + bh - 3)), (S(min(xb - 4, sx + bh - 6)), S(yt + 3))], fill=rgb("#fff1c8", int(150 * alpha)), width=S(2.5)); sx += 14
+            if ei == leader and lb > 80:   # leader sheen
+                ph = (t * 0.5) % 1.8; sxp = x0 + ph / 1.3 * (lb + 140) - 70
+                for k2, wd, aa in ((0, 30, 46), (36, 10, 60)):
+                    xa, xb = max(x0 + bh / 2, sxp + k2), min(x0 + lb - bh / 2, sxp + k2 + wd)
+                    if xb > xa: d.rectangle([S(xa), S(yt + 3), S(xb), S(yt + bh - 3)], fill=(255, 255, 255, int(aa * alpha)))
+            # portrait at the tip
+            av = self.av[e]; s_av = 1 + 0.14 * h
+            if s_av != 1: av = av.resize((int(av.width * s_av), int(av.height * s_av)), Image.BICUBIC)
+            if alpha < 0.999: av = av.copy(); av.putalpha(av.getchannel("A").point(lambda p: int(p * alpha)))
+            tipx = x0 + length; ay = yt + bh / 2
+            im.paste(av, (S(tipx) - av.width // 2, S(ay) - av.height // 2), av)
+            # name on the bar, value after the portrait
+            label = sp["label"]; At = int(A * (1 - 0.75 * ramp(abs(vy), 1.6, 4.0)))   # labels soften while a row is flying past
+            if self.ext and e == self.ext["entity"] and self.ext_k[f] > 0: label = self.ext["label"]
+            nw = nf.getlength(label) / SS; avr = L["bar_h"] * L.get("avatar_scale", 1.36) / 2
+            ty = yt + bh / 2 + L.get("name_size", 24) * 0.36
+            vx = tipx + avr + 10
+            if nw + 30 + avr < lb:
+                self.text(d, (x0 + 16, ty), label, nf, (255, 255, 255, At), anchor="ls", shadow=2)
+            else:
+                self.text(d, (vx, ty), label, nf, rgb(CREAM, At), anchor="ls", shadow=2); vx += nw + 12
+            self.text(d, (vx, ty + 1), fmt(V[ei]), vf, rgb(GOLD if (h > 0 or ei == leader) else CREAM, At), anchor="ls", shadow=2)
+            if ext_len > 0 and self.ext.get("note"):
+                self.text(d, (vx + vf.getlength(fmt(V[ei])) / SS + 10, ty), self.ext["note"], font("nunito", L.get("name_size", 24) * 0.75, 900),
+                          rgb(GOLD, int(A * self.ext_k[f])), anchor="ls", shadow=2)
 
+    # ------------------------------------------------------------ overlays
     def draw_cards(self, d, t):
         for c in self.cfg.get("cards", []):
             a = ramp(t, c["t0"], c["t0"] + 0.35) * (1 - ramp(t, c["t1"], c["t1"] + 0.35))
             if a <= 0: continue
-            cx, cy, cw = c["xy"][0], c["xy"][1], c["w"]
-            fs = c.get("size", 34); qf = font("garamond_i", fs, 500)
+            cx, cy, cw = c["xy"][0], c["xy"][1], c["w"]; fs = c.get("size", 34); qf = font("garamond_i", fs, 500)
             words, lines, cur = ("“" + c["text"] + "”").split(), [], ""
             for w in words:
                 tr = (cur + " " + w).strip()
                 if qf.getlength(tr) / SS > cw - 60 and cur: lines.append(cur); cur = w
                 else: cur = tr
             lines.append(cur)
-            lh = fs * 1.22; hgt = len(lines) * lh + 30 + 46; up = 14 * (1 - ease_out(ramp(t, c["t0"], c["t0"] + 0.35)))
-            top = cy - hgt / 2 + up
-            d.rounded_rectangle([S(cx - cw / 2), S(top), S(cx + cw / 2), S(top + hgt)], radius=S(22), fill=rgb(NAVY, int(225 * a)), outline=rgb(GOLD, int(255 * a)), width=S(3))
-            for i, ln in enumerate(lines):
-                self.text(d, (cx, top + 22 + lh * (i + 0.8)), ln, qf, rgb(CREAM, int(255 * a)), anchor="ms")
+            lh = fs * 1.22; hgt = len(lines) * lh + 30 + 46; up = 14 * (1 - ease_out(ramp(t, c["t0"], c["t0"] + 0.35))); top = cy - hgt / 2 + up
+            d.rounded_rectangle([S(cx - cw / 2), S(top), S(cx + cw / 2), S(top + hgt)], radius=S(22), fill=rgb(NAVY, int(228 * a)), outline=rgb(GOLD, int(255 * a)), width=S(3))
+            for i, ln in enumerate(lines): self.text(d, (cx, top + 22 + lh * (i + 0.8)), ln, qf, rgb(CREAM, int(255 * a)), anchor="ms")
             self.text(d, (cx, top + hgt - 22), c["ref"], font("nunito", 24, 900), rgb(GOLD, int(255 * a)), anchor="ms", spacing=2)
+
+    def card_up(self, t):
+        return max([ramp(t, c["t0"], c["t0"] + 0.35) * (1 - ramp(t, c["t1"], c["t1"] + 0.35)) for c in self.cfg.get("cards", [])] or [0])
 
     def draw_captions(self, d, t):
         C = self.cfg.get("captions")
-        if not C or not self.cap_groups: return
-        if t < C.get("start", 0) or t > C.get("end", 1e9): return
-        for c in self.cfg.get("cards", []):
-            if c["t0"] - 0.05 <= t <= c["t1"] + 0.2 and C.get("hide_with_cards"): return
+        if not C or not self.cap_groups or t < C.get("start", 0) or t > C.get("end", 1e9): return
         gr = next((g for g in self.cap_groups if g[0]["s"] - 0.05 <= t <= g[-1]["e"] + 0.25), None)
         if not gr: return
-        size = C["size"]; fo = font("nunito_black", size)
-        full = " ".join(w["w"].upper() for w in gr); x = C["x"] - fo.getlength(full) / SS / 2
-        pop = clamp(ramp(t, gr[0]["s"] - 0.05, gr[0]["s"] + 0.12))
-        if pop < 1:  # small pop-in like the Shorts' captions
-            size2 = size * (0.88 + 0.12 * ease_out(pop)); fo = font("nunito_black", size2); x = C["x"] - fo.getlength(full) / SS / 2
+        size = C["size"]; pop = clamp(ramp(t, gr[0]["s"] - 0.05, gr[0]["s"] + 0.12)); size2 = size * (0.88 + 0.12 * ease_out(pop))
+        fo = font("nunito_black", size2); full = " ".join(w["w"].upper() for w in gr); x = C["x"] - fo.getlength(full) / SS / 2
         for w in gr:
             txt = w["w"].upper(); active = t >= w["s"] - 0.03
             fill = (rgb(GOLD) if w.get("hl") else rgb("#ffffff")) if active else (255, 255, 255, 140)
@@ -527,48 +682,51 @@ class Race:
     def draw_hook(self, im, d, t):
         hk = self.cfg.get("hook")
         if not hk or t > hk["t1"] + 0.7: return
-        k = smooth(ramp(t, hk["t1"], hk["t1"] + 0.6))
-        a = 1 - k
-        # scrim
-        cy = hk["y"]; half = hk.get("scrim", 330)
-        for i in range(24):
-            yy = cy - half + i * 2 * half / 24; w = 1 - abs(i - 11.5) / 12
-            d.rectangle([0, S(yy), S(self.W), S(yy + 2 * half / 24 + 1)], fill=rgb(NAVY, int(225 * min(1, w * 1.4) * a)))
-        size = hk["size"] * (1 + 0.04 * math.sin(min(t, hk["t1"]) * 1.3)) * (1 - 0.3 * k)
-        fo = font("fraunces", size, 800)
-        n = len(hk["lines"]); y = cy - (n - 1) * size * 0.56 + size * 0.35 - 60 * k
+        k = smooth(ramp(t, hk["t1"], hk["t1"] + 0.6)); a = 1 - k; cy = hk["y"]
+        g = radial(S(900), rgb(NAVY), int(200 * a), 1.0)
+        im.paste(g, (S(self.W / 2) - g.width // 2, S(cy) - g.height // 2), g)
+        size = hk["size"] * (1 + 0.035 * math.sin(min(t, hk["t1"]) * 1.4)) * (1 - 0.25 * k)
+        fo = font("fraunces", size, 800); n = len(hk["lines"]); y = cy - (n - 1) * size * 0.56 + size * 0.35 - 50 * k
+        if hk.get("kicker"): self.text(d, (self.W / 2, y - size * 1.05), hk["kicker"], font("nunito", hk.get("kicker_size", 28), 900), rgb(GOLD, int(255 * a)), anchor="ms", spacing=7)
         for i, ln in enumerate(hk["lines"]):
             col = GOLD if i in hk.get("gold_lines", []) else CREAM
-            self.text(d, (self.W / 2, y + i * size * 1.12), ln, fo, rgb(col, int(255 * a)), anchor="ms", stroke=2, stroke_fill=rgb(NAVY, int(120 * a)))
-        if hk.get("kicker"):
-            self.text(d, (self.W / 2, cy - (n - 1) * size * 0.56 - size * 0.9), hk["kicker"], font("nunito", hk.get("kicker_size", 32), 900), rgb(GOLD, int(255 * a)), anchor="ms", spacing=6)
+            self.text(d, (self.W / 2, y + i * size * 1.1), ln, fo, rgb(col, int(255 * a)), anchor="ms", shadow=5)
 
     def endcard(self, f):
         ec = self.cfg["endcard"]; t = f / self.fps
         if not hasattr(self, "_ec_bg"):
-            f0 = int(ec["t0"] * self.fps)
-            base = self.frame(f0, for_endcard=True)
-            self._ec_bg = base.filter(ImageFilter.GaussianBlur(S(16))).point(lambda p: int(p * 0.45))
-        u = t - ec["t0"]; z = 1 + 0.06 * u / max(1, ec.get("dur", 3))
-        W, H = self._ec_bg.size
+            base = self.frame(int(ec["t0"] * self.fps), for_endcard=True)
+            self._ec_bg = ImageEnhance.Brightness(base.filter(ImageFilter.GaussianBlur(S(16)))).enhance(0.42)
+        u = t - ec["t0"]; z = 1 + 0.06 * u / max(1, ec.get("dur", 3)); W, H = self._ec_bg.size
         cw, ch = int(W / z), int(H / z); im = self._ec_bg.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.BILINEAR)
-        d = ImageDraw.Draw(im, "RGBA")
+        d = ImageDraw.Draw(im, "RGBA"); self.draw_particles(d, t, 1)
         up = lambda d0: (ease_out(ramp(u, d0, d0 + 0.8)), 24 * (1 - ease_out(ramp(u, d0, d0 + 0.8))))
         cx = self.W / 2; y = ec["y"]
         self.text(d, (cx, ec.get("kicker_y", y - 200)), ec["kicker"], font("nunito", ec.get("kicker_size", 34), 900), rgb(GOLD), anchor="ms", spacing=7)
         a, dy = up(0.2); size = ec.get("size", 100)
         for i, ln in enumerate(ec["lines"]):
-            self.text(d, (cx, y + i * size * 1.08 + dy), ln, font("fraunces", size, 800), rgb(GOLD if i else CREAM, int(255 * a)), anchor="ms")
+            self.text(d, (cx, y + i * size * 1.08 + dy), ln, font("fraunces", size, 800), rgb(GOLD if i else CREAM, int(255 * a)), anchor="ms", shadow=5)
         yl = y + len(ec["lines"]) * size * 1.08
         if ec.get("follow"):
-            a, dy = up(0.6)
-            self.text(d, (cx, yl + ec.get("follow_gap", 40) + dy), ec["follow"], font("nunito", ec.get("follow_size", 60), 800), rgb(CREAM, int(255 * a)), anchor="ms")
+            a, dy = up(0.6); self.text(d, (cx, yl + ec.get("follow_gap", 40) + dy), ec["follow"], font("nunito", ec.get("follow_size", 60), 800), rgb(CREAM, int(255 * a)), anchor="ms")
         a, dy = up(0.9)
         self.text(d, (cx, yl + ec.get("brand_gap", 150) + dy), ec.get("brand", "The Bible, Lived"), font("nunito", ec.get("brand_size", 44), 800), rgb(CREAM, int(215 * a)), anchor="ms", spacing=2)
         return im
 
     def out(self, f):
-        return self.frame(f).reduce(SS) if SS > 1 else self.frame(f)
+        global SS
+        t = f / self.fps; im = self.frame(f)
+        im = im.reduce(SS) if SS > 1 else im
+        ec = self.cfg.get("endcard")
+        if not (ec and t >= ec["t0"] + 0.45): im = self.camera(im, f, t)
+        # captions are drawn after the camera move at output resolution, so they never drift into the chart
+        if not (ec and t >= ec["t0"] + 0.2):
+            keep = SS; SS = 1
+            try:
+                d = ImageDraw.Draw(im, "RGBA"); self.draw_captions(d, t)
+            finally:
+                SS = keep
+        return im
 
 
 # ---------------------------------------------------------------- parallel encode
@@ -580,8 +738,8 @@ def work(args):
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
     for f in range(f0, f1):
-        ff.stdin.write(R.out(f).tobytes())
-        if (f - f0) % 600 == 0: print(f"  [{os.getpid()}] frame {f}/{f1}", flush=True)
+        ff.stdin.write(R.out(f).convert("RGB").tobytes())
+        if (f - f0) % 300 == 0: print(f"  [{os.getpid()}] frame {f}/{f1}", flush=True)
     ff.stdin.close(); ff.wait()
     return path
 
@@ -592,12 +750,11 @@ def main():
     ap.add_argument("--workers", type=int, default=4); ap.add_argument("--from", dest="t0", type=float, default=0); ap.add_argument("--to", dest="t1", type=float)
     ap.add_argument("--stills"); ap.add_argument("--stilldir")
     a = ap.parse_args()
-    cfg = json.load(open(a.config))
-    R = Race(cfg)
+    R = Race(json.load(open(a.config)))
     if a.stills:
         os.makedirs(a.stilldir, exist_ok=True)
         for s in a.stills.split(","):
-            R.out(int(float(s) * R.fps)).save(f"{a.stilldir}/still_{float(s):07.2f}.png")
+            R.out(int(float(s) * R.fps)).convert("RGB").save(f"{a.stilldir}/still_{float(s):07.2f}.png")
         print("stills ->", a.stilldir); return
     f0 = int(a.t0 * R.fps); f1 = int((a.t1 or R.dur) * R.fps)
     n = max(1, min(a.workers, (f1 - f0) // 60)); cuts = np.linspace(f0, f1, n + 1).astype(int)
@@ -609,7 +766,7 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-c", "copy", a.out], check=True)
     for p in parts: os.remove(p)
     os.remove(tmp / "list.txt"); tmp.rmdir()
-    print("rendered", a.out, f"{(f1 - f0) / R.fps:.1f}s")
+    print("rendered", a.out, f"{(f1 - f0) / R.fps:.1f}s", "lead changes at", [round(x / R.fps, 2) for x in R.lead_changes])
 
 
 if __name__ == "__main__":

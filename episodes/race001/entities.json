@@ -2,134 +2,171 @@
  "_note": "race001 entity style: colour follows the person (never the rank); emblem = simple code-drawn symbol, else the initial. Kings: crown; Jesus: cross; Moses: tablets; Jacob: stairway (Gen 28:12); Abraham/Abram: star (Gen 15:5); Joseph: sheaf (Gen 37:7); Aaron: budding staff (Num 17:8); Joshua: ram's horn; Peter: key (Mat 16:19); Paul, Samuel, Jeremiah: scroll; Noah: ark; Adam, Eve: leaf.",
  "entities": {
   "David": {
-   "color": "#f2c14e",
-   "emblem": "crown"
+   "color": "#e0a830",
+   "emblem": "crown",
+   "subtitle": "King of Israel"
   },
   "Jesus": {
-   "color": "#f6ecd6",
-   "emblem": "cross"
+   "color": "#b5283f",
+   "emblem": "cross",
+   "subtitle": "Jesus of Nazareth"
   },
   "Moses": {
-   "color": "#d9774a",
-   "emblem": "tablets"
+   "color": "#d0662e",
+   "emblem": "tablets",
+   "subtitle": "Lawgiver"
   },
   "Saul": {
-   "color": "#6f9fd8",
-   "emblem": "crown"
+   "color": "#3f6fd1",
+   "emblem": "crown",
+   "subtitle": "King of Israel"
   },
   "Jacob": {
-   "color": "#5fbf9a",
-   "emblem": "stairs"
+   "color": "#2fa37a",
+   "emblem": "stairs",
+   "subtitle": "Patriarch"
   },
   "Aaron": {
-   "color": "#b38ad8",
-   "emblem": "staff"
+   "color": "#8a5cc9",
+   "emblem": "staff",
+   "subtitle": "High priest"
   },
   "Solomon": {
-   "color": "#e8a25a",
-   "emblem": "crown"
+   "color": "#c9773a",
+   "emblem": "crown",
+   "subtitle": "King of Israel"
   },
   "Abraham": {
-   "color": "#4fb0c6",
-   "emblem": "star"
+   "color": "#2a9bb0",
+   "emblem": "star",
+   "subtitle": "Patriarch"
   },
   "Abram": {
-   "color": "#8fd3e0",
-   "emblem": "star"
+   "color": "#5cc2d4",
+   "emblem": "star",
+   "subtitle": "Patriarch"
   },
   "Joseph": {
-   "color": "#e07d96",
-   "emblem": "sheaf"
+   "color": "#c8506e",
+   "emblem": "sheaf",
+   "subtitle": "Son of Jacob"
   },
   "Joshua": {
-   "color": "#a5c96a",
-   "emblem": "horn"
+   "color": "#6fa84a",
+   "emblem": "horn",
+   "subtitle": "Leader of Israel"
   },
   "Peter": {
-   "color": "#8c98f0",
-   "emblem": "key"
+   "color": "#5a64d8",
+   "emblem": "key",
+   "subtitle": "Apostle"
   },
   "Paul": {
-   "color": "#e8a8cf",
-   "emblem": "scroll"
+   "color": "#b8508f",
+   "emblem": "scroll",
+   "subtitle": "Apostle"
   },
   "Isaac": {
-   "color": "#d8c07a"
+   "color": "#d8c07a",
+   "subtitle": "Patriarch"
   },
   "Esau": {
-   "color": "#c07a52"
+   "color": "#c07a52",
+   "subtitle": "Son of Isaac"
   },
   "Laban": {
-   "color": "#a8a47c"
+   "color": "#a8a47c",
+   "subtitle": "Brother of Rebekah"
   },
   "Rachel": {
-   "color": "#f0b3a0"
+   "color": "#f0b3a0",
+   "subtitle": "Wife of Jacob"
   },
   "Leah": {
-   "color": "#c99ad0"
+   "color": "#c99ad0",
+   "subtitle": "Wife of Jacob"
   },
   "Rebekah": {
-   "color": "#7fcfb6"
+   "color": "#7fcfb6",
+   "subtitle": "Wife of Isaac"
   },
   "Sarah": {
-   "color": "#f0c9a0"
+   "color": "#f0c9a0",
+   "subtitle": "Wife of Abraham"
   },
   "Sarai": {
-   "color": "#f5dcc0"
+   "color": "#f5dcc0",
+   "subtitle": "Wife of Abram"
   },
   "Lot": {
-   "color": "#9fb0c8"
+   "color": "#9fb0c8",
+   "subtitle": "Nephew of Abraham"
   },
   "Noah": {
    "color": "#7ab8e8",
-   "emblem": "ark"
+   "emblem": "ark",
+   "subtitle": "Builder of the ark"
   },
   "Adam": {
    "color": "#9cc97a",
-   "emblem": "leaf"
+   "emblem": "leaf",
+   "subtitle": "The first man"
   },
   "Eve": {
    "color": "#e3a0b8",
-   "emblem": "leaf"
+   "emblem": "leaf",
+   "subtitle": "The first woman"
   },
   "Cain": {
-   "color": "#c47a6a"
+   "color": "#c47a6a",
+   "subtitle": "Son of Adam"
   },
   "Abel": {
-   "color": "#d8d08a"
+   "color": "#d8d08a",
+   "subtitle": "Son of Adam"
   },
   "Seth": {
-   "color": "#a0a0d0"
+   "color": "#a0a0d0",
+   "subtitle": "Son of Adam"
   },
   "Enoch": {
-   "color": "#90c0b0"
+   "color": "#90c0b0",
+   "subtitle": "Walked with God"
   },
   "Balaam": {
-   "color": "#c09a88"
+   "color": "#c09a88",
+   "subtitle": "Son of Beor"
   },
   "Eleazar": {
-   "color": "#a8c0a8"
+   "color": "#a8c0a8",
+   "subtitle": "Priest, son of Aaron"
   },
   "Samuel": {
    "color": "#a890d8",
-   "emblem": "scroll"
+   "emblem": "scroll",
+   "subtitle": "Prophet and judge"
   },
   "Joab": {
-   "color": "#c8a878"
+   "color": "#c8a878",
+   "subtitle": "David's commander"
   },
   "Absalom": {
-   "color": "#d88aa8"
+   "color": "#d88aa8",
+   "subtitle": "Son of David"
   },
   "Jonathan": {
-   "color": "#78c0b8"
+   "color": "#78c0b8",
+   "subtitle": "Son of Saul"
   },
   "Hezekiah": {
    "color": "#e0c060",
-   "emblem": "crown"
+   "emblem": "crown",
+   "subtitle": "King of Judah"
   },
   "Jeremiah": {
    "color": "#98a8e0",
-   "emblem": "scroll"
+   "emblem": "scroll",
+   "subtitle": "Prophet"
   }
  },
  "tie_order": [

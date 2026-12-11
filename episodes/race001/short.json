@@ -85,8 +85,16 @@
    "text": "In First Chronicles, David finally passes Moses.",
    "sync": [
     [
+     "Chronicles,",
+     "1CH 6:1"
+    ],
+    [
      "passes",
      "pass:David>Moses"
+    ],
+    [
+     "Moses.",
+     "1CH 20:1"
     ]
    ]
   },
@@ -121,8 +129,16 @@
    "text": "In First Thessalonians, he passes Moses.",
    "sync": [
     [
+     "Thessalonians,",
+     "COL 4:1"
+    ],
+    [
      "passes",
      "pass:Jesus>Moses"
+    ],
+    [
+     "Moses.",
+     "1TH 3:1"
     ]
    ]
   },

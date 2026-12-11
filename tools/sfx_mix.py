@@ -214,9 +214,18 @@ def versen2_events(T):
 def race_events(T):
     # race001 bar chart race: a soft chime at 0:00 (hook), a light whoosh + high chime on each narrated overtake
     # ("race_sfx" in the timings copy written by episodes/race001/build_race.py), kept clear of the first word.
+    # v2: each change of the spotlight leader ("race_lead_changes", the renderer's debounced #1) gets a soft whoosh into
+    # a low impact as the NEW LEADER ribbon lands; an overtake cue within 0.7 s of one keeps only its chime.
     ev = [(0.3, chime(660), 0.45)]
+    lcs = [e["t"] for e in T.get("race_lead_changes", []) if isinstance(e, dict)]
+    last = -9
+    for t in lcs:
+        if t - last < 0.6: continue      # rapid early swaps: one cue
+        ev.append((t - 0.3, whoosh(0.55), 0.32)); ev.append((t + 0.18, thud(0.45), 0.42)); last = t
     for e in T.get("race_sfx", []):
-        ev.append((e["t"] - 0.35, whoosh(0.5), 0.3)); ev.append((e["t"], chime(988), 0.35))
+        near = any(abs(e["t"] - t) < 0.7 for t in lcs)
+        if not near: ev.append((e["t"] - 0.35, whoosh(0.5), 0.3))
+        ev.append((e["t"], chime(988), 0.35))
     return ev
 
 

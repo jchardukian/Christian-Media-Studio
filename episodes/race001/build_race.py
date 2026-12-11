@@ -111,42 +111,48 @@ def build(kind):
         "extend": None if not ext else dict(ext, value=ex["jesus_or_christ_total"], label="Jesus (incl. ‘Christ’)", note="+ ‘Christ’",
                                               color="#f2c14e", grow=1.8),
     }
+    cfg.update({"portraits_dir": "episodes/race001/portraits", "leader_hold": 0.5, "particles": 70, "grain": True,
+                "sections": SECTIONS, "backdrops": BACKDROPS})
+    cfg["extend"] and cfg["extend"].update(hero_label="Jesus", hero_sub="Incl. the title ‘Christ’")
     if short:
-        cfg.update({"w": 1080, "h": 1920,
-            "layout": {"top": 720, "pitch": 62, "bar_h": 46, "bar_x": 150, "bar_max": 630, "avatar_x": 112, "avatar": 50, "rank_x": 54,
-                       "name_size": 27, "value_size": 27, "tick_size": 19, "rank_size": 22},
-            "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [540, 282], "kicker_size": 28, "lines": ["Who’s Named Most", "in the Bible?"],
-                       "title_xy": [540, 352], "size": 58},
-            "panel": {"label_xy": [540, 548], "label_size": 92, "label_maxw": 900, "label_anim": 0.2, "group_xy": [540, 462], "group_size": 1, "show_sublabel": False,
-                      "strip": [90, 600, 900, 18], "strip_split": 39, "strip_gap": 2,
-                      "strip_labels": [["OLD TESTAMENT", 0, 39, GOLD], ["NEW TESTAMENT", 39, 66, CREAM]], "strip_label_dy": 34, "strip_label_size": 17,
-                      "footnote": {"xy": [540, 1494], "size": 21, "lines": ["People’s names as written · World English Bible · 66 books"]}},
-            "captions": {"words": None, "x": 540, "y": 1588, "size": 62, "max_chars": 18, "stroke": 7, "start": 3.0},
-            "hook": {"t1": 2.9, "y": 1000, "size": 104, "lines": ["Who’s named", "most in", "the Bible?"], "gold_lines": [1], "scrim": 420},
+        cfg.update({"w": 1080, "h": 1920, "top_n": 10,
+            "layout": {"top": 1022, "pitch": 50, "bar_h": 36, "bar_x": 92, "bar_max": 660, "rank_x": 50, "avatar_scale": 1.36,
+                       "name_size": 24, "value_size": 25, "tick_size": 17, "rank_size": 26},
+            "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [540, 288], "kicker_size": 24, "lines": ["Who’s Named Most in the Bible?"],
+                       "title_xy": [540, 346], "size": 48},
+            "hero": {"x": 292, "y": 590, "size": 320, "ribbon_xy": [292, 762], "ribbon_size": 22,
+                     "name_xy": [500, 560], "name_size": 82, "name_maxw": 540, "sub_xy": [504, 606], "sub_size": 23,
+                     "num_xy": [500, 718], "num_size": 108, "unit_xy": [506, 760], "unit": "TIMES NAMED", "unit_size": 20},
+            "panel": {"section_xy": [540, 836], "section_size": 22, "label_xy": [540, 908], "label_size": 64, "label_maxw": 860, "label_anim": 0.22,
+                      "show_sublabel": False, "strip": [96, 930, 888, 12], "strip_split": 39, "strip_label_size": 15,
+                      "footnote": {"xy": [540, 386], "size": 19, "lines": ["People’s names as written · World English Bible · 66 books"]}},
+            "captions": {"words": None, "x": 540, "y": 1600, "size": 52, "max_chars": 20, "stroke": 7, "start": 3.0},
+            "hook": {"t1": 2.9, "y": 960, "size": 104, "lines": ["Who’s named", "most in", "the Bible?"], "gold_lines": [1], "scrim": 420},
             "endcard": {"t0": round(endc, 3), "dur": round(dur - endc, 3), "kicker": "THE BIBLE, LIVED", "kicker_y": 700, "y": 900, "size": 104,
                         "lines": ["Follow", "for more"], "brand": "Who’s named most? · Genesis to Revelation", "brand_size": 34, "brand_gap": 140}})
-        for c in cfg["cards"]: c.update(xy=[540, 1100], w=900)
+        for c in cfg["cards"]: c.update(xy=[540, 640], w=920)
     else:
         cfg.update({"w": 1920, "h": 1080,
-            "layout": {"top": 118, "pitch": 62, "bar_h": 46, "bar_x": 160, "bar_max": 940, "avatar_x": 120, "avatar": 50, "rank_x": 62,
-                       "name_size": 27, "value_size": 27, "tick_size": 19, "rank_size": 22},
-            "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [1610, 110], "kicker_size": 24, "lines": ["Who’s Named Most", "in the Bible?"],
-                       "title_xy": [1610, 172], "size": 52},
-            "panel": {"label_xy": [1610, 400], "label_size": 92, "label_maxw": 520, "group_xy": [1610, 300], "group_size": 1,
-                      "show_sublabel": True, "sub_xy": [1610, 452], "sub_prefix": "chapter ", "sub_size": 26,
-                      "strip": [1360, 520, 500, 16], "strip_split": 39, "strip_gap": 1.5,
-                      "strip_labels": [["OLD TESTAMENT", 0, 39, GOLD], ["NEW TESTAMENT", 39, 66, CREAM]], "strip_label_dy": 32, "strip_label_size": 15,
-                      "footnote": {"xy": [1610, 862], "size": 18, "lines": ["People’s names as written (people only)", "World English Bible · 66-book canon"]}},
-            "captions": {"words": None, "x": 960, "y": 1018, "size": 50, "max_chars": 30, "stroke": 6, "hide_with_cards": False, "start": 0},
+            "layout": {"top": 232, "pitch": 61, "bar_h": 42, "bar_x": 104, "bar_max": 880, "rank_x": 52, "avatar_scale": 1.36,
+                       "name_size": 25, "value_size": 26, "tick_size": 17, "rank_size": 27},
+            "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [1560, 74], "kicker_size": 20, "lines": ["Who’s Named Most in the Bible?"],
+                       "title_xy": [1560, 122], "size": 38},
+            "hero": {"x": 1560, "y": 372, "size": 300, "anchor": "ms", "ribbon_xy": [1560, 534], "ribbon_size": 22,
+                     "name_xy": [1560, 628], "name_size": 72, "name_maxw": 560, "sub_xy": [1560, 670], "sub_size": 21,
+                     "num_xy": [1560, 790], "num_size": 104, "unit_xy": [1560, 830], "unit": "TIMES NAMED", "unit_size": 19},
+            "panel": {"section_xy": [600, 62], "section_size": 20, "label_xy": [600, 124], "label_size": 58, "label_maxw": 800,
+                      "show_sublabel": False, "strip": [104, 148, 980, 11], "strip_split": 39, "strip_label_size": 14,
+                      "footnote": {"xy": [1560, 900], "size": 17, "lines": ["People’s names as written (people only)", "World English Bible · 66-book canon"]}},
+            "captions": {"words": None, "x": 960, "y": 1030, "size": 44, "max_chars": 34, "stroke": 6, "hide_with_cards": False, "start": 0},
             "hook": {"t1": 3.2, "y": 520, "size": 110, "lines": ["Who’s named most", "in the Bible?"], "gold_lines": [1], "scrim": 330},
             "endcard": {"t0": round(endc, 3), "dur": round(dur - endc, 3), "kicker": "THE BIBLE, LIVED", "kicker_y": 360, "y": 500, "size": 92,
                         "lines": ["Which name", "surprised you most?"], "follow": "Tell us in the comments · Subscribe for more", "follow_size": 44,
                         "follow_gap": 30, "brand": "Who’s named most? · Genesis to Revelation", "brand_size": 30, "brand_gap": 120}})
-        for c in cfg["cards"]: c.update(xy=[1610, 720], w=520, size=30)
+        for c in cfg["cards"]: c.update(xy=[1560, 720], w=600, size=30)
     # camera push from the end of the race to the end card (linear, so it never pauses)
     tend = kf[-1][0]
     cfg["hold_zoom"] = {"t0": tend, "t1": endc + 0.5, "amount": 0.025 if short else 0.03, "ease": False,
-                        "center": [540, 900] if short else [960, 500]}
+                        "center": [540, 900] if short else [400, 560]}
     cfg["breathe"] = {"px": 0.1, "amount": 0.014, "sigma": 1.0, "center": cfg["hold_zoom"]["center"]}
     # the 'Christ' note sits beside the value; keep captions below everything
     wpath = B / f"{kind}_caption_words.json"; wpath.write_text(json.dumps(words, ensure_ascii=False))
@@ -155,7 +161,10 @@ def build(kind):
     else: cfg["captions"]["end"] = endc + 0.2
     (B / f"{kind}_race.json").write_text(json.dumps(cfg, indent=1, ensure_ascii=False))
     # timings copy with race sound cues for tools/sfx_mix.py --events race
-    T2 = dict(T, race_sfx=sfx, race_lead_changes=lead_change_times(cfg))
+    import race as RR   # the renderer's own debounced leader, so the sound lands on the spotlight change
+    RC = RR.Race(cfg, sprites=False); t_hook = cfg["hook"]["t1"] + 0.4
+    lcs = [{"t": round(max(f / RC.fps, t_hook), 3), "who": RC.ents[RC.leader[f]]} for f in RC.lead_changes]
+    T2 = dict(T, race_sfx=sfx, race_lead_changes=lcs)
     (B / f"{kind}_timings_sfx.json").write_text(json.dumps(T2, indent=1, ensure_ascii=False))
     print(kind, "keyframes", len(kf), "highlights", len(highlights), "cards", len(cards), "sfx", len(sfx), "endcard", endc, "dur", dur)
 
@@ -174,6 +183,11 @@ def C_pretty(ref):
 
 
 GOLD, CREAM = "#f2c14e", "#fbf3e4"
+IMG = "episodes/verse/ai/img/"
+SECTIONS = [[1, "Beginnings & Patriarchs"], [2, "The Exodus"], [6, "The Promised Land"], [9, "The Kings"], [15, "Return from Exile"],
+            [18, "Poetry & Wisdom"], [23, "The Prophets"], [40, "The Gospels"], [44, "The Early Church"], [45, "The Letters"], [66, "The Revelation"]]
+BACKDROPS = [[1, IMG + "w6.png"], [2, IMG + "x2.png"], [6, IMG + "j1.png"], [9, IMG + "w5.png"], [15, IMG + "w3.png"], [18, IMG + "w4.png"],
+             [23, IMG + "r8.png"], [40, IMG + "m1.png"], [44, IMG + "w1.png"], [45, IMG + "w2.png"], [66, IMG + "w7.png"]]
 
 if __name__ == "__main__":
     build(sys.argv[1])
