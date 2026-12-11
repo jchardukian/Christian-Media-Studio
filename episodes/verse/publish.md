@@ -280,7 +280,7 @@ R2 copies were re-downloaded and their SHA256 checked; each matches its master:
 | v014 | Mon Dec 28 | 5:30 PM | 12 PM |
 | v013 | Wed Dec 30 | 8:30 PM | 7 PM |
 
-- Dec 25 stays empty; Dec 24 and Dec 26 both have posts, so the cadence rule holds.
+- Dec 25 stays empty; Dec 24 and Dec 26 both have posts, so the cadence rule holds. (Update 2026-12-11: v015, the Luke 2 Christmas Short, now fills Dec 25.)
 - The series is spaced every other day, in the order v012 → v014 → v013, and finishes before Jan 9.
 
 **Status: scheduled 2026-12-10 after the owner's "Go. Approved".** The queue was re-checked immediately before creating: no posts for v011–v014 existed, so there are no duplicates. Each create returned status `scheduled`, the right R2 source, and the right time, title and AI label.
@@ -315,7 +315,7 @@ The R2 cleanup check-ins were updated to match:
 
 # v015: Christmas Day Short, Luke 2:8–16 (the shepherds), DRAFT publish pack
 
-**Status: awaiting owner review. Intended slot: Dec 25, about 9 AM CT on YouTube and about 11 AM CT on TikTok. Not scheduled, not uploaded.** This was approved for production only (up to $3.00, owner, 2026-12-11). Scheduling needs the owner's OK after review. Dec 25 is currently empty (see the v011–v014 slots above).
+**Status: SCHEDULED 2026-12-11 (owner approved after review: "Sure").** Dec 25: YouTube 9 AM CT (Buffer `6b1c7ba5a005c256b618ddfb`), TikTok 11 AM CT (Buffer `6b1c7ba88f298016c6680315`). File: `verse_v015_c3.mp4` (chime-capped mix, SHA256 prefix 6da1ac58a0933cbe), public URL https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/verse_v015_c3.mp4. Approved for production at up to $3.00 (spent $2.90). Pin the pinned comment once live.
 
 **Files:**
 - Review copy: `deliverables/review/videos/verse_v015_v1_review.mp4`, 44.14 s.

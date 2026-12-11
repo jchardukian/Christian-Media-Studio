@@ -207,7 +207,19 @@
   ],
   "tiktok_caption": "In Luke's account, the first people told Jesus was born? Shepherds on the night shift. \"…good news of great joy which will be to all the people.\" Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
   "pinned_comment": "Read the whole scene in Luke 2:1–20. Luke says the shepherds came \"with haste\", found Mary, Joseph and the baby, then returned \"glorifying and praising God\" (2:16, 2:20). Merry Christmas from Verse in Context.",
-  "post_window": "Awaiting owner review; intended slot Dec 25, ~9 AM CT YouTube / ~11 AM CT TikTok. Not scheduled."
+  "post_window": "SCHEDULED 2026-12-11 (owner: \"Sure\"): Dec 25 9 AM CT YouTube, 11 AM CT TikTok.",
+  "scheduled": {
+   "r2_url": "https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/verse_v015_c3.mp4",
+   "sha256_prefix": "6da1ac58a0933cbe",
+   "youtube": {
+    "buffer_post_id": "6b1c7ba5a005c256b618ddfb",
+    "dueAt": "2026-12-25T09:00:00-06:00"
+   },
+   "tiktok": {
+    "buffer_post_id": "6b1c7ba88f298016c6680315",
+    "dueAt": "2026-12-25T11:00:00-06:00"
+   }
+  }
  },
  "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py (15 OK). The hook's 'announced first to shepherds' holds within Luke (the first people told the birth has happened; Zechariah and Mary were told of births to come) and the description says 'In Luke's account'. Not narrated: 'no room at the inn', a star (Matthew), 'sang' (Luke: 'saying'), any number of shepherds or angels, any claim that shepherds were despised or outcasts. Claims about who Jesus is are quoted (2:11), not asserted. Visuals: the angel is a clean-shaven man with short hair in a plain white linen robe, no wings, no halo (unlike a stock Jesus figure); the 'glory of the Lord' is a soft light over the field. n3's first clip take grew wings, rays and smoke and was retaken. The heavenly army is shown as a distant multitude in white robes, no armour or weapons. The birthplace is the lower room of a stone house built against the hillside (one plausible reading, said so in the description), with a stone feeding trough. The baby's face is shown (owner-approved), sleeping. Three shepherds are shown in the field (an illustration; Luke gives no number); in the closing shot (n8, whose picture prompt asked for exactly five people) the built clip shows more men arriving at the doorway and coming in, read as more shepherds arriving; the kneeling and the head-cloth gesture are illustration (2:16 says only that they came and found them). No star: n7's clip drifts a bright star into the top edge from ~1.5 s; build_track MOVE['n7'] frames it out.",
  "shot_timing_note": "AS BUILT: EDIT['15'] in episodes/verse/ai/shots.py, on build/v015_words.json. 8 Kling clips (n1-n7 5 s, n8 10 s), forward only, 9 shots. n3 0.85x, n4 0.985x, n5 0.87x, n6 0.93x, n7 0.89x; n2's unused tail bridges the baby and the heavenly army; n8 at 1.0x to the end, under the blurred live end card from 40.80 s. Actual cost $2.90: 10 pictures (8 + 2 re-frames) $0.80, 8 clips $1.89, 1 clip retake (n3) $0.21."
