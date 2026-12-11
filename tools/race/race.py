@@ -133,7 +133,60 @@ def medallion(name, d, accent):
     return im
 
 
-def load_face(e, pdir, d):
+def cameo(name, d, accent):
+    """race002 placeholder for women with no portrait yet: an ivory cameo of a veiled woman on a jewel ground in the
+    woman's own bar colour, with her initial on a small gold plate. Deliberately a 'cameo brooch', so it reads as a
+    design choice rather than a missing picture. Opt-in with cfg placeholder = "cameo"."""
+    K = 3; D = d * K
+    yy, xx = np.mgrid[0:D, 0:D]; r = np.sqrt((xx - D * 0.42) ** 2 + (yy - D * 0.36) ** 2) / D
+    c = np.array(rgb(accent or "#7a4a6a")[:3], float)
+    ground = c * 0.42 * (1 - np.clip(r * 1.1, 0, 1)[..., None]) + c * 0.16 * np.clip(r * 1.1, 0, 1)[..., None] + 8
+    bg = Image.fromarray(np.clip(ground, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+    # silhouette (front-facing): a veil draped over the head and shoulders, the face in its opening
+    def bell(x0, x1, ytop, ybot, flare):
+        pts = []
+        for i in range(41):
+            u = i / 40; y = ytop + (ybot - ytop) * u; w = (x1 - x0) / 2 * (1 + flare * u ** 1.6)
+            pts.append((D * 0.5 - w * D, y * D))
+        return pts + [(D - x, y) for x, y in reversed(pts)]
+    sil = Image.new("L", (D, D), 0); sd = ImageDraw.Draw(sil)
+    sd.ellipse([D * 0.10, D * 0.74, D * 0.90, D * 1.25], fill=255)                               # shoulders / mantle
+    sd.polygon(bell(0.33, 0.67, 0.36, 0.86, 0.95), fill=255)                                     # veil falling to the shoulders
+    sd.ellipse([D * 0.325, D * 0.17, D * 0.675, D * 0.55], fill=255)                             # veil over the crown
+    face = Image.new("L", (D, D), 0); fd = ImageDraw.Draw(face)
+    fd.ellipse([D * 0.40, D * 0.30, D * 0.60, D * 0.57], fill=255)                               # face
+    sil = sil.filter(ImageFilter.GaussianBlur(K * 1.0)); face = face.filter(ImageFilter.GaussianBlur(K * 1.2))
+    # ivory with a soft top-left light, embossed edges
+    g = np.clip(1.0 - 0.28 * np.sqrt(((xx - D * 0.38) / D) ** 2 + ((yy - D * 0.25) / D) ** 2), 0, 1)[..., None]
+    ivory = Image.fromarray(np.clip(np.array([232, 218, 196], float) * g, 0, 255).astype(np.uint8), "RGB")
+    sh = sil.filter(ImageFilter.GaussianBlur(D * 0.015)).point(lambda p: int(p * 0.75))
+    bg.paste((8, 4, 4), (int(D * 0.014), int(D * 0.02)), sh)
+    bg.paste(ivory, (0, 0), sil)
+    hl = ImageChops.subtract(sil, sil.transform(sil.size, Image.AFFINE, (1, 0, -D * 0.01, 0, 1, -D * 0.012))).point(lambda p: int(p * 0.55))
+    bg.paste((255, 250, 238), (0, 0), hl)
+    # veil fold lines either side of the face
+    fold = Image.new("L", (D, D), 0); fo_ = ImageDraw.Draw(fold)
+    for sgn in (-1, 1):
+        fo_.arc([D * (0.5 - 0.15), D * 0.22, D * (0.5 + 0.15), D * 0.66], 180 if sgn < 0 else 300, 240 if sgn < 0 else 360, fill=255, width=max(2, D // 90))
+        fo_.line([(D * (0.5 + sgn * 0.17), D * 0.56), (D * (0.5 + sgn * 0.25), D * 0.84)], fill=255, width=max(2, D // 110))
+    fold = fold.filter(ImageFilter.GaussianBlur(K)).point(lambda p: int(p * 0.35))
+    bg.paste((120, 100, 80), (0, 0), ImageChops.multiply(fold, sil))
+    sh2 = face.filter(ImageFilter.GaussianBlur(D * 0.01)).point(lambda p: int(p * 0.55))
+    bg.paste((120, 96, 76), (int(D * 0.008), int(D * 0.012)), sh2)
+    bg.paste((244, 230, 210), (0, 0), face)
+    dr = ImageDraw.Draw(bg)
+    dr.ellipse([D * 0.06, D * 0.06, D * 0.94, D * 0.94], outline=(236, 200, 130, 150), width=max(2, D // 70))
+    # initial on a small gold plate at the bottom, so the bars stay identifiable at a glance
+    fo = ImageFont.truetype(str(FONTS / "Fraunces[SOFT,WONK,opsz,wght].ttf"), int(D * 0.15))
+    try: fo.set_variation_by_axes([144, 800, 0, 0])
+    except Exception: pass
+    pw = D * 0.13; cx, cy = D * 0.5, D * 0.845
+    dr.ellipse([cx - pw, cy - pw * 0.78, cx + pw, cy + pw * 0.78], fill=(214, 166, 80, 255), outline=(255, 232, 170, 255), width=max(2, D // 90))
+    dr.text((cx, cy + D * 0.006), name[:1], font=fo, fill=(60, 34, 10, 255), anchor="mm")
+    return bg.resize((d, d), Image.LANCZOS)
+
+
+def load_face(e, pdir, d, placeholder=None, accent=None):
     p = pdir / f"{e}.png" if pdir else None
     if p and p.exists():
         im = Image.open(p).convert("RGB").resize((d, d), Image.LANCZOS)
@@ -143,6 +196,7 @@ def load_face(e, pdir, d):
         v = 1 - 0.35 * np.clip(np.sqrt((xx - d / 2) ** 2 + (yy - d * 0.45) ** 2) / (d * 0.62) - 0.45, 0, 1)
         arr = arr * v[..., None] * np.array([1.03, 1.0, 0.94])
         return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert("RGBA"), True
+    if placeholder == "cameo": return cameo(e, d, accent), False
     return medallion(e, d, None), False
 
 
@@ -311,7 +365,7 @@ class Race:
         pdir = ROOT / cfg["portraits_dir"] if cfg.get("portraits_dir") else None
         self.has_face = {}; self.faces = {}
         for e in self.ents:
-            face, ok = load_face(e, pdir, 512); self.faces[e] = face; self.has_face[e] = ok
+            face, ok = load_face(e, pdir, 512, cfg.get("placeholder"), self.spec(e)["color"]); self.faces[e] = face; self.has_face[e] = ok
         av = S(L["bar_h"] * L.get("avatar_scale", 1.36))
         self.av = {e: ring_avatar(self.faces[e], av) for e in self.ents}
         bh = S(L["bar_h"]); BL = S(L["bar_max"] + 40)
@@ -593,6 +647,10 @@ class Race:
         hl = self.highlight_amounts(t)
         nf = font("nunito", L.get("name_size", 24), 900); vf = font("nunito_black", L.get("value_size", 26))
         order = np.argsort(-Y); leader = self.leader[f]
+        sw = self.cfg.get("swap_style")   # opt-in (race002): keep labels readable while rows cross
+        if sw:   # rows moving up (the overtakers) are drawn last, so they sit on top of the rows they pass
+            up = self.VY[f] < -sw.get("up_vy", 0.25)
+            order = np.array([i for i in order if not up[i]] + [i for i in order if up[i]], int)
         for ei in order:
             y = Y[ei]
             if V[ei] < 0.5 or y > topn + 0.45: continue
@@ -638,6 +696,12 @@ class Race:
             im.paste(av, (S(tipx) - av.width // 2, S(ay) - av.height // 2), av)
             # name on the bar, value after the portrait
             label = sp["label"]; At = int(A * (1 - 0.75 * ramp(abs(vy), 1.6, 4.0)))   # labels soften while a row is flying past
+            if sw and vy > 0:   # a row being passed (moving down) fades its name and value while an overtaker is on top of it
+                vis_ = (V >= 0.5) & (Y < topn + 0.45)
+                near = [abs(Y[j] - y) for j in range(len(Y)) if j != ei and vis_[j] and self.VY[f, j] < vy - sw.get("rel_vy", 0.3)]
+                dist = min(near) if near else 9
+                At = int(At * (1 - sw.get("down_fade", 0.85) * ramp(vy, *sw.get("down_vy", [0.25, 1.2]))
+                               * (1 - ramp(dist, *sw.get("near", [0.35, 0.75])))))
             if self.ext and e == self.ext["entity"] and self.ext_k[f] > 0: label = self.ext["label"]
             nw = nf.getlength(label) / SS; avr = L["bar_h"] * L.get("avatar_scale", 1.36) / 2
             ty = yt + bh / 2 + L.get("name_size", 24) * 0.36

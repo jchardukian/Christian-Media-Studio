@@ -1,0 +1,157 @@
+{
+ "_note": "race002 entity style: colour follows the person (never the rank). Subtitles are shown under the spotlight name; a grouped name (several women) says so. Women without a portrait are drawn as an ivory cameo on their own colour (cfg placeholder = cameo).",
+ "entities": {
+  "Esther": {
+   "color": "#b5283f",
+   "subtitle": "Queen of Persia"
+  },
+  "Mary": {
+   "color": "#3f6fd1",
+   "subtitle": "Every Mary, grouped"
+  },
+  "Rachel": {
+   "color": "#2fa37a",
+   "subtitle": "Wife of Jacob"
+  },
+  "Sarah": {
+   "color": "#e0a830",
+   "subtitle": "Wife of Abraham"
+  },
+  "Leah": {
+   "color": "#8a5cc9",
+   "subtitle": "Wife of Jacob"
+  },
+  "Rebekah": {
+   "color": "#2a9bb0",
+   "subtitle": "Wife of Isaac"
+  },
+  "Zeruiah": {
+   "color": "#c9773a",
+   "subtitle": "Sister of David"
+  },
+  "Tamar": {
+   "color": "#c8506e",
+   "subtitle": "Three women"
+  },
+  "Jezebel": {
+   "color": "#7a2e3a",
+   "subtitle": "Queen of Israel"
+  },
+  "Naomi": {
+   "color": "#6fa84a",
+   "subtitle": "Mother-in-law of Ruth"
+  },
+  "Sarai": {
+   "color": "#d8c07a",
+   "subtitle": "Wife of Abram"
+  },
+  "Michal": {
+   "color": "#5a64d8",
+   "subtitle": "Daughter of Saul"
+  },
+  "Abigail": {
+   "color": "#b8508f",
+   "subtitle": "Two women"
+  },
+  "Hagar": {
+   "color": "#c07a52",
+   "subtitle": "Servant of Sarai"
+  },
+  "Miriam": {
+   "color": "#4fb0a0",
+   "subtitle": "Sister of Moses"
+  },
+  "Ruth": {
+   "color": "#d0662e",
+   "subtitle": "Great-grandmother of David"
+  },
+  "Hannah": {
+   "color": "#9a7ad0",
+   "subtitle": "Mother of Samuel"
+  },
+  "Milcah": {
+   "color": "#a8a47c",
+   "subtitle": "Two women"
+  },
+  "Bilhah": {
+   "color": "#5c8fd4",
+   "subtitle": "Servant of Rachel"
+  },
+  "Deborah": {
+   "color": "#d4a24a",
+   "subtitle": "Prophet and judge"
+  },
+  "Adah": {
+   "color": "#cf6a8a",
+   "subtitle": "Wife of Lamech"
+  },
+  "Dinah": {
+   "color": "#e08a6a",
+   "subtitle": "Daughter of Jacob"
+  },
+  "Basemath": {
+   "color": "#7aa06a",
+   "subtitle": "Several women"
+  },
+  "Zilpah": {
+   "color": "#6a7ac0",
+   "subtitle": "Servant of Leah"
+  },
+  "Eve": {
+   "color": "#5cc2d4",
+   "subtitle": "The first woman"
+  },
+  "Naamah": {
+   "color": "#b07ab0",
+   "subtitle": "Sister of Tubal Cain"
+  },
+  "Keturah": {
+   "color": "#a0805a",
+   "subtitle": "Wife of Abraham"
+  },
+  "Zillah": {
+   "color": "#8ab05a",
+   "subtitle": "Wife of Lamech"
+  },
+  "Iscah": {
+   "color": "#c0a0d0",
+   "subtitle": "Daughter of Haran"
+  },
+  "Reumah": {
+   "color": "#909070",
+   "subtitle": "Concubine of Nahor"
+  }
+ },
+ "tie_order": [
+  "Eve",
+  "Adah",
+  "Zillah",
+  "Naamah",
+  "Sarai",
+  "Milcah",
+  "Iscah",
+  "Hagar",
+  "Sarah",
+  "Rebekah",
+  "Reumah",
+  "Keturah",
+  "Basemath",
+  "Rachel",
+  "Leah",
+  "Zilpah",
+  "Bilhah",
+  "Dinah",
+  "Deborah",
+  "Tamar",
+  "Miriam",
+  "Naomi",
+  "Ruth",
+  "Hannah",
+  "Michal",
+  "Abigail",
+  "Zeruiah",
+  "Jezebel",
+  "Esther",
+  "Mary"
+ ]
+}

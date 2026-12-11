@@ -13,6 +13,8 @@ does not say whether the person is a woman or a man, it is left out.
 Writes
   data/bible/race_women_by_book.csv      cumulative counts at the end of each of the 66 books (row 0 = start)
   data/bible/race_women_by_chapter.csv   the same per chapter (the renderer times overtakes from it)
+  data/bible/race_women_by_verse.csv     the race002 renderer input: one row per verse where a shown name's count changes,
+                                         plus the last verse of every chapter; only names that ever reach the top 11
   data/bible/race_women_extra.json       final counts, per-book counts, Mary by woman, exclusions, verse-level lead changes
 
 usage: python3 tools/race/count_women.py [--vpl .cache/eng-web/eng-web_vpl.txt]
@@ -157,6 +159,29 @@ def main():
             new = next(n for n in names if run[n] == m)
             lead_changes.append({"ref": f"{b} {c}:{v}", "leader": new, "count": m, "tied_with": [n for n in names if run[n] == m and n != new]})
             leader = new
+    # verse-level race table (every value on screen is a real cumulative count at a real verse)
+    first = {}
+    run = {n: 0 for n in names}; snaps = []
+    last_of_chap = {}
+    for i, (b, c, v, t) in enumerate(verses): last_of_chap[(b, c)] = i
+    for i, (b, c, v, t) in enumerate(verses):
+        ch = False
+        for n in names:
+            k = cnt[n](b, c, v, t)
+            if k: run[n] += k; ch = True; first.setdefault(n, i)
+        if ch or last_of_chap[(b, c)] == i: snaps.append((b, c, v, dict(run)))
+    tie_order = sorted(first, key=lambda n: first[n])          # on a tie, the woman named first ranks higher
+    tk = {n: k for k, n in enumerate(tie_order)}
+    shown = set()
+    for *_, r in snaps:
+        top11 = sorted([n for n in names if r[n] > 0], key=lambda n: (-r[n], tk[n]))[:11]
+        shown.update(top11)
+    shown = sorted(shown, key=lambda n: (-final[n], tk[n]))
+    with open(out / "race_women_by_verse.csv", "w", newline="") as f:
+        w = csv.writer(f); w.writerow(["step", "ref", "book_code", "book", "chapter", "verse", "testament", "book_index"] + shown)
+        w.writerow([0, "", "", "Start", 0, 0, "OT", 0] + [0] * len(shown))
+        for k, (b, c, v, r) in enumerate(snaps):
+            w.writerow([k + 1, f"{b} {c}:{v}", b, disp[b], c, v, "OT" if bi[b] < NT_START else "NT", bi[b] + 1] + [r[n] for n in shown])
     mary_total = sum(len(v) for v in MARY.values())
     extra = {
         "source": "World English Bible (public domain), eng-web_vpl.txt, 66-book Protestant canon",
@@ -168,6 +193,7 @@ def main():
         "mary_by_woman": {k: len(v) for k, v in MARY.items()},
         "mary_check": f"{mary_total} name mentions over 7 descriptions (verses naming two Marys count once per Mary)",
         "lead_changes_verse_level": lead_changes,
+        "race_columns": shown, "tie_order": [n for n in tie_order if n in shown], "verse_rows": len(snaps),
         "per_book": {b: {n: v for n, v in per_book[b].items() if v} for b in per_book},
         "only": {k: v["why"] for k, v in ONLY.items()}, "exclude": {k: v["why"] for k, v in EXCLUDE.items()},
         "refs": {n: refs[n] for n in top[:12]},
@@ -176,6 +202,7 @@ def main():
     print(f"{len(verses)} verses, {len(per_chap)} chapters, {len(names)} names")
     for i, n in enumerate(top[:20], 1): print(f"{i:2} {n:12} {final[n]}")
     print("lead changes:", [(x["ref"], x["leader"], x["count"], x["tied_with"]) for x in lead_changes])
+    print("race columns", len(shown), shown, "rows", len(snaps))
     print("person level:", extra["person_level_notes"], "mary:", extra["mary_by_woman"], mary_total)
 
 
