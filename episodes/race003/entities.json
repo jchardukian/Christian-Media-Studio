@@ -1,0 +1,9 @@
+{
+ "_note": "race003 entity style: no faces. Each word is drawn as a code-drawn gold emblem on its own jewel colour (race.py emblem): the classic Christian symbols of 1 Corinthians 13:13, a heart for love, a cross for faith, an anchor for hope (Hebrews 6:19). The subtitle under the spotlight name lists the word forms counted.",
+ "entities": {
+  "Love": {"color": "#c2334d", "subtitle": "love · loves · loved · loving", "emblem": "heart"},
+  "Faith": {"color": "#3f6fd1", "subtitle": "the word “faith”", "emblem": "cross"},
+  "Hope": {"color": "#2fa37a", "subtitle": "hope · hopes · hoped · hoping", "emblem": "anchor"}
+ },
+ "tie_order": ["Love", "Faith", "Hope"]
+}

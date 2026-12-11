@@ -20,6 +20,8 @@ The owner shared an example (a sports "all-time leaders" race, about 8 minutes) 
 
 Owner: "I'd like to post one of these shorts twice per week." Race Shorts post **Sundays and Wednesdays**, on top of the daily story/verse Shorts. race001 posts Sun Dec 13. Each new race is sent to the owner for review before it is scheduled. Next in production: race002, women named most (A2).
 
+**Scope (owner, 2026-12-11):** "the charts and races can be anything entertaining or educationally related to the Bible/faith/church/etc. we don't want thing to feel repetitive". Rotate the kinds of race: Scripture counts (A), numbers the Bible states (B), and cited real-world faith and church statistics (C, with flags or maps). Avoid two "who's named most" races in a row.
+
 ### Production rules for every race (from owner direction and the PR #1 review, 2026-12-11)
 - Chart on screen from frame 0, no title card, rank swaps within 1–2 s.
 - Faces or images instead of plain names. Reuse the existing portraits first ($0); new portraits only with the owner's yes.

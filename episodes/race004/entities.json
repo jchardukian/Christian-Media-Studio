@@ -1,0 +1,30 @@
+{
+ "_note": "race004 entity style: colour follows the person (never the rank). A face only where the bar is ONE person and a portrait exists (reused from episodes/race001/portraits, $0). A bar that groups several people under one name gets a code-drawn group emblem (emblem: group / group_w) and an 'Every X' subtitle, never one person's face. A single person with no portrait yet gets the code-drawn 'man' emblem (listed in portraits/MISSING.md).",
+ "entities": {
+  "Peter": {"color": "#2a7fc9", "subtitle": "The apostle"},
+  "Paul": {"color": "#c0392b", "subtitle": "Apostle to the Gentiles"},
+  "John": {"color": "#8a5cc9", "subtitle": "Every John, grouped", "emblem": "group"},
+  "Moses": {"color": "#d08a2e", "subtitle": "The lawgiver"},
+  "Simon": {"color": "#3aa6a0", "subtitle": "Every Simon, grouped", "emblem": "group"},
+  "Abraham": {"color": "#b5832a", "subtitle": "The patriarch"},
+  "David": {"color": "#e0a830", "subtitle": "King of Israel"},
+  "Pilate": {"color": "#7a6a5a", "subtitle": "Roman governor", "emblem": "man"},
+  "Mary": {"color": "#3f6fd1", "subtitle": "Every Mary, grouped", "emblem": "group_w"},
+  "Herod": {"color": "#7a2e3a", "subtitle": "Every Herod, grouped", "emblem": "group"},
+  "James": {"color": "#4f9a4a", "subtitle": "Every James, grouped", "emblem": "group"},
+  "Joseph": {"color": "#9a6a3a", "subtitle": "Every Joseph, grouped", "emblem": "group"},
+  "Philip": {"color": "#5a64d8", "subtitle": "Every Philip, grouped", "emblem": "group"},
+  "Elijah": {"color": "#c9773a", "subtitle": "The prophet"},
+  "Jacob": {"color": "#2fa37a", "subtitle": "Every Jacob, grouped", "emblem": "group"},
+  "Isaiah": {"color": "#a05a8a", "subtitle": "The prophet", "emblem": "man"},
+  "Isaac": {"color": "#8aa84a", "subtitle": "Son of Abraham"},
+  "Jonah": {"color": "#2a9bb0", "subtitle": "The prophet", "emblem": "man"},
+  "Solomon": {"color": "#b8508f", "subtitle": "King of Israel"},
+  "Zebedee": {"color": "#6a8aa0", "subtitle": "Father of James and John", "emblem": "man"},
+  "Perez": {"color": "#a0704a", "subtitle": "Son of Judah", "emblem": "man"},
+  "Hezron": {"color": "#8a7a4a", "subtitle": "Son of Perez", "emblem": "man"},
+  "Amminadab": {"color": "#6a7a9a", "subtitle": "Ancestor of David", "emblem": "man"},
+  "Nahshon": {"color": "#9a5a5a", "subtitle": "Ancestor of David", "emblem": "man"},
+  "Salmon": {"color": "#5a8a6a", "subtitle": "Father of Boaz", "emblem": "man"}
+ }
+}

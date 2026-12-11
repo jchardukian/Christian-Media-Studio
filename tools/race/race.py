@@ -21,7 +21,8 @@ Motion (unchanged from v1): keyframed step position, Gaussian-eased; values inte
 critically damped spring; the axis scale lags the leader smoothly.
 
 Config keys: csv, meta_cols, label_col, sublabel_col, group_col, segment_col; w, h, fps, duration, timeline, top_n;
-pos_smooth, swap_time, scale_tau, min_scale, tie_order; entities {name: {color, label, subtitle}}; portraits_dir;
+pos_smooth, swap_time, scale_tau, min_scale, tie_order; entities {name: {color, label, subtitle, emblem}}; portraits_dir
+(a folder or a list of folders); panel.strip_labels / panel.strip_split = 0 (no testament divider);
 sections [[first_segment, title], ...]; backdrops [[first_segment, image_path], ...]; layout {...}; hero {...};
 header {...}; panel {...}; hook {...}; captions {...}; cards [...]; highlights [...]; extend {...}; endcard {...};
 breathe {...}; hold_zoom {...}; leader_hold (s).
@@ -186,8 +187,111 @@ def cameo(name, d, accent):
     return bg.resize((d, d), Image.LANCZOS)
 
 
-def load_face(e, pdir, d, placeholder=None, accent=None):
-    p = pdir / f"{e}.png" if pdir else None
+def _jewel_ground(D, accent, xx, yy):
+    r = np.sqrt((xx - D * 0.42) ** 2 + (yy - D * 0.36) ** 2) / D
+    c = np.array(rgb(accent or "#7a4a6a")[:3], float)
+    g = c * 0.5 * (1 - np.clip(r * 1.1, 0, 1)[..., None]) + c * 0.17 * np.clip(r * 1.1, 0, 1)[..., None] + 8
+    return Image.fromarray(np.clip(g, 0, 255).astype(np.uint8), "RGB").convert("RGBA")
+
+
+def _gold_fill(bg, mask, D, K, top="#fff1c8", mid="#e8b64a", bot="#9a6a1e"):
+    """Paste a polished-gold relief through mask: vertical gradient, drop shadow, top-left bevel light, dark lower edge."""
+    yy = np.linspace(0, 1, D)[:, None, None]
+    t, m_, b = (np.array(rgb(x)[:3], float) for x in (top, mid, bot))
+    col = np.where(yy < 0.5, t * (1 - yy * 2) + m_ * yy * 2, m_ * (1 - (yy - 0.5) * 2) + b * (yy - 0.5) * 2).repeat(D, 1)
+    gold = Image.fromarray(np.clip(col, 0, 255).astype(np.uint8), "RGB")
+    sh = mask.filter(ImageFilter.GaussianBlur(D * 0.018)).point(lambda p: int(p * 0.8))
+    bg.paste((10, 5, 2), (int(D * 0.016), int(D * 0.024)), sh)
+    bg.paste(gold, (0, 0), mask)
+    sft = lambda dx, dy: mask.transform(mask.size, Image.AFFINE, (1, 0, dx, 0, 1, dy))
+    bg.paste((255, 250, 225), (0, 0), ImageChops.subtract(mask, sft(-D * 0.012, -D * 0.012)).point(lambda p: int(p * 0.8)))
+    bg.paste((70, 40, 8), (0, 0), ImageChops.subtract(mask, sft(D * 0.012, D * 0.014)).point(lambda p: int(p * 0.6)))
+
+
+def _silhouette(D, cx, top, s, beard=True):
+    """A front-facing man in a head cloth (ivory relief), as an L mask plus a face mask. cx, top in px; s = scale (1 = full)."""
+    sil = Image.new("L", (D, D), 0); sd = ImageDraw.Draw(sil); face = Image.new("L", (D, D), 0); fd = ImageDraw.Draw(face)
+    u = D * s
+    sd.ellipse([cx - u * 0.42, top + u * 0.60, cx + u * 0.42, top + u * 1.15], fill=255)                     # shoulders / mantle
+    sd.polygon([(cx - u * 0.19, top + u * 0.10), (cx + u * 0.19, top + u * 0.10), (cx + u * 0.30, top + u * 0.70),
+                (cx - u * 0.30, top + u * 0.70)], fill=255)                                                    # head cloth falling
+    sd.ellipse([cx - u * 0.19, top, cx + u * 0.19, top + u * 0.36], fill=255)                                 # crown of the cloth
+    fd.ellipse([cx - u * 0.11, top + u * 0.11, cx + u * 0.11, top + u * 0.37], fill=255)                     # face
+    brd = Image.new("L", (D, D), 0); bd = ImageDraw.Draw(brd); band = Image.new("L", (D, D), 0)
+    if beard: bd.polygon([(cx - u * 0.115, top + u * 0.25), (cx - u * 0.06, top + u * 0.31), (cx + u * 0.06, top + u * 0.31), (cx + u * 0.115, top + u * 0.25),
+                          (cx + u * 0.08, top + u * 0.47), (cx, top + u * 0.52), (cx - u * 0.08, top + u * 0.47)], fill=255)
+    ImageDraw.Draw(band).rounded_rectangle([cx - u * 0.2, top + u * 0.075, cx + u * 0.2, top + u * 0.125], radius=u * 0.025, fill=255)   # head-cloth cord
+    return sil, face, brd, band
+
+
+def emblem(kind, name, d, accent):
+    """Code-drawn images for bars that should not show a face (opt-in per entity: entities[name].emblem).
+    heart / cross / anchor: a polished-gold symbol on a jewel ground in the bar's colour (race003: love, faith, hope).
+    man: an ivory relief of a man in a head cloth, initial on a gold plate (race004: a person with no portrait yet).
+    group: three such figures, for a bar that groups several people under one name ("every John"; race004);
+    group_w: the same with veiled women ("every Mary").
+    woman: the race002 cameo."""
+    if kind == "woman": return cameo(name, d, accent)
+    K = 3; D = d * K
+    yy, xx = np.mgrid[0:D, 0:D]
+    bg = _jewel_ground(D, accent, xx, yy)
+    dr = ImageDraw.Draw(bg)
+    if kind in ("heart", "cross", "anchor"):
+        # soft light behind the symbol
+        glow = radial(D, (255, 225, 160, 255), 90, 1.8); bg.alpha_composite(glow)
+        m = Image.new("L", (D, D), 0); md = ImageDraw.Draw(m)
+        if kind == "heart":
+            t = np.linspace(0, 2 * np.pi, 400); x = 16 * np.sin(t) ** 3; y = -(13 * np.cos(t) - 5 * np.cos(2 * t) - 2 * np.cos(3 * t) - np.cos(4 * t))
+            k = D * 0.0205; md.polygon(list(zip(D / 2 + x * k, D * 0.51 + y * k)), fill=255)
+        elif kind == "cross":
+            w = D * 0.13; md.rounded_rectangle([D / 2 - w / 2, D * 0.17, D / 2 + w / 2, D * 0.83], radius=w * 0.22, fill=255)
+            md.rounded_rectangle([D * 0.27, D * 0.34, D * 0.73, D * 0.34 + w], radius=w * 0.22, fill=255)
+        else:  # anchor: ring, stock, shank, curved arms with flukes
+            w = D * 0.075; cx = D / 2
+            md.ellipse([cx - D * 0.075, D * 0.13, cx + D * 0.075, D * 0.28], outline=255, width=int(w * 0.75))
+            md.rounded_rectangle([cx - w / 2, D * 0.26, cx + w / 2, D * 0.80], radius=w * 0.3, fill=255)
+            md.rounded_rectangle([cx - D * 0.19, D * 0.32, cx + D * 0.19, D * 0.32 + w * 0.85], radius=w * 0.4, fill=255)
+            R = D * 0.27; cy = D * 0.52
+            md.arc([cx - R, cy - R, cx + R, cy + R], 20, 160, fill=255, width=int(w))
+            for sgn in (-1, 1):
+                ang = math.radians(90 - sgn * 70); px, py = cx + R * math.cos(ang) - sgn * w * 0.1, cy + R * math.sin(ang)
+                md.polygon([(px - sgn * D * 0.0, py - D * 0.13), (px + sgn * D * 0.075, py + D * 0.02), (px - sgn * D * 0.06, py + D * 0.01)], fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(K * 0.6))
+        _gold_fill(bg, m, D, K)
+    elif kind in ("man", "group", "group_w"):
+        ivory = np.clip(np.array([232, 218, 196], float) * np.clip(1.0 - 0.28 * np.sqrt(((xx - D * 0.38) / D) ** 2 + ((yy - D * 0.25) / D) ** 2), 0, 1)[..., None], 0, 255)
+        ivory = Image.fromarray(ivory.astype(np.uint8), "RGB")
+        fem = kind == "group_w"   # race004: a bar grouping several women ("every Mary"): veiled figures, no beard or cord
+        figs = [(D * 0.5, D * 0.20, 0.80, 1.0)] if kind == "man" else \
+               [(D * 0.29, D * 0.27, 0.62, 0.78), (D * 0.71, D * 0.27, 0.62, 0.78), (D * 0.5, D * 0.21, 0.76, 1.0)]
+        for cx, top, s, tone in figs:
+            sil, face, brd, band = _silhouette(D, cx, top, s, beard=not fem)
+            if fem: band = Image.new("L", (D, D), 0)
+            sil = sil.filter(ImageFilter.GaussianBlur(K)); face = face.filter(ImageFilter.GaussianBlur(K * 1.1))
+            brd = brd.filter(ImageFilter.GaussianBlur(K * 1.2)); band = band.filter(ImageFilter.GaussianBlur(K * 0.8))
+            sh = sil.filter(ImageFilter.GaussianBlur(D * 0.015)).point(lambda p: int(p * 0.75))
+            bg.paste((8, 4, 4), (int(D * 0.014), int(D * 0.02)), sh)
+            bg.paste(ImageEnhance.Brightness(ivory).enhance(tone), (0, 0), sil)
+            hl = ImageChops.subtract(sil, sil.transform(sil.size, Image.AFFINE, (1, 0, -D * 0.01, 0, 1, -D * 0.012))).point(lambda p: int(p * 0.55))
+            bg.paste((255, 250, 238), (0, 0), hl)
+            bg.paste(tuple(int(c * tone) for c in (120, 96, 76)), (int(D * 0.008), int(D * 0.012)), face.filter(ImageFilter.GaussianBlur(D * 0.01)).point(lambda p: int(p * 0.5)))
+            bg.paste(tuple(int(c * tone) for c in (246, 234, 214)), (0, 0), face)
+            bg.paste(tuple(int(c * tone) for c in (196, 176, 148)), (0, 0), brd)                 # beard, a shade darker
+            bg.paste(tuple(int(c * tone) for c in (120, 92, 60)), (0, 0), band.point(lambda p: int(p * 0.85)))
+        fo = ImageFont.truetype(str(FONTS / "Fraunces[SOFT,WONK,opsz,wght].ttf"), int(D * 0.15))
+        try: fo.set_variation_by_axes([144, 800, 0, 0])
+        except Exception: pass
+        pw = D * 0.13; cx, cy = D * 0.5, D * 0.845
+        dr.ellipse([cx - pw, cy - pw * 0.78, cx + pw, cy + pw * 0.78], fill=(214, 166, 80, 255), outline=(255, 232, 170, 255), width=max(2, D // 90))
+        dr.text((cx, cy + D * 0.006), name[:1], font=fo, fill=(60, 34, 10, 255), anchor="mm")
+    dr.ellipse([D * 0.06, D * 0.06, D * 0.94, D * 0.94], outline=(236, 200, 130, 150), width=max(2, D // 70))
+    return bg.resize((d, d), Image.LANCZOS)
+
+
+def load_face(e, pdir, d, placeholder=None, accent=None, kind=None):
+    if kind: return emblem(kind, e, d, accent), False
+    pdirs = pdir if isinstance(pdir, list) else [pdir]
+    p = next((q / f"{e}.png" for q in pdirs if q and (q / f"{e}.png").exists()), None)
     if p and p.exists():
         im = Image.open(p).convert("RGB").resize((d, d), Image.LANCZOS)
         im = ImageEnhance.Contrast(im).enhance(1.05)
@@ -362,10 +466,12 @@ class Race:
         n = cfg.get("particles", 70)
         self.parts = [(rng.uniform(0, 1), rng.uniform(0, 1), rng.uniform(-0.004, 0.004), -rng.uniform(0.004, 0.016),
                        rng.uniform(1.2, 3.6), rng.uniform(0, 6.28), rng.uniform(0.25, 0.8)) for _ in range(n)]
-        pdir = ROOT / cfg["portraits_dir"] if cfg.get("portraits_dir") else None
+        pd = cfg.get("portraits_dir")   # a folder, or (race004) a list of folders searched in order
+        pdir = [ROOT / x for x in pd] if isinstance(pd, list) else (ROOT / pd if pd else None)
         self.has_face = {}; self.faces = {}
         for e in self.ents:
-            face, ok = load_face(e, pdir, 512, cfg.get("placeholder"), self.spec(e)["color"]); self.faces[e] = face; self.has_face[e] = ok
+            face, ok = load_face(e, pdir, 512, cfg.get("placeholder"), self.spec(e)["color"], self.spec(e).get("emblem"))
+            self.faces[e] = face; self.has_face[e] = ok
         av = S(L["bar_h"] * L.get("avatar_scale", 1.36))
         self.av = {e: ring_avatar(self.faces[e], av) for e in self.ents}
         bh = S(L["bar_h"]); BL = S(L["bar_max"] + 40)
@@ -587,6 +693,7 @@ class Race:
         seg = self.segs[r]; a, b = self.seg_rows[seg]
         frac = clamp((self.pos[f] - (a - 1)) / max(1e-6, (b - (a - 1))))
         prog = ((seg - 1) + frac) / n; split = P.get("strip_split", n) / n
+        if P.get("strip_split", n) == 0: split = 1.0   # 0 = no testament divider (race003/004: New Testament only)
         d.rounded_rectangle([S(sx), S(sy), S(sx + sw), S(sy + sh)], radius=S(sh / 2), fill=(0, 0, 0, int(120 * vis)), outline=rgb(GOLD, int(70 * vis)), width=S(1))
         if sw * prog > sh + 4:
             xe = sx + sw * prog
@@ -597,7 +704,8 @@ class Race:
         for i in range(1, n):  # book ticks
             xt = sx + sw * i / n
             d.line([(S(xt), S(sy + sh * 0.25)), (S(xt), S(sy + sh * 0.75))], fill=(0, 0, 0, int(55 * vis)), width=S(1))
-        xd = sx + sw * split; d.line([(S(xd), S(sy - 6)), (S(xd), S(sy + sh + 6))], fill=rgb(CREAM, int(160 * vis)), width=S(2))
+        xd = sx + sw * split
+        if split < 1: d.line([(S(xd), S(sy - 6)), (S(xd), S(sy + sh + 6))], fill=rgb(CREAM, int(160 * vis)), width=S(2))
         mx = sx + sw * prog; g = self.marker_glow
         if vis > 0.02:
             gg = g if vis > 0.99 else g.copy()
@@ -605,8 +713,9 @@ class Race:
             im.paste(gg, (S(mx) - g.width // 2, S(sy + sh / 2) - g.height // 2), gg)
             d.ellipse([S(mx - 7), S(sy + sh / 2 - 7), S(mx + 7), S(sy + sh / 2 + 7)], fill=rgb("#fffaf0", int(255 * vis)))
         lf2 = font("nunito", P.get("strip_label_size", 15), 900)
-        self.text(d, (sx, sy + sh + 26), "OLD TESTAMENT", lf2, rgb(GOLD, int(200 * vis)), anchor="ls", spacing=3)
-        self.text(d, (sx + sw, sy + sh + 26), "NEW TESTAMENT", lf2, rgb(CREAM, int(200 * vis)), anchor="rs", spacing=3)
+        sl = P.get("strip_labels", ["OLD TESTAMENT", "NEW TESTAMENT"])   # opt-in (race003/004): e.g. MATTHEW ... REVELATION
+        self.text(d, (sx, sy + sh + 26), sl[0], lf2, rgb(GOLD, int(200 * vis)), anchor="ls", spacing=3)
+        self.text(d, (sx + sw, sy + sh + 26), sl[1], lf2, rgb(CREAM, int(200 * vis)), anchor="rs", spacing=3)
         if P.get("footnote"):
             fn = P["footnote"]
             for i, ln in enumerate(fn["lines"]):
