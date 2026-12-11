@@ -1,0 +1,1997 @@
+{
+ "source": "World English Bible (public domain), eng-web_vpl.txt, 66-book Protestant canon",
+ "verses_counted": 31103,
+ "chapters": 1189,
+ "candidates": 139,
+ "final": {
+  "Esther": 55,
+  "Mary": 54,
+  "Rachel": 48,
+  "Sarah": 42,
+  "Leah": 35,
+  "Rebekah": 31,
+  "Zeruiah": 26,
+  "Tamar": 23,
+  "Jezebel": 23,
+  "Naomi": 22,
+  "Sarai": 17,
+  "Michal": 17,
+  "Abigail": 17,
+  "Athaliah": 15,
+  "Hagar": 14,
+  "Miriam": 14,
+  "Maacah": 14,
+  "Ruth": 13,
+  "Hannah": 13,
+  "Martha": 13,
+  "Bathsheba": 11,
+  "Milcah": 10,
+  "Bilhah": 10,
+  "Deborah": 10,
+  "Vashti": 10,
+  "Elizabeth": 9,
+  "Adah": 8,
+  "Dinah": 8,
+  "Rahab": 8,
+  "Basemath": 7,
+  "Zilpah": 7,
+  "Ahinoam": 7,
+  "Oholibamah": 6,
+  "Jael": 6,
+  "Delilah": 6,
+  "Herodias": 6,
+  "Achsah": 5,
+  "Haggith": 5,
+  "Abishag": 5,
+  "Eve": 4,
+  "Naamah": 4,
+  "Keturah": 4,
+  "Mahlah": 4,
+  "Noah": 4,
+  "Hoglah": 4,
+  "Tirzah": 4,
+  "Merab": 4,
+  "Rizpah": 4,
+  "Azubah": 4,
+  "Zeresh": 4,
+  "Priscilla": 4,
+  "Zillah": 3,
+  "Timna": 3,
+  "Asenath": 3,
+  "Serah": 3,
+  "Zipporah": 3,
+  "Peninnah": 3,
+  "Tahpenes": 3,
+  "Hamutal": 3,
+  "Naarah": 3,
+  "Bernice": 3,
+  "Mahalath": 2,
+  "Mehetabel": 2,
+  "Matred": 2,
+  "Jochebed": 2,
+  "Shelomith": 2,
+  "Cozbi": 2,
+  "Orpah": 2,
+  "Abital": 2,
+  "Eglah": 2,
+  "Zibiah": 2,
+  "Abijah": 2,
+  "Huldah": 2,
+  "Abihail": 2,
+  "Helah": 2,
+  "Sheerah": 2,
+  "Hushim": 2,
+  "Jehoshabeath": 2,
+  "Lo-Ruhamah": 2,
+  "Joanna": 2,
+  "Salome": 2,
+  "Tabitha": 2,
+  "Dorcas": 2,
+  "Lydia": 2,
+  "Prisca": 2,
+  "Iscah": 1,
+  "Reumah": 1,
+  "Judith": 1,
+  "Shua": 1,
+  "Shiphrah": 1,
+  "Puah": 1,
+  "Elisheba": 1,
+  "Taphath": 1,
+  "Jehosheba": 1,
+  "Jehoaddin": 1,
+  "Jecoliah": 1,
+  "Jerusha": 1,
+  "Hephzibah": 1,
+  "Meshullemeth": 1,
+  "Jedidah": 1,
+  "Zebidah": 1,
+  "Nehushta": 1,
+  "Jerioth": 1,
+  "Ephrath": 1,
+  "Ephah": 1,
+  "Atarah": 1,
+  "Hazzelelponi": 1,
+  "Bithiah": 1,
+  "Hammolecheth": 1,
+  "Baara": 1,
+  "Hodesh": 1,
+  "Zeruah": 1,
+  "Bathshua": 1,
+  "Jehoaddan": 1,
+  "Noadiah": 1,
+  "Hadassah": 1,
+  "Jemimah": 1,
+  "Keziah": 1,
+  "Gomer": 1,
+  "Anna": 1,
+  "Susanna": 1,
+  "Sapphira": 1,
+  "Candace": 1,
+  "Rhoda": 1,
+  "Damaris": 1,
+  "Drusilla": 1,
+  "Phoebe": 1,
+  "Junia": 1,
+  "Tryphaena": 1,
+  "Tryphosa": 1,
+  "Persis": 1,
+  "Julia": 1,
+  "Chloe": 1,
+  "Euodia": 1,
+  "Syntyche": 1,
+  "Eunice": 1,
+  "Lois": 1,
+  "Claudia": 1,
+  "Apphia": 1
+ },
+ "person_level_notes": {
+  "Sarah + Sarai": 59,
+  "Esther + Hadassah": 56,
+  "Priscilla + Prisca": 6,
+  "Tabitha + Dorcas": 4,
+  "Bathsheba + Bathshua": 12
+ },
+ "mary_by_woman": {
+  "Mary the mother of Jesus": 19,
+  "Mary Magdalene": 14,
+  "Mary the mother of James and Joses ('the other Mary')": 7,
+  "Mary of Bethany, sister of Martha": 11,
+  "Mary the wife of Clopas (perhaps the same as the mother of James)": 1,
+  "Mary the mother of John Mark": 1,
+  "Mary in Rome": 1
+ },
+ "mary_check": "54 name mentions over 7 descriptions (verses naming two Marys count once per Mary)",
+ "lead_changes_verse_level": [
+  {
+   "ref": "GEN 3:20",
+   "leader": "Eve",
+   "count": 1,
+   "tied_with": []
+  },
+  {
+   "ref": "GEN 4:23",
+   "leader": "Adah",
+   "count": 3,
+   "tied_with": [
+    "Zillah"
+   ]
+  },
+  {
+   "ref": "GEN 12:5",
+   "leader": "Sarai",
+   "count": 4,
+   "tied_with": []
+  },
+  {
+   "ref": "GEN 20:16",
+   "leader": "Sarah",
+   "count": 18,
+   "tied_with": []
+  },
+  {
+   "ref": "GEN 35:19",
+   "leader": "Rachel",
+   "count": 37,
+   "tied_with": []
+  },
+  {
+   "ref": "EST 8:4",
+   "leader": "Esther",
+   "count": 48,
+   "tied_with": []
+  }
+ ],
+ "per_book": {
+  "GEN": {
+   "Eve": 2,
+   "Adah": 8,
+   "Zillah": 3,
+   "Naamah": 1,
+   "Sarai": 17,
+   "Sarah": 37,
+   "Milcah": 6,
+   "Iscah": 1,
+   "Hagar": 12,
+   "Reumah": 1,
+   "Keturah": 2,
+   "Rebekah": 30,
+   "Judith": 1,
+   "Basemath": 6,
+   "Mahalath": 1,
+   "Rachel": 44,
+   "Leah": 34,
+   "Bilhah": 9,
+   "Zilpah": 7,
+   "Dinah": 8,
+   "Deborah": 1,
+   "Oholibamah": 6,
+   "Timna": 2,
+   "Tamar": 5,
+   "Asenath": 3,
+   "Serah": 1,
+   "Mehetabel": 1,
+   "Matred": 1
+  },
+  "EXO": {
+   "Shiphrah": 1,
+   "Puah": 1,
+   "Jochebed": 1,
+   "Miriam": 2,
+   "Zipporah": 3,
+   "Elisheba": 1
+  },
+  "LEV": {
+   "Shelomith": 1
+  },
+  "NUM": {
+   "Milcah": 3,
+   "Serah": 1,
+   "Jochebed": 1,
+   "Miriam": 9,
+   "Cozbi": 2,
+   "Mahlah": 3,
+   "Noah": 3,
+   "Hoglah": 3,
+   "Tirzah": 3
+  },
+  "DEU": {
+   "Miriam": 1
+  },
+  "JOS": {
+   "Milcah": 1,
+   "Mahlah": 1,
+   "Noah": 1,
+   "Hoglah": 1,
+   "Tirzah": 1,
+   "Rahab": 5,
+   "Achsah": 2
+  },
+  "JDG": {
+   "Deborah": 9,
+   "Achsah": 2,
+   "Jael": 6,
+   "Delilah": 6
+  },
+  "RUT": {
+   "Rachel": 1,
+   "Leah": 1,
+   "Tamar": 1,
+   "Naomi": 22,
+   "Orpah": 2,
+   "Ruth": 12
+  },
+  "1SA": {
+   "Rachel": 1,
+   "Hannah": 13,
+   "Peninnah": 3,
+   "Ahinoam": 4,
+   "Michal": 10,
+   "Merab": 3,
+   "Abigail": 11,
+   "Zeruiah": 1
+  },
+  "2SA": {
+   "Tamar": 14,
+   "Ahinoam": 2,
+   "Michal": 6,
+   "Merab": 1,
+   "Abigail": 3,
+   "Zeruiah": 14,
+   "Maacah": 1,
+   "Haggith": 1,
+   "Abital": 1,
+   "Eglah": 1,
+   "Rizpah": 4,
+   "Bathsheba": 2
+  },
+  "1KI": {
+   "Naamah": 2,
+   "Basemath": 1,
+   "Zeruiah": 3,
+   "Maacah": 3,
+   "Haggith": 3,
+   "Bathsheba": 8,
+   "Abishag": 5,
+   "Tahpenes": 3,
+   "Taphath": 1,
+   "Jezebel": 15,
+   "Azubah": 1,
+   "Zeruah": 1
+  },
+  "2KI": {
+   "Jezebel": 7,
+   "Athaliah": 7,
+   "Jehosheba": 1,
+   "Zibiah": 1,
+   "Jehoaddin": 1,
+   "Jecoliah": 1,
+   "Jerusha": 1,
+   "Hephzibah": 1,
+   "Meshullemeth": 1,
+   "Jedidah": 1,
+   "Huldah": 1,
+   "Hamutal": 2,
+   "Zebidah": 1,
+   "Nehushta": 1
+  },
+  "1CH": {
+   "Keturah": 2,
+   "Bilhah": 1,
+   "Timna": 1,
+   "Tamar": 2,
+   "Shua": 1,
+   "Serah": 1,
+   "Mehetabel": 1,
+   "Matred": 1,
+   "Miriam": 1,
+   "Shelomith": 1,
+   "Achsah": 1,
+   "Ahinoam": 1,
+   "Michal": 1,
+   "Abigail": 3,
+   "Zeruiah": 8,
+   "Maacah": 6,
+   "Haggith": 1,
+   "Abital": 1,
+   "Eglah": 1,
+   "Abijah": 1,
+   "Azubah": 2,
+   "Jerioth": 1,
+   "Ephrath": 1,
+   "Ephah": 1,
+   "Atarah": 1,
+   "Abihail": 1,
+   "Helah": 2,
+   "Naarah": 3,
+   "Hazzelelponi": 1,
+   "Bithiah": 1,
+   "Hammolecheth": 1,
+   "Sheerah": 2,
+   "Hushim": 2,
+   "Baara": 1,
+   "Hodesh": 1,
+   "Bathshua": 1
+  },
+  "2CH": {
+   "Naamah": 1,
+   "Mahalath": 1,
+   "Maacah": 4,
+   "Athaliah": 8,
+   "Zibiah": 1,
+   "Abijah": 1,
+   "Huldah": 1,
+   "Azubah": 1,
+   "Abihail": 1,
+   "Jehoshabeath": 2,
+   "Jehoaddan": 1
+  },
+  "EZR": {},
+  "NEH": {
+   "Noadiah": 1
+  },
+  "EST": {
+   "Esther": 55,
+   "Hadassah": 1,
+   "Vashti": 10,
+   "Zeresh": 4
+  },
+  "JOB": {
+   "Jemimah": 1,
+   "Keziah": 1
+  },
+  "PSA": {
+   "Bathsheba": 1
+  },
+  "PRO": {},
+  "ECC": {},
+  "SOL": {},
+  "ISA": {
+   "Sarah": 1
+  },
+  "JER": {
+   "Rachel": 1,
+   "Hamutal": 1
+  },
+  "LAM": {},
+  "EZE": {},
+  "DAN": {},
+  "HOS": {
+   "Gomer": 1,
+   "Lo-Ruhamah": 2
+  },
+  "JOE": {},
+  "AMO": {},
+  "OBA": {},
+  "JON": {},
+  "MIC": {
+   "Miriam": 1
+  },
+  "NAH": {},
+  "HAB": {},
+  "ZEP": {},
+  "HAG": {},
+  "ZEC": {},
+  "MAL": {},
+  "MAT": {
+   "Rachel": 1,
+   "Tamar": 1,
+   "Rahab": 1,
+   "Ruth": 1,
+   "Mary": 11,
+   "Herodias": 2
+  },
+  "MAR": {
+   "Mary": 8,
+   "Salome": 2,
+   "Herodias": 3
+  },
+  "LUK": {
+   "Mary": 17,
+   "Elizabeth": 9,
+   "Anna": 1,
+   "Martha": 4,
+   "Joanna": 2,
+   "Susanna": 1,
+   "Herodias": 1
+  },
+  "JOH": {
+   "Mary": 15,
+   "Martha": 9
+  },
+  "ACT": {
+   "Mary": 2,
+   "Sapphira": 1,
+   "Candace": 1,
+   "Tabitha": 2,
+   "Dorcas": 2,
+   "Lydia": 2,
+   "Rhoda": 1,
+   "Damaris": 1,
+   "Priscilla": 3,
+   "Drusilla": 1,
+   "Bernice": 3
+  },
+  "ROM": {
+   "Sarah": 2,
+   "Rebekah": 1,
+   "Mary": 1,
+   "Prisca": 1,
+   "Phoebe": 1,
+   "Junia": 1,
+   "Tryphaena": 1,
+   "Tryphosa": 1,
+   "Persis": 1,
+   "Julia": 1
+  },
+  "1CO": {
+   "Priscilla": 1,
+   "Chloe": 1
+  },
+  "2CO": {
+   "Eve": 1
+  },
+  "GAL": {
+   "Hagar": 2
+  },
+  "EPH": {},
+  "PHI": {
+   "Euodia": 1,
+   "Syntyche": 1
+  },
+  "COL": {},
+  "1TH": {},
+  "2TH": {},
+  "1TI": {
+   "Eve": 1
+  },
+  "2TI": {
+   "Prisca": 1,
+   "Eunice": 1,
+   "Lois": 1,
+   "Claudia": 1
+  },
+  "TIT": {},
+  "PHM": {
+   "Apphia": 1
+  },
+  "HEB": {
+   "Sarah": 1,
+   "Rahab": 1
+  },
+  "JAM": {
+   "Rahab": 1
+  },
+  "1PE": {
+   "Sarah": 1
+  },
+  "2PE": {},
+  "1JO": {},
+  "2JO": {},
+  "3JO": {},
+  "JUD": {},
+  "REV": {
+   "Jezebel": 1
+  }
+ },
+ "only": {
+  "Maacah": "also a kingdom (2 Sam 10:6, 8; 1 Chr 19:7), part of the town name Abel Beth Maacah, and a man (Achish son of Maacah, 1 Kgs 2:39); Gen 22:24, 1 Chr 11:43 and 27:16 do not say whether this Maacah is a woman, so they are left out",
+  "Noah": "only Noah the daughter of Zelophehad; Noah of the flood is a man",
+  "Tirzah": "only Tirzah the daughter of Zelophehad; elsewhere Tirzah is the city",
+  "Abijah": "only Hezron's wife and Hezekiah's mother; the other Abijahs are men",
+  "Timna": "Eliphaz's concubine and Lotan's sister; 'chief Timna' and the son of Eliphaz (1 Chr 1:36) are left out",
+  "Shua": "only Shua the sister of Japhlet; Shua in Gen 38 and 1 Chr 2:3 is a Canaanite man",
+  "Hushim": "only Shaharaim's wife; Hushim in Gen 46:23 and 1 Chr 7:12 is a man",
+  "Abihail": "only Abishur's wife and Eliab's daughter; Esther's father and two others are men",
+  "Shelomith": "only the two women; men in 1 Chr 23:18 and Ezra 8:10; 2 Chr 11:20 does not say",
+  "Ephah": "only Caleb's concubine; elsewhere a man or the Midianite tribe",
+  "Gomer": "only Hosea's wife; Gomer son of Japheth is a man and a people",
+  "Ephrath": "only Caleb's wife; elsewhere Ephrath is Bethlehem",
+  "Puah": "only the midwife; Puah in Judg 10:1 and 1 Chr 7:1 is a man"
+ },
+ "exclude": {
+  "Tamar": "places (Hazazon Tamar, Baal Tamar, Tamar in the wilderness, the border town in Ezekiel)",
+  "Rahab": "the sea monster / poetic name for Egypt, not Rahab of Jericho",
+  "Athaliah": "two men named Athaliah",
+  "Miriam": "a child of Mered's wife; the verse does not say whether a son or a daughter",
+  "Oholibamah": "'chief Oholibamah', a clan chief",
+  "Naamah": "a town of Judah",
+  "Mahalath": "the name of a tune in a psalm heading",
+  "Bilhah": "a town of Simeon",
+  "Naarah": "a town on Ephraim's border",
+  "Hoglah": "the town Beth Hoglah",
+  "Mahlah": "a child of Hammolecheth; the verse does not say whether a son or a daughter",
+  "Mehetabel": "an ancestor of Shemaiah; not said to be a woman",
+  "Hephzibah": "a new name for the land, not the queen mother",
+  "Noadiah": "a Levite man; the prophetess is Neh 6:14"
+ },
+ "refs": {
+  "Esther": [
+   [
+    "EST 2:7",
+    1
+   ],
+   [
+    "EST 2:8",
+    1
+   ],
+   [
+    "EST 2:10",
+    1
+   ],
+   [
+    "EST 2:11",
+    1
+   ],
+   [
+    "EST 2:15",
+    2
+   ],
+   [
+    "EST 2:16",
+    1
+   ],
+   [
+    "EST 2:17",
+    1
+   ],
+   [
+    "EST 2:18",
+    1
+   ],
+   [
+    "EST 2:20",
+    2
+   ],
+   [
+    "EST 2:22",
+    2
+   ],
+   [
+    "EST 4:4",
+    1
+   ],
+   [
+    "EST 4:5",
+    1
+   ],
+   [
+    "EST 4:8",
+    1
+   ],
+   [
+    "EST 4:9",
+    1
+   ],
+   [
+    "EST 4:10",
+    1
+   ],
+   [
+    "EST 4:12",
+    1
+   ],
+   [
+    "EST 4:13",
+    1
+   ],
+   [
+    "EST 4:15",
+    1
+   ],
+   [
+    "EST 4:17",
+    1
+   ],
+   [
+    "EST 5:1",
+    1
+   ],
+   [
+    "EST 5:2",
+    3
+   ],
+   [
+    "EST 5:3",
+    1
+   ],
+   [
+    "EST 5:4",
+    1
+   ],
+   [
+    "EST 5:5",
+    2
+   ],
+   [
+    "EST 5:6",
+    1
+   ],
+   [
+    "EST 5:7",
+    1
+   ],
+   [
+    "EST 5:12",
+    1
+   ],
+   [
+    "EST 6:14",
+    1
+   ],
+   [
+    "EST 7:1",
+    1
+   ],
+   [
+    "EST 7:2",
+    2
+   ],
+   [
+    "EST 7:3",
+    1
+   ],
+   [
+    "EST 7:5",
+    1
+   ],
+   [
+    "EST 7:6",
+    1
+   ],
+   [
+    "EST 7:7",
+    1
+   ],
+   [
+    "EST 7:8",
+    1
+   ],
+   [
+    "EST 8:1",
+    2
+   ],
+   [
+    "EST 8:2",
+    1
+   ],
+   [
+    "EST 8:3",
+    1
+   ],
+   [
+    "EST 8:4",
+    2
+   ],
+   [
+    "EST 8:7",
+    2
+   ],
+   [
+    "EST 9:12",
+    1
+   ],
+   [
+    "EST 9:13",
+    1
+   ],
+   [
+    "EST 9:29",
+    1
+   ],
+   [
+    "EST 9:31",
+    1
+   ],
+   [
+    "EST 9:32",
+    1
+   ]
+  ],
+  "Mary": [
+   [
+    "MAT 1:16",
+    1
+   ],
+   [
+    "MAT 1:18",
+    1
+   ],
+   [
+    "MAT 1:20",
+    1
+   ],
+   [
+    "MAT 2:11",
+    1
+   ],
+   [
+    "MAT 13:55",
+    1
+   ],
+   [
+    "MAT 27:56",
+    2
+   ],
+   [
+    "MAT 27:61",
+    2
+   ],
+   [
+    "MAT 28:1",
+    2
+   ],
+   [
+    "MAR 6:3",
+    1
+   ],
+   [
+    "MAR 15:40",
+    2
+   ],
+   [
+    "MAR 15:47",
+    2
+   ],
+   [
+    "MAR 16:1",
+    2
+   ],
+   [
+    "MAR 16:9",
+    1
+   ],
+   [
+    "LUK 1:27",
+    1
+   ],
+   [
+    "LUK 1:30",
+    1
+   ],
+   [
+    "LUK 1:34",
+    1
+   ],
+   [
+    "LUK 1:38",
+    1
+   ],
+   [
+    "LUK 1:39",
+    1
+   ],
+   [
+    "LUK 1:41",
+    1
+   ],
+   [
+    "LUK 1:46",
+    1
+   ],
+   [
+    "LUK 1:56",
+    1
+   ],
+   [
+    "LUK 2:5",
+    1
+   ],
+   [
+    "LUK 2:16",
+    1
+   ],
+   [
+    "LUK 2:19",
+    1
+   ],
+   [
+    "LUK 2:34",
+    1
+   ],
+   [
+    "LUK 8:2",
+    1
+   ],
+   [
+    "LUK 10:39",
+    1
+   ],
+   [
+    "LUK 10:42",
+    1
+   ],
+   [
+    "LUK 24:10",
+    2
+   ],
+   [
+    "JOH 11:1",
+    1
+   ],
+   [
+    "JOH 11:2",
+    1
+   ],
+   [
+    "JOH 11:19",
+    1
+   ],
+   [
+    "JOH 11:20",
+    1
+   ],
+   [
+    "JOH 11:28",
+    1
+   ],
+   [
+    "JOH 11:31",
+    1
+   ],
+   [
+    "JOH 11:32",
+    1
+   ],
+   [
+    "JOH 11:45",
+    1
+   ],
+   [
+    "JOH 12:3",
+    1
+   ],
+   [
+    "JOH 19:25",
+    2
+   ],
+   [
+    "JOH 20:1",
+    1
+   ],
+   [
+    "JOH 20:11",
+    1
+   ],
+   [
+    "JOH 20:16",
+    1
+   ],
+   [
+    "JOH 20:18",
+    1
+   ],
+   [
+    "ACT 1:14",
+    1
+   ],
+   [
+    "ACT 12:12",
+    1
+   ],
+   [
+    "ROM 16:6",
+    1
+   ]
+  ],
+  "Rachel": [
+   [
+    "GEN 29:6",
+    1
+   ],
+   [
+    "GEN 29:9",
+    1
+   ],
+   [
+    "GEN 29:10",
+    1
+   ],
+   [
+    "GEN 29:11",
+    1
+   ],
+   [
+    "GEN 29:12",
+    1
+   ],
+   [
+    "GEN 29:16",
+    1
+   ],
+   [
+    "GEN 29:17",
+    1
+   ],
+   [
+    "GEN 29:18",
+    2
+   ],
+   [
+    "GEN 29:20",
+    1
+   ],
+   [
+    "GEN 29:25",
+    1
+   ],
+   [
+    "GEN 29:28",
+    1
+   ],
+   [
+    "GEN 29:29",
+    1
+   ],
+   [
+    "GEN 29:30",
+    2
+   ],
+   [
+    "GEN 29:31",
+    1
+   ],
+   [
+    "GEN 30:1",
+    2
+   ],
+   [
+    "GEN 30:2",
+    1
+   ],
+   [
+    "GEN 30:6",
+    1
+   ],
+   [
+    "GEN 30:7",
+    1
+   ],
+   [
+    "GEN 30:8",
+    1
+   ],
+   [
+    "GEN 30:14",
+    1
+   ],
+   [
+    "GEN 30:15",
+    1
+   ],
+   [
+    "GEN 30:22",
+    1
+   ],
+   [
+    "GEN 30:25",
+    1
+   ],
+   [
+    "GEN 31:4",
+    1
+   ],
+   [
+    "GEN 31:14",
+    1
+   ],
+   [
+    "GEN 31:19",
+    1
+   ],
+   [
+    "GEN 31:32",
+    1
+   ],
+   [
+    "GEN 31:33",
+    1
+   ],
+   [
+    "GEN 31:34",
+    1
+   ],
+   [
+    "GEN 33:1",
+    1
+   ],
+   [
+    "GEN 33:2",
+    1
+   ],
+   [
+    "GEN 33:7",
+    1
+   ],
+   [
+    "GEN 35:16",
+    1
+   ],
+   [
+    "GEN 35:19",
+    1
+   ],
+   [
+    "GEN 35:20",
+    1
+   ],
+   [
+    "GEN 35:24",
+    1
+   ],
+   [
+    "GEN 35:25",
+    1
+   ],
+   [
+    "GEN 46:19",
+    1
+   ],
+   [
+    "GEN 46:22",
+    1
+   ],
+   [
+    "GEN 46:25",
+    1
+   ],
+   [
+    "GEN 48:7",
+    1
+   ],
+   [
+    "RUT 4:11",
+    1
+   ],
+   [
+    "1SA 10:2",
+    1
+   ],
+   [
+    "JER 31:15",
+    1
+   ],
+   [
+    "MAT 2:18",
+    1
+   ]
+  ],
+  "Sarah": [
+   [
+    "GEN 17:15",
+    1
+   ],
+   [
+    "GEN 17:17",
+    1
+   ],
+   [
+    "GEN 17:19",
+    1
+   ],
+   [
+    "GEN 17:21",
+    1
+   ],
+   [
+    "GEN 18:6",
+    1
+   ],
+   [
+    "GEN 18:9",
+    1
+   ],
+   [
+    "GEN 18:10",
+    2
+   ],
+   [
+    "GEN 18:11",
+    2
+   ],
+   [
+    "GEN 18:12",
+    1
+   ],
+   [
+    "GEN 18:13",
+    1
+   ],
+   [
+    "GEN 18:14",
+    1
+   ],
+   [
+    "GEN 18:15",
+    1
+   ],
+   [
+    "GEN 20:2",
+    2
+   ],
+   [
+    "GEN 20:14",
+    1
+   ],
+   [
+    "GEN 20:16",
+    1
+   ],
+   [
+    "GEN 20:18",
+    1
+   ],
+   [
+    "GEN 21:1",
+    2
+   ],
+   [
+    "GEN 21:2",
+    1
+   ],
+   [
+    "GEN 21:3",
+    1
+   ],
+   [
+    "GEN 21:6",
+    1
+   ],
+   [
+    "GEN 21:7",
+    1
+   ],
+   [
+    "GEN 21:9",
+    1
+   ],
+   [
+    "GEN 21:12",
+    1
+   ],
+   [
+    "GEN 23:1",
+    2
+   ],
+   [
+    "GEN 23:2",
+    2
+   ],
+   [
+    "GEN 23:19",
+    1
+   ],
+   [
+    "GEN 24:36",
+    1
+   ],
+   [
+    "GEN 24:67",
+    1
+   ],
+   [
+    "GEN 25:10",
+    1
+   ],
+   [
+    "GEN 25:12",
+    1
+   ],
+   [
+    "GEN 49:31",
+    1
+   ],
+   [
+    "ISA 51:2",
+    1
+   ],
+   [
+    "ROM 4:19",
+    1
+   ],
+   [
+    "ROM 9:9",
+    1
+   ],
+   [
+    "HEB 11:11",
+    1
+   ],
+   [
+    "1PE 3:6",
+    1
+   ]
+  ],
+  "Leah": [
+   [
+    "GEN 29:16",
+    1
+   ],
+   [
+    "GEN 29:17",
+    1
+   ],
+   [
+    "GEN 29:23",
+    1
+   ],
+   [
+    "GEN 29:24",
+    1
+   ],
+   [
+    "GEN 29:25",
+    1
+   ],
+   [
+    "GEN 29:30",
+    1
+   ],
+   [
+    "GEN 29:31",
+    1
+   ],
+   [
+    "GEN 29:32",
+    1
+   ],
+   [
+    "GEN 30:9",
+    1
+   ],
+   [
+    "GEN 30:10",
+    1
+   ],
+   [
+    "GEN 30:11",
+    1
+   ],
+   [
+    "GEN 30:12",
+    1
+   ],
+   [
+    "GEN 30:13",
+    1
+   ],
+   [
+    "GEN 30:14",
+    2
+   ],
+   [
+    "GEN 30:15",
+    1
+   ],
+   [
+    "GEN 30:16",
+    1
+   ],
+   [
+    "GEN 30:17",
+    1
+   ],
+   [
+    "GEN 30:18",
+    1
+   ],
+   [
+    "GEN 30:19",
+    1
+   ],
+   [
+    "GEN 30:20",
+    1
+   ],
+   [
+    "GEN 31:4",
+    1
+   ],
+   [
+    "GEN 31:14",
+    1
+   ],
+   [
+    "GEN 31:33",
+    2
+   ],
+   [
+    "GEN 33:1",
+    1
+   ],
+   [
+    "GEN 33:2",
+    1
+   ],
+   [
+    "GEN 33:7",
+    1
+   ],
+   [
+    "GEN 34:1",
+    1
+   ],
+   [
+    "GEN 35:23",
+    1
+   ],
+   [
+    "GEN 35:26",
+    1
+   ],
+   [
+    "GEN 46:15",
+    1
+   ],
+   [
+    "GEN 46:18",
+    1
+   ],
+   [
+    "GEN 49:31",
+    1
+   ],
+   [
+    "RUT 4:11",
+    1
+   ]
+  ],
+  "Rebekah": [
+   [
+    "GEN 22:23",
+    1
+   ],
+   [
+    "GEN 24:15",
+    1
+   ],
+   [
+    "GEN 24:29",
+    1
+   ],
+   [
+    "GEN 24:30",
+    1
+   ],
+   [
+    "GEN 24:45",
+    1
+   ],
+   [
+    "GEN 24:51",
+    1
+   ],
+   [
+    "GEN 24:53",
+    1
+   ],
+   [
+    "GEN 24:58",
+    1
+   ],
+   [
+    "GEN 24:59",
+    1
+   ],
+   [
+    "GEN 24:60",
+    1
+   ],
+   [
+    "GEN 24:61",
+    2
+   ],
+   [
+    "GEN 24:64",
+    1
+   ],
+   [
+    "GEN 24:67",
+    1
+   ],
+   [
+    "GEN 25:20",
+    1
+   ],
+   [
+    "GEN 25:21",
+    1
+   ],
+   [
+    "GEN 25:28",
+    1
+   ],
+   [
+    "GEN 26:7",
+    1
+   ],
+   [
+    "GEN 26:8",
+    1
+   ],
+   [
+    "GEN 26:35",
+    1
+   ],
+   [
+    "GEN 27:5",
+    1
+   ],
+   [
+    "GEN 27:6",
+    1
+   ],
+   [
+    "GEN 27:11",
+    1
+   ],
+   [
+    "GEN 27:15",
+    1
+   ],
+   [
+    "GEN 27:42",
+    1
+   ],
+   [
+    "GEN 27:46",
+    1
+   ],
+   [
+    "GEN 28:5",
+    1
+   ],
+   [
+    "GEN 29:12",
+    1
+   ],
+   [
+    "GEN 35:8",
+    1
+   ],
+   [
+    "GEN 49:31",
+    1
+   ],
+   [
+    "ROM 9:10",
+    1
+   ]
+  ],
+  "Zeruiah": [
+   [
+    "1SA 26:6",
+    1
+   ],
+   [
+    "2SA 2:13",
+    1
+   ],
+   [
+    "2SA 2:18",
+    1
+   ],
+   [
+    "2SA 3:39",
+    1
+   ],
+   [
+    "2SA 8:16",
+    1
+   ],
+   [
+    "2SA 14:1",
+    1
+   ],
+   [
+    "2SA 16:9",
+    1
+   ],
+   [
+    "2SA 16:10",
+    1
+   ],
+   [
+    "2SA 17:25",
+    1
+   ],
+   [
+    "2SA 18:2",
+    1
+   ],
+   [
+    "2SA 19:21",
+    1
+   ],
+   [
+    "2SA 19:22",
+    1
+   ],
+   [
+    "2SA 21:17",
+    1
+   ],
+   [
+    "2SA 23:18",
+    1
+   ],
+   [
+    "2SA 23:37",
+    1
+   ],
+   [
+    "1KI 1:7",
+    1
+   ],
+   [
+    "1KI 2:5",
+    1
+   ],
+   [
+    "1KI 2:22",
+    1
+   ],
+   [
+    "1CH 2:16",
+    2
+   ],
+   [
+    "1CH 11:6",
+    1
+   ],
+   [
+    "1CH 11:39",
+    1
+   ],
+   [
+    "1CH 18:12",
+    1
+   ],
+   [
+    "1CH 18:15",
+    1
+   ],
+   [
+    "1CH 26:28",
+    1
+   ],
+   [
+    "1CH 27:24",
+    1
+   ]
+  ],
+  "Tamar": [
+   [
+    "GEN 38:6",
+    1
+   ],
+   [
+    "GEN 38:11",
+    2
+   ],
+   [
+    "GEN 38:13",
+    1
+   ],
+   [
+    "GEN 38:24",
+    1
+   ],
+   [
+    "RUT 4:12",
+    1
+   ],
+   [
+    "2SA 13:1",
+    1
+   ],
+   [
+    "2SA 13:2",
+    1
+   ],
+   [
+    "2SA 13:4",
+    1
+   ],
+   [
+    "2SA 13:5",
+    1
+   ],
+   [
+    "2SA 13:6",
+    1
+   ],
+   [
+    "2SA 13:7",
+    1
+   ],
+   [
+    "2SA 13:8",
+    1
+   ],
+   [
+    "2SA 13:10",
+    2
+   ],
+   [
+    "2SA 13:19",
+    1
+   ],
+   [
+    "2SA 13:20",
+    1
+   ],
+   [
+    "2SA 13:22",
+    1
+   ],
+   [
+    "2SA 13:32",
+    1
+   ],
+   [
+    "2SA 14:27",
+    1
+   ],
+   [
+    "1CH 2:4",
+    1
+   ],
+   [
+    "1CH 3:9",
+    1
+   ],
+   [
+    "MAT 1:3",
+    1
+   ]
+  ],
+  "Jezebel": [
+   [
+    "1KI 16:31",
+    1
+   ],
+   [
+    "1KI 18:4",
+    1
+   ],
+   [
+    "1KI 18:13",
+    1
+   ],
+   [
+    "1KI 18:19",
+    1
+   ],
+   [
+    "1KI 19:1",
+    1
+   ],
+   [
+    "1KI 19:2",
+    1
+   ],
+   [
+    "1KI 21:5",
+    1
+   ],
+   [
+    "1KI 21:7",
+    1
+   ],
+   [
+    "1KI 21:11",
+    1
+   ],
+   [
+    "1KI 21:14",
+    1
+   ],
+   [
+    "1KI 21:15",
+    2
+   ],
+   [
+    "1KI 21:23",
+    2
+   ],
+   [
+    "1KI 21:25",
+    1
+   ],
+   [
+    "2KI 9:7",
+    1
+   ],
+   [
+    "2KI 9:10",
+    1
+   ],
+   [
+    "2KI 9:22",
+    1
+   ],
+   [
+    "2KI 9:30",
+    1
+   ],
+   [
+    "2KI 9:36",
+    1
+   ],
+   [
+    "2KI 9:37",
+    2
+   ],
+   [
+    "REV 2:20",
+    1
+   ]
+  ],
+  "Naomi": [
+   [
+    "RUT 1:2",
+    1
+   ],
+   [
+    "RUT 1:3",
+    1
+   ],
+   [
+    "RUT 1:8",
+    1
+   ],
+   [
+    "RUT 1:11",
+    1
+   ],
+   [
+    "RUT 1:18",
+    1
+   ],
+   [
+    "RUT 1:19",
+    1
+   ],
+   [
+    "RUT 1:20",
+    1
+   ],
+   [
+    "RUT 1:21",
+    1
+   ],
+   [
+    "RUT 1:22",
+    1
+   ],
+   [
+    "RUT 2:1",
+    1
+   ],
+   [
+    "RUT 2:2",
+    1
+   ],
+   [
+    "RUT 2:6",
+    1
+   ],
+   [
+    "RUT 2:20",
+    2
+   ],
+   [
+    "RUT 2:22",
+    1
+   ],
+   [
+    "RUT 3:1",
+    1
+   ],
+   [
+    "RUT 4:3",
+    1
+   ],
+   [
+    "RUT 4:5",
+    1
+   ],
+   [
+    "RUT 4:9",
+    1
+   ],
+   [
+    "RUT 4:14",
+    1
+   ],
+   [
+    "RUT 4:16",
+    1
+   ],
+   [
+    "RUT 4:17",
+    1
+   ]
+  ],
+  "Sarai": [
+   [
+    "GEN 11:29",
+    1
+   ],
+   [
+    "GEN 11:30",
+    1
+   ],
+   [
+    "GEN 11:31",
+    1
+   ],
+   [
+    "GEN 12:5",
+    1
+   ],
+   [
+    "GEN 12:11",
+    1
+   ],
+   [
+    "GEN 12:17",
+    1
+   ],
+   [
+    "GEN 16:1",
+    1
+   ],
+   [
+    "GEN 16:2",
+    2
+   ],
+   [
+    "GEN 16:3",
+    1
+   ],
+   [
+    "GEN 16:5",
+    1
+   ],
+   [
+    "GEN 16:6",
+    2
+   ],
+   [
+    "GEN 16:8",
+    2
+   ],
+   [
+    "GEN 17:15",
+    2
+   ]
+  ],
+  "Michal": [
+   [
+    "1SA 14:49",
+    1
+   ],
+   [
+    "1SA 18:20",
+    1
+   ],
+   [
+    "1SA 18:27",
+    1
+   ],
+   [
+    "1SA 18:28",
+    1
+   ],
+   [
+    "1SA 19:11",
+    1
+   ],
+   [
+    "1SA 19:12",
+    1
+   ],
+   [
+    "1SA 19:13",
+    1
+   ],
+   [
+    "1SA 19:17",
+    2
+   ],
+   [
+    "1SA 25:44",
+    1
+   ],
+   [
+    "2SA 3:13",
+    1
+   ],
+   [
+    "2SA 3:14",
+    1
+   ],
+   [
+    "2SA 6:16",
+    1
+   ],
+   [
+    "2SA 6:20",
+    1
+   ],
+   [
+    "2SA 6:21",
+    1
+   ],
+   [
+    "2SA 6:23",
+    1
+   ],
+   [
+    "1CH 15:29",
+    1
+   ]
+  ]
+ }
+}
