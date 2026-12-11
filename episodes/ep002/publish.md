@@ -6,7 +6,7 @@
 | YouTube long-form "What Jesus Said About Worrying About Tomorrow" (regularVideo, Education, not for kids, AI-generated) | Sun 2026-12-13 4:00 PM | `6b159d3453f3e69d92d51d22` | `build/v1/longform_poll.mp4` |
 | YouTube Short 1 "You Lose a Month a Year to Worry #shorts" | Mon 2026-12-14 12:00 PM | `6b159d42d2f760b7338c42e6` | `build/v1/short1_poll.mp4` |
 | TikTok Short 1 (AI label on) | Mon 2026-12-14 7:00 PM | `6b159d471c3199c0f2b780c1` | same |
-| YouTube Short 2 "3 Things to Do When Worry Wakes You at 3 a.m. #shorts" | Wed 2026-12-16 12:00 PM | `6b159d490b3f568c37c48894` | `build/v1/short2_poll.mp4` |
+| YouTube Short 2 "3 Things to Do When Worry Wakes You at 3 a.m. #shorts" | Wed 2026-12-16 5:30 PM (moved from 12:00 PM on 2026-12-11 to avoid clashing with the race002 Short; owner: "Whatever you think is best") | `6b159d490b3f568c37c48894` | `build/v1/short2_poll.mp4` |
 | TikTok Short 2 (AI label on) | Wed 2026-12-16 7:00 PM | `6b159d4d53f3e69d92d52fe1` | same |
 
 All five posts are `scheduled` in Buffer. Buffer reads the lengths as 361.833 s, 36.9 s and 45.2 s, which match the files. The files are hosted in R2 at `bible-lived-publish/<prefix>/ep002_*`. Each hosted file's SHA256 matches its master (`75b32ab5…`, `161b1c3b…`, `32732011…`).
