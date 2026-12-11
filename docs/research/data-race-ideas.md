@@ -16,7 +16,11 @@ The owner shared an example (a sports "all-time leaders" race, about 8 minutes) 
 - No invented trivia; every narrated fact traces to the text or the data.
 - Hooks must be true for the exact count shown (e.g. "named" ≠ "referred to").
 
-## Weekly rhythm (proposal)
+## Weekly rhythm (owner, 2026-12-11)
+
+Owner: "I'd like to post one of these shorts twice per week." Race Shorts post **Sundays and Wednesdays**, on top of the daily story/verse Shorts. race001 posts Sun Dec 13. Each new race is sent to the owner for review before it is scheduled. Next in production: race002, women named most (A2).
+
+## Weekly rhythm (earlier proposal)
 
 | Slot | What | Length | Source |
 |---|---|---|---|
