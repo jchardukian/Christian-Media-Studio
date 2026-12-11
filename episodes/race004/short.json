@@ -1,36 +1,168 @@
 {
  "episode": "race004-short",
- "working_title": "After Jesus, Who's Named Most in the New Testament?",
- "race_start": "MAT 2:1",
- "opening_note": "Chart (the counts after Matthew 1) and David's spotlight on screen from frame 0; Herod pops in and races to first place on 'named' (Matt 2:16, about 1.2 s) while the opening question is spoken. Every value on screen is a real cumulative count at a real verse (verse-level table). Jesus (979) is left out of the race and the footnote says so.",
+ "working_title": "Which Continent Has the Most Christians? (1900 to 2050)",
+ "race_start": "1900",
+ "opening_note": "Chart and Europe's spotlight on screen from frame 0 (1900); the bars race to 1970 while the opening question is spoken, so Latin America passes Northern America and Africa passes Asia within about 2 s. Rows are only the source's years (1900, 1970, 2000, 2020, 2025 estimate, 2050 projection); movement between rows is animation.",
  "beats": [
-  {"id": "s1", "scene": "rhook", "kind": "commentary",
-   "text": "After Jesus, who's named most in the New Testament? Thirteen of its letters start with Paul's name.",
-   "sync": [["Jesus,", "MAT 2:13"], ["named", "pass:Herod>David"], ["Testament?", "MAT 4:1"], ["letters", "MAT 8:1"]]},
-  {"id": "s2", "scene": "rgospel", "kind": "commentary",
-   "text": "But in the Gospels, John takes first place. That's every John: the Baptist, the apostle and more.",
-   "sync": [["Gospels,", "MAT 10:1"], ["first", "pass:John>Herod"], ["place.", "MAT 21:1"], ["every", "MAR 1:1"], ["apostle", "LUK 9:1"], ["more.", "JOH 1:1"]]},
-  {"id": "s3", "scene": "rgospel", "kind": "commentary",
-   "text": "Peter is right behind. At Acts 5, where the sick wait for his shadow, he takes first place.",
-   "sync": [["Peter", "JOH 13:1"], ["behind.", "end:JOH"], ["Acts", "ACT 5:1"], ["first", "pass:Peter>John"], ["place.", "ACT 9:1"]]},
-  {"id": "s4", "scene": "rletters", "kind": "commentary",
-   "text": "Then Paul appears, in Acts 13, and climbs past everyone, except Peter.",
-   "sync": [["Paul", "ACT 13:9"], ["climbs", "ACT 19:1"], ["everyone,", "pass:Paul>John"], ["Peter.", "end:ACT"]]},
-  {"id": "s5", "scene": "rletters", "kind": "commentary",
-   "text": "His letters close the gap. In Philemon, he signs with his own hand, and draws level. 160 each.",
-   "sync": [["letters", "ROM 1:1"], ["gap.", "2TI 1:1"], ["Philemon,", "PHM 1:1"], ["hand,", "PHM 1:19"], ["level.", "PHM 1:20"]],
-   "highlight": [["160", "Peter"], ["160", "Paul"]]},
-  {"id": "s6", "scene": "rletters", "kind": "commentary",
-   "text": "Then come two letters that open with Peter's name, and he pulls ahead again.",
-   "sync": [["Then", "HEB 1:1"], ["letters", "1PE 1:1"], ["Peter's", "pass:Peter>Paul"], ["again.", "2PE 1:12"]]},
-  {"id": "s7", "scene": "rend", "kind": "commentary",
-   "text": "And the last time Paul is named? Peter calls him our beloved brother Paul.",
-   "sync": [["named?", "2PE 3:15"], ["Paul.", "2PE 3:16"]],
-   "cards": [{"text": "our beloved brother Paul", "ref": "2PE 3:15"}]},
-  {"id": "s8", "scene": "rend", "kind": "commentary",
-   "text": "Final count: Peter, 162. Paul, 161. Peter wins by one.",
-   "sync": [["count:", "end"]],
-   "highlight": [["Peter,", "Peter"], ["Paul,", "Paul"]]},
-  {"id": "s9", "scene": "rend", "kind": "commentary", "text": "Follow for more.", "endcard": true}
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Which continent has the most Christians? It isn't Europe anymore.",
+   "sync": [
+    [
+     "continent",
+     "1900"
+    ],
+    [
+     "Christians?",
+     "1970"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "By 1970, Latin America is second, and Africa has passed Asia.",
+   "highlight": [
+    [
+     "Latin",
+     "Latin America"
+    ],
+    [
+     "Africa",
+     "Africa"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "In 2000, Europe still leads, with about 560 million. But Latin America and Africa are closing in.",
+   "sync": [
+    [
+     "In",
+     "1970"
+    ],
+    [
+     "Europe",
+     "2000"
+    ]
+   ],
+   "highlight": [
+    [
+     "Latin",
+     "Latin America"
+    ],
+    [
+     "Africa",
+     "Africa"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Then, in just twenty years, everything changes.",
+   "sync": [
+    [
+     "just",
+     "2000"
+    ],
+    [
+     "changes.",
+     "2020"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Latin America passed Europe in 2014. Then, in 2018, Africa passed Latin America.",
+   "highlight": [
+    [
+     "America",
+     "Latin America"
+    ],
+    [
+     "Africa",
+     "Africa"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Today, Africa has about 754 million Christians. Europe has 552 million, and it's shrinking.",
+   "sync": [
+    [
+     "Today,",
+     "2020"
+    ],
+    [
+     "Christians.",
+     "2025"
+    ]
+   ],
+   "highlight": [
+    [
+     "Europe",
+     "Europe"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "By 2050, Africa is projected to have almost 1.3 billion, and Asia to pass Europe.",
+   "sync": [
+    [
+     "By",
+     "2025"
+    ],
+    [
+     "billion,",
+     "2050"
+    ]
+   ],
+   "highlight": [
+    [
+     "Asia",
+     "Asia"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "In 1900, Africa had fewer than 10 million.",
+   "highlight": [
+    [
+     "Africa",
+     "Africa"
+    ]
+   ],
+   "cards": [
+    {
+     "word": "In",
+     "text": "Africa, 1900: 9.6 million Christians. Africa, 2025: about 754 million.",
+     "ref": "WORLD CHRISTIAN DATABASE · ESTIMATES"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Follow for more.",
+   "endcard": true
+  }
  ]
 }

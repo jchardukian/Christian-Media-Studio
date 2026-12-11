@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""race004: count people's names in the New Testament of the World English Bible (27 books), Matthew -> Revelation,
+"""race005: count people's names in the New Testament of the World English Bible (27 books), Matthew -> Revelation,
 verse by verse in canonical order, leaving out the name "Jesus" (he would win by far: 979).
 
 Same rules and text as tools/race/count_names.py (race001), reused from it: whole words, case-sensitive,
@@ -17,7 +17,7 @@ docs/research/race-nt-names-method.md). A name used once can never reach the top
 race starts on screen at the end of Matthew 1, when the 10th place already has 2.
 
 Writes
-  data/bible/race_ntnames_by_verse.csv   the race004 renderer input: one row per verse where a shown name's count changes,
+  data/bible/race_ntnames_by_verse.csv   the race005 renderer input: one row per verse where a shown name's count changes,
                                          plus the last verse of every chapter; only names that are ever in the top 11
                                          after Matthew 1 (book_index = NT book number, Matthew = 1)
   data/bible/race_ntnames_by_book.csv    cumulative counts for every candidate at the end of each of the 27 books

@@ -68,6 +68,13 @@ def main():
     check("1 John 4:8 says 'God is love.'", "God is love." in text["1JO 4:8"])
     check("final: love 278, faith 247, hope 86", run == {"Love": 278, "Faith": 247, "Hope": 86})
     check("Hebrews 6:19 says hope is 'an anchor of the soul'", "hope we have as an anchor of the soul" in text["HEB 6:19"])
+    # pinned comment facts: John says "believe" instead; the derived words, if counted, would not change the order
+    bel = sum(1 for r, t in text.items() if r.startswith("JOH ") for tok in tokens(t) if tok.lower() in {"believe", "believes", "believed", "believing"})
+    check(f"John's Gospel: believe / believes / believed / believing = {bel} (pinned comment says 100)", bel == 100)
+    der = {"Love": {"beloved", "lover", "lovers", "lovely"}, "Faith": {"faithful", "faithfulness", "faithless", "unfaithful"}}
+    dc = {k: sum(1 for t in text.values() for tok in tokens(t) if re.sub(r"[’']s$", "", tok.lower()) in v) for k, v in der.items()}
+    check(f"derived words: beloved etc. {dc['Love']}, faithful etc. {dc['Faith']}; with them love {278 + dc['Love']} still beats faith {247 + dc['Faith']}",
+          (dc["Love"], dc["Faith"]) == (74, 58) and 278 + dc["Love"] > 247 + dc["Faith"])
     print("PASS" if ok else "FAIL"); raise SystemExit(0 if ok else 1)
 
 

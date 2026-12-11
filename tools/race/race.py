@@ -21,7 +21,7 @@ Motion (unchanged from v1): keyframed step position, Gaussian-eased; values inte
 critically damped spring; the axis scale lags the leader smoothly.
 
 Config keys: csv, meta_cols, label_col, sublabel_col, group_col, segment_col; w, h, fps, duration, timeline, top_n;
-pos_smooth, swap_time, scale_tau, min_scale, tie_order; entities {name: {color, label, subtitle, emblem}}; portraits_dir
+pos_smooth, swap_time, scale_tau, min_scale, tie_order, row_label ("nearest"), hero_follow_highlights; entities {name: {color, label, subtitle, emblem}}; portraits_dir
 (a folder or a list of folders); panel.strip_labels / panel.strip_split = 0 (no testament divider);
 sections [[first_segment, title], ...]; backdrops [[first_segment, image_path], ...]; layout {...}; hero {...};
 header {...}; panel {...}; hook {...}; captions {...}; cards [...]; highlights [...]; extend {...}; endcard {...};
@@ -227,8 +227,8 @@ def _silhouette(D, cx, top, s, beard=True):
 def emblem(kind, name, d, accent):
     """Code-drawn images for bars that should not show a face (opt-in per entity: entities[name].emblem).
     heart / cross / anchor: a polished-gold symbol on a jewel ground in the bar's colour (race003: love, faith, hope).
-    man: an ivory relief of a man in a head cloth, initial on a gold plate (race004: a person with no portrait yet).
-    group: three such figures, for a bar that groups several people under one name ("every John"; race004);
+    man: an ivory relief of a man in a head cloth, initial on a gold plate (race005: a person with no portrait yet).
+    group: three such figures, for a bar that groups several people under one name ("every John"; race005);
     group_w: the same with veiled women ("every Mary").
     woman: the race002 cameo."""
     if kind == "woman": return cameo(name, d, accent)
@@ -261,7 +261,7 @@ def emblem(kind, name, d, accent):
     elif kind in ("man", "group", "group_w"):
         ivory = np.clip(np.array([232, 218, 196], float) * np.clip(1.0 - 0.28 * np.sqrt(((xx - D * 0.38) / D) ** 2 + ((yy - D * 0.25) / D) ** 2), 0, 1)[..., None], 0, 255)
         ivory = Image.fromarray(ivory.astype(np.uint8), "RGB")
-        fem = kind == "group_w"   # race004: a bar grouping several women ("every Mary"): veiled figures, no beard or cord
+        fem = kind == "group_w"   # race005: a bar grouping several women ("every Mary"): veiled figures, no beard or cord
         figs = [(D * 0.5, D * 0.20, 0.80, 1.0)] if kind == "man" else \
                [(D * 0.29, D * 0.27, 0.62, 0.78), (D * 0.71, D * 0.27, 0.62, 0.78), (D * 0.5, D * 0.21, 0.76, 1.0)]
         for cx, top, s, tone in figs:
@@ -393,6 +393,15 @@ class Race:
             if self.leader[f] >= 0: break
             self.leader[f] = first
         self.lead_changes = [f for f in range(1, self.N) if self.leader[f] != self.leader[f - 1] and self.leader[f] >= 0]
+        # the spotlight entity: the leader, or (opt-in cfg hero_follow_highlights, race004) the latest highlighted row while it is highlighted
+        self.hero = self.leader.copy()
+        if cfg.get("hero_follow_highlights"):
+            tt = np.arange(self.N) / self.fps; best = np.full(self.N, -1.0)
+            for h in cfg.get("highlights", []):
+                if h["entity"] not in self.ents: continue
+                m = (tt >= h["t0"]) & (tt < h["t1"]) & (h["t0"] > best)
+                self.hero[m] = self.ents.index(h["entity"]); best[m] = h["t0"]
+        self.hero_changes = [f for f in range(1, self.N) if self.hero[f] != self.hero[f - 1] and self.hero[f] >= 0]
         # camera breathing where the chart barely moves
         Lb = cfg["layout"]; br = cfg.get("breathe"); self.zb = np.ones(self.N)
         if br:
@@ -404,6 +413,8 @@ class Race:
             ph = np.arange(self.N) / self.fps * 2 * np.pi / br.get("period", 7.0)
             self.zb = 1 + br.get("amount", 0.02) * g * (0.55 - 0.45 * np.cos(ph))
         self.row_at = np.clip(np.ceil(self.pos - 1e-9).astype(int), 1, len(rows) - 1)
+        if cfg.get("row_label") == "nearest":   # opt-in (race004): year data; the label names the nearest source year, not the next one
+            self.row_at = np.clip(np.round(self.pos).astype(int), 1, len(rows) - 1)
         self.lab_change = np.zeros(self.N, int); self.lab_prev = [""] * self.N
         last, lf, prev = None, 0, ""
         for f in range(self.N):
@@ -420,6 +431,11 @@ class Race:
         self.words = json.load(open(words)) if words else []
         self.cap_groups = self._groups([w for w in self.words if not w.get("hide")]) if self.words else []
         if sprites: self._build_sprites()
+
+    def fmtv(self, v):
+        """value label; opt-in cfg value_decimals_below = X (race004): one decimal for values under X (e.g. 9.6 million)"""
+        x = self.cfg.get("value_decimals_below")
+        return f"{v:,.1f}" if x and round(v, 1) < x else fmt(v)
 
     # ------------------------------------------------------------ assets
     def spec(self, e):
@@ -466,7 +482,7 @@ class Race:
         n = cfg.get("particles", 70)
         self.parts = [(rng.uniform(0, 1), rng.uniform(0, 1), rng.uniform(-0.004, 0.004), -rng.uniform(0.004, 0.016),
                        rng.uniform(1.2, 3.6), rng.uniform(0, 6.28), rng.uniform(0.25, 0.8)) for _ in range(n)]
-        pd = cfg.get("portraits_dir")   # a folder, or (race004) a list of folders searched in order
+        pd = cfg.get("portraits_dir")   # a folder, or (race005) a list of folders searched in order
         pdir = [ROOT / x for x in pd] if isinstance(pd, list) else (ROOT / pd if pd else None)
         self.has_face = {}; self.faces = {}
         for e in self.ents:
@@ -577,14 +593,15 @@ class Race:
         if not Hc: return
         hk = self.cfg.get("hook"); hk = hk if hk and hk.get("card", True) else None; vis = 1.0 if not hk else ramp(t, hk["t1"] + 0.1, hk["t1"] + 0.6)
         ec = self.cfg.get("endcard")
-        if vis <= 0 or self.leader[f] < 0: return
-        lc = max([c for c in self.lead_changes if c <= f] or [0])
+        if vis <= 0 or self.hero[f] < 0: return
+        lc = max([c for c in self.hero_changes if c <= f] or [0])
         k = ramp(f - lc, 0, 0.75 * self.fps) if lc else 1.0           # transition progress
-        e_new = self.ents[self.leader[f]]; e_old = self.ents[self.leader[lc - 1]] if lc and self.leader[lc - 1] >= 0 else None
+        e_new = self.ents[self.hero[f]]; e_old = self.ents[self.hero[lc - 1]] if lc and self.hero[lc - 1] >= 0 else None
+        is_lead = not lc or lc in self.lead_changes and self.hero[lc] == self.leader[lc]   # ribbon only for a real new leader
         cx, cy, D = Hc["x"], Hc["y"], self.hero_D
         since = (f - lc) / self.fps if lc else t
         # glow behind the portrait (pulses on a lead change)
-        pulse = 1 + 0.9 * math.exp(-since * 2.2) if lc else 1
+        pulse = 1 + 0.9 * math.exp(-since * 2.2) if lc and is_lead else 1
         gl = self.hero_glow
         if pulse != 1:
             gl = gl.copy(); gl.putalpha(gl.getchannel("A").point(lambda p: min(255, int(p * pulse))))
@@ -623,7 +640,7 @@ class Race:
             im.paste(fl, (S(cx + Hc["size"] * 0.33) - fl.width // 2, S(cy - Hc["size"] * 0.33) - fl.height // 2), fl)
         # ribbon: NEW LEADER (or LEADER for the first) for ~2 s
         rs = (f - max(lc, int(((hk or {}).get("t1", -0.4) + 0.4) * self.fps))) / self.fps   # ribbon clock starts after the hook
-        if 0 <= rs < 2.2 and vis > 0.5:
+        if 0 <= rs < 2.2 and vis > 0.5 and is_lead:
             ra = ease_back(ramp(rs, 0.1, 0.5)) * (1 - ramp(rs, 1.8, 2.2))
             if ra > 0.01:
                 txt = "NEW LEADER" if lc and e_old else "LEADER"
@@ -645,7 +662,7 @@ class Race:
         if sub:
             self.text(d, (Hc["sub_xy"][0], Hc["sub_xy"][1] + dy), sub.upper(), font("nunito", Hc.get("sub_size", 24), 900), rgb(GOLD, int(235 * ta)), anchor=Hc.get("anchor", "ls"), spacing=4, shadow=2)
         if vis > 0.05 and self.card_up(t) < 0.5:
-            val = fmt(self.V[f, self.leader[f]])
+            val = self.fmtv(self.V[f, self.hero[f]])
             nx, ny = Hc["num_xy"]; fo = font("fraunces", Hc["num_size"], 900)
             if vis > 0.999: gradient_text(im, (S(nx), S(ny)), val, fo, "#fff1c8", "#e0a838", anchor=Hc.get("anchor", "ls"))
             else:
@@ -747,7 +764,9 @@ class Race:
             if fade > 0.02:
                 for yy in range(int(y0 - 10), int(y0 + topn * pitch - 10), 8):  # dotted
                     d.line([(S(x), S(yy)), (S(x), S(yy + 3))], fill=rgb(CREAM, int(40 * fade)), width=S(1.2))
-                self.text(d, (x, y0 - 22), fmt(val), gf, rgb(CREAM, int(120 * fade)), anchor="ms")
+                dom = lo if u < 0.5 else hi   # opt-in tick_labels_dominant (race004): label only the multiples of the dominant step
+                lw = fade if not L.get("tick_labels_dominant") else (fade / max(w, 1e-6) if abs(val / dom - round(val / dom)) < 1e-9 else 0)
+                if lw > 0.02: self.text(d, (x, y0 - 22), fmt(val), gf, rgb(CREAM, int(120 * lw)), anchor="ms")
         # rank numerals
         rf = font("fraunces", L.get("rank_size", 26), 700)
         for r in range(topn):
@@ -819,9 +838,9 @@ class Race:
                 self.text(d, (x0 + 16, ty), label, nf, (255, 255, 255, At), anchor="ls", shadow=2)
             else:
                 self.text(d, (vx, ty), label, nf, rgb(CREAM, At), anchor="ls", shadow=2); vx += nw + 12
-            self.text(d, (vx, ty + 1), fmt(V[ei]), vf, rgb(GOLD if (h > 0 or ei == leader) else CREAM, At), anchor="ls", shadow=2)
+            self.text(d, (vx, ty + 1), self.fmtv(V[ei]), vf, rgb(GOLD if (h > 0 or ei == leader) else CREAM, At), anchor="ls", shadow=2)
             if ext_len > 0 and self.ext.get("note"):
-                self.text(d, (vx + vf.getlength(fmt(V[ei])) / SS + 10, ty), self.ext["note"], font("nunito", L.get("name_size", 24) * 0.75, 900),
+                self.text(d, (vx + vf.getlength(self.fmtv(V[ei])) / SS + 10, ty), self.ext["note"], font("nunito", L.get("name_size", 24) * 0.75, 900),
                           rgb(GOLD, int(A * self.ext_k[f])), anchor="ls", shadow=2)
 
     # ------------------------------------------------------------ overlays
@@ -829,8 +848,9 @@ class Race:
         for c in self.cfg.get("cards", []):
             a = ramp(t, c["t0"], c["t0"] + 0.35) * (1 - ramp(t, c["t1"], c["t1"] + 0.35))
             if a <= 0: continue
-            cx, cy, cw = c["xy"][0], c["xy"][1], c["w"]; fs = c.get("size", 34); qf = font("garamond_i", fs, 500)
-            words, lines, cur = ("“" + c["text"] + "”").split(), [], ""
+            cx, cy, cw = c["xy"][0], c["xy"][1], c["w"]; fs = c.get("size", 34); quote = c.get("quote", True)   # opt-in quote: false (race004) = a fact card, upright, no quote marks
+            qf = font("garamond_i", fs, 500) if quote else font("fraunces", fs, 700)
+            words, lines, cur = (("“" + c["text"] + "”") if quote else c["text"]).split(), [], ""
             for w in words:
                 tr = (cur + " " + w).strip()
                 if qf.getlength(tr) / SS > cw - 60 and cur: lines.append(cur); cur = w
