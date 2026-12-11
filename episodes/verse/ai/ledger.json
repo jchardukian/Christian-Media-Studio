@@ -1,7 +1,7 @@
 {
  "cap": 33.88,
- "total": 33.8,
- "reserved": 0.08,
+ "total": 33.88,
+ "reserved": 0.0,
  "items": [
   {
    "kind": "image",
@@ -2507,6 +2507,16 @@
    "refs": [],
    "cost": 0.08,
    "time": "2026-12-11T02:54:47Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Iscah.png",
+   "tag": "race002_Iscah",
+   "request_id": "01a26306-9a87-7293-8458-18091fc8d6fb",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T02:55:23Z"
   }
  ],
  "cap_note": "Informational; fal.py CAP is the guard. race002 portraits: owner approved under $1 (2026-12-11); cap = 32.92 + 0.96."
