@@ -1,7 +1,7 @@
 {
- "cap": 33.86,
- "total": 30.84,
- "reserved": 0.32,
+ "cap": 32.92,
+ "total": 32.92,
+ "reserved": 0.0,
  "items": [
   {
    "kind": "image",
@@ -2135,7 +2135,269 @@
    ],
    "cost": 0.08,
    "time": "2026-12-11T01:18:22Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "KingDavid.png",
+   "tag": "race001_KingDavid",
+   "request_id": "01a262ae-1646-77f3-bdd3-26f79e4f7b73",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Paul.png",
+   "tag": "race001_Paul",
+   "request_id": "01a262ae-1697-7db3-aebc-7ebd648c52bf",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Joseph.png",
+   "tag": "race001_Joseph",
+   "request_id": "01a262ae-16b5-7dd1-85a9-bf204cc7fa8c",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Peter.png",
+   "tag": "race001_Peter",
+   "request_id": "01a262ae-16c9-70a0-b435-70db014b5752",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Isaac.png",
+   "tag": "race001_Isaac",
+   "request_id": "01a262ae-56b0-7bc2-99d2-85dcdc02f887",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:58Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Solomon.png",
+   "tag": "race001_Solomon",
+   "request_id": "01a262ae-565d-78b2-8e39-465bb658e584",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:59Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Sarah.png",
+   "tag": "race001_Sarah",
+   "request_id": "01a262ae-5905-75d0-9730-2905f6586327",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:18:59Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Samuel.png",
+   "tag": "race001_Samuel",
+   "request_id": "01a262ae-589a-7fd3-a2f0-d6da94d8aa92",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:00Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Esau.png",
+   "tag": "race001_Esau",
+   "request_id": "01a262ae-970b-7341-a04d-4a27b5bd5a59",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:15Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Laban.png",
+   "tag": "race001_Laban",
+   "request_id": "01a262ae-99f5-7583-8f57-e7696fc5f6c9",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:16Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Lot.png",
+   "tag": "race001_Lot",
+   "request_id": "01a262ae-99f4-72d2-ad70-bc4375fc5df3",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:16Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Rebekah.png",
+   "tag": "race001_Rebekah",
+   "request_id": "01a262ae-9e32-7ea0-8ef6-4e529f4584ea",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:17Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Rachel.png",
+   "tag": "race001_Rachel",
+   "request_id": "01a262ae-d7d0-76d2-ad72-3dca627f44be",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:32Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Eve.png",
+   "tag": "race001_Eve",
+   "request_id": "01a262ae-da99-7d73-9a76-314eca752a57",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:32Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Abel.png",
+   "tag": "race001_Abel",
+   "request_id": "01a262ae-dbc4-7dd1-8c13-5d033ff29c72",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:33Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Seth.png",
+   "tag": "race001_Seth",
+   "request_id": "01a262ae-dec3-7a92-a4a8-794e6dea3883",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:33Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Enoch.png",
+   "tag": "race001_Enoch",
+   "request_id": "01a262af-1908-7d80-b4b7-7e2c6d101e32",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Balaam.png",
+   "tag": "race001_Balaam",
+   "request_id": "01a262af-1ab4-7842-8848-68c02323f831",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:48Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Joab.png",
+   "tag": "race001_Joab",
+   "request_id": "01a262af-1d39-7132-98ec-b21e3892fc86",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Absalom.png",
+   "tag": "race001_Absalom",
+   "request_id": "01a262af-1faf-7cd1-a825-e50c0240c7bd",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:50Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Jeremiah.png",
+   "tag": "race001_Jeremiah",
+   "request_id": "01a262af-5948-7510-8691-756faf7bacfa",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:57Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Eleazar.png",
+   "tag": "race001_Eleazar",
+   "request_id": "01a262af-5acb-7640-9fee-1a6a816c3ea3",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:57Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Leah.png",
+   "tag": "race001_Leah",
+   "request_id": "01a262af-5e60-7270-bfc9-d1626901e478",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:19:58Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Hezekiah.png",
+   "tag": "race001_Hezekiah",
+   "request_id": "01a262af-6073-7210-8d14-b23af59e460d",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:20:06Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Jonathan.png",
+   "tag": "race001_Jonathan",
+   "request_id": "01a262af-7c1c-7691-8082-06731fda3b16",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-11T01:20:13Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "Sarai.png",
+   "tag": "race001_Sarai",
+   "request_id": "01a262af-d1ac-76c2-bad4-15f3da279466",
+   "refs": [
+    "Sarah.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-11T01:20:36Z"
   }
  ],
- "cap_note": "Informational; fal.py CAP is the guard. Raised by $3.50 on 2026-12-11 for race001 portraits (owner: \"I'm fine with the $3.50 spend\")."
+ "cap_note": "Informational; fal.py CAP is the guard. race001 portraits used $2.56 of the $3.50 approved on 2026-12-11; CAP set to the spend total 32.92."
 }
