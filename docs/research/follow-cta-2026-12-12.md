@@ -72,4 +72,25 @@ Cost: $0. Narration is local Kokoro (bm_george, the same settings each Short alr
 - **Review copies:** `deliverables/review/videos/<name>_review.mp4`.
   - Five are byte copies.
   - verse_v013 is re-encoded at crf 20 to stay under 50 MB, because the master is 51.2 MB.
-- **Not done here:** Buffer posts were not touched. The owner swaps the posts to the `_c4` URLs.
+- **Buffer:** the CTA build did not touch Buffer; the swap is recorded below.
+
+## Buffer swap (2026-12-12)
+
+All 12 scheduled posts now point at the `_c4` files. Each `edit_post` changed only the video asset. Every read-back showed status `scheduled`, the `_c4` source, the new duration and the original `dueAt` (CT):
+
+| Video | YouTube post | TikTok post | When (unchanged) |
+|---|---|---|---|
+| race002 | 6b1b698d8c76380bdda88291 | 6b1b69988c76380bdda88b13 | Dec 16, YT 12 PM / TT 4 PM |
+| race003 | 6b1bfb5d36ed94699250e9eb | 6b1bfb67eadb57b0699af487 | Dec 20, YT 3 PM / TT 4 PM |
+| race004 | 6b1bfb6b36ed94699250f1ac | 6b1bfb6ebe08e139d32e0e3a | Dec 23, YT 12 PM / TT 1 PM |
+| v012 | 6b1aadad10743a008f03e1cc | 6b1aadafc25757311ffd3246 | Dec 26 |
+| v014 | 6b1aadb3619aa8b764fe1c0e | 6b1aadb6c25757311ffd3665 | Dec 28 |
+| v013 | 6b1aadb959c3064330a597f6 | 6b1aadbd619aa8b764fe2426 | Dec 30 |
+
+**Hosting cleanup.** The old and `_c3` files stay in R2. The post check-ins were updated to delete the `_c4` files after posting, along with the older files:
+
+| Check-in | Files |
+|---|---|
+| Dec 20 | race002 |
+| Dec 31 | v011–v014; v011 has `_c3` only |
+| Jan 5 | race003, race004 |
