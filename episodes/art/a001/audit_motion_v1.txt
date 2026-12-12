@@ -1,0 +1,23 @@
+== a001: 46.28 s, 18 shots, 10 callouts, 2 parallax layers
+      0.00-  2.83 2.83 s  move  HOOK: the son's shaved head, his face turned away
+      2.83-  4.50 1.67 s  move  the father's face
+      4.50-  8.04 3.54 s  move  the whole painting, credit plate
+      8.04- 10.34 2.30 s  move  the son kneels, back to us
+     10.34- 12.00 1.66 s  move  shaved head, then down to the torn clothes
+     12.00- 13.40 1.40 s  move  one sandal off
+     13.40- 16.94 3.54 s  move  his face pressed into the father's chest, half in shadow
+     16.94- 19.26 2.32 s  move  pull back into the room
+     19.26- 22.50 3.24 s  move  the old man's eyes: blinded by tears
+     22.50- 25.02 2.52 s  move  the hands
+     25.02- 28.00 2.98 s  move  pan from one hand to the other
+     28.00- 31.29 3.29 s  move  Luke 15:20 THE VERSE card (dimmed)
+     31.29- 33.94 2.65 s  move  under the card: the embrace
+     33.94- 36.72 2.78 s  move  under the card: tilt down the son to his feet
+     36.72- 39.42 2.70 s  move  the moment after the running
+     39.42- 40.64 1.22 s  move  the hidden face again
+     40.64- 43.10 2.46 s  move  ONE READING: pull back from the son to the group
+     43.10- 46.28 3.18 s  move  under the end card
+  camera speed (px/frame): min 0.38, median 2.17; still frames (< 0.25): 0; longest still run 0.00 s; still frames in the first 10 s: 0
+  built track: 1388 frames (46.27 s); frame-to-frame change min 0.28, median 0.78; frozen runs >= 0.3 s: 0
+  violations: 0
+VIOLATIONS 0

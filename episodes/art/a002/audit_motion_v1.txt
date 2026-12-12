@@ -1,0 +1,25 @@
+== a002: 47.77 s, 20 shots, 8 callouts, 2 parallax layers
+      0.00-  2.83 2.83 s  move  HOOK: the woman's upturned face, hair like the sun
+      2.83-  4.96 2.13 s  move  'a dragon in it': the dragon's crowned, horned head
+      4.96-  6.82 1.86 s  move  12:1 clothed with the sun: hair glow
+      6.82-  8.60 1.78 s  move  12:1 the moon under her feet: crescent ring
+      8.60- 10.98 2.38 s  move  12:4 the dragon stood before the woman: both, arrow
+     10.98- 13.60 2.62 s  move  12:4 the tail coils
+     13.60- 15.50 1.90 s  move  'devour her child': pan across the dragon's heads
+     15.50- 18.02 2.52 s  move  12:5 THE VERSE card: the whole watercolour (dimmed)
+     18.02- 21.43 3.41 s  move  12:5 under the card: raised hand to her face
+     21.43- 24.47 3.04 s  move  interpretation: her upturned face; INTERPRETATION tag
+     24.47- 26.06 1.59 s  move  'That's an interpretation': her open right hand
+     26.06- 27.90 1.84 s  move  rod of iron / Psalm 2: sweep across the dragon's wings
+     27.90- 30.94 3.04 s  move  Ps 2:9 label: the dragon's foot and hand
+     30.94- 34.12 3.18 s  move  Blake, c. 1805: the full watercolour, credit plate
+     34.12- 35.38 1.26 s  move  the sun in her hair
+     35.38- 36.78 1.40 s  move  the moon under her feet
+     36.78- 40.59 3.81 s  move  her wings (Rev 12:14)
+     40.59- 42.48 1.89 s  move  'caught up to God': tilt up
+     42.48- 44.58 2.10 s  move  'the dragon is thrown down': push and turn
+     44.58- 47.77 3.19 s  move  under the end card
+  camera speed (px/frame): min 0.20, median 3.67; still frames (< 0.25): 3; longest still run 0.10 s; still frames in the first 10 s: 0
+  built track: 1433 frames (47.77 s); frame-to-frame change min 0.28, median 1.00; frozen runs >= 0.3 s: 0
+  violations: 0
+VIOLATIONS 0
