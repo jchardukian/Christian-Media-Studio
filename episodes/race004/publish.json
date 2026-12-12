@@ -1,0 +1,55 @@
+{
+  "status": "SCHEDULED",
+  "youtube_short": {
+    "file": "deliverables/review/videos/race004_short_v2.mp4",
+    "title_question": "Which Continent Has the Most Christians? #shorts",
+    "title_statement": "Europe Isn't the Most Christian Continent Anymore #shorts",
+    "title_note": "Both are true by the source: Africa has led since 2018 (CSGC / World Christian Database, 2025 table: Africa 754 million vs Latin America 620 million vs Europe 552 million, 2025 estimates). The question title matches the video's opening line.",
+    "description": "Which continent has the most Christians? Not Europe anymore. Europe led in 1900 with about 381 million, when Africa had fewer than 10 million. Latin America passed Europe in 2014, and Africa passed Latin America in 2018. Today (2025 estimate): Africa about 754 million · Latin America 620 million · Europe 552 million · Asia 417 million · Northern America 272 million · Oceania 30 million. By 2050 Africa is projected to have almost 1.3 billion, and Asia to pass Europe.\n\nSource: Center for the Study of Global Christianity, \"Status of Global Christianity, 2025, in the Context of 1900–2050\" (Gordon-Conwell Theological Seminary), from Gina A. Zurlo and Todd M. Johnson, eds., World Christian Database (Brill, accessed January 2025); published with Zurlo, Johnson & Crossing, \"World Christianity 2025: Regional Perspectives\", International Bulletin of Mission Research 49(1), 2025. The 2014 and 2018 dates are from that article.\n\nHow to read it: all figures are estimates, rounded to millions; 2050 is a projection. \"Christians\" means affiliated and unaffiliated Christians of every tradition. Continents as the UN defines them; Europe includes Russia; Latin America includes Central America and the Caribbean. The chart shows only the source's years (1900, 1970, 2000, 2020, 2025, 2050); movement between them is animation, not data, and between 2000 and 2020 the chart cuts straight from one year to the next, with the source's dates for the two overtakes on screen. The 2050 bars are hatched because they are a projection.\n\nDid this surprise you? What should we race next?\n\nNarration: synthetic (AI) voice. Chart, animation and globes drawn in code by us (map data: Natural Earth, public domain); no AI images. Music: original.\n\n#Christianity #Church #GlobalChristianity #Africa #Shorts",
+    "tags": [
+      "christianity",
+      "global christianity",
+      "christians by continent",
+      "church growth",
+      "africa christianity",
+      "world christian database",
+      "bar chart race",
+      "church",
+      "faith statistics",
+      "christian statistics"
+    ],
+    "category": "Education",
+    "made_for_kids": false,
+    "altered_or_synthetic_content": "yes (synthetic voice)"
+  },
+  "tiktok_caption": "Which continent has the most Christians? Not Europe anymore. In 1900 Africa had fewer than 10 million Christians. Today (2025 est.) it has about 754 million, the most of any continent. Source: World Christian Database / CSGC Status of Global Christianity 2025; estimates, 2050 is a projection. #Christianity #Church #GlobalChristianity #Africa #ChristianTok (Synthetic voice; chart and globes drawn in code.)",
+  "pinned_comment": "In 1900, about 2 in 3 of the world's Christians lived in Europe (381 of 558 million). In 2025, Africa and Latin America together have more than half (1.37 of 2.65 billion, estimates). Source: CSGC Status of Global Christianity 2025 (World Christian Database). Where does your church fit in this story?",
+  "ai_disclosure": "Synthetic narration voice (Kokoro, bm_george). Chart, animation and continent globes drawn in code (Natural Earth public-domain map data); no AI-generated images. Music original. Figures are estimates of the World Christian Database.",
+  "method_note": "docs/research/race-continents-method.md",
+  "check_script": "python3 tools/race/check_continents.py  (PASS; with --pdf against the source PDF: PASS)",
+  "source": {
+    "table": "CSGC, Status of Global Christianity, 2025, in the Context of 1900-2050 (World Christian Database, Brill, accessed January 2025)",
+    "article": "Zurlo, Johnson & Crossing, World Christianity 2025: Regional Perspectives, IBMR 49(1), 2025, pp. 62-74, doi:10.1177/23969393241283291",
+    "copy_read": "https://silkwavemission.com//e-letter/year_2025/e-news/02/Status-of-Global-Christianity-2025.pdf",
+    "transcription": "data/world/csgc_status_2025_continents.txt",
+    "map_data": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson"
+  },
+  "video_files": {
+    "short": "deliverables/review/videos/race004_short_v2.mp4"
+  },
+  "scheduled": {
+    "approved_by_owner": "2026-12-11 (\"Yes\")",
+    "r2_url": "https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/race004_short_v2.mp4",
+    "sha256_prefix": "ca52ae19cccd5092",
+    "youtube": {
+      "buffer_post_id": "6b1bfb6b36ed94699250f1ac",
+      "dueAt": "2026-12-23T12:00:00-06:00",
+      "title": "Europe Isn't the Most Christian Continent Anymore #shorts"
+    },
+    "tiktok": {
+      "buffer_post_id": "6b1bfb6ebe08e139d32e0e3a",
+      "dueAt": "2026-12-23T13:00:00-06:00"
+    },
+    "note": "TikTok moved from 4 PM to 1 PM CT: the 4 PM TikTok slot already holds ep003 short4."
+  }
+}

@@ -1,0 +1,347 @@
+# Verse in Context: publish pack (v001–v003)
+
+Scripts approved by the owner on 2026-12-07. Built 2026-12-07. **Owner: "Approved for all" (2026-12-08)**: post all three, and replace v002's reused hook (~$0.29).
+
+## Release (America/Chicago; posting-time test slots)
+| Post | When | Buffer post ID |
+|---|---|---|
+| YouTube v001 Jeremiah 29:11 (short, Education, not for kids, AI-generated) | Tue 2026-12-15 5:30 PM (C) | `6b174b5fb97aa26dc90a358f` |
+| TikTok v001 (AI label on) | Tue 2026-12-15 12:00 PM (B) | `6b174b62966eb50a7a218f34` |
+| YouTube v003 Philippians 4:13 | Thu 2026-12-17 7:30 AM (A) | `6b174b6400ca2cb88c3bf5c7` |
+| TikTok v003 | Thu 2026-12-17 7:00 PM (D) | `6b174b6800ca2cb88c3bf775` |
+| YouTube v002 "Judge not" (new hook) | Sat 2026-12-19 12:00 PM (B) | `6b174fb7966eb50a7a23a38a` |
+| TikTok v002 | Sat 2026-12-19 9:30 PM (E) | `6b174fba966eb50a7a23a693` |
+
+- **Hosting:** `<prefix>/verse_v001.mp4` and `verse_v003.mp4` on R2. The SHA256 of each hosted file matches its master (`c318becff735…`, `7b518f98fef0…`). Buffer reads 40.94 s and 39.278 s, matching the files. v002 (new hook) `verse_v002.mp4` hosted SHA256 `c8e1667bf0ce…` matches its master, and Buffer reads 38.867 s.
+
+Files (not in git; `episodes/*/build/` is ignored):
+- `episodes/verse/build/v001.mp4`, `v002.mp4`, `v003.mp4` (1080x1920, 30 fps, H.264 + AAC)
+- Review copies: `deliverables/review/videos/verse_v001_v1_review.mp4` (and v002, v003)
+- Contact sheets (every 2 s): `deliverables/review/verse_v001_contact.png` (and v002, v003)
+
+---
+
+## v001: Jeremiah 29:11
+
+**YouTube title:** Jeremiah 29:11 Was First Written to Exiles #shorts
+
+**YouTube description:**
+> "For I know the thoughts that I think toward you…" Jeremiah 29:11 was first a letter to exiles in Babylon, told to plant gardens and wait seventy years. Here's the setting, and why it still matters.
+>
+> Read the context: Jeremiah 29:1–14 and 2 Kings 24:10–16. In Hebrew, the "you" in 29:11 is plural: a whole people.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Jeremiah2911 #VerseInContext #BibleStudy #Christian
+
+**TikTok caption:** Jeremiah 29:11 was first written to exiles in Babylon. Here's the setting, and why it still matters. #Bible #Jeremiah2911 #VerseInContext #BibleTok #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+---
+
+## v002: "Judge not" (Matthew 7:1)
+
+**YouTube title:** ‘Judge Not’: What Jesus Said Next #shorts
+(Alternative from the review: "'Don't Judge': Read the Next Few Verses #shorts".)
+
+**YouTube description:**
+> "Don’t judge, so that you won’t be judged." Jesus kept going: the beam and the speck, and later, "By their fruits you will know them." Here's the whole passage in a few seconds.
+>
+> Read the context: Matthew 7:1–6, Matthew 7:15–20 and Luke 6:37–42.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #JudgeNot #Matthew7 #VerseInContext #Jesus
+
+**TikTok caption:** "Don't judge" … but keep reading. What Jesus said next in Matthew 7. #Bible #JudgeNot #Matthew7 #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+---
+
+## v003: Philippians 4:13
+
+**YouTube title:** Philippians 4:13 Was Written From Prison #shorts
+(Alternative from the review: "What Paul Meant by 'I Can Do All Things' #shorts".)
+
+**YouTube description:**
+> "I can do all things through Christ who strengthens me." Paul wrote it as a prisoner, thanking a church for a gift, and in context the "all things" is about contentment, in plenty and in need.
+>
+> Read the context: Philippians 4:10–19, with 1:7 and 1:13 on Paul's bonds (where he was held is debated). The WEB's "through Christ" follows the Majority Text; many modern translations read "through him who strengthens me".
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Philippians413 #VerseInContext #Faith #Christian
+
+**TikTok caption:** "I can do all things through Christ" was first written from prison, about contentment. #Bible #Philippians413 #VerseInContext #BibleTok #Faith (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+---
+
+## QC
+
+Checked on 2026-12-07 before sending to the owner.
+
+| | v001 Jeremiah 29:11 | v002 Matthew 7:1 | v003 Philippians 4:13 |
+|---|---|---|---|
+| Length | 40.9 s | 38.9 s | 39.3 s |
+| Loudness (integrated / true peak) | −14.1 LUFS / −1.5 dBTP | −14.4 LUFS / −1.5 dBTP | −14.3 LUFS / −1.5 dBTP |
+| Decode errors / frozen video > 2 s | 0 / 0 | 0 / 0 | 0 / 0 |
+| Motion audit (`ai/audit_motion.py`) | stills in first 10 s: none; runs > 5 s: 0 | none; 0 | none; 0 |
+| ASR on the final mix (faster-whisper small.en) | 102/107 exact; misses are formatting or homophones only ("29, 11", "most quoted", "70", "hear as" for "here is") | 100/101 ("most quoted") | 106/107 ("Jim" for "gym") |
+| Scripture (`tools/scripture.py`) | 8 quotations OK | 8 OK | 8 OK |
+
+**On-screen structure (owner's labeling question).** Every Short carries the same frame: a gold "VERSE IN CONTEXT" kicker over a pill with the reference (top safe area, y ≈ 226–334 of 1920) from frame 0 to the end card, hidden only while a scripture card is up; the hook title (the famous words in large type over the first clip, with a scrim) for the first ~3 s, which then shrinks into the tag; a scripture card for each quoted verse with its reference, the episode's verse marked with a gold "THE VERSE" label; word captions in the lower third; and an end card "Follow for more verses in context" with the series tag (no poll), spoken by the script's last beat. Contact sheets every 2 s: `deliverables/review/verse_v00N_contact.png`.
+
+**Text checks.** Card texts are the narration's WEB quotes word for word. Where the narration skips words, the card shows "…": Jeremiah 29:10 ends "I will visit you …" (the verse continues), and Jeremiah 29:11 joins its two quoted parts with "…" (the narration skips "says the LORD"). Hook titles: “For I know the thoughts that I think toward you…”, “Don’t judge”, “I can do all things through Christ” (curly apostrophes as in the WEB). Cards are narrowed to the width that keeps the same number of lines, so no line ends with a single orphan word.
+
+**Pictures and clips (each checked frame by frame; fixes were crops, not retakes, except one picture):**
+- b2 (carpenter): the first picture came back as an inset painting with blurred bands top and bottom. One $0.08 re-frame filled the frame, but left a hard cut line across his tunic at about 78% height; cropped above the line (1.3x) before the clip.
+- c1 (athlete on the field): painted white border; cropped off (`ai/deborder.py`). c4 (locker room): blank cream band above the lockers and a paper wash at the bottom; cropped, and the clip's camera starts further in (1.07x) to hide the last 2.6% of wash.
+- a1 (exiles at Babylon's gate): they take small steps, so it plays forward only (never reversed) and ends at 4.6 s; a2 starts there, so the first 10 s stay all clips.
+- v003 athlete: plain dark-blue jersey, no team, brand, league logo, number or lettering; cleats and lockers carry no logos or signs.
+- Jesus appears only in v002's hook clip `b1` (new 2026-12-08, replacing the reused ep002 `q4`; owner-approved swap): a cool-morning, high over-the-shoulder view, Jesus in the lower left seen completely from behind (only the back of his head; checked in every frame of the clip, he never turns), a seated crowd on terraced hillside above the Sea of Galilee. It is visibly different from ep002's golden-hour `q4` (Jesus standing mid-frame, crowd standing in the foreground, village and olive hills). The crowd's edge figures are cut by the frame, as in any crowd shot.
+- No extra or duplicated main characters, no garbled text (Paul's scroll shows only small illegible script marks), no smoke or vapour artifacts. The stadium floodlights have a painted glow, not drifting smoke.
+
+**Library.** New assets recorded as `vs_a1`…`vs_c4` in `library/assets.json` (story moments marked `story`). The new v002 hook is `vs_b1` (figure class). No library clip is reused: v1 of v002 reused ep002's `q4`, and that use was undone when `b1` replaced it on 2026-12-08, so no cooldown question remains.
+
+**Spend:** $3.27 of the $3.50 cap (12 pictures × $0.08 = $0.96, including one re-frame; 11 Kling 2.5 Turbo Standard clips × $0.21 = $2.31). The first build cost $2.98; the v002 hook swap on 2026-12-08 added $0.29 (1 picture + 1 clip). Ledger: `ai/ledger.json`.
+
+**v002 re-render (2026-12-08, new hook):** 38.9 s, −14.4 LUFS, 0 decode errors, no freezes, motion audit 0 violations (all three Shorts), scripture 8 OK, final-mix ASR 100/101 ("most quoted" only). SHA256 prefix c8e1667bf0ce.
+
+---
+
+# Proven-topic Shorts: v007–v010 (approved and scheduled)
+
+**Owner: "Yes" (2026-12-09)** to the four dates below. Scheduled in Buffer 2026-12-09 (America/Chicago). Titles, descriptions and captions are the `publish` fields in `v007.json`–`v010.json`. YouTube: Short, Education, not for kids, AI-generated label on. TikTok: AI label on.
+
+| Post | When | Master SHA256 | Buffer post ID |
+|---|---|---|---|
+| YouTube v007 David's brother | Sun 2026-12-27 12:00 PM (B) | `5abf60307fccbe4ae223692528a55ae1dfb71291b2e9070da42c2662c02ec9af` | `6b19a22619c1022beba8724b` |
+| TikTok v007 | Sun 2026-12-27 9:30 PM (E) | same | `6b19a23819c1022beba87c00` |
+| YouTube v008 Jesus touches the leper | Tue 2026-12-29 8:30 PM (D) | `88d34dcc57b2de7c49f5fd62b3f43265b9af471a488419e7dd158e8582213673` | `6b19a23b5a3ac088e65b8067` |
+| TikTok v008 | Tue 2026-12-29 6:30 AM (A) | same | `6b19a23ed36a8aa387804f19` |
+| YouTube v009 The twelve scouts | Thu 2026-12-31 7:30 AM (A) | `9f6467615027e587b0d8c4bd6951ba3fe90701e1c4b895f250307d2c8e60ecd7` | `6b19a24a56bc144a83dfbfa7` |
+| TikTok v009 | Thu 2026-12-31 12:00 PM (B) | same | `6b19a24d5a3ac088e65b85c9` |
+| YouTube v010 Moses' five excuses | Mon 2027-01-04 5:30 PM (C) | `bfaa660dc9ae901c7497779fa3be0cad226729a1a23bb251e8aebfcb7e07bb79` | `6b19a2503c728527582ac4a1` |
+| TikTok v010 | Mon 2027-01-04 4:00 PM (C) | same | `6b19a25a5a3ac088e65b8886` |
+
+- **Hosting:** `<prefix>/verse_v0{07,08,09,10}.mp4` on R2; each hosted SHA256 matches its master. Buffer reads 44.938 s, 41.300 s, 44.933 s and 44.736 s, matching the files.
+- **Dates:** the open days in the calendar before the Jan 9 review limit (no other Bible post that day, America/Chicago).
+- **Title test (owner: "yes", 2026-12-10):** two YouTube titles changed in Buffer to the question + reference form from the channel playbook. v008 is now "Why Did Jesus Touch Him Before Healing Him? | Mark 1 #shorts", and v010 is now "Why Did Moses' Fifth Excuse Make God Angry? | Exodus 4 #shorts". v007 and v009 keep their statement titles. Compare at 48 h in the weekly review. Small sample, and topic is confounded.
+- **Known minor flaw (owner informed):** v010 runs at 0.85–0.88x on most shots and ends on one long shot; a fix needs about $0.21, not authorized.
+- QC: `docs/research/qc-v007-v008-final.md`, `docs/research/qc-v009-v010.md`. Review: `docs/research/review-v007-v010.md`.
+
+# Batch 2: v004–v006 (approved and scheduled)
+
+**Owner: "Approved" (2026-12-08)**, for the masters and dates below. Scheduled in Buffer 2026-12-08 (America/Chicago).
+
+| Post | When | Master SHA256 | Buffer post ID |
+|---|---|---|---|
+| YouTube v006 Psalm 46:10 (short, Education, not for kids, AI-generated) | Thu 2026-12-10 5:30 PM (C) | `6202767b77b5…` | `6b18076dc8594894df804b65` |
+| TikTok v006 (AI label on) | Thu 2026-12-10 4:00 PM (C) | same | `6b1812e89dfa47e966ceb8ed` |
+| YouTube v005 Romans 8:28 | Sat 2026-12-12 12:00 PM (B) | `8df8f3283e9d…` | `6b18132eb560f0d30db7c84e` |
+| TikTok v005 | Sat 2026-12-12 7:00 PM (D) | same | `6b18137c30275da9fe65524b` |
+| YouTube v004 Matthew 18:20 | Mon 2026-12-21 7:30 AM (A) | `02ec6b078614…` | `6b18138c9dfa47e966cf243f` |
+| TikTok v004 | Mon 2026-12-21 9:30 PM (E) | same | `6b181399b560f0d30db80925` |
+
+- **Hosting:** `<prefix>/verse_v00{4,5,6}.mp4` on R2; each hosted SHA256 matches its master. Buffer reads 39.633 s, 41.767 s and 36.133 s, matching the files.
+- **Owner step:** pin the v004 safety comment on YouTube and TikTok once it is live (Dec 21).
+
+Built 2026-12-08 (v1) after the independent review (`docs/editorial-review-verse-004-006-independent.md`, "Applied" note at its end). **Release order (the review's):** v006, then v005, then v004.
+
+Files (builds not in git): `episodes/verse/build/v004.mp4`, `v005.mp4`, `v006.mp4` (1080x1920, 30 fps, H.264 + AAC). Review copies: `deliverables/review/videos/verse_v00N_v1_review.mp4`. Contact sheets (every 2 s): `deliverables/review/verse_v00N_contact.png`.
+
+## v006: Psalm 46:10 (post first)
+
+**YouTube title:** 'Be Still' Comes in a Psalm About War #shorts
+(Alternative: "'Be Still, and Know That I Am God': The Psalm Around It #shorts".)
+
+**YouTube description:**
+> "Be still, and know that I am God." It's often read as a call to quiet prayer, but Psalm 46 is loud: nations rage, kingdoms totter, and God "makes wars cease to the end of the earth". Here's the psalm around the verse.
+>
+> Read the context: all of Psalm 46 (a song "by the sons of Korah", 46:1). The Hebrew behind "Be still" can mean "let go" or "stop"; some translations render it "Cease striving" or "Stop fighting". Readers hear it both as a command to the warring nations and as comfort for God's frightened people. The psalm doesn't say what occasion it was written for.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Psalm46 #BeStill #VerseInContext #Christian
+
+**TikTok caption:** "Be still, and know that I am God" comes in a psalm about war. Here's the psalm around it. #Bible #Psalm46 #BeStill #VerseInContext #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+## v005: Romans 8:28 (post second)
+
+**YouTube title:** Romans 8:28 Was Written Next to Suffering #shorts
+(Alternative: "What Paul Meant by 'All Things Work Together for Good' #shorts".)
+
+**YouTube description:**
+> "All things work together for good" is on mugs and sympathy cards. Paul wrote it in a passage about suffering: we groan, the Spirit helps our weakness, and the "good" in the next verse is being made like Christ.
+>
+> Read the context: Romans 8:18–39. Traditions read the wider wording of 8:29–30 ("foreknew", "predestined") differently; this Short quotes only "to be conformed to the image of his Son". Manuscript note: some ancient manuscripts, and many modern translations, make God the subject ("God works all things together for good" / "in all things God works for the good").
+>
+> If you're grieving: this verse is not a reason to hurry your grief or to call your loss good. Talk with someone you trust, or with a pastor, priest or counselor.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Romans828 #VerseInContext #Faith #Christian
+
+**TikTok caption:** "All things work together for good" was written next to suffering, not as "it's all fine". #Bible #Romans828 #VerseInContext #BibleTok #Faith (If you're grieving, talk with someone you trust. Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+## v004: Matthew 18:20 (post third)
+
+**YouTube title:** 'Where Two or Three Are Gathered': What Comes Right Before #shorts
+(Alternative: "Matthew 18:20 Begins With a Hard Conversation #shorts".)
+
+**YouTube description:**
+> "For where two or three are gathered together in my name, there I am in the middle of them." Right before it, Jesus talks about a brother who wrongs you, the "two or three witnesses", and two who agree in prayer. Here's how it fits together.
+>
+> If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help: talk with a pastor, priest or counselor, and where there is danger, contact the authorities.
+>
+> Read the context: Matthew 18:12–22 (the lost sheep, the steps of 18:15–17, two who agree in prayer in 18:19, and Peter's question about forgiving "seventy times seven" in 18:21–22) and Deuteronomy 19:15 (the "two or three witnesses" rule Jesus echoes). Many Christians apply 18:20 to gathered prayer, and many link it to the witnesses; the passage holds both. Some ancient manuscripts lack "against you" in 18:15.
+>
+> Verse in Context explains one well-known Bible verse at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Matthew18 #VerseInContext #Prayer #Christian
+
+**Pinned comment (YouTube and TikTok):** If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help.
+
+**TikTok caption:** "Where two or three are gathered" … look at what comes right before it. #Bible #Matthew18 #VerseInContext #BibleTok #Prayer (If someone has harmed you, this isn't a rule to face them alone. Get safe, and get help. Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+## QC (batch 2)
+
+Checked on 2026-12-08 before sending to the owner.
+
+| | v004 Matthew 18:20 | v005 Romans 8:28 | v006 Psalm 46:10 |
+|---|---|---|---|
+| Length | 39.6 s | 41.8 s | 36.1 s |
+| Loudness (integrated / true peak) | −14.3 LUFS / −1.5 dBTP | −14.4 LUFS / −1.5 dBTP | −14.3 LUFS / −1.5 dBTP |
+| Decode errors / frozen video > 2 s | 0 / 0 | 0 / 0 | 0 / 0 |
+| Motion audit (`ai/audit_motion.py`) | stills in first 10 s: none; runs > 5 s: 0; 100% moving clips | none; 0; 100% | none; 0; 100% |
+| Speech recognition on the final video | 116/116 | 110/110 with word timestamps (one plain decode heard "But" for r5's opening "Not"; every segment check, at two recognizer sizes, hears "Not") | 100/101 ("here" for "hear"); "LORD" is spoken "Lord" |
+| Scripture (`tools/scripture.py`) | 6 quotations OK | 10 OK | 10 OK |
+| SHA256 prefix | `02ec6b078614` (rebuilt 2026-12-08 with the d3 retake) | `8df8f3283e9d` | `6202767b77b5` |
+
+**Format:** the same frame as v001–v003 (`ai/verse_common.js`): "VERSE IN CONTEXT" kicker and reference pill; the hook title shrinking into the pill; context cards with their references; the episode's verse with the gold "THE VERSE" label; Nunito Black word captions with no box; the end card "Follow for more verses in context". New in v004 only: the code-drawn safety note (navy box with a gold edge, between the card and the captions), from 8.9 s to 20.6 s, including under the 18:16 card. The v004 and v005 hook titles start with "…" because the quote starts mid-verse; the v006 46:10 card ends with "…" because the verse continues.
+
+**Pictures and clips (each viewed before animating; each clip checked frame by frame):**
+- Picture retakes before animating ($0.40): d1, e1 and d3 came back as insets with blank paper bands or a white wash at the edges, re-framed full-bleed; e4 had a washed-out band across the lower third; f2's first army was tiny, with a dust plume behind the chariot, so it was redrawn closer with no dust.
+- Clip retakes ($0.63 in v1, plus the d3 retake below): d1 (the hook) had hands merging on the table and a third hand, so it was retaken with hands staying folded; e1 grew a cloud of steam from the cup at 3 s (house rule: no vapour); f2 panned, brought in a banner, and cut faces at the frame edge, so it was retaken with a fixed camera (a plain red banner pole still enters at the right edge after 3.3 s; there is no emblem, and the Short uses only the first 4.3 s).
+- d3 (the verse, v004): take 1 grew a third arm on the white-bearded elder from about 2.7 s (a hand moving to a shoulder), so v1 first used only its first 2.3 s, ping-ponged. Retaken the same day ($0.21) from the same picture, with every man's hands folded and still in his lap: take 2 was checked every 0.25 s and is clean for all 5 s (four men, two arms each, hands still, Jesus small and back to camera throughout), so the full clip now plays forward and then partly back (one gentle reversal) under the 18:20 card. v004 was rebuilt and every QC check rerun (table above).
+- Jesus appears only in d3, small, far away through a doorway, kneeling with his back to the camera (sandal soles toward us); his face is never visible in any frame.
+- No smoke, mist, steam or breath vapour; no readable text (the sympathy card is blank, Paul's scribe's papyrus shows only illegible marks); exactly the people named in each shot, with no extra or merging people in the frames used.
+- v006: the lake-to-army change is a one-frame hard cut at 7.3 s, on "loud".
+- v005: the shared mix put a whoosh over r5's opening "Not"; v005 is re-mixed with the whoosh ending before each beat (`tools/sfx_mix.py --events versen`).
+
+**Library:** new assets `vs_d1`…`vs_f4` in `library/assets.json` (story moments marked `story`). Nothing is reused from v001–v003 or from the episodes.
+
+**Spend:** $4.72 of the $5.00 approved (17 pictures × $0.08 = $1.36, including 5 QC retakes; 16 clips × $0.21 = $3.36, including 4 QC retakes, the last the d3 retake). Ledger: `ai/ledger.json`, $7.99 of the $8.27 cap; $0.28 left.
+
+**Honest comparison with v001–v003:** v006 is at least as strong as v001–v003 (the clearest surprise and the best hook contrast). v005 matches them; its weak spot is a long 14 s on the bread-kneading shot at the end (ping-ponged twice). v004 matches them in script and format. Its verse shot (d3) was first a 2.3 s loop ping-ponged under the 18:20 card (the rest of that clip had a third arm); after the $0.21 retake it plays a clean 5 s clip with one gentle reversal, so it is no longer the least lively shot of the batch.
+
+# v011–v014 (Christmas + Elijah & Elisha series): scheduling pre-approved
+**Owner, 2026-12-10:** "I approve for you to schedule them once they're done." This covers v011–v014 once each has passed full QC.
+- Nothing is scheduled past Jan 9 (the weekly-review rule).
+- v011 posts Dec 18–24, not Dec 21.
+- v012 ("asked to die") does not post Dec 24–25.
+- The series runs in text order: v012 Elijah, then v014 Naaman, then v013 the ax head.
+
+## v011–v014: built, QC'd, uploaded and SCHEDULED (2026-12-10)
+
+All four passed QC. The reports are in docs/research/qc-v011-v012.md and qc-v013-v014.md.
+
+R2 copies were re-downloaded and their SHA256 checked; each matches its master:
+
+| Short | Topic | Part | R2 file | SHA256 | Length |
+|---|---|---|---|---|---|
+| v011 | wise men, Matthew 2 | — | verse_v011.mp4 | d962c313d003623c14d509da257b1dee72e508c420f5a702a51399748ad7abe2 | 44.25 s |
+| v012 | Elijah, 1 Kings 19 | 1 of 3 | verse_v012.mp4 | dd59633e6462f5a6475063af512104b10a39d1b57dbe0c9f10415463e6e62d01 | 44.81 s |
+| v014 | Naaman, 2 Kings 5 | 2 of 3 | verse_v014.mp4 | b3abdce7b04e882d89ace70ef429c78b66ac05b6ca2561394b9305c8603a1540 | 43.90 s |
+| v013 | ax head, 2 Kings 6 | 3 of 3 | verse_v013.mp4 | baf58eed9856897470573559c0379f377fe2903edead90fef92d1af57369177f | 35.77 s |
+
+**Planned slots** (Central time). These are chosen from the live queue, which was read on 2026-12-10, and keep every existing post:
+
+| Short | Date | YouTube | TikTok |
+|---|---|---|---|
+| v011 | Wed Dec 23 (inside Dec 18–24, not Dec 21) | 7:30 AM | 9:30 PM |
+| v012 | Sat Dec 26 (not Dec 24–25) | 12 PM | 6:30 AM |
+| v014 | Mon Dec 28 | 5:30 PM | 12 PM |
+| v013 | Wed Dec 30 | 8:30 PM | 7 PM |
+
+- Dec 25 stays empty; Dec 24 and Dec 26 both have posts, so the cadence rule holds. (Update 2026-12-11: v015, the Luke 2 Christmas Short, now fills Dec 25.)
+- The series is spaced every other day, in the order v012 → v014 → v013, and finishes before Jan 9.
+
+**Status: scheduled 2026-12-10 after the owner's "Go. Approved".** The queue was re-checked immediately before creating: no posts for v011–v014 existed, so there are no duplicates. Each create returned status `scheduled`, the right R2 source, and the right time, title and AI label.
+
+| Short | YouTube (CT) | YouTube post ID | TikTok (CT) | TikTok post ID |
+|---|---|---|---|---|
+| v011 | Dec 23, 7:30 AM | 6b1aada659c3064330a58d81 | Dec 23, 9:30 PM | 6b1aada9c25757311ffd322d |
+| v012 | Dec 26, 12 PM | 6b1aadad10743a008f03e1cc | Dec 26, 6:30 AM | 6b1aadafc25757311ffd3246 |
+| v014 | Dec 28, 5:30 PM | 6b1aadb3619aa8b764fe1c0e | Dec 28, 12 PM | 6b1aadb6c25757311ffd3665 |
+| v013 | Dec 30, 8:30 PM | 6b1aadb959c3064330a597f6 | Dec 30, 7 PM | 6b1aadbd619aa8b764fe2426 |
+
+A one-time check-in (Dec 31, 10:17 AM CT) confirms all 8 posts were sent. Only if all 8 were sent does it delete the 4 R2 files verse_v011–v014.mp4, and nothing else.
+
+**Owner steps once the posts are live:**
+- Pin the v012 crisis-line comment (the text is `publish.pinned_comment` in v012.json) on YouTube and TikTok.
+
+## Date swap: proven-topic Shorts moved earlier (2026-12-10, owner: "Yes do that")
+
+Two of the proven-topic Shorts traded slots with two older Verse in Context Shorts. Nothing was added or removed, and the cadence is unchanged. Every edit came back `scheduled` with the new time. All times are Central.
+
+| Short | Was | Now: YouTube | Now: TikTok |
+|---|---|---|---|
+| v007, David's brother | Dec 27 | Sat Dec 12, 12 PM | 7 PM |
+| v008, the leper | Dec 29 | Tue Dec 15, 5:30 PM | 12 PM |
+| v005, Romans 8:28 | Dec 12 | Sun Dec 27, 12 PM | 9:30 PM |
+| v001, Jeremiah 29:11 | Dec 15 | Tue Dec 29, 8:30 PM | 6:30 AM |
+
+The R2 cleanup check-ins were updated to match:
+- **Dec 20 check-in:** now covers only v002, v003 and v006.
+- **Jan 5 check-in:** now also checks v001 and v005 before deleting their files.
+
+
+# v015: Christmas Day Short, Luke 2:8–16 (the shepherds), DRAFT publish pack
+
+**Status: SCHEDULED 2026-12-11 (owner approved after review: "Sure").** Dec 25: YouTube 9 AM CT (Buffer `6b1c7ba5a005c256b618ddfb`), TikTok 11 AM CT (Buffer `6b1c7ba88f298016c6680315`). File: `verse_v015_c3.mp4` (chime-capped mix, SHA256 prefix 6da1ac58a0933cbe), public URL https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/verse_v015_c3.mp4. Approved for production at up to $3.00 (spent $2.90). Pin the pinned comment once live.
+
+**Files:**
+- Review copy: `deliverables/review/videos/verse_v015_v1_review.mp4`, 44.14 s.
+- Contact sheet: `deliverables/review/verse_v015_contact.png`.
+- Script: `episodes/verse/v015.json`.
+- Review: `docs/research/review-v015.md`.
+- QC: `docs/research/qc-v015.md`.
+
+**YouTube title:** Jesus' Birth Was Announced First to Shepherds | Luke 2 #shorts
+
+Alternatives:
+- The First Christmas Announcement Went to the Night Shift | Luke 2 #shorts
+- Good News of Great Joy Came to the Night Shift | Luke 2 #shorts
+
+**YouTube description:**
+> On a night shift in the fields near Bethlehem, shepherds were "keeping watch by night over their flock". In Luke's account they are the first people told that Jesus has been born: "good news of great joy which will be to all the people." The sign they were given: "a baby wrapped in strips of cloth, lying in a feeding trough."
+>
+> Read the context: Luke 2:1–20 (the census and the birth, 2:1–7; the shepherds and the angel, 2:8–12; the heavenly army, 2:13–14; the shepherds go "with haste" and find Mary, Joseph and the baby, 2:15–16; they spread the news and return praising God, 2:17–20). Luke doesn't say how many shepherds there were, or that the angels sang (2:13 says "praising God and saying"). The "inn" of 2:7 translates a Greek word (kataluma) that can also mean a guest room; many readers picture the baby laid in the lower room of a house where animals were kept, or in a cave, as early tradition says. The video shows one such reading. The star belongs to Matthew's account of the wise men (Matthew 2), not to Luke's shepherds.
+>
+> Verse in Context explains one well-known Bible passage at a time. Follow for more. Merry Christmas.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Christmas #Luke2 #Shepherds #VerseInContext
+
+**Pinned comment (YouTube and TikTok):** Read the whole scene in Luke 2:1–20. Luke says the shepherds came "with haste", found Mary, Joseph and the baby, then returned "glorifying and praising God" (2:16, 2:20). Merry Christmas from Verse in Context.
+
+**TikTok caption:** In Luke's account, the first people told Jesus was born? Shepherds on the night shift. "…good news of great joy which will be to all the people." Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)

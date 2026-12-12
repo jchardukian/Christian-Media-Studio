@@ -1,0 +1,46 @@
+{
+ "status": "Short v2 SCHEDULED (owner: \"Yip looks good\", 2026-12-11).",
+ "youtube_short": {
+  "file": "deliverables/review/videos/race002_short_v2.mp4",
+  "title_statement": "The Most-Named Woman in the Bible Isn't Mary #shorts",
+  "title_question": "Which Woman Is Named Most in the Bible? #shorts",
+  "title_note": "Both are true for the WEB as counted: by name Esther 55 vs Mary 54; by woman Sarah (incl. Sarai) 59. The statement title is the stronger hook and stays true either way.",
+  "description": "Which woman is named most in the Bible? We raced every woman's name, Genesis to Revelation (World English Bible, 66 books). Esther 55 · Mary 54 · Rachel 48 · Sarah 42 · Leah 35 · Rebekah 31 · Zeruiah 26 · Tamar 23 · Jezebel 23 · Naomi 22. Count Sarai and Sarah as one woman and Sarah leads with 59.\n\nHow we counted: women's names as written in the World English Bible, 66-book Protestant canon, Genesis to Revelation in canonical order; whole words, case-sensitive, possessives included. One bar per NAME, not per woman: \"Mary\" is every Mary together (at least six women: the mother of Jesus 19, Mary Magdalene 14, Mary of Bethany 11 and others), \"Tamar\" is three women. Different names for one woman stay separate (Sarai/Sarah, Hadassah/Esther). Places, men and monsters with the same spelling are left out (e.g. Tamar the town, Rahab the sea monster). Titles and descriptions (\"the queen\", \"his mother\") are not counted.\n\nWho surprised you? Which race should we do next?\n\nNarration: synthetic (AI) voice. Chart and animation drawn in code by us. Portraits of biblical women are AI-generated illustrations (artistic impressions, not likenesses); a few women shown only briefly appear as a cameo emblem. Mary's portrait shows Mary of Nazareth, but her bar counts every Mary. Music: original. Scripture text: World English Bible (WEB), public domain.\n\n#Bible #BibleFacts #WomenOfTheBible #Shorts",
+  "tags": [
+   "bible",
+   "bible facts",
+   "women of the bible",
+   "esther",
+   "mary",
+   "sarah",
+   "rachel",
+   "bar chart race",
+   "bible names",
+   "most mentioned woman in the bible"
+  ],
+  "category": "Education",
+  "made_for_kids": false,
+  "altered_or_synthetic_content": "yes (synthetic voice; AI-generated portraits)"
+ },
+ "tiktok_caption": "The most-named woman in the Bible isn't Mary. We raced every woman's name, Genesis to Revelation: Esther 55 · Mary 54 (every Mary together) · Rachel 48. Count Sarai + Sarah as one woman and Sarah leads, 59. Names as written, WEB, 66 books. #Bible #BibleFacts #WomenOfTheBible #BibleTok #Christian (Synthetic voice; chart drawn in code; AI-generated portraits, artistic impressions; Scripture: WEB, public domain.)",
+ "pinned_comment": "Mary is at least six women sharing one name: the mother of Jesus is named 19 times, Mary Magdalene 14, Mary of Bethany 11. Esther is one woman, 55 times (56 with her Hebrew name Hadassah). Counted by woman, Sarah wins: 42 as Sarah + 17 as Sarai = 59. Who should we race next?",
+ "method_note": "docs/research/race-women-method.md",
+ "video_files": {
+  "short": "deliverables/review/videos/race002_short_v2.mp4"
+ },
+ "scheduled": {
+  "youtube": {
+   "id": "6b1b698d8c76380bdda88291",
+   "due": "2026-12-16 12:00 CT",
+   "title": "The Most-Named Woman in the Bible Isn't Mary #shorts"
+  },
+  "tiktok": {
+   "id": "6b1b69988c76380bdda88b13",
+   "due": "2026-12-16 16:00 CT"
+  },
+  "r2": "https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/race002_short_v2.mp4",
+  "sha256_prefix": "08b16df7ecd27448",
+  "cleanup": "Dec 20 check-in deletes the R2 copy once both posts are sent"
+ },
+ "title_decision": "Owner 2026-12-11: \"Keep the current title\" (after the PR #1 reviewer suggested a metadata-only alternative)."
+}

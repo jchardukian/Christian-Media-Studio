@@ -1,0 +1,158 @@
+{
+ "_note": "Channels tracked by tools/channel_tracker.py. Metadata only (public RSS feeds; optional yt-dlp --flat-playlist for subscriber counts; optional public TikTok profile counts). Edit freely: add {name, group, channel_id, youtube_handle, tiktok_handle}. Group \"ours\" is our own channel. Created 2026-12-10.",
+ "channels": [
+  {
+   "name": "The Bible Lived",
+   "group": "ours",
+   "channel_id": "UCnu5p9r-0hmIjZd5Bt_agAA",
+   "youtube_handle": "@thebiblelived",
+   "tiktok_handle": "thebiblelived"
+  },
+  {
+   "name": "Lumiverb",
+   "group": "core",
+   "channel_id": "UCPatjn1eON07x4fBW6nI2qQ",
+   "youtube_handle": "@Lumiverb"
+  },
+  {
+   "name": "BELIEFCLIPS",
+   "group": "core",
+   "channel_id": "UCa4hLREunii5yX3ZVFjtj5w",
+   "youtube_handle": "@Beliefclips",
+   "tiktok_handle": "beliefclips"
+  },
+  {
+   "name": "Rest by Grace",
+   "group": "core",
+   "channel_id": "UCaYRTejx32T-JGDxL8khrYA",
+   "youtube_handle": "@RestbyGrace"
+  },
+  {
+   "name": "Animated Bible Stories",
+   "group": "core",
+   "channel_id": "UCfgtqAZ0dpjkEvjwHSh0Zww",
+   "youtube_handle": "@ladyleopublishing966"
+  },
+  {
+   "name": "Verse And Vibes",
+   "group": "core",
+   "channel_id": "UCSMlZCszwisvS5kBTLDC3WQ",
+   "youtube_handle": "@unusdeus"
+  },
+  {
+   "name": "Bible Animations",
+   "group": "core",
+   "channel_id": "UCRKZqt7rf6_Lo5rFwuPTKmw",
+   "youtube_handle": "@bible.animations"
+  },
+  {
+   "name": "BibleProject",
+   "group": "core",
+   "channel_id": "UCVfwlh9XpX2Y_tQfjeln9QA",
+   "youtube_handle": "@bibleproject",
+   "tiktok_handle": "bibleproject"
+  },
+  {
+   "name": "Superbook",
+   "group": "core",
+   "channel_id": "UCmkgg5el8Fg3IX_baZyfSaQ",
+   "youtube_handle": "@SuperbookTV"
+  },
+  {
+   "name": "Jacob Coyne",
+   "group": "core",
+   "channel_id": "UCUi0D6jqfDPlF11w1OUUNdw",
+   "youtube_handle": "@JacobCoyne"
+  },
+  {
+   "name": "Imperium Populorum",
+   "group": "core",
+   "channel_id": "UCHyVqwKnoOIJAp9nAeX6BXg",
+   "youtube_handle": "@ImperiumPopulorum"
+  },
+  {
+   "name": "WHEN JESUS CAME",
+   "group": "core",
+   "channel_id": "UCtbk3YHtIIifxsoyzkoYGrA",
+   "youtube_handle": "@whenjesuscame-e6h"
+  },
+  {
+   "name": "God's Way Foundation",
+   "group": "core",
+   "channel_id": "UCuZdNAvgfioSjKqbbbj1mhA",
+   "youtube_handle": "@godswayfoundation"
+  },
+  {
+   "name": "BREAD & PROMISE",
+   "group": "small_ai_breakout",
+   "channel_id": "UC7JvvGs1Z_irez3sszBO6wA",
+   "youtube_handle": "@Breadandpromisetv"
+  },
+  {
+   "name": "Holy Cinema",
+   "group": "small_ai_breakout",
+   "channel_id": "UCSdwCW11TH0HI9sNug8UYIA",
+   "youtube_handle": "@holyCinema1"
+  },
+  {
+   "name": "Bible History",
+   "group": "small_ai_breakout",
+   "channel_id": "UCM8pCYjvKrtAsOmCXE0btFA",
+   "youtube_handle": "@BibleHistory-b2j"
+  },
+  {
+   "name": "Chronicles Of The Bible",
+   "group": "small_ai_breakout",
+   "channel_id": "UCrF4IMWfZGGqifZCxxq9lQQ",
+   "youtube_handle": "@ChroniclesOfThe_Bible"
+  },
+  {
+   "name": "3D Bible StoryVerse",
+   "group": "small_ai_breakout",
+   "channel_id": "UCL0d2k1TBggACFWyTciqxKA",
+   "youtube_handle": "@3DBibleStoryVerse"
+  },
+  {
+   "name": "Jesus Story Films",
+   "group": "small_ai_breakout",
+   "channel_id": "UCNBPxQAbXihJ6FPdcOlmbPw",
+   "youtube_handle": "@JesusStoryFilmsUSA"
+  },
+  {
+   "name": "Unraveling the Scriptures",
+   "group": "longform_ai",
+   "channel_id": "UC7lArlQ18UhSjXwO--aykhQ",
+   "youtube_handle": null
+  },
+  {
+   "name": "The Power of the Word",
+   "group": "longform_ai",
+   "channel_id": "UCXmqR3oz1H_dvDc6nerTvgw",
+   "youtube_handle": null
+  },
+  {
+   "name": "Ear to Hear",
+   "group": "longform_ai",
+   "channel_id": "UCTzZ2-byV7kigoeQ1ZQ39ig",
+   "youtube_handle": null
+  },
+  {
+   "name": "Biblical Facts",
+   "group": "longform_ai",
+   "channel_id": "UCa5C84-W0gnwntub2QS10rw",
+   "youtube_handle": null
+  },
+  {
+   "name": "PastInSeconds",
+   "group": "adjacent",
+   "channel_id": "UC8-oYcbBvw60VkYHmdY_VAw",
+   "youtube_handle": "@Pastinseconds-1"
+  },
+  {
+   "name": "Sunday's Coming",
+   "group": "adjacent",
+   "channel_id": "UCdIJxaloIlM-1IJ2TGtCflg",
+   "youtube_handle": "@SundaysComing33"
+  }
+ ]
+}

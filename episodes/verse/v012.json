@@ -1,0 +1,191 @@
+{
+ "episode": "verse-v012",
+ "working_title": "Elijah Asked to Die. God Sent Bread First",
+ "status": "DRAFT 2 (2026-12-10): review fixes applied (docs/research/review-v011-v014.md #1-#7); series order follows the text (v012 Elijah 1 of 3, v014 Naaman 2 of 3, v013 ax head 3 of 3); producing.",
+ "format": "story Short (Verse in Context frame), mini-series 'Elijah & Elisha' part 1 of 3: playbook recommendation 7 (the broom-tree angle is the playbook's own example); our own wording",
+ "series": {
+  "name": "Elijah & Elisha",
+  "part": 1,
+  "of": 3,
+  "marker": "Elijah & Elisha · 1 of 3",
+  "note": "Mini-series 'Elijah & Elisha' (v012 Elijah = Part 1, v014 Naaman = Part 2, v013 ax head = Part 3, canonical order: 2 Kings 5 before 2 Kings 6; playbook rec 7 and the owner's series-counter note). On-screen marker: the top kicker reads 'ELIJAH & ELISHA · N OF 3' in place of 'VERSE IN CONTEXT' for the whole video (reference pill unchanged), and the hook label carries it for the first 3 s. BUILDER: verse_common.js hard-codes the kicker text, so this needs a $0 opt-in kicker override (like the opt-in 'label' cards)."
+ },
+ "reference_pill": "1 Kings 19:1–8",
+ "hook_title": {
+  "lines": [
+   "Elijah asked",
+   "to die"
+  ],
+  "series_line": "Elijah & Elisha · 1 of 3",
+  "note": "Hook label (white box, top, 0-3 s), 4 words, matching the spoken first words; the series line sits small above it in the gold kicker. Spoken hook, not scripture, so no quotation marks."
+ },
+ "beats": [
+  {
+   "id": "q1",
+   "scene": "hook",
+   "text": "Elijah asked God to let him die, soon after God's fire fell on Mount Carmel.",
+   "kind": "commentary",
+   "source_note": "'soon after God's fire fell on Mount Carmel' points to 1 Kings 18:38 ('the LORD's fire fell'); the narration does not say how many days passed (19:3-4 involve a long flight to Beersheba and a day's journey beyond)."
+  },
+  {
+   "id": "q2",
+   "scene": "flight",
+   "text": "Queen Jezebel vowed to kill him. He fled into the wilderness, sat under a tree, and prayed, [[1KI 19:4|It is enough. Now, O LORD, take away my life]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1KI 19:4",
+     "text": "It is enough. Now, O LORD, take away my life",
+     "display_text": "…It is enough. Now, O LORD, take away my life …"
+    }
+   ],
+   "source_note": "'Queen Jezebel vowed to kill him' paraphrases her oath in 19:2. 'sat under a tree' is 19:4 (WEB 'a juniper tree'; most modern translations 'broom tree'); the tree is not named in the narration. The quote is the first half of Elijah's prayer; the rest ('for I am not better than my fathers') is in the description."
+  },
+  {
+   "id": "q3",
+   "scene": "first",
+   "text": "God's first answer wasn't a lecture. Elijah [[1KI 19:5|lay down and slept]], and [[1KI 19:5|an angel touched him, and said to him, “Arise and eat!”]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1KI 19:5",
+     "text": "lay down and slept",
+     "display_text": "…lay down and slept …",
+     "style": "label"
+    },
+    {
+     "ref": "1KI 19:5",
+     "text": "an angel touched him, and said to him, “Arise and eat!”",
+     "display_text": "…an angel touched him, and said to him, “Arise and eat!”",
+     "style": "label"
+    }
+   ],
+   "source_note": "'God's first answer wasn't a lecture' is commentary: the first response to the prayer in 19:4 is sleep and the angel's touch and food (19:5-6); the LORD's word and question come in 19:9."
+  },
+  {
+   "id": "q4",
+   "scene": "verse",
+   "text": "Bread baked on the coals, and water. He ate, and lay down again. Then the angel came a second time: [[1KI 19:7|Arise and eat, because the journey is too great for you.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1KI 19:7",
+     "main": true,
+     "text": "Arise and eat, because the journey is too great for you.",
+     "display_text": "…Arise and eat, because the journey is too great for you."
+    }
+   ],
+   "source_note": "'Bread baked on the coals, and water. He ate, and lay down again.' paraphrases 19:6 (WEB: 'a cake baked on the coals, and a jar of water. He ate and drank, and lay down again'); not on a card. 'came a second time' follows 19:7."
+  },
+  {
+   "id": "q5",
+   "scene": "point",
+   "text": "Sleep. Food. A touch. Twice. Only forty days later does God ask him anything.",
+   "kind": "commentary",
+   "source_note": "'Only forty days later does God ask him anything' points to 19:9 ('What are you doing here, Elijah?'), which comes after the forty-day journey to Horeb (19:8; review #2). 'A touch' follows 19:5/19:7 ('touched him'); 'gentle' dropped (the text says only 'touched')."
+  },
+  {
+   "id": "q6",
+   "scene": "send",
+   "text": "Part 2 is next: Naaman. Follow so you don't miss it.",
+   "kind": "commentary",
+   "source_note": "Series order follows the text: Part 2 is Naaman (2 Kings 5, v014), Part 3 the ax head (2 Kings 6, v013). Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md): the send line names the next part and asks to follow."
+  }
+ ],
+ "characters": {
+  "Elijah": "a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff (reference picture r1, reusable for later parts; the same look in the series and the later long-form)",
+  "the angel": "'an angel' (19:5), 'The LORD's angel' (19:7): a tall, calm man of indeterminate age in a plain off-white linen robe, kind and serious face, no wings, no halo, no glow, lit only by the natural light of the scene; never God: God is not depicted",
+  "God": "never depicted: the fire on Carmel is plain flame on the altar, with no figure, face or shape in it; no voice is shown as light",
+  "series": "Series look (keep identical in v012-v014 and the later long-form): Elijah = long wild dark-grey hair and rough beard ('a hairy man', 2 Kings 1:8), coarse dark-brown hair-cloth mantle, wide leather belt (2 Kings 1:8), no staff. Elisha = bald on top (2 Kings 2:23), short dark beard touched with grey, wearing the same dark-brown mantle (he took up Elijah's mantle, 2 Kings 2:13), grey-blue tunic, plain staff (2 Kings 4:29); the staff is Elisha's marker only. Reference pictures: r1 (Elijah, v012; saved as episodes/verse/ai/img/R_elijah.png for later parts) and t2 (Elisha, v013); every picture with either man passes that reference image."
+ },
+ "period": "Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+ "shots": [
+  {
+   "id": "r1",
+   "kind": "clip",
+   "covers": "HOOK, emotional face close-up: \"Elijah asked God to let him die,\" (est. 0–2.9 s, white hook label 0–3 s); the rest, praying: \"Now, O LORD, take away my life\" (est. 12.5–15.1 s, under the 1KI 19:4 card); also the reference picture for Elijah (made first)",
+   "picture_prompt": "Tight close-up in harsh late-afternoon desert light: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals) sits in the thin shade of a white-flowering desert broom bush, utterly exhausted, sweat and dust on his brow, eyes red and half closed, grief in his face, his rough beard and hair stirring in a hot wind. Exactly one person, face fully inside the frame. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "Elijah breathes heavily, his eyes slowly close and his brow tightens in grief; then he bows his head and his lips move in a quiet, desperate prayer; the broom branches sway above him in the hot wind; the camera pushes in very slowly. No tears streaming, no shouting."
+  },
+  {
+   "id": "r2",
+   "kind": "clip",
+   "covers": "\"soon after God's fire fell on Mount Carmel.\" (est. 2.9–5.3 s: the altar ablaze) and \"Queen Jezebel vowed to kill him.\" (est. 5.3–7.5 s: Elijah's face turns grave)",
+   "picture_prompt": "Mount Carmel at the end of the day: in the background, a rough stone altar of twelve stones with a trench full of water around it, wholly engulfed in tall, bright, clean orange flame (1 Kings 18:32-38); in the foreground at the right, seen from the side, Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals) stands with both arms lifted toward the sky. Distant crowds small on the slope. The fire is plain, natural flame only: no figure, no face, no eyes, no human shape anywhere in it; no smoke. Exactly one person in the foreground. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "The flames on the altar roar steadily and the water in the trench boils away; Elijah slowly lowers his arms, and his face turns from awe to grave worry as he looks over his shoulder toward the distant plain; his mantle stirs in the hot wind. No smoke, no figure in the fire.",
+   "qc_note": "Plan: check every frame for faces or figures in the flames; trim if any appear."
+  },
+  {
+   "id": "r3",
+   "kind": "clip",
+   "covers": "\"He fled into the wilderness, sat under a tree, and prayed, It is enough.\" (est. 7.5–12.5 s)",
+   "picture_prompt": "Wide view of a dry, rocky wilderness south of Beersheba in hard afternoon light: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals), alone, small in the frame, hurries along a stony path toward a lone white-flowering broom bush, glancing back over his shoulder; low bare hills behind. Exactly one person, fully inside the frame. Clear air, no dust clouds. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "Elijah stumbles forward along the path, slowing, then reaches the broom bush and sinks down to sit in its thin shade, his shoulders dropping; the branches sway; the camera follows slowly. No dust clouds."
+  },
+  {
+   "id": "r4",
+   "kind": "clip",
+   "covers": "\"God's first answer wasn't a lecture. Elijah lay down and slept, and an angel touched him,\" (est. 15.1–20.2 s)",
+   "picture_prompt": "Evening light in the wilderness: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals) lies asleep on his side on the ground in the shade of a white-flowering broom bush, his mantle pulled over him; a few steps away an angel (a tall, calm man of indeterminate age in a plain off-white linen robe, kind and serious face, no wings, no halo, no glow, lit only by the natural light of the scene) has just appeared, walking quietly toward him. Exactly two figures, both fully inside the frame. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "Elijah sleeps, breathing slowly; the angel walks quietly up to him, kneels beside him and gently lays a hand on his shoulder; the broom branches stir. The angel has no wings; no flashes of light."
+  },
+  {
+   "id": "r5",
+   "kind": "clip",
+   "covers": "\"and said to him, Arise and eat!\" (est. 20.2–23.3 s, 1KI 19:5 label)",
+   "picture_prompt": "Close view: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals) lies on his side under the broom bush, just waking, his eyes opening; the hand of an angel (a tall, calm man of indeterminate age in a plain off-white linen robe, kind and serious face, no wings, no halo, no glow, lit only by the natural light of the scene) rests on his shoulder, and the angel's calm face is seen above him in soft focus. Exactly two people, two hands visible. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "Elijah's eyes open slowly and he lifts his head, bewildered; the angel speaks a few gentle words to him; the angel's hand stays resting on his shoulder. No extra hands; no wings."
+  },
+  {
+   "id": "r6",
+   "kind": "clip",
+   "covers": "\"Bread baked on the coals, and water. He ate, and lay down again.\" (est. 23.3–28.1 s)",
+   "picture_prompt": "Close view on the ground beside a sleeper's head under a broom bush: a round flat loaf baking on a few glowing coals laid on flat stones, and a clay jar of water beside it (1 Kings 19:6); Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals), propped on one elbow, is reaching for the bread. Exactly one person. Clean warm glow, no smoke. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "Elijah breaks the warm flat bread and eats slowly, drinks from the clay jar, then lies back down on his side and closes his eyes; the coals glow softly. No smoke."
+  },
+  {
+   "id": "r7",
+   "kind": "clip10",
+   "covers": "10 s clip: \"Then the angel came a second time: Arise and eat, because the journey is too great for you.\" (est. 28.1–37.3 s, 1KI 19:7 = THE VERSE) and \"Sleep. Food. A touch. Twice.\"",
+   "picture_prompt": "Early morning light under the broom bush: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals) lies asleep again, the clay jar and the remains of the bread beside his head; an angel (a tall, calm man of indeterminate age in a plain off-white linen robe, kind and serious face, no wings, no halo, no glow, lit only by the natural light of the scene) kneels beside him and is reaching out a hand to touch his shoulder a second time. Exactly two figures. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "The angel gently touches Elijah's shoulder and speaks; Elijah wakes, sits up, eats the bread and drinks from the jar, then slowly stands and straightens, strengthened, looking toward the distant mountains; the angel stays kneeling, calm. No wings, no flashes of light; hands stay natural."
+  },
+  {
+   "id": "r8",
+   "kind": "clip",
+   "covers": "\"Only forty days later does God ask him anything.\" and \"Part 2: a general, a river, and seven dips. Follow for more.\" (end card over the live, blurred clip; r8 plays at normal speed until the end card, only the tail under the blurred end card may run slower)",
+   "picture_prompt": "Sunrise over a vast desert: seen from behind and slightly to the side, Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals) walks steadily away along a long trail toward far, rugged mountains (Horeb, 1 Kings 19:8), his mantle over his shoulders, empty-handed (no staff), long shadow beside him. Exactly one person, fully inside the frame. Clear air, no dust. Iron Age Israel, ninth century BC: Mount Carmel, and the dry wilderness south of Beersheba with white-flowering desert broom bushes (retama); historically plausible clothing; no modern objects.",
+   "clip_prompt": "Elijah walks steadily away along the trail toward the mountains, with strong, even steps; his mantle stirs in the morning wind; the sunlight grows warmer; the camera stays still as he grows smaller."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Elijah Asked to Die. God Sent Bread First | 1 Kings 19 #shorts",
+  "alt_titles": [
+   "What Did God Do When Elijah Asked to Die? | 1 Kings 19 #shorts",
+   "After the Fire on Carmel, Elijah Wanted to Quit | 1 Kings 19 #shorts"
+  ],
+  "alt_titles_note": "Main title is a statement (2 of the 4 new Shorts are questions: v011, v013); the first alternative is the question version.",
+  "youtube_description": "Elijah & Elisha, Part 1 of 3.\n\nIf you are thinking about ending your life, please reach out now: in the US, call or text 988 (Suicide & Crisis Lifeline); elsewhere, contact your local emergency number or a local crisis line.\n\nSoon after the fire fell on Mount Carmel, Elijah ran for his life and prayed, \"It is enough. Now, O LORD, take away my life.\" God's first answer wasn't a lecture. An angel let him sleep, touched him, and fed him. Twice. Only after that does God ask him, \"What are you doing here, Elijah?\"\n\nRead the context: 1 Kings 18:36–46 (the fire on Carmel) and 19:1–18 (Jezebel's threat, 19:2; the prayer, 19:4, which goes on \"for I am not better than my fathers\"; the angel and the food, 19:5–8; God's question and the still small voice at Horeb, 19:9–18). The WEB calls the tree a \"juniper tree\"; most modern translations say \"broom tree\".\n\nPart 2: Naaman, a general told to wash seven times (2 Kings 5). Part 3: Elisha and a borrowed axe (2 Kings 6). Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Elijah #1Kings19 #ElijahAndElisha #VerseInContext",
+  "hashtags": [
+   "#Bible",
+   "#Elijah",
+   "#1Kings19",
+   "#ElijahAndElisha",
+   "#VerseInContext"
+  ],
+  "tiktok_caption": "Elijah asked to die. If you're having thoughts of suicide, call or text 988 (US) or your local crisis line. Before any question, an angel brought him bread and water, twice. Elijah & Elisha, part 1 of 3. 1 Kings 19 in context. #Bible #Elijah #1Kings19 #ElijahAndElisha #BibleTok (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "pinned_comment": "If you are thinking about ending your life, please reach out now: in the US, call or text 988 (Suicide & Crisis Lifeline); elsewhere, contact your local emergency number or a local crisis line.",
+  "pinned_comment_note": "OWNER STEP: post this as a pinned comment on YouTube and TikTok once the video is live (review #3; v004 safety-comment precedent)."
+ },
+ "sensitivity_note": "Suicide-adjacent topic: Elijah's prayer to die (19:4) is quoted as scripture, not dramatised; he is shown exhausted and praying, never harming himself or near a method. The description (directly under the series line) and the TikTok caption (right after the first sentence) carry the US 988 line and a local-crisis pointer, with the same line as a pinned comment (owner step), plus the standard pastor/counselor line. The narration doesn't say rest and food are all a struggling person needs, or promise any outcome; it only reports the order of events in the text. Accuracy: every quote is WEB, checked with tools/scripture.py. 'Soon after' avoids a timeline claim (Jezreel to Beersheba and a day beyond is a long flight). The tree is not named in the narration (WEB 'juniper', most translations 'broom'; the description explains); it is drawn as a desert broom bush (retama), which is what the Hebrew means. 'Bread' paraphrases WEB 'a cake baked on the coals' (source_note). 'God's first answer wasn't a lecture' and 'Only forty days later does God ask him anything' are commentary on the order: the LORD's word comes in 19:9, after the food and the forty-day journey (19:8). The angel is 'an angel' (19:5) and 'The LORD's angel' (19:7): a reverent man in a plain off-white linen robe, no wings, no halo, no glow (review #5); some readers take 'the angel of the LORD' as a special figure, so the angel is never shown as God, and God is never depicted. The Carmel fire is plain flame with no face or figure; house rule: no smoke. 'LORD' is spoken as 'Lord' (as in v006/v010). The close is a short statement, not a question to the viewer. Elijah never carries a staff (the staff is Elisha's marker, 2 Kings 4:29; review #4).",
+ "shot_timing_note": "PLAN (real cuts come from build/v012_words.json; final cut list in episodes/verse/ai/shots.py EDIT['12']). 8 Kling clips: r1–r6 and r8 5 s, r7 10 s. Every clip plays FORWARD ONLY, some split across non-adjacent cuts. r8 plays at normal speed until the end card; only the tail under the blurred end card runs slower (review series point 1). First 10 s: moving clips only; the opening is Elijah's face in close-up. Hook label 0–3 s: 'Elijah asked to die'. SERIES MARKER: the top kicker reads 'ELIJAH & ELISHA · 1 of 3' for the whole video and on the end card (opt-in kicker override in verse_common.js / endcard.js, $0). END CARD: matches the last spoken line ('Part 2: a general, a river, and seven dips' / 'Follow for more'; opt-in 'endcard' block below). Reference picture: r1 (Elijah) is made first and passed to r2–r8. Labels ('style': 'label': both 1KI 19:5 quotes) render as lower-third quote labels; full cards for 1KI 19:4 and 19:7 (THE VERSE). Estimated cost: 8 pictures $0.64 + 7 × $0.21 + 1 × $0.42 = $2.53.",
+ "endcard": {
+  "kicker": "ELIJAH & ELISHA · 1 of 3",
+  "lines": [
+   "Part 2 is next:",
+   "Naaman"
+  ],
+  "follow": "Follow so you don't miss it",
+  "note": "Opt-in end card text (endcard.js): matches the send line."
+ }
+}

@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Caption words for a verse Short: aligned words (tools/align_words.py) + gold highlights. usage: words.py N"""
+import json, re, sys, pathlib
+B = pathlib.Path(__file__).resolve().parents[1] / 'build'; n = sys.argv[1]
+HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'^(judge|judged|hypocrite|beam|speck|fruits|humbly|harsh)',
+      '3': r'^(prisoner|content|contentment|christ|strength|strengthens|harder)',
+      '4': r'^(brother|alone|witnesses|prayer|agree|win)$', '5': r'^(suffering|groan|spirit|weaknesses|good|grieving|christ)$',
+      '6': r'^(loud|war|raged|wars|stop|comfort|frightened|armies)$',
+      '7': r'^(giant|brother|eliab|anger|pride|keeper|saul|lion|bear|deliver|delivered|carried)$',
+      '8': r'^(touched|unclean|alone|outside|compassion|clean|immediately|distance)$',
+      '9': r'^(twelve|giants|terrified|ready|grasshoppers|caleb|joshua|lord|fear|fully|decades|size)$',
+      '10': r'^(five|excuses|four|fifth|angry|one|two|three|signs|anger|aaron)$',
+      '11': r'^(directions|scholars|anyone|worship|bethlehem|joy|answer|court|strangers)$',
+      '12': r'^(die|carmel|jezebel|enough|lecture|angel|touched|eat|bread|twice|forty)$',
+      '13': r'^(borrowed|float|sank|alas|master|stick|iron|king|army|cared)$',
+      '14': r'^(names|naaman|leper|girl|messenger|seven|rage|servants|clean|named|right)$',
+      '15': r'^(shepherds|night|shift|angel|glory|terrified|afraid|joy|savior|sign|baby|trough|army|haste|first)$'}[n]
+W = json.load(open(B / f'v{int(n):03d}_words.json'))
+for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip('.,!?:;\'"')))
+json.dump({'words': W}, open(B / f'v{int(n):03d}_extra.json', 'w'))
+print(n, len(W), 'words,', sum(w['hl'] for w in W), 'highlighted')

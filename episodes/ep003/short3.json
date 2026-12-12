@@ -1,0 +1,36 @@
+{
+ "episode": "ep003-short3",
+ "working_title": "3 Things to Do When God Seems Silent",
+ "beats": [
+  {
+   "id": "w1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Three things to do when God seems silent."
+  },
+  {
+   "id": "w2",
+   "scene": "one",
+   "kind": "commentary",
+   "text": "One. Pray honestly. Even the psalms ask, [[PSA 13:1|How long, LORD?]]"
+  },
+  {
+   "id": "w3",
+   "scene": "two",
+   "kind": "commentary",
+   "text": "Two. Keep a record. Write down what you asked, and when. Looking back, you may see things you missed."
+  },
+  {
+   "id": "w4",
+   "scene": "three",
+   "kind": "commentary",
+   "text": "Three. Don't wait alone. Let a friend, a pastor or a priest pray with you."
+  },
+  {
+   "id": "w5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "The full video is on our channel."
+  }
+ ]
+}

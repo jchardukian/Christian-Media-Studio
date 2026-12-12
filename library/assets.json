@@ -1,0 +1,3972 @@
+{
+ "assets": {
+  "R_anna": {
+   "class": "character",
+   "era": "modern",
+   "tags": [
+    "woman",
+    "protagonist"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "Anna: wavy dark-brown hair, oatmeal knit sweater",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_anna.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "R_king_servant": {
+   "class": "character",
+   "era": "ancient",
+   "tags": [
+    "king",
+    "servant"
+   ],
+   "characters": [
+    "king",
+    "servant"
+   ],
+   "note": "parable king (crimson/gold) and thin servant (linen tunic)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_king_servant.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "R_leah_s2": {
+   "class": "character",
+   "era": "both",
+   "tags": [
+    "woman",
+    "man"
+   ],
+   "characters": [
+    "leah",
+    "servant2"
+   ],
+   "note": "Leah (curly hair, blue blouse) and the bald bearded fellow servant",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_leah_s2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "R_peter_jesus": {
+   "class": "character",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "peter",
+    "disciple"
+   ],
+   "characters": [
+    "jesus",
+    "peter"
+   ],
+   "note": "Jesus is shown from behind or at a distance only",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/R_peter_jesus.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c4.png",
+   "clip": "episodes/ep001/ai/clip/c4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c5": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c5.png",
+   "clip": "episodes/ep001/ai/clip/c5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c6": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c6.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr10": {
+   "class": "ambient",
+   "era": "any",
+   "tags": [
+    "hands",
+    "reconciliation",
+    "reaching",
+    "connection"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr10.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr11": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "lake",
+    "dawn",
+    "peace",
+    "mist",
+    "rest"
+   ],
+   "characters": [],
+   "note": "clip; a couple on the dock is small in frame",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr11.png",
+   "clip": "episodes/ep001/ai/clip/cr11.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001",
+    "ep002"
+   ]
+  },
+  "cr2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "cross",
+    "crucifixion",
+    "golgotha",
+    "storm",
+    "easter",
+    "sacrifice"
+   ],
+   "characters": [],
+   "note": "three crosses, distant (clip)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr2.png",
+   "clip": "episodes/ep001/ai/clip/cr2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "crucifixion",
+    "soldiers",
+    "roman",
+    "casting lots"
+   ],
+   "characters": [],
+   "note": "seen from behind at a distance",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr4": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "scripture",
+    "manuscripts",
+    "scrolls",
+    "study",
+    "candle"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr6.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr7": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "villagers",
+    "ordinary people",
+    "first century"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr7.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001",
+    "ep002"
+   ]
+  },
+  "cr8": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "church",
+    "denominations",
+    "unity",
+    "sunset"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr8.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr9.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "e1": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "sunrise",
+    "hope",
+    "freedom",
+    "hilltop",
+    "ending"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; small figure, wide",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/e1.png",
+   "clip": "episodes/ep001/ai/clip/e1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "paul",
+    "letter",
+    "epistle",
+    "writing",
+    "lamp",
+    "night"
+   ],
+   "characters": [
+    "paul"
+   ],
+   "note": "Paul writing a letter (clip); any epistle episode",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h1.png",
+   "clip": "episodes/ep001/ai/clip/h1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001",
+    "ep002"
+   ]
+  },
+  "h2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "h5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/h5.png",
+   "clip": "episodes/ep001/ai/clip/h5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "k4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/k4.png",
+   "clip": "episodes/ep001/ai/clip/k4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n1.png",
+   "clip": "episodes/ep001/ai/clip/n1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n10": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n10.png",
+   "clip": "episodes/ep001/ai/clip/n10.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "night",
+    "bedroom",
+    "lonely",
+    "grief",
+    "insomnia",
+    "empty chair"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n3.png",
+   "clip": "episodes/ep001/ai/clip/n3.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n6.png",
+   "clip": "episodes/ep001/ai/clip/n6.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n7.png",
+   "clip": "episodes/ep001/ai/clip/n7.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n8.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n9": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "church",
+    "prayer",
+    "afternoon light"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n9.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "peter",
+    "galilee",
+    "hillside",
+    "question",
+    "teaching"
+   ],
+   "characters": [
+    "jesus",
+    "peter"
+   ],
+   "note": "clip; Jesus from behind",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p1.png",
+   "clip": "episodes/ep001/ai/clip/p1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "peter",
+    "galilee",
+    "disciples",
+    "sea"
+   ],
+   "characters": [
+    "peter"
+   ],
+   "note": "clip",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p2.png",
+   "clip": "episodes/ep001/ai/clip/p2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001",
+    "ep002"
+   ]
+  },
+  "p3": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "peter",
+    "close-up",
+    "thinking"
+   ],
+   "characters": [
+    "peter"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p4.png",
+   "clip": "episodes/ep001/ai/clip/p4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p5": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "counting",
+    "tally",
+    "limits",
+    "breaking"
+   ],
+   "characters": [],
+   "note": "clay tablet of tally marks cracking",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p6": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "disciples",
+    "teaching",
+    "hillside",
+    "golden hour"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "clip; Jesus teaching a group, generic",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p6.png",
+   "clip": "episodes/ep001/ai/clip/p6.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001",
+    "ep002"
+   ]
+  },
+  "r1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r1.png",
+   "clip": "episodes/ep001/ai/clip/r1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r3.png",
+   "clip": "episodes/ep001/ai/clip/r3.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r4": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "forgiveness",
+    "debt cancelled",
+    "release",
+    "freedom",
+    "light"
+   ],
+   "characters": [],
+   "note": "torn scroll falling through a sunbeam (clip)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r4.png",
+   "clip": "episodes/ep001/ai/clip/r4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r5": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r5.png",
+   "clip": "episodes/ep001/ai/clip/r5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs5.png",
+   "clip": "episodes/ep001/ai/clip/rs5.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs6": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "walking",
+    "river path",
+    "peace",
+    "morning"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs6.png",
+   "clip": "episodes/ep001/ai/clip/rs6.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s1.png",
+   "clip": "episodes/ep001/ai/clip/s1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "burden",
+    "stones",
+    "grudge",
+    "night",
+    "hands"
+   ],
+   "characters": [],
+   "note": "clip; hands only, no face",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s2.png",
+   "clip": "episodes/ep001/ai/clip/s2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s4.png",
+   "clip": "episodes/ep001/ai/clip/s4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st1": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "journaling",
+    "writing",
+    "morning",
+    "kitchen",
+    "reflection"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; Anna journaling (generic)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st1.png",
+   "clip": "episodes/ep001/ai/clip/st1.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2b": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "gethsemane",
+    "olive grove",
+    "prayer",
+    "night"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Jesus praying, from behind",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2b.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2c": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2c.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st3.png",
+   "clip": "episodes/ep001/ai/clip/st3.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st4.png",
+   "clip": "episodes/ep001/ai/clip/st4.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st4b": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "stream",
+    "letting go",
+    "stone",
+    "woods"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; first 2.4 s only",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st4b.png",
+   "clip": "episodes/ep001/ai/clip/st4b.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "t1": {
+   "class": "place",
+   "era": "ancient",
+   "tags": [
+    "night",
+    "stars",
+    "galilee",
+    "hills",
+    "gold",
+    "wealth",
+    "debt"
+   ],
+   "characters": [],
+   "note": "title plate; coin mountain is debt-specific",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/t1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x1": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x1.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x2.png",
+   "clip": "episodes/ep001/ai/clip/x2.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x3.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "hillside",
+    "evening",
+    "cross foreshadow"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Jesus at a distance",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x4.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x5": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "money",
+    "coins",
+    "small debt",
+    "wages"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x5.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x6": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "money",
+    "scale",
+    "comparison",
+    "debt",
+    "grace"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x6.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "ep001 story moment",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x7.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x8": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "bedroom",
+    "night",
+    "kneeling"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "clip; Anna praying (generic)",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x8.png",
+   "clip": "episodes/ep001/ai/clip/x8.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "v_hook": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "gold",
+    "wealth",
+    "debt",
+    "night",
+    "awe"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_hook.png",
+   "clip": "episodes/ep001/ai/clip/v_hook.mp4",
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_free": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "king",
+    "forgiveness",
+    "scroll"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_free.png",
+   "clip": null,
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_grab": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "conflict",
+    "market"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_grab.png",
+   "clip": "episodes/ep001/ai/clip/v_grab.mp4",
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_contrast": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "money",
+    "scale",
+    "comparison"
+   ],
+   "characters": [],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_contrast.png",
+   "clip": null,
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "v_end": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "sunrise",
+    "hope",
+    "freedom"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "vertical 9:16",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/v_end.png",
+   "clip": "episodes/ep001/ai/clip/v_end.mp4",
+   "origin": "ep001-short",
+   "used_in": [
+    "ep001-short"
+   ]
+  },
+  "thumb_worry": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "worry"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the ep002 worry episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_worry.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_prayer": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "prayer"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the unanswered prayer episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_prayer.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_alone": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "alone"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the loneliness episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_alone.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_doubt": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail",
+    "poll",
+    "doubt"
+   ],
+   "characters": [],
+   "note": "reserved thumbnail and cover plate for the doubt episode, whichever order the poll gives; the character becomes that episode's lead",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_doubt.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "thumb_ep001": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "thumbnail"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/thumbs/thumb_ep001.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n2x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "phone",
+    "insomnia",
+    "hesitation"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "n4x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "cafe",
+    "friends",
+    "secret",
+    "confidence",
+    "betrayal"
+   ],
+   "characters": [
+    "anna",
+    "leah"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/n4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "s3x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "kitchen",
+    "rumination",
+    "anger"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/s3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p3x": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "peter",
+    "counting",
+    "galilee",
+    "boats",
+    "disciple"
+   ],
+   "characters": [
+    "peter"
+   ],
+   "note": "Peter counting on his fingers",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "p5x": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "counting",
+    "tally",
+    "erasing",
+    "letting go",
+    "limits"
+   ],
+   "characters": [],
+   "note": "hand wiping chalk tally marks",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/p5x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r2x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "king",
+    "mercy",
+    "throne",
+    "kneeling"
+   ],
+   "characters": [
+    "king",
+    "servant"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/r2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "c1x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "market",
+    "dusk",
+    "anger",
+    "confrontation"
+   ],
+   "characters": [
+    "servant",
+    "servant2"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/c1x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "x3x": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "prison",
+    "cell",
+    "chains",
+    "despair"
+   ],
+   "characters": [
+    "servant"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/x3x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr4x": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "scripture",
+    "manuscripts",
+    "scrolls",
+    "study",
+    "candle",
+    "scholar"
+   ],
+   "characters": [],
+   "note": "scholar comparing a scroll and a codex",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "cr8x": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "church",
+    "small group",
+    "bible study",
+    "discussion",
+    "community"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr8x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001",
+    "ep002"
+   ]
+  },
+  "cr10x": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "bridge",
+    "reconciliation",
+    "distance",
+    "river",
+    "two people"
+   ],
+   "characters": [],
+   "note": "two small figures at opposite ends of a footbridge",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/cr10x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "hands",
+    "paper",
+    "surrender"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "st2cx": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "relief",
+    "letting go",
+    "burden",
+    "home"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/st2cx.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "rs4x": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "cafe",
+    "peace",
+    "alone",
+    "empty chair"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "16:9",
+   "image": "episodes/ep001/ai/img/rs4x.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_awake": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "night",
+    "sleepless",
+    "bed"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_awake.png",
+   "clip": "episodes/ep001/ai/clip/q_awake.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_carry": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "burden",
+    "carrying",
+    "sack"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_carry.png",
+   "clip": "episodes/ep001/ai/clip/q_carry.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_okay": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "boundary",
+    "hand",
+    "no"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_okay.png",
+   "clip": "episodes/ep001/ai/clip/q_okay.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_door": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "leaving",
+    "door",
+    "unsafe"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_door.png",
+   "clip": "episodes/ep001/ai/clip/q_door.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "q_photo": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "memory",
+    "photo",
+    "grief"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/q_photo.png",
+   "clip": "episodes/ep001/ai/clip/q_photo.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_phone": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "phone",
+    "waiting",
+    "kitchen"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_phone.png",
+   "clip": "episodes/ep001/ai/clip/r_phone.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_crosses": {
+   "class": "place",
+   "era": "ancient",
+   "tags": [
+    "golgotha",
+    "crosses",
+    "storm"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_crosses.png",
+   "clip": "episodes/ep001/ai/clip/r_crosses.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_soldiers": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "soldiers",
+    "crucifixion",
+    "dice"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_soldiers.png",
+   "clip": "episodes/ep001/ai/clip/r_soldiers.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_scroll": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "manuscript",
+    "scroll",
+    "hands"
+   ],
+   "characters": [],
+   "note": "cropped from the middle panel of a split generation (upscaled 2.6x, soft); fine for a 3 s still",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_scroll.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_teach": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "teaching",
+    "galilee",
+    "crowd"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_teach.png",
+   "clip": "episodes/ep001/ai/clip/r_teach.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_pray": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "bed",
+    "surrender"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_pray.png",
+   "clip": null,
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_apart": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "parting",
+    "autumn",
+    "path"
+   ],
+   "characters": [
+    "anna",
+    "leah"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_apart.png",
+   "clip": "episodes/ep001/ai/clip/r_apart.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_release": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "release",
+    "letting-go",
+    "paper"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_release.png",
+   "clip": "episodes/ep001/ai/clip/r_release.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "r_send": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "field",
+    "sunset",
+    "walking"
+   ],
+   "characters": [
+    "anna"
+   ],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/ep001/ai/img/r_send.png",
+   "clip": "episodes/ep001/ai/clip/r_send.mp4",
+   "origin": "ep001",
+   "used_in": [
+    "ep001"
+   ]
+  },
+  "m1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m1.png",
+   "clip": "episodes/ep002/ai/clip/m1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m2.png",
+   "clip": "episodes/ep002/ai/clip/m2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m3": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m3.png",
+   "clip": "episodes/ep002/ai/clip/m3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya",
+    "maya_mother"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "clip; walking, do not reverse | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m5.png",
+   "clip": "episodes/ep002/ai/clip/m5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m6.png",
+   "clip": "episodes/ep002/ai/clip/m6.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "m7": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/m7.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "l1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/l1.png",
+   "clip": "episodes/ep002/ai/clip/l1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "l2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/l2.png",
+   "clip": "episodes/ep002/ai/clip/l2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_c1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c1.png",
+   "clip": "episodes/ep002/ai/clip/c1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_c2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "c3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_c6": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/c6.png",
+   "clip": "episodes/ep002/ai/clip/c6.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b1.png",
+   "clip": "episodes/ep002/ai/clip/b1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b3.png",
+   "clip": "episodes/ep002/ai/clip/b3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b4": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b4.png",
+   "clip": "episodes/ep002/ai/clip/b4.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "b6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/b6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "f1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/f1.png",
+   "clip": "episodes/ep002/ai/clip/f1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "f2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/f2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "f3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/f3.png",
+   "clip": "episodes/ep002/ai/clip/f3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h1.png",
+   "clip": "episodes/ep002/ai/clip/h1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h3.png",
+   "clip": "episodes/ep002/ai/clip/h3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_h5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/h5.png",
+   "clip": "episodes/ep002/ai/clip/h5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya",
+    "maya_mother"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n2.png",
+   "clip": "episodes/ep002/ai/clip/n2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n4.png",
+   "clip": "episodes/ep002/ai/clip/n4.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n5.png",
+   "clip": "episodes/ep002/ai/clip/n5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n7.png",
+   "clip": "episodes/ep002/ai/clip/n7.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_n9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/n9.png",
+   "clip": "episodes/ep002/ai/clip/n9.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p3.png",
+   "clip": "episodes/ep002/ai/clip/p3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p4.png",
+   "clip": "episodes/ep002/ai/clip/p4.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_p5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/p5.png",
+   "clip": "episodes/ep002/ai/clip/p5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w2.png",
+   "clip": "episodes/ep002/ai/clip/w2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "clip; 0–3.3 s only; do not reverse | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w3.png",
+   "clip": "episodes/ep002/ai/clip/w3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w4.png",
+   "clip": "episodes/ep002/ai/clip/w4.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "w5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/w5.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a2": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a2.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a3.png",
+   "clip": "episodes/ep002/ai/clip/a3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "clip; use 0–2.3 s only (breath vapour after) | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a5.png",
+   "clip": "episodes/ep002/ai/clip/a5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "a7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/a7.png",
+   "clip": "episodes/ep002/ai/clip/a7.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s1.png",
+   "clip": "episodes/ep002/ai/clip/s1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s2.png",
+   "clip": "episodes/ep002/ai/clip/s2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_s5": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s5.png",
+   "clip": "episodes/ep002/ai/clip/s5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s6.png",
+   "clip": "episodes/ep002/ai/clip/s6.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s7.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s8.png",
+   "clip": "episodes/ep002/ai/clip/s8.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "s9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/s9.png",
+   "clip": "episodes/ep002/ai/clip/s9.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r1": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r1.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r2.png",
+   "clip": "episodes/ep002/ai/clip/r2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r3.png",
+   "clip": "episodes/ep002/ai/clip/r3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_r5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/r5.png",
+   "clip": "episodes/ep002/ai/clip/r5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_e1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/e1.png",
+   "clip": "episodes/ep002/ai/clip/e1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "e3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/e3.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q1.png",
+   "clip": "episodes/ep002/ai/clip/q1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q2": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q2.png",
+   "clip": "episodes/ep002/ai/clip/q2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "clip; 0–2.3 s only | Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q3.png",
+   "clip": "episodes/ep002/ai/clip/q3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q4": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "jesus"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q4.png",
+   "clip": "episodes/ep002/ai/clip/q4.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q5": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q5.png",
+   "clip": "episodes/ep002/ai/clip/q5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q6": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q7.png",
+   "clip": "episodes/ep002/ai/clip/q7.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "q8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/q8.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k1.png",
+   "clip": "episodes/ep002/ai/clip/k1.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k2": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k2.png",
+   "clip": "episodes/ep002/ai/clip/k2.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k3": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k3.png",
+   "clip": "episodes/ep002/ai/clip/k3.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_k4": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [],
+   "characters": [],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k4.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k5.png",
+   "clip": "episodes/ep002/ai/clip/k5.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k6": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k6.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k7": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k7.png",
+   "clip": "episodes/ep002/ai/clip/k7.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k8": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k8.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "k9": {
+   "class": "story",
+   "era": "modern",
+   "tags": [],
+   "characters": [
+    "maya"
+   ],
+   "note": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich ",
+   "aspect": "9:16",
+   "image": "episodes/ep002/ai/img/k9.png",
+   "clip": "episodes/ep002/ai/clip/k9.mp4",
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_R_maya": {
+   "class": "character",
+   "era": "mixed",
+   "tags": [
+    "reference"
+   ],
+   "characters": [
+    "maya",
+    "maya_mother"
+   ],
+   "note": "reference sheet",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/R_maya.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep002_R_peter_jesus": {
+   "class": "character",
+   "era": "mixed",
+   "tags": [
+    "reference"
+   ],
+   "characters": [
+    "peter",
+    "jesus"
+   ],
+   "note": "reference sheet",
+   "aspect": "16:9",
+   "image": "episodes/ep002/ai/img/R_peter_jesus.png",
+   "clip": null,
+   "origin": "ep002",
+   "used_in": [
+    "ep002"
+   ]
+  },
+  "ep003_s3": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "window",
+    "curtain",
+    "night",
+    "dawn",
+    "bedroom",
+    "empty"
+   ],
+   "characters": [],
+   "note": "sheer curtain at a bedroom window, moonlight to dawn (clip); no people",
+   "aspect": "16:9",
+   "image": "episodes/ep003/ai/img/s3.png",
+   "clip": "episodes/ep003/ai/clip/s3.mp4",
+   "origin": "ep003",
+   "used_in": [
+    "ep003",
+    "ep005"
+   ]
+  },
+  "ep003_t1": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "bible",
+    "table",
+    "night",
+    "lamp",
+    "tea",
+    "study"
+   ],
+   "characters": [],
+   "note": "open Bible on a kitchen table at night (clip); use the first 2.0 s only (a page lifts and smears after 2.1 s)",
+   "aspect": "16:9",
+   "image": "episodes/ep003/ai/img/t1.png",
+   "clip": "episodes/ep003/ai/clip/t1.mp4",
+   "origin": "ep003",
+   "used_in": [
+    "ep003",
+    "ep005"
+   ]
+  },
+  "ep004_r3": {
+   "class": "ambient",
+   "era": "any",
+   "tags": [
+    "light",
+    "hills",
+    "sunrise",
+    "hope",
+    "clouds",
+    "rays"
+   ],
+   "characters": [],
+   "note": "golden rays through parting clouds over hills (clip); no people",
+   "aspect": "16:9",
+   "image": "episodes/ep004/ai/img/r3.png",
+   "clip": "episodes/ep004/ai/clip/r3.mp4",
+   "origin": "ep004",
+   "used_in": [
+    "ep004",
+    "ep005"
+   ]
+  },
+  "ep004_w7": {
+   "class": "ambient",
+   "era": "modern",
+   "tags": [
+    "kitchen",
+    "sunrise",
+    "morning",
+    "winter",
+    "empty"
+   ],
+   "characters": [],
+   "note": "quiet kitchen at sunrise, curtain stirring (clip); no people",
+   "aspect": "16:9",
+   "image": "episodes/ep004/ai/img/w7.png",
+   "clip": "episodes/ep004/ai/clip/w7.mp4",
+   "origin": "ep004",
+   "used_in": [
+    "ep004",
+    "ep005"
+   ]
+  },
+  "vs_a1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "exile",
+    "babylon",
+    "gate",
+    "journey",
+    "dusk"
+   ],
+   "characters": [],
+   "note": "clip; Judean exiles at Babylon's blue gate; walking, never reverse",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/a1.png",
+   "clip": "episodes/verse/ai/clip/a1.mp4",
+   "origin": "verse-v001",
+   "used_in": [
+    "verse-v001"
+   ]
+  },
+  "vs_a2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "exile",
+    "garden",
+    "planting",
+    "father",
+    "son"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/a2.png",
+   "clip": "episodes/verse/ai/clip/a2.mp4",
+   "origin": "verse-v001",
+   "used_in": [
+    "verse-v001"
+   ]
+  },
+  "vs_a3": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "exile",
+    "river",
+    "community",
+    "crowd",
+    "sunrise",
+    "people"
+   ],
+   "characters": [],
+   "note": "clip; crowd from behind by a river at dawn",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/a3.png",
+   "clip": "episodes/verse/ai/clip/a3.mp4",
+   "origin": "verse-v001",
+   "used_in": [
+    "verse-v001"
+   ]
+  },
+  "vs_b2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "carpenter",
+    "beam",
+    "splinter",
+    "workshop"
+   ],
+   "characters": [],
+   "note": "",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b2.png",
+   "clip": "episodes/verse/ai/clip/b2.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
+   ]
+  },
+  "vs_b3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "fig",
+    "tree",
+    "fruit",
+    "orchard",
+    "galilee"
+   ],
+   "characters": [],
+   "note": "clip; no people",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b3.png",
+   "clip": "episodes/verse/ai/clip/b3.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
+   ]
+  },
+  "vs_b4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "friend",
+    "comfort",
+    "help",
+    "village",
+    "golden-hour"
+   ],
+   "characters": [],
+   "note": "clip; two men on a wall, one comforting the other",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b4.png",
+   "clip": "episodes/verse/ai/clip/b4.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
+   ]
+  },
+  "vs_c1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "athlete",
+    "football",
+    "prayer",
+    "stadium",
+    "night"
+   ],
+   "characters": [],
+   "note": "plain jersey, no logos",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c1.png",
+   "clip": "episodes/verse/ai/clip/c1.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
+   ]
+  },
+  "vs_c2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "paul",
+    "prison",
+    "chains",
+    "letter",
+    "lamp",
+    "night"
+   ],
+   "characters": [],
+   "note": "clip; Paul in chains with a letter (prison epistles)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c2.png",
+   "clip": "episodes/verse/ai/clip/c2.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
+   ]
+  },
+  "vs_c3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "bread",
+    "bowl",
+    "lamp",
+    "contentment",
+    "table"
+   ],
+   "characters": [],
+   "note": "clip; still life, no people",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c3.png",
+   "clip": "episodes/verse/ai/clip/c3.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
+   ]
+  },
+  "vs_c4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "athlete",
+    "locker-room",
+    "calm"
+   ],
+   "characters": [],
+   "note": "QC: bottom 2.6% paper wash, crop in",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/c4.png",
+   "clip": "episodes/verse/ai/clip/c4.mp4",
+   "origin": "verse-v003",
+   "used_in": [
+    "verse-v003"
+   ]
+  },
+  "vs_b1": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "jesus",
+    "teaching",
+    "crowd",
+    "hillside",
+    "galilee",
+    "lake",
+    "morning"
+   ],
+   "characters": [
+    "jesus"
+   ],
+   "note": "clip; Jesus seen from behind (lower left), seated crowd on a terraced hillside above the lake, morning",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/b1.png",
+   "clip": "episodes/verse/ai/clip/b1.mp4",
+   "origin": "verse-v002",
+   "used_in": [
+    "verse-v002"
+   ]
+  },
+  "ep005_R_mom": {
+   "class": "character",
+   "era": "modern",
+   "tags": [
+    "mom",
+    "mother",
+    "reference",
+    "east-asian"
+   ],
+   "characters": [
+    "sophie_mom"
+   ],
+   "note": "Sophie's mom reference sheet (mid-forties, grey at the temples, camel cardigan); replaces the too-young mom in R_sophie.png",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/R_mom.png",
+   "clip": null,
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_w4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "clinic",
+    "waiting-room",
+    "mom",
+    "sophie"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Sophie and her mom in a clinic waiting room (mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/w4.png",
+   "clip": "episodes/ep005/ai/clip/w4.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_w5": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "living-room",
+    "mom",
+    "sophie",
+    "talk"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Sophie talks to her mom on the couch (mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/w5.png",
+   "clip": "episodes/ep005/ai/clip/w5.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_r3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "kitchen",
+    "hug",
+    "mom",
+    "sophie"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Sophie hugs her mom in the kitchen (still; mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/r3.png",
+   "clip": null,
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_r4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "church",
+    "youth-group",
+    "bible",
+    "fellowship-hall"
+   ],
+   "characters": [
+    "sophie",
+    "youth_leader",
+    "sophie_mom"
+   ],
+   "note": "youth group Bible study, mom in the background (mom fixed to mid-forties)",
+   "aspect": "16:9",
+   "image": "episodes/ep005/ai/img/r4.png",
+   "clip": "episodes/ep005/ai/clip/r4.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "ep005_g4": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "clinic",
+    "waiting-room",
+    "mom",
+    "sophie"
+   ],
+   "characters": [
+    "sophie",
+    "sophie_mom"
+   ],
+   "note": "Short 3: Sophie and her mom in a clinic waiting room (mom fixed to mid-forties)",
+   "aspect": "9:16",
+   "image": "episodes/ep005/ai/img/g4.png",
+   "clip": "episodes/ep005/ai/clip/g4.mp4",
+   "origin": "ep005",
+   "used_in": [
+    "ep005"
+   ]
+  },
+  "vs_d1": {
+   "class": "figure",
+   "era": "modern",
+   "tags": [
+    "prayer",
+    "kitchen",
+    "night",
+    "small group",
+    "family"
+   ],
+   "characters": [],
+   "note": "clip; three people praying around a kitchen table at night (hands stay folded; retake 2026-12-08)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d1.png",
+   "clip": "episodes/verse/ai/clip/d1.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_d2": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "conflict",
+    "doorway",
+    "village",
+    "galilee",
+    "two men"
+   ],
+   "characters": [],
+   "note": "clip; two men in a tense, quiet talk at a doorway (Matthew 18:15)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d2.png",
+   "clip": "episodes/verse/ai/clip/d2.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_d3": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "prayer",
+    "courtyard",
+    "reconciliation",
+    "jesus",
+    "disciples",
+    "galilee"
+   ],
+   "characters": [],
+   "note": "clip; four men praying on benches, Jesus far behind through a doorway, kneeling with his back to the camera; take 2 (retaken 2026-12-08, hands folded and still): clean for the whole 5 s; take 1, with a third arm from ~2.7 s, is replaced",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d3.png",
+   "clip": "episodes/verse/ai/clip/d3.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_d4": {
+   "class": "story",
+   "era": "ancient",
+   "tags": [
+    "reconciliation",
+    "handclasp",
+    "village",
+    "daylight",
+    "two men"
+   ],
+   "characters": [],
+   "note": "clip; the two men from d2 reconciled, handclasp",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/d4.png",
+   "clip": "episodes/verse/ai/clip/d4.mp4",
+   "origin": "verse-v004",
+   "used_in": [
+    "verse-v004"
+   ]
+  },
+  "vs_e1": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "grief",
+    "sympathy card",
+    "kitchen",
+    "lilies",
+    "woman"
+   ],
+   "characters": [],
+   "note": "clip; a woman reads a blank sympathy card (retake 2026-12-08: the first clip grew steam from the cup)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e1.png",
+   "clip": "episodes/verse/ai/clip/e1.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_e2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "paul",
+    "scribe",
+    "tertius",
+    "letter",
+    "dictating",
+    "daylight",
+    "epistle"
+   ],
+   "characters": [],
+   "note": "clip; Paul dictates while a scribe writes (Romans 16:22); papyrus shows only illegible marks",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e2.png",
+   "clip": "episodes/verse/ai/clip/e2.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_e3": {
+   "class": "story",
+   "era": "modern",
+   "tags": [
+    "grief",
+    "comfort",
+    "friend",
+    "porch",
+    "after the storm"
+   ],
+   "characters": [],
+   "note": "clip; the woman from e1 comforted by a friend on her porch steps after a storm",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e3.png",
+   "clip": "episodes/verse/ai/clip/e3.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_e4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "father",
+    "son",
+    "bread",
+    "kneading",
+    "courtyard",
+    "learning"
+   ],
+   "characters": [],
+   "note": "clip; a son copies his father kneading dough (ping-pong safe)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/e4.png",
+   "clip": "episodes/verse/ai/clip/e4.mp4",
+   "origin": "verse-v005",
+   "used_in": [
+    "verse-v005"
+   ]
+  },
+  "vs_f1": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "lake",
+    "dawn",
+    "calm",
+    "still",
+    "reeds",
+    "peace"
+   ],
+   "characters": [],
+   "note": "clip; mirror-calm lake at dawn, no mist, no people",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f1.png",
+   "clip": "episodes/verse/ai/clip/f1.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
+  },
+  "vs_f2": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "army",
+    "war",
+    "march",
+    "soldiers",
+    "chariot",
+    "spears"
+   ],
+   "characters": [],
+   "note": "clip; ancient army marching toward the camera; never reverse; a plain red banner pole enters the right edge after ~3.3 s",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f2.png",
+   "clip": "episodes/verse/ai/clip/f2.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
+  },
+  "vs_f3": {
+   "class": "ambient",
+   "era": "ancient",
+   "tags": [
+    "battlefield",
+    "aftermath",
+    "broken bow",
+    "spear",
+    "shield",
+    "morning",
+    "peace"
+   ],
+   "characters": [],
+   "note": "clip; weapons lying in the grass at sunrise, no people, no smoke (the bow reads as unbroken)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f3.png",
+   "clip": "episodes/verse/ai/clip/f3.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
+  },
+  "vs_f4": {
+   "class": "figure",
+   "era": "ancient",
+   "tags": [
+    "city",
+    "stream",
+    "family",
+    "singing",
+    "worship",
+    "morning"
+   ],
+   "characters": [],
+   "note": "clip; a family sings beside a stream running through a walled city (Psalm 46:4)",
+   "aspect": "9:16",
+   "image": "episodes/verse/ai/img/f4.png",
+   "clip": "episodes/verse/ai/clip/f4.mp4",
+   "origin": "verse-v006",
+   "used_in": [
+    "verse-v006"
+   ]
+  }
+ },
+ "rules": {
+  "cooldown_episodes": 0,
+  "max_reused_shots_per_episode": 6,
+  "never_reuse_classes": [
+   "story"
+  ],
+  "vary_on_reuse": "mirror, different crop/move, or a colour/time-of-day grade",
+  "note": "2026-12-06: cooldown lowered from 4 to 0 for generic shots (ambient, place, figure) per owner direction to reuse animated library shots and cut costs. Still: story moments never reused on screen; at most 6 reused shots per episode; every reuse varied (mirror, different crop/move, or grade)."
+ }
+}

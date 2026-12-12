@@ -1,0 +1,384 @@
+"""Verse in Context Shorts v001-v006 (9:16). Shot list: (id, cut time s on build/v00N_narration_timings.json, kind, refs,
+picture prompt, clip prompt). kind 'clip' = new nano-banana-2 picture ($0.08) + 5 s Kling 2.5 Turbo Standard clip ($0.21);
+'reuse:epNNN.ID' = a generic library clip (ambient/figure class, never a story moment), mirrored for variety (v1 of v002
+used ep002 q4 as its hook; replaced 2026-12-08 by a new b1, owner-approved, so no library clip is reused now).
+Hook rule: the first 10 s are clips only; every shot here moves (ping-pong or loop where a slot is longer than a clip).
+Jesus is only seen from behind or at a distance. The athlete's shirt carries no team, brand or league logo."""
+import pathlib
+ROOT = pathlib.Path(__file__).resolve().parents[3]
+STYLE = ("Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, "
+         "expressive but natural faces, gentle rim light, rich warm palette. Tall vertical 9:16 composition, full-bleed, "
+         "one single continuous painting edge to edge, no borders, no panels, no inset picture, no blank bands. "
+         "Not photorealistic, not 3D render. No text, no letters, no numbers, no logos, no captions anywhere in the image. "
+         "Main subject in the middle third; simple, uncluttered top and bottom areas (room for on-screen text).")
+EXILE = " Ancient Babylonia, about 590 BC: historically plausible Judean clothing (wool tunics, cloaks, head-coverings), no modern objects."
+GAL = " First-century Galilee: historically plausible clothing and architecture, no modern objects."
+PAUL = ("the apostle Paul (the man in the reference picture: a bald older man with a grey beard in a brown travelling cloak; "
+        "exactly one Paul)")
+R_PAUL = str(ROOT / 'episodes/ep004/ai/img/R_paul.png')
+R_PJ = str(ROOT / 'episodes/ep004/ai/img/R_peter_jesus.png')   # Jesus's look; he is only ever seen from behind or at a distance
+CALM = " Gentle, natural motion at normal speed; the camera stays steady with only a slight slow push-in. Faces and hands stay stable; no smoke, no mist."
+C = lambda sid, t, refs, ip, cp: (sid, t, 'clip', refs, STYLE + ' ' + ip, cp + CALM)
+
+V1 = [   # Jeremiah 29:11
+ C('a1', 0.0, [], "Dusk on the dusty plain outside Babylon: a small group of weary Judean exiles (two bearded men, two women in "
+   "head-coverings and one small girl) stand together on a dirt road in the lower middle of the frame, seen from behind and in "
+   "three-quarter view, carrying cloth bundles, looking toward the vast mud-brick walls of Babylon and its towering gate glazed "
+   "in deep blue with golden animal reliefs in the middle distance; date palms; a warm dusty amber sky. Exactly five people, "
+   "none cut off at the frame edge." + EXILE,
+   "The exiles' cloaks and head-coverings stir in a warm wind; the little girl leans against her mother; the great blue gate glows in the last light."),
+ C('a2', 4.6, [], "Soft morning in a small new garden plot inside Babylon: a Judean exile father kneels and gently presses the soil "
+   "around a young green seedling with both hands, while his young son kneels beside him watching with a small smile; neat rows of "
+   "new shoots, a clay water jar, date palms and the tall mud-brick city wall behind under a soft blue sky. Exactly two people, "
+   "both fully inside the frame." + EXILE,
+   "The father gently pats the soil around the seedling; the boy smiles and leans closer; palm leaves sway softly in the breeze."),
+ C('a3', 20.824, [], "Dawn beside a wide calm river in Babylonia: a large community of Judean exile families (men, women, elders and "
+   "children) stand close together on the grassy riverbank, all seen from behind, facing the rising sun across the water; willows "
+   "and date palms; a warm golden glow over everything. Many small figures, no faces visible." + EXILE,
+   "The sunrise slowly brightens across the water; gentle ripples shimmer; cloaks stir softly in the breeze; a child leans on a parent's shoulder."),
+]
+V2 = [   # Matthew 7:1 "Judge not"
+ C('b1', 0.0, [R_PJ], "Cool early morning, soft blue-gold light: a high, wide view over the shoulder of Jesus (the figure in the "
+   "reference sheet: long dark hair, cream robe, terracotta mantle), who stands small in the lower left of the frame seen "
+   "completely from behind, his face not visible at all; below him a large crowd of men, women and children sits on the "
+   "terraced green hillside listening, sloping down toward the calm blue Sea of Galilee and far hills. Only the back of "
+   "Jesus's head is visible; nobody cut off awkwardly at the frame edge." + GAL,
+   "The seated crowd listens quietly and a few people nod; the grass and the lake shimmer in a light morning breeze; Jesus stands still with his back to the camera."),
+ C('b2', 10.196, ['raw/b2_inset.png'], "Re-frame the scene in the reference picture as one full-bleed tall painting that fills the whole frame edge to edge: extend the workshop upward (wooden roof beams, plastered wall) and downward (earth floor with wood shavings); no blank or blurred bands, no inset picture. Same carpenter, same pose, same style. A first-century Galilean carpenter's workshop in warm afternoon light: a bearded carpenter in a plain tunic "
+   "carries a long rough wooden beam balanced on one shoulder, and with mild good humour squints closely at a tiny wood splinter "
+   "he holds up between the finger and thumb of his other hand; tools on a workbench, sawdust in a sunbeam. Exactly one person, "
+   "fully inside the frame." + GAL,
+   "He squints closer at the tiny splinter and raises his eyebrows; the beam on his shoulder stays steady; sawdust floats slowly in the sunbeam."),
+ C('b3', 19.624, [], "A fig tree heavy with ripe purple figs and broad green leaves in a sunlit Galilean orchard, close up, the fruit "
+   "in the middle of the frame, a low stone wall and soft green hills behind. No people." + GAL,
+   "The broad leaves sway gently in a warm breeze and dappled sunlight flickers across the ripe figs."),
+ C('b4', 25.0, [], "Golden hour on a quiet village lane in first-century Galilee: a young man sits on a low stone wall with his head "
+   "lowered; a kind older friend sits beside him with an arm gently around his shoulders, speaking softly; both in plain tunics "
+   "and mantles; olive trees behind. Exactly two people, both fully inside the frame." + GAL,
+   "The older friend speaks softly and the young man nods slowly; their mantles and the olive leaves stir in the breeze."),
+]
+V3 = [   # Philippians 4:13
+ C('c1', 0.0, [], "Night under bright stadium floodlights: a young athlete in a plain dark-blue practice jersey (completely plain "
+   "fabric: no logos, no numbers, no lettering, no stripes of any team) with black eye-black smudges under his eyes kneels alone "
+   "on the grass at the edge of an American football field, head bowed, hands folded in prayer; empty bleachers and glowing "
+   "floodlights behind. Exactly one person, fully inside the frame. No logos, no team names, no numbers, no signs anywhere.",
+   "He breathes slowly and bows his head a little lower in prayer; the floodlights glow and the grass moves in a light breeze."),
+ C('c2', 8.583, [R_PAUL], f"Night in a small bare stone prison room: {PAUL} sits on a low stone bench, a simple iron chain from his "
+   "wrist to a ring in the wall, a half-written scroll letter resting on his knee, a small clay oil lamp beside him; a calm, "
+   "grateful face; a small barred window high in the wall. Exactly one person, fully inside the frame." + GAL.replace('Galilee', 'Roman world'),
+   "He lifts his eyes from the letter and smiles calmly; the chain rests still; the lamp flame flickers softly."),
+ C('c3', 19.901, [], "Still life on a rough wooden table in a stone room by lamplight: on the left a round loaf of bread and a small "
+   "bunch of grapes, on the right an empty clay bowl, a small clay oil lamp glowing between them. No people." + GAL.replace('Galilee', 'Roman world'),
+   "The lamp flame flickers and its warm light breathes gently across the bread and the empty bowl; the camera slowly pushes in."),
+ C('c4', 27.95, ['c1.png'], "The same young athlete as in the reference picture (same face, same plain dark-blue jersey with no logo, "
+   "no number and no lettering, eye-black under his eyes) sits alone on a wooden bench in a quiet, plain locker room before the "
+   "game, elbows on his knees, hands loosely folded, eyes closed, calm and content; plain grey lockers with no signs. Exactly one "
+   "person, fully inside the frame. No logos, no text, no numbers anywhere.",
+   "He breathes in slowly, his shoulders relax and a calm, content smile appears; the overhead light glows softly."),
+]
+
+# ---- Batch 2 (2026-12-08), after the independent review (docs/editorial-review-verse-004-006-independent.md): 4 moving
+# clips per Short and no stills; review shot replacements applied. House rules: no smoke, mist, steam or breath vapour;
+# no on-image text; nobody cut by the frame edge; exactly the people named; Jesus only from behind, small and far away.
+MODERN = (" Present day, a plain modest home: no logos, no brands, no readable text or writing anywhere (cards and papers are "
+          "blank or show only soft illegible marks).")
+ROMAN = " First-century Roman world: historically plausible clothing and architecture, no modern objects."
+V4 = [   # Matthew 18:20
+ C('d1', 0.0, [], "Night in a small, warm present-day kitchen lit by one pendant lamp: three adults (a middle-aged man, a young "
+   "woman and an older woman with grey hair) sit close together around a small wooden kitchen table, heads bowed and eyes closed, "
+   "hands folded on the table in prayer; two plain mugs, a closed book with a plain cover. Exactly three people, all fully inside "
+   "the frame and well away from its edges; faces soft and calm." + MODERN,
+   "The three keep their hands folded and still in prayer the whole time, heads bowed; only slow, calm breathing moves their shoulders; the lamp light glows softly. Nobody moves their hands."),
+ C('d2', 8.45, [], "Late afternoon at the doorway of a simple stone house in a first-century Galilean village: two men in plain wool "
+   "tunics and mantles stand face to face in a tense but quiet, serious conversation; the younger man (short black beard, "
+   "brown mantle) stands in the open doorway with his arms folded, the older man (greying beard, blue-grey mantle) stands on the "
+   "step outside with one open hand raised a little, pleading gently. Exactly two people, both fully inside the frame." + GAL,
+   "The older man speaks quietly with a small open-hand gesture; the younger man listens, looks down, and his folded arms loosen slightly; a cloth door curtain stirs."),
+ C('d3', 20.25, ['d2.png', R_PJ], "Soft morning light in the stone courtyard of a first-century Galilean house: the two men from the "
+   "first reference picture (the younger man with a short black beard and brown mantle, the older man with a greying beard and "
+   "blue-grey mantle) sit side by side on a low stone bench with two companions (a white-bearded elder and a young man), all "
+   "four with heads bowed in prayer, the two men's shoulders touching. Far in the background, small, through an open archway, "
+   "Jesus (the figure in the second reference picture: long dark hair, cream robe, terracotta mantle) sits among a few of his "
+   "disciples, seen completely from behind, his face not visible at all. Exactly four people in the foreground, all fully inside "
+   "the frame." + GAL,
+   "The four men sit still in quiet prayer with heads bowed; every man keeps both hands folded and still in his lap the whole "
+   "time, and nobody lifts, reaches or moves a hand or arm; only gentle, slow breathing moves their shoulders; the morning light "
+   "on the stone walls shifts very slightly. The figures far in the background through the doorway stay completely still and "
+   "small, the man in the terracotta mantle always seen from behind. Exactly four people in the foreground, each with two arms."),   # retake 2026-12-08: take 1 grew a third arm from ~2.7 s (a hand moved to a shoulder)
+ C('d4', 28.0, ['d2.png'], "Bright daylight in a first-century Galilean village lane: the same two men as in the reference picture "
+   "(the younger man with a short black beard and brown mantle, the older man with a greying beard and blue-grey mantle) stand "
+   "face to face, reconciled, their right hands joined in a firm, warm handclasp at the middle of the frame, both smiling "
+   "gently; a whitewashed wall and an olive tree behind. Exactly two people, both fully inside the frame, exactly two hands in "
+   "the clasp." + GAL,
+   "The two men hold the handclasp and nod to each other with warm, relieved smiles; olive leaves stir in the breeze."),
+]
+V5 = [   # Romans 8:28
+ C('e1', 0.0, [], "Soft grey morning light at a present-day kitchen table: a woman in her fifties with shoulder-length brown hair "
+   "and a cardigan sits holding an open blank sympathy card with both hands (no writing visible, only soft pale marks), her face "
+   "quiet and sad, eyes lowered; a vase of white lilies and a plain cup on the table beside her. Exactly one person, fully inside "
+   "the frame, face well away from the edges." + MODERN,
+   "She holds the open card still in both hands, reads it, pauses and slowly closes her eyes for a moment; the lily petals barely move. The cup is empty; nothing rises from it, no steam."),
+ C('e2', 8.25, [R_PAUL], f"Bright daylight in a plain room of a first-century house with an open window: {PAUL} stands by the "
+   "window, one hand raised as he dictates a letter, his face earnest; beside him a younger scribe (short dark hair, clean-shaven, "
+   "plain tunic) sits at a low wooden table writing on a sheet of papyrus with a reed pen (only small illegible marks on it). "
+   "Exactly two people, both fully inside the frame." + ROMAN,
+   "Paul speaks slowly with a small gesture of his raised hand; the scribe writes steadily and glances up; sunlight shifts softly through the window."),
+ C('e3', 15.4, ['e1.png'], "After a storm, soft clearing light: the same woman as in the reference picture (fifties, shoulder-length "
+   "brown hair, cardigan) sits on the wooden front steps of a plain present-day house; a friend (a woman in her sixties with short "
+   "grey hair and a green coat) sits close beside her with one hand resting on her shoulder; wet steps, a few fallen leaves and a "
+   "small broken branch on the lawn, the clouds parting behind. Exactly two people, both fully inside the frame." + MODERN,
+   "The friend gently pats the woman's shoulder; the woman leans a little toward her and nods; leaves on the lawn stir in a light breeze."),
+ C('e4', 23.7, [], "Warm daylight in the courtyard kitchen of a first-century house: a father (dark beard, plain tunic, sleeves "
+   "rolled) and his young son (about eight) stand side by side at a wooden table kneading bread dough, the boy watching and "
+   "copying his father's hands, both pressing dough with the heels of their hands; flour on the table, a clay bowl. Exactly two "
+   "people, both fully inside the frame, each with two hands." + ROMAN,
+   "Father and son knead the dough with the same slow rhythm, the boy copying his father's hands and looking up with a small smile."),
+]
+V6 = [   # Psalm 46:10
+ C('f1', 0.0, [], "Dawn over a perfectly calm lake in the hills of ancient Israel: smooth mirror-like water reflecting a soft "
+   "peach and pale-blue sky, tall reeds in the lower foreground, gentle hills on the far shore. Clear air. No people, no animals, "
+   "no boats.",
+   "Tiny ripples spread slowly across the mirror-calm water; the reeds sway very gently; the dawn light brightens slightly."),
+ C('f2', 7.3, [], "Harsh midday light on a wide plain in the ancient Near East: an ancient army marches toward the viewer in tight "
+   "ranks, bronze helmets, round shields and spears, two horse-drawn chariots at the front; drama and scale; a little dry dust at "
+   "the wheels only, clear sky. Soldiers small in the frame, no faces close up, no one cut awkwardly by the frame edge.",
+   "The camera stays fixed. The front ranks march steadily forward at a normal walking pace and their spears bob; the chariot horse steps forward. No flags or banners appear."),
+ C('f3', 11.6, [], "Early morning light spreading over an empty, quiet battlefield on a grassy plain: in the foreground a broken "
+   "wooden bow snapped in two and a shattered spear lying in the grass beside a dented round shield; the plain empty to the "
+   "horizon, the air clear, the last dust already settled. No people.",
+   "Morning sunlight slowly spreads across the grass toward the broken bow; grass blades sway in a light breeze."),
+ C('f4', 23.15, [], "Morning in an ancient walled city of Israel: a clear stream runs through a stone channel between houses; beside "
+   "it a small family group (a grey-bearded father, a mother, a teenage girl and a small boy) stands together, the father lifting "
+   "one hand as they sing, calm and unafraid; sunlight on the stone walls. Exactly four people, all fully inside the frame." + GAL.replace('Galilee', 'Israel'),
+   "The family sings softly together, the father's hand raised; the stream flows and sparkles; the mother puts an arm around the boy."),
+]
+
+# ---- Proven-topic story Shorts v007/v008 (2026-12-09, REDESIGNED the same day on the owner's direction to mirror the proven
+# 1M+ Bible Shorts: "If they're all animation I don't want any sections to be just pictures or slideshow"). One photoreal,
+# cinematic film look (PHOTO), about 8 clips per Short, hard cuts every ~2-5.5 s, every clip played FORWARD ONLY (never
+# reversed, looped, ping-ponged or held); a clip may be split across two non-adjacent cuts with no overlap. Prompts come
+# from the scripts' "shots" (episodes/verse/v00N.json); here only the style, the reference pictures (character consistency)
+# and the edit (EDIT, on build/v00N_words.json) are added. Jesus' face may be shown (owner, 2026-12-09); God the Father never.
+import json as _json
+PHOTO = ("Photorealistic cinematic film still from a high-budget biblical drama, shot on 35mm film: natural light, shallow "
+         "depth of field, soft film grain, realistic skin texture and fabrics, muted warm earthy colour grade. Tall vertical "
+         "9:16 frame filled edge to edge with one continuous photograph: no borders, no letterbox bands, no panels, no inset "
+         "picture. No text, no letters, no numbers, no logos, no watermark anywhere. Main subject in the middle third; keep the "
+         "top and bottom of the frame simple (room for on-screen text).")
+LIVE = (" Realistic, natural motion at normal speed, one continuous forward action from start to end; cinematic film look; "
+        "faces, hands and bodies stay stable and anatomically correct, no morphing; no smoke, no mist, no text.")
+REFNOTE = {'raw/g3_inset': '', 'g3': "David (and Eliab, wherever he appears) look exactly like the two brothers in the {w} reference picture (same faces, hair, clothes). ",
+           'g6': "King Saul looks exactly like the seated king in the {w} reference picture (same face, beard, circlet, mantle). ",
+           'm1': "Jesus looks exactly like the man walking in front in the {w} reference picture (same face, hair, beard, cream robe, terracotta mantle). ",
+           'm3': "The man with leprosy looks exactly like the man walking alone in the {w} reference picture (same face, beard, hair, torn cloak). ",
+           'j3': "Caleb (ochre-yellow mantle) and Joshua (dark blue mantle) have the same faces, beards and clothes as the two men in the {w} reference picture. ",
+           'x2': "Moses looks exactly like the old shepherd in the {w} reference picture (same face, white-grey beard and hair, dark brown cloak). ",
+           'w1': "The eldest wise man looks exactly like the old traveller in the {w} reference picture (same face, long grey beard, deep blue gold-edged coat, dark-red felt cap). ",
+           'w2': "The elderly scribe with the scroll looks exactly like the scholar in the {w} reference picture (same face, white beard, cream robe and fringed cream mantle). ",
+           'r1': "Elijah looks exactly like the prophet in the {w} reference picture (same face, long wild dark-grey hair and rough beard, coarse dark-brown hair-cloth mantle); he carries no staff. ",
+           'r4': "The angel looks exactly like the tall calm man in the plain off-white linen robe in the {w} reference picture (same face and robe; no wings, no halo, no glow). "}
+def _story2(n, refs, pre0={}):
+    d = _json.loads((ROOT / f'episodes/verse/v{int(n):03d}.json').read_text()); out = []
+    for s in d['shots']:
+        r = refs.get(s['id'], [])
+        pre = ''.join(REFNOTE[x.split('.')[0]].format(w=('first', 'second')[i] if len(r) > 1 else '') .replace('the  ', 'the ') for i, x in enumerate(r)) + ('Same photographic style as the reference pictures. ' if r else '')
+        out.append((s['id'], 0.0, s['kind'], r, PHOTO + ' ' + pre0.get(s['id'], '') + pre + s['picture_prompt'], s['clip_prompt'] + LIVE))
+    return out
+V7 = _story2(7, {'g3': ['raw/g3_inset.png'], 'g1': ['g3.png'], 'g2': ['g3.png'], 'g4': ['g3.png'], 'g6': ['g3.png'], 'g7': ['g3.png', 'g6.png'], 'g8': ['g3.png']},   # 1 Samuel 17
+             {'g3': "Re-frame the scene in the reference picture as one full-bleed tall vertical photograph that fills the whole "
+                    "frame edge to edge: extend it upward (hills and sky) and downward (the ground and the two brothers' legs and "
+                    "feet); no blank, blurred or repeated bands, no inset picture. Same two people, same faces, same pose. "})
+# g3 take 1 (2026-12-09) came back as a landscape inset between blurred bands; take 2 re-frames it (raw/g3_inset.png)
+V8 = _story2(8, {'m2': ['m1.png', 'm3.png'], 'm4': ['m3.png'], 'm5': ['m1.png', 'm3.png'], 'm6': ['m1.png', 'm3.png'],
+                 'm7': ['m3.png', 'm1.png'], 'm8': ['m1.png', 'm3.png']})                                            # Mark 1:40-42
+# EDIT (opt-in, v007/v008 only; build_track.py uses it instead of the ping-pong planner): (cut time s, clip id, start s in
+# the clip, speed). Each entry plays forward from its start until the next entry's cut; speed < 1 slows it (frame-blended).
+# cont=True marks a speed change inside the same shot (no cut). The last entry runs to the end of the narration, under the
+# end card (finish.sh LIVE_END) from the last beat - 0.35 s. audit_motion.py checks: forward only, no clip footage used twice,
+# no segment past the clip's end, split segments never adjacent, speed >= 0.85 before the end card.
+# QC 2026-12-09: g4's clip turns David's bare legs into trousers and boots from frame ~80; with build_track MOVE['g4'] (push-in
+# 1.25-1.28x framed high) the legs stay out of frame up to frame 102, so g4 is used only to 3.40 s and g5 carries "He answers
+# in one line" (cut to g4's turn on "then", 20.00 s). audit_motion.py enforces USABLE.
+USABLE = {'g4': 3.40,
+          'x4': 3.00,   # QC 2026-12-09: a staff appears in Moses' hand from frame 75 (3.13 s); the snake shot must have no staff
+          'x3': 4.40,   # QC 2026-12-09: from ~4.4 s the flame spreads over the whole bush (reads as a flare-up); steady before
+          'w5': 3.70,   # QC 2026-12-10: after ~3.8 s the scribe climbs the steps with a twisted leg; used only to 3.70 s
+          'r7': 5.20,   # QC 2026-12-10: from ~5.4 s a second body in a light robe appears lying where Elijah slept; used to 5.20 s
+          'z7': 3.00,   # QC 2026-12-10: from ~3.05 s Naaman's cream undertunic turns brown, his hair grows long and a vapour puff rises; used to 3.00 s
+          'z5': 3.20,
+          't6': 2.45}   # QC 2026-12-10: from ~2.5 s a whole ax with its wooden handle rises (6:6: only the iron); used to 2.45 s   # QC 2026-12-10: from ~3.3 s a hood grows on Naaman's cloak, then dust is kicked up and a pillar appears; used to 3.20 s
+EDIT = {
+ '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
+       (15.58, 'g5', 0.00, 1.0), (20.00, 'g4', 1.72, 0.96), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
+       (31.30, 'g8', 0.00, 1.0), (35.96, 'g1', 2.76, 0.92), (38.42, 'g8', 4.66, 1.0), (40.94, 'g8', 7.18, 0.705, True)],
+ '9': [(0.00, 'j1', 0.00, 0.90), (3.00, 'j2', 0.00, 0.90), (4.84, 'j3', 0.00, 0.90), (6.62, 'j4', 0.00, 1.0),
+       (10.58, 'j2', 1.656, 0.862), (14.50, 'j5', 0.00, 0.90), (17.28, 'j6', 0.00, 0.90), (21.50, 'j3', 1.602, 0.88),
+       (25.40, 'j5', 2.502, 0.89), (28.24, 'j4', 3.96, 0.90), (29.40, 'j6', 3.80, 0.88), (30.80, 'j7', 0.00, 0.90),
+       (34.86, 'j1', 2.70, 0.92), (37.40, 'j7', 3.654, 0.90), (41.44, 'j7', 7.29, 0.78, True)],
+ '10': [(0.00, 'x1', 0.00, 0.85), (2.84, 'x2', 0.00, 0.85), (6.20, 'x1', 2.414, 0.96), (8.82, 'x2', 2.856, 0.88),
+        (11.30, 'x6', 0.00, 0.85), (12.35, 'x3', 1.00, 0.85), (16.30, 'x4', 0.00, 0.85), (19.83, 'x3', 0.00, 0.85),
+        (20.96, 'x5', 0.00, 0.875), (26.72, 'x6', 0.893, 0.85), (31.60, 'x7', 0.00, 0.85), (41.39, 'x7', 8.322, 0.51, True)],
+ '8': [(0.00, 'm1', 0.00, 1.0), (3.18, 'm2', 0.00, 1.0), (5.94, 'm3', 0.00, 1.0), (10.24, 'm4', 0.00, 1.0),
+       (14.68, 'm5', 0.00, 0.958), (19.94, 'm1', 3.18, 0.98), (21.80, 'm6', 0.00, 1.0), (26.84, 'm7', 0.00, 0.90),
+       (32.42, 'm2', 2.76, 0.98), (34.70, 'm8', 0.00, 1.0), (37.29, 'm8', 2.59, 0.60, True)],
+
+ # v011/v012 (2026-12-10): the last clip plays at 1.0x until the end card; only the tail under the blurred end card is slower
+ # (cont=True) and, opt-in, may end in a hold of its last frame (speed 0: under the blurred live end card only, <= 3 s; the
+ # audit enforces both). v012: r7 is cut at 5.20 s (USABLE), so r8 tails at 0.5x and then holds 2.4 s under the end card.
+ '11': [(0.00, 'w1', 0.00, 1.0), (4.65, 'w2', 0.00, 1.0), (9.69, 'w3', 0.00, 1.0), (14.73, 'w4', 0.00, 1.0),
+        (17.37, 'w5', 0.00, 1.0), (20.97, 'w6', 0.00, 1.0), (26.00, 'w4', 2.64, 0.98), (28.40, 'w7', 0.00, 1.0),
+        (33.44, 'w8', 0.00, 1.0), (40.90, 'w8', 7.46, 0.77, True)],
+ '12': [(0.00, 'r1', 0.00, 1.0), (2.50, 'r2', 0.00, 0.93), (7.90, 'r3', 0.00, 0.97), (13.08, 'r1', 2.50, 0.97),
+        (15.68, 'r4', 0.00, 0.97), (20.86, 'r5', 0.00, 0.97), (23.05, 'r6', 0.00, 0.975), (27.46, 'r7', 0.00, 0.97),
+        (32.82, 'r5', 2.124, 0.92), (35.97, 'r8', 0.00, 1.0), (39.63, 'r8', 3.66, 0.50, True), (42.39, 'r8', None, 0, True)],
+ # v014 (2026-12-10): z2 is split (the cloak tug, then he looks up); z5 is a $0 cut-in cropped from z4's last frame; the close
+ # ('A captive girl. A messenger.') is a $0 callback on the unused tails of z3 and z4, then z8 (the servants stand behind him on
+ # the bank) carries 'Servants. None named.' at 1.0x; only its tail under the blurred end card runs at 0.78x.
+ '14': [(0.00, 'z1', 0.00, 0.951), (5.30, 'z2', 0.00, 0.85), (8.30, 'z3', 0.00, 1.0), (11.90, 'z2', 2.55, 1.0),
+        (14.38, 'z4', 0.00, 0.98), (18.00, 'z5', 0.00, 0.94), (21.40, 'z6', 0.00, 0.94), (26.75, 'z7', 0.00, 0.91),
+        (30.05, 'z8', 0.00, 1.0), (34.70, 'z3', 3.60, 1.0), (36.05, 'z4', 3.56, 0.85), (37.75, 'z8', 4.65, 1.0),
+        (40.27, 'z8', 7.17, 0.55, True)],   # follow CTA (2026-12-12): the longer send line runs to 45.33 s, so z8's tail
+        # under the blurred end card is slowed from 0.78x to 0.55x to reach the clip's end (9.95 of 10.04 s) without a hold
+ # v013 (2026-12-10): QC trims, all $0 (no clip-retake money left): t4 throws the WHOLE ax (head and handle) into the river
+ # from ~2.35 s, so it plays the swing to 2.25 s, cuts away to Elisha turning (t2's middle) and comes back for the splash
+ # only (from 3.40 s); t6 raises a whole ax WITH a handle from ~2.5 s, so it is used only to 2.45 s (the dark iron breaking
+ # the surface) and t7 (the floating iron head alone) carries 'made the iron float'; in t7 Elisha's staff grows an ax head
+ # from ~1.8 s, hidden by build_track MOVE['t7'] (a 1.5x push-in on the young prophet). t7 is a 5 s clip, so it ends in the
+ # opt-in hold under the blurred end card (2.1 s), as v012 does.
+ # Follow CTA (2026-12-12): the send line 'Follow for the next story in context.' makes the hold 3.36 s; finish.sh END_DRIFT
+ # gives the blurred end card background a slow push-in, so the held frame is never a still (audit: <= 5 s with drift).
+ '13': [(0.00, 't1', 0.00, 0.90), (2.90, 't2', 0.00, 0.88), (5.45, 't3', 0.00, 0.95), (10.50, 't4', 0.00, 1.0),
+        (12.75, 't2', 2.244, 1.0), (13.55, 't4', 3.40, 0.95), (15.25, 't1', 2.61, 1.0), (17.45, 't5', 0.00, 1.0),
+        (19.10, 't2', 3.044, 0.86), (21.40, 't6', 0.00, 0.86), (24.25, 't7', 0.00, 0.88), (26.60, 't5', 1.65, 0.9417),
+        (30.20, 't7', 2.07, 0.87), (33.61, 't7', None, 0, True)],
+ # v015 (2026-12-11): 7 x 5 s clips cover 0-35.65 s (35.3 s of footage), so n3 (0.85x), n5 (0.87x), n6 (0.93x) and n7 (0.89x)
+ # run slightly slow; n2's unused tail (the quiet fold) bridges the baby and the heavenly army ('Then a multitude...'); n6 (the
+ # baby) starts under the end of the 2:11 card ('a Savior, who is Christ the Lord'); n8 plays at 1.0x to the end.
+ # Independent review fix (2026-12-11): h6 now speaks the full 2:13 excerpt ('Suddenly, ... praising God and saying,'), +1.9 s;
+ # absorbed at $0 by n6 at 0.85x and n2's whole unused tail at 0.9x, n7 unchanged at 0.89x.
+ '15': [(0.00, 'n1', 0.00, 1.0), (4.04, 'n2', 0.00, 1.0), (6.70, 'n3', 0.00, 0.85), (12.60, 'n4', 0.00, 0.985),
+        (17.70, 'n5', 0.00, 0.87), (23.40, 'n6', 0.00, 0.85), (29.30, 'n2', 2.66, 0.9), (31.94, 'n7', 0.00, 0.89),
+        (37.53, 'n8', 0.00, 1.0)],
+}
+# ---- v009 (Numbers 13-14) and v010 (Exodus 3-4), 2026-12-09, built exactly as v007/v008 (PHOTO, LIVE, forward-only EDIT).
+# 7 clips each (six 5 s + one 10 s). References: j3 = Caleb and Joshua (j7 shows them decades later, aged on purpose:
+# "Decades later, both did"); x2 = Moses. God is never depicted: the bush is plain steady flame; in x4 (the snake) no staff.
+V9 = _story2(9, {'j1': ['j3.png'], 'j5': ['j3.png'], 'j6': ['j3.png'], 'j7': ['j3.png']})                         # Numbers 13-14
+V10 = _story2(10, {s: ['x2.png'] for s in ('x1', 'x4', 'x5', 'x6', 'x7')})                                         # Exodus 3-4
+# ---- v011 (Matthew 2, Christmas) and v012 (1 Kings 19, Elijah & Elisha 1 of 3), 2026-12-10, built exactly as v007-v010.
+# 8 clips each (seven 5 s + one 10 s). References: w1 = the eldest wise man, w2 = the scribe; r1 = Elijah (copied to
+# img/R_elijah.png for the later parts), r4 = the angel (plain man, off-white linen robe, no wings, halo or glow). God is never
+# depicted (the Carmel fire is plain flame). Elijah never carries a staff (Elisha's marker).
+# Retakes 2026-12-10 (pictures only): w1 take 1 came back as a hooded local elder in a striped shawl, not an eastern traveller;
+# w2 take 1 put a blue-striped (modern tallit) shawl on the scribe (review #8 asks for a plain fringed mantle) -> edited from
+# take 1; r1 take 1 came back as a landscape inset between blank bands -> re-made with a stronger full-frame portrait clause.
+REFNOTE['raw/w2_take1'] = ''
+_W1 = ("He is clearly a foreign traveller from Persia, not a local: his head is uncovered except for a soft rounded dark-red "
+       "felt cap; he wears a deep blue travelling coat with a gold-embroidered edge, open at the neck over a saffron tunic; no hood, "
+       "no shawl, no stripes. ")
+_W2 = ("Edit the reference picture: keep everything identical (the same man, face, pose, room, scroll, lamp and table) but make "
+       "his shawl a plain undyed cream wool mantle with no stripes at all and no blue anywhere, only small white knotted fringes "
+       "(tzitzit) at its corners. ")
+_PLAIN = " The scribes' mantles are plain undyed cream wool with no stripes and no blue, small white fringes at the corners."
+_R1 = ("Vertical close-up portrait photograph: his head and shoulders fill the whole tall frame from top to bottom, the broom "
+       "branches above him and his dark-brown mantle below; no landscape band, no inset picture. ")
+V11 = _story2(11, {'w2': ['raw/w2_take1.png'], 'w3': ['w1.png'], 'w4': ['w1.png'], 'w5': ['w2.png'], 'w7': ['w1.png'], 'w8': ['w1.png']},
+              {'w1': _W1, 'w2': _W2, 'w3': _W1, 'w7': _W1, 'w8': _W1})                                                    # Matthew 2:1-12
+V11 = [s if s[0] != 'w5' else s[:4] + (s[4] + _PLAIN,) + s[5:] for s in V11]
+# r1 take 2 (full frame) had a pasted cloth band with a hard seam across the lower third, and the young dark-haired look read
+# like a stock Jesus figure; take 3 edits take 2 (same man) into an older, greyer, wilder Elijah in a tight close-up.
+REFNOTE['raw/r1_take2_seam'] = ''
+_R1 = ("Edit the reference picture into a tight head-and-shoulders close-up of the same man under the same flowering broom bush "
+       "(crop away his legs and the cloth over them; no seams, no bands): make him clearly older, in his late fifties, a gaunt, "
+       "deeply lined, sun-weathered face, his long wild windblown hair dark grey heavily streaked with grey, a rough unkempt "
+       "grey-streaked beard; the same coarse dark-brown hair-cloth mantle over his shoulders. ")
+V12 = _story2(12, {'r1': ['raw/r1_take2_seam.png'], 'r2': ['r1.png'], 'r3': ['r1.png'], 'r4': ['r1.png'], 'r5': ['r1.png', 'r4.png'], 'r6': ['r1.png'],
+                   'r7': ['r1.png', 'r4.png'], 'r8': ['r1.png']}, {'r1': _R1})                                                       # 1 Kings 19:1-8
+# $0 picture fixes 2026-12-10 (no retake money left): w5 and r5 came back as a sharp band (an inset) between blurred bands;
+# both are cropped to 9:16 from the sharp band and upscaled (w5: x 230-662, y 304-1072; r5: x 220-546, y 398-977 of the 768x1376
+# originals in img/raw/*_take1_inset.png) before animating.
+# ---- v014 (2 Kings 5, Naaman; Elijah & Elisha 2 of 3) and v013 (2 Kings 6, the ax head; 3 of 3), 2026-12-10, built exactly
+# as v011/v012. References: z1 = Naaman (an Aramean commander, foreign court look, not Israelite), passed to z2, z4, z6-z8;
+# t2 = Elisha (copied to img/R_elisha.png for the series and the long-form; bald on top, 2 Kings 2:23; Elijah's mantle, plain
+# staff), passed to t3, t6, t7; t1 = the young prophet who lost the ax head, passed to t4 and t7. Elisha is not shown in v014
+# (the point of 5:10-11 is that he doesn't come out). Budget (owner total $30.44 for v011-v014): z5's picture is a $0 crop of
+# z4's clip (a cut-in on Naaman at the chariot), and t7 is a 5 s clip (not 10 s): v013 is 35.8 s, so the last shot ends in the
+# opt-in tail/hold under the blurred end card, as in v012.
+REFNOTE.update({'z1': "Naaman looks exactly like the Aramean general in the {w} reference picture (same face, hair and beard; the same armour and cloak wherever he wears them). ",
+                't1': "The young prophet who lost the ax head looks exactly like the young man in the {w} reference picture (same face, curly dark hair, short dark beard, brown tunic). ",
+                't2': "Elisha looks exactly like the prophet in the {w} reference picture (same face, bald crown, short greying beard, dark-brown hair-cloth mantle, grey-blue tunic, plain staff). "})
+_NAAMAN = ("Naaman is clearly a foreign Aramean (Syrian) commander, not an Israelite: his black hair and short beard are neatly "
+           "trimmed and oiled in the Aramean court fashion, a gold band on his upper arm, a broad bronze-studded leather belt; no "
+           "prayer shawl, no fringes, no helmet. ")
+_ELISHA = ("Elisha is visibly older than the young prophets around him: late forties, a weathered face, the top of his head bald "
+           "and bare (no head covering, no hood), short dark hair only at the sides, his short dark beard touched with grey. ")
+_FULL = ("One single full-frame vertical photograph that fills the whole tall frame from top to bottom; no blurred or blank "
+         "bands above or below, no inset picture. ")
+# z1 take 1 (2026-12-10) came back as a sharp band (y 302-1074) between blurred bands: $0 fix, cropped to 9:16 from the band
+# (x 170-604; original in img/raw/z1_take1_inset.png) and upscaled; that crop is the hook shot and the Naaman reference.
+# z4 take 1 came back as a sharp band between blurred bands (img/raw/z4_take1_inset.png); take 2 re-frames it (edit).
+REFNOTE['raw/z4_take1_inset'] = ''
+_Z4 = ("Re-frame the scene in the first reference picture as one full-bleed tall vertical photograph that fills the whole frame "
+       "edge to edge: extend it upward (the stone house wall, the doorway's lintel and clear sky) and downward (the dusty street, "
+       "both men's legs and feet, sandals); no blank, blurred or repeated bands, no inset picture, no seams. Same two men, same "
+       "faces, same poses (Naaman standing beside his horses), same horses and chariot. ")
+V14 = _story2(14, {'z2': ['z1.png'], 'z4': ['raw/z4_take1_inset.png', 'z1.png'], 'z6': ['z1.png'], 'z7': ['z1.png'], 'z8': ['z1.png']},
+              {'z1': _NAAMAN, **{z: _FULL for z in ('z2', 'z6', 'z7', 'z8')}, 'z4': _Z4})   # 2 Kings 5:1-14
+# z4 take 2 still had a repeated band with a hard seam across the top (y 0-398; img/raw/z4_take2_seam.png): $0 fix, cropped
+# below the seam to 9:16 (x 86-634, y 402-1376) and upscaled. Naaman stands beside his horses (5:9 'stood at the door'), not in
+# the chariot, so the z4 and z5 clip prompts say so (z5 is a $0 cut-in cropped from z4's clip).
+_CP = {'z4': "The messenger steps forward from the doorway toward Naaman and begins to speak calmly; Naaman listens, frowning, and "
+             "glances past him at the empty doorway; the horses shift and toss their heads.",
+       'z1': "Naaman slowly turns his raised hand and looks at the faint pale patches on it and on his forearm, his jaw tightening; "
+             "then he lifts his eyes and stares ahead, proud but troubled, and lowers his hand under the edge of his cloak; the camera "
+             "pushes in slowly. No sores appear; the patches stay faint.",
+       'z7': "Naaman wades one step deeper, then kneels down into the river so the water closes over him, dips completely under, "
+             "and rises again, water streaming from his hair; the servants on the bank watch quietly; the river flows gently; reeds "
+             "sway. No splashing frenzy.",
+       'z5': "Naaman's face hardens into anger; he throws up one hand in disgust and turns sharply away toward his horses, his cloak "
+             "swinging. No shouting into the camera."}
+V14 = [s if s[0] not in _CP else s[:5] + (_CP[s[0]] + LIVE,) for s in V14]
+# z5: no picture call; img/z5.png is cropped from z4's clip (see qc notes), so its picture prompt is unused
+# t1 take 1 came back as a sharp band (y 174-1202) between blurred bands: $0 fix, cropped to 9:16 from the band (x 0-576;
+# original in img/raw/t1_take1_inset.png) and upscaled; the crop is the hook shot and the reference for t4 and t7.
+V13 = _story2(13, {'t3': ['t2.png'], 't4': ['t1.png'], 't6': ['t2.png'], 't7': ['t1.png', 't2.png']}, {'t1': _FULL, 't2': _FULL + _ELISHA, 't3': _FULL + _ELISHA, **{t: _FULL for t in ('t4', 't5', 't6', 't7')}})   # 2 Kings 6:1-7
+# t6 take 1 came back as three stacked panels (river / Elisha / the stick in the water; img/raw/t6_take1_panels.png); take 2
+# asks for one continuous shot, Elisha on the bank in the upper half and the stick on the water below him.
+_T6 = ("ONE single continuous photograph, NOT a collage: no panels, no split screen, no stacked pictures, no dividing lines. One "
+       "camera looking down the riverbank from a slightly high angle: Elisha stands on the muddy bank in the upper half of the "
+       "frame, and the calm river fills the lower half, with the short stick floating on it just below him. ")
+V13 = [s if s[0] != 't6' else s[:4] + (s[4].replace(_FULL, _FULL + _T6),) + s[5:] for s in V13]
+V13 = [s if s[0] != 't7' else s[:2] + ('clip',) + s[3:] for s in V13]   # 5 s, not 10 s (budget; see above)
+# ---- v015 (Luke 2:8-16, the shepherds; Christmas Day), 2026-12-11, built exactly as v011 (PHOTO, LIVE, forward-only EDIT).
+# 8 clips (seven 5 s + one 10 s). References: n1 = the young shepherd (passed to n2, n3, n5, n7, n8); n3 = the angel (passed
+# to n4: clean-shaven, short dark hair, plain white linen robe, no wings, no halo, so he doesn't read as a stock Jesus figure).
+REFNOTE.update({'n1': "The young shepherd looks exactly like the young man in the {w} reference picture (same face, short dark beard, undyed wool head-cloth, brown wool cloak). ",
+                'n3': "The angel looks exactly like the tall clean-shaven man in the plain white linen robe in the {w} reference picture (same face, short dark hair, robe; no wings, no halo). "})
+V15 = _story2(15, {'n2': ['n1.png'], 'n3': ['n1.png'], 'n5': ['n1.png'], 'n7': ['n1.png'], 'n8': ['n1.png'], 'n4': ['n3.png']},
+              {s: _FULL for s in ('n1', 'n2', 'n3', 'n4', 'n5', 'n6', 'n7', 'n8')})                                  # Luke 2:8-16
+# n6 take 1 came back as three stacked panels (img/raw/n6_take1_panels.png); take 2 re-frames its sharp middle panel
+# (img/raw/n6_take1_mid.png: the baby in the stone trough, Mary's hand) as one full-frame vertical photograph.
+REFNOTE['raw/n6_take1_mid'] = ''
+_N6 = ("Re-frame the scene in the reference picture as ONE single continuous full-bleed tall vertical photograph that fills the "
+       "whole frame edge to edge, NOT a collage: no panels, no stacked pictures, no dividing lines, no blank or blurred bands. "
+       "Keep the same sleeping baby, the same stone trough, straw and cloth, and the same hand; seen from slightly above, the "
+       "trough fills the middle of the frame, with the rough stone floor and straw below it and the dim stone wall with a small "
+       "clay oil lamp on a ledge above it. ")
+V15 = [s if s[0] != 'n6' else s[:3] + (['raw/n6_take1_mid.png'], s[4].replace(_FULL, _N6)) + s[5:] for s in V15]
+# n8 take 1 came back as a sharp band (y 302-1074) between two bands of plain stone wall (img/raw/n8_take1_inset.png); too wide
+# to crop to 9:16 without losing people, so take 2 re-frames the band (img/raw/n8_take1_mid.png) as one full-frame photograph.
+REFNOTE['raw/n8_take1_mid'] = ''
+_N8 = ("Re-frame the scene in the first reference picture as ONE single continuous full-bleed tall vertical photograph that fills "
+       "the whole frame edge to edge: extend it upward (the low rough rock ceiling of the room, dim lamplight on the stone) and "
+       "downward (the earth floor with scattered straw, the shepherds' knees and sandals); no repeated wall bands, no blank or "
+       "blurred bands, no inset picture, no seams. Same people, same faces, same poses, same trough and baby, same doorway. ")
+V15 = [s if s[0] != 'n8' else s[:3] + (['raw/n8_take1_mid.png', 'n1.png'], s[4].replace(_FULL, _N8)) + s[5:] for s in V15]
+# n3 clip take 1 grew wings from ~1.8 s, then light rays and a smoke plume, and the shepherds dissolved into the flock
+# (clip/raw/n3_take1_wings.mp4); take 2 ($0.21, the one clip retake the $3.00 approval allowed) asks for a locked-off camera.
+V15 = [s if s[0] != 'n3' else s[:5] + ("Locked-off camera, no camera movement. The shepherds shrink back in fear where they are: the young one keeps "
+       "his arm raised against the light, the old one stays on his knees, the boy clings to his cloak; the sheep shuffle and "
+       "bunch together. The angel stands perfectly still with his arms at his sides; his plain white robe does not change. "
+       "The soft white-gold light over the field stays steady. No wings appear at any time, no light rays, no flashes, no "
+       "smoke, no new people." + LIVE,) for s in V15]
+SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15}

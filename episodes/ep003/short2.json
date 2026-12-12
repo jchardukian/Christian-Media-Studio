@@ -1,0 +1,48 @@
+{
+ "episode": "ep003-short2",
+ "working_title": "The Bible Has a Prayer for When God Feels Silent",
+ "beats": [
+  {
+   "id": "w1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "There's a prayer in the Bible for when God feels silent."
+  },
+  {
+   "id": "w2",
+   "scene": "psalm",
+   "kind": "scripture",
+   "text": "[[PSA 13:1|How long, LORD? Will you forget me forever? How long will you hide your face from me?]]",
+   "cards": [
+    {
+     "ref": "PSA 13:1",
+     "text": "How long, LORD? Will you forget me forever? How long will you hide your face from me?"
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "That's in the Bible. Telling God he feels far away isn't a lack of faith. It's honest prayer."
+  },
+  {
+   "id": "w4",
+   "scene": "end",
+   "kind": "scripture",
+   "text": "And a few lines later, the same psalm says, [[PSA 13:5|But I trust in your loving kindness.]]",
+   "cards": [
+    {
+     "ref": "PSA 13:5",
+     "text": "But I trust in your loving kindness."
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "More in our full video."
+  }
+ ]
+}

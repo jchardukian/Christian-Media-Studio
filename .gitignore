@@ -1,0 +1,11 @@
+.cache/
+node_modules/
+episodes/*/build/
+*.parts/
+deliverables/*.mp4
+__pycache__/
+episodes/_lab/ai_test/tmp/
+episodes/*/ai/out/
+episodes/*/ai/img/raw/
+episodes/*/ai/clip/raw/
+episodes/*/ai/*.log

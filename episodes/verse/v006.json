@@ -1,0 +1,64 @@
+{
+ "episode": "verse-v006",
+ "working_title": "'Be Still, and Know That I Am God': The Psalm Around It",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "[[PSA 46:10|Be still, and know that I am God.]] It's often read as a call to quiet prayer. But the psalm around it is loud.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PSA 46:10",
+     "text": "Be still, and know that I am God."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "war",
+   "text": "It sings of war: [[PSA 46:6|The nations raged. The kingdoms were moved.]] Then it says of God, [[PSA 46:9|He makes wars cease to the end of the earth.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PSA 46:6",
+     "text": "The nations raged. The kingdoms were moved."
+    },
+    {
+     "ref": "PSA 46:9",
+     "text": "He makes wars cease to the end of the earth."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "verse",
+   "text": "And God speaks: [[PSA 46:10|Be still, and know that I am God. I will be exalted among the nations.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PSA 46:10",
+     "text": "Be still, and know that I am God. I will be exalted among the nations."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "point",
+   "text": "Many readers hear 'Be still' as 'Stop!', said to warring nations, and as comfort for God's frightened people, who sing, [[PSA 46:11|The LORD of Armies is with us.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PSA 46:11",
+     "text": "The LORD of Armies is with us."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ]
+}

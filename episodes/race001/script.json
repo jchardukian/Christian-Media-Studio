@@ -1,0 +1,516 @@
+{
+ "episode": "race001",
+ "working_title": "Who's Named Most in the Bible? (every name, Genesis to Revelation)",
+ "beats": [
+  {
+   "id": "b01",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Here's a fact that surprises a lot of people. In the Bible, the name David appears more often than the name Jesus.",
+   "sync": [
+    [
+     "surprises",
+     "GEN 3:6"
+    ]
+   ]
+  },
+  {
+   "id": "b02",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "We counted people's names in all 66 books, from Genesis to Revelation, in the World English Bible. Let's watch the race, book by book.",
+   "sync": [
+    [
+     "counted",
+     "GEN 3:17"
+    ],
+    [
+     "race,",
+     "GEN 4:1"
+    ]
+   ]
+  },
+  {
+   "id": "b03",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Genesis opens with Adam. Then Cain takes the lead, and Noah passes him during the flood.",
+   "sync": [
+    [
+     "Adam.",
+     "GEN 4:2"
+    ],
+    [
+     "Cain",
+     "GEN 4:8"
+    ],
+    [
+     "passes",
+     "pass:Noah>Cain"
+    ]
+   ]
+  },
+  {
+   "id": "b04",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "Next comes Abram. In chapter 17, God gives him a new name. [[GEN 17:5|Your name will no more be called Abram, but your name will be Abraham]]. We count names as they are written, so Abram and Abraham are two separate bars. Abraham takes first place in chapter 22.",
+   "cards": [
+    {
+     "ref": "GEN 17:5",
+     "text": "Your name will no more be called Abram, but your name will be Abraham"
+    }
+   ],
+   "sync": [
+    [
+     "Abram.",
+     "pass:Abram>Noah"
+    ],
+    [
+     "17,",
+     "GEN 17:1"
+    ],
+    [
+     "Abraham.",
+     "GEN 17:5"
+    ],
+    [
+     "first",
+     "pass:Abraham>Abram"
+    ]
+   ]
+  },
+  {
+   "id": "b05",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Then comes Jacob. He passes his grandfather Abraham in chapter 34, and Genesis ends with Jacob in first place, with 190 mentions, and his son Joseph close behind.",
+   "sync": [
+    [
+     "Then",
+     "GEN 25:19"
+    ],
+    [
+     "passes",
+     "pass:Jacob>Abraham"
+    ],
+    [
+     "ends",
+     "GEN 50:1"
+    ],
+    [
+     "behind.",
+     "end:GEN"
+    ]
+   ]
+  },
+  {
+   "id": "b06",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Jacob is also given a new name, Israel, in chapter 32. But in the Bible, Israel is mostly the name of a nation, so Israel and Judah are left out of this count. So are God and the LORD.",
+   "sync": [
+    [
+     "Jacob",
+     "EXO 1:1"
+    ],
+    [
+     "LORD.",
+     "EXO 12:1"
+    ]
+   ]
+  },
+  {
+   "id": "b07",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Exodus belongs to Moses. He passes Jacob in chapter 24, and from there, Moses leads for a long, long time. Exodus alone names him 298 times.",
+   "sync": [
+    [
+     "passes",
+     "pass:Moses>Jacob"
+    ],
+    [
+     "298",
+     "end:EXO"
+    ]
+   ]
+  },
+  {
+   "id": "b08",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "His brother Aaron climbs into second place in Numbers. And Joshua climbs the chart in the book that bears his name.",
+   "sync": [
+    [
+     "Aaron",
+     "NUM 1:1"
+    ],
+    [
+     "second",
+     "pass:Aaron>Jacob"
+    ],
+    [
+     "Joshua",
+     "JOS 1:1"
+    ],
+    [
+     "name.",
+     "end:JOS"
+    ]
+   ]
+  },
+  {
+   "id": "b09",
+   "scene": "rlaw",
+   "kind": "scripture",
+   "text": "Then, in the last verses of Ruth, a new name appears for the first time. [[RUT 4:17|He is the father of Jesse, the father of David.]]",
+   "cards": [
+    {
+     "ref": "RUT 4:17",
+     "text": "He is the father of Jesse, the father of David."
+    }
+   ],
+   "sync": [
+    [
+     "Then,",
+     "RUT 1:1"
+    ],
+    [
+     "David.",
+     "RUT 4:17"
+    ]
+   ]
+  },
+  {
+   "id": "b10",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "First Samuel is a two-man race. Saul is named 298 times in this one book. That matches Moses in Exodus, the most for any name we counted in a single book. And David is right behind him, at 291.",
+   "sync": [
+    [
+     "First",
+     "1SA 1:1"
+    ],
+    [
+     "race.",
+     "1SA 9:1"
+    ],
+    [
+     "291.",
+     "end:1SA"
+    ]
+   ]
+  },
+  {
+   "id": "b11",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "In Second Samuel, David moves past Saul and Aaron, into second place. Absalom and Joab join the chart, and Solomon arrives in Kings.",
+   "sync": [
+    [
+     "In",
+     "2SA 1:1"
+    ],
+    [
+     "second",
+     "2SA 5:1"
+    ],
+    [
+     "Solomon",
+     "1KI 1:1"
+    ],
+    [
+     "Kings.",
+     "1KI 4:1"
+    ]
+   ]
+  },
+  {
+   "id": "b12",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "But Moses is still first. It takes until First Chronicles, chapter 14, verse 8, for David to finally pass him.",
+   "sync": [
+    [
+     "But",
+     "2KI 1:1"
+    ],
+    [
+     "takes",
+     "1CH 9:1"
+    ],
+    [
+     "pass",
+     "pass:David>Moses"
+    ]
+   ]
+  },
+  {
+   "id": "b13",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "After that, the lead never changes again. The Psalms add 88 more mentions of David. And Jacob climbs again in the Psalms and Isaiah, where his name is often paired with Israel, as a name for the whole people. We still count it as written.",
+   "sync": [
+    [
+     "After",
+     "1CH 20:1"
+    ],
+    [
+     "Psalms",
+     "PSA 1:1"
+    ],
+    [
+     "Isaiah,",
+     "ISA 40:1"
+    ],
+    [
+     "written.",
+     "JER 1:1"
+    ]
+   ]
+  },
+  {
+   "id": "b14",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "By the end of Malachi, David has 1,080 mentions. And the name Jesus? Zero, so far.",
+   "sync": [
+    [
+     "Malachi,",
+     "end:MAL"
+    ]
+   ]
+  },
+  {
+   "id": "b15",
+   "scene": "rgospel",
+   "kind": "scripture",
+   "text": "Then the New Testament opens. [[MAT 1:1|The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.]] Jesus, David and Abraham, all in the very first verse.",
+   "cards": [
+    {
+     "ref": "MAT 1:1",
+     "text": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham."
+    }
+   ],
+   "sync": [
+    [
+     "book",
+     "MAT 1:1"
+    ],
+    [
+     "verse.",
+     "MAT 1:17"
+    ]
+   ]
+  },
+  {
+   "id": "b16",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "And Jesus surges. He passes Aaron in Luke, then Jacob and Saul early in John. The Gospel of John names Jesus 253 times, more than any other book.",
+   "sync": [
+    [
+     "surges.",
+     "MAT 3:1"
+    ],
+    [
+     "Aaron",
+     "pass:Jesus>Aaron"
+    ],
+    [
+     "Jacob",
+     "pass:Jesus>Jacob"
+    ],
+    [
+     "Saul",
+     "pass:Jesus>Saul"
+    ],
+    [
+     "book.",
+     "end:JOH"
+    ]
+   ]
+  },
+  {
+   "id": "b17",
+   "scene": "rletters",
+   "kind": "scripture",
+   "text": "In Acts, another Saul appears. [[ACT 13:9|But Saul, who is also called Paul]], is counted on the same Saul bar, because we count the name. From then on, he's called Paul, and Paul and Peter race each other.",
+   "cards": [
+    {
+     "ref": "ACT 13:9",
+     "text": "But Saul, who is also called Paul"
+    }
+   ],
+   "sync": [
+    [
+     "Acts,",
+     "ACT 7:1"
+    ],
+    [
+     "Paul,",
+     "ACT 13:9"
+    ],
+    [
+     "race",
+     "ACT 28:1"
+    ]
+   ]
+  },
+  {
+   "id": "b18",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "In the letters, Jesus keeps climbing. And in the very first verse of First Thessalonians, he passes Moses.",
+   "sync": [
+    [
+     "letters,",
+     "ROM 1:1"
+    ],
+    [
+     "passes",
+     "pass:Jesus>Moses"
+    ]
+   ]
+  },
+  {
+   "id": "b19",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Peter edges past Paul in the first verse of First Peter, a letter that opens with his own name. He finishes one ahead, 162 to 161.",
+   "sync": [
+    [
+     "Peter",
+     "HEB 13:1"
+    ],
+    [
+     "past",
+     "pass:Peter>Paul"
+    ],
+    [
+     "finishes",
+     "1JO 1:1"
+    ]
+   ]
+  },
+  {
+   "id": "b20",
+   "scene": "rletters",
+   "kind": "scripture",
+   "text": "In Revelation, David's name appears for the last time, in the words of Jesus himself. [[REV 22:16|I am the root and the offspring of David, the Bright and Morning Star.]] And the Bible's final verse names Jesus.",
+   "cards": [
+    {
+     "ref": "REV 22:16",
+     "text": "I am the root and the offspring of David, the Bright and Morning Star."
+    }
+   ],
+   "sync": [
+    [
+     "Revelation,",
+     "REV 1:1"
+    ],
+    [
+     "am",
+     "REV 22:16"
+    ],
+    [
+     "Jesus.",
+     "end"
+    ]
+   ]
+  },
+  {
+   "id": "b21",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "So here's the final count. David, 1,139. Jesus, 979. Moses, 857. Then Saul, Jacob, Aaron and Solomon. Abraham and Joseph, tied at 251. Then Joshua, Peter and Paul.",
+   "highlight": [
+    [
+     "David,",
+     "David"
+    ],
+    [
+     "Jesus,",
+     "Jesus"
+    ],
+    [
+     "Moses,",
+     "Moses"
+    ],
+    [
+     "Saul,",
+     "Saul"
+    ],
+    [
+     "Jacob,",
+     "Jacob"
+    ],
+    [
+     "Aaron",
+     "Aaron"
+    ],
+    [
+     "Solomon.",
+     "Solomon"
+    ],
+    [
+     "Abraham",
+     "Abraham"
+    ],
+    [
+     "Joseph,",
+     "Joseph"
+    ],
+    [
+     "Joshua,",
+     "Joshua"
+    ],
+    [
+     "Peter",
+     "Peter"
+    ],
+    [
+     "Paul.",
+     "Paul"
+    ]
+   ]
+  },
+  {
+   "id": "b22",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "But remember, this counts names as they are written. Jesus is also called Christ, Lord, Son of Man, and the Lamb. The word Christ appears 561 times. Count Jesus and Christ together, with Jesus Christ counted once, and he has 1,290, well ahead of David.",
+   "extend": [
+    "Count",
+    "Jesus"
+   ],
+   "highlight": [
+    [
+     "remember,",
+     "Jesus"
+    ]
+   ]
+  },
+  {
+   "id": "b23",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "And some of David's mentions are phrases like David's city, which appears 46 times, and son of David, which appears 25 times.",
+   "highlight": [
+    [
+     "David's",
+     "David"
+    ]
+   ]
+  },
+  {
+   "id": "b24",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Which name surprised you most? Tell us in the comments, and subscribe for more from The Bible, Lived.",
+   "endcard": true
+  }
+ ],
+ "race_start": "GEN 3:1"
+}

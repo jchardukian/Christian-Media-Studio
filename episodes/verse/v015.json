@@ -1,0 +1,226 @@
+{
+ "episode": "verse-v015",
+ "working_title": "Jesus' Birth Was Announced First to Shepherds on the Night Shift",
+ "status": "v1 BUILT (2026-12-11): review fixes applied (docs/research/review-v015.md R1-R7), produced and QC'd (docs/research/qc-v015.md); awaiting the owner's review. Not scheduled.",
+ "format": "story Short (Verse in Context frame), Christmas Day: Luke 2:8-16 (the shepherds), a different angle from v011 (Matthew 2, the wise men)",
+ "reference_pill": "Luke 2:8–16",
+ "hook_title": {
+  "lines": [
+   "Shepherds on",
+   "the night shift"
+  ],
+  "note": "Hook label (white box, top, 0-3 s), matching the spoken first line. Spoken hook, not scripture, so no quotation marks."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "text": "Jesus' birth was announced first to shepherds on the night shift, [[LUK 2:8|keeping watch by night over their flock.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 2:8",
+     "text": "keeping watch by night over their flock.",
+     "display_text": "…keeping watch by night over their flock.",
+     "style": "label"
+    }
+   ],
+   "source_note": "'announced first to shepherds': in Luke's account the shepherds are the first people told that the birth has happened (2:8-12); earlier announcements (to Zacharias, 1:13; to Mary, 1:31) are of births still to come. 'night shift' paraphrases 'keeping watch by night' (2:8)."
+  },
+  {
+   "id": "h2",
+   "scene": "angel",
+   "text": "Then [[LUK 2:9|an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 2:9",
+     "text": "an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.",
+     "display_text": "…an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.",
+     "style": "label"
+    }
+   ],
+   "source_note": "2:9 without its opening 'Behold,'."
+  },
+  {
+   "id": "h3",
+   "scene": "news",
+   "text": "He said, [[LUK 2:10|Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 2:10",
+     "text": "Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+     "display_text": "Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.",
+     "style": "label"
+    }
+   ],
+   "source_note": "The angel's words (2:10); 'He said,' stands for the narrative 'The angel said to them,' (review R3: the speaker is named for listeners)."
+  },
+  {
+   "id": "h4",
+   "scene": "verse",
+   "text": "[[LUK 2:11]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 2:11",
+     "main": true,
+     "text": "For there is born to you today, in David’s city, a Savior, who is Christ the Lord.",
+     "y_hint": "high (about y 560), so the shepherds' faces stay visible"
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "sign",
+   "text": "The sign? [[LUK 2:12|a baby wrapped in strips of cloth, lying in a feeding trough.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 2:12",
+     "text": "a baby wrapped in strips of cloth, lying in a feeding trough.",
+     "display_text": "…a baby wrapped in strips of cloth, lying in a feeding trough.",
+     "style": "label"
+    }
+   ],
+   "source_note": "2:12 'This is the sign to you: you will find ...'."
+  },
+  {
+   "id": "h6",
+   "scene": "army",
+   "text": "Suddenly, [[LUK 2:13|a multitude of the heavenly army praising God and saying,]] [[LUK 2:14]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 2:14",
+     "text": "Glory to God in the highest, on earth peace, good will toward men."
+    }
+   ],
+   "source_note": "2:13 excerpt spoken verbatim ('Suddenly,' opens the WEB verse), 2:14 in full on a card. Luke says 'saying', so the narration does not say 'sang' (independent review should-fix 1)."
+  },
+  {
+   "id": "h7",
+   "scene": "point",
+   "text": "[[LUK 2:16|They came with haste]]. Good news for all the people, told first to the night shift.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 2:16",
+     "text": "They came with haste",
+     "display_text": "They came with haste …",
+     "style": "label"
+    }
+   ],
+   "source_note": "2:15-16: the shepherds decide to go to Bethlehem and 'came with haste and found both Mary and Joseph, and the baby was lying in the feeding trough'. 'for all the people' echoes 2:10."
+  },
+  {
+   "id": "h8",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ],
+ "characters": {
+  "the young shepherd": "about twenty-five, a lean sun-weathered olive face, short dark beard, dark curly hair under a simple undyed wool head-cloth, a coarse brown wool cloak over a plain tunic, a wooden staff (the face for the hook; reference picture n1)",
+  "the old shepherd": "about sixty, a long grey beard, deeply lined face, a heavy undyed cream-brown wool cloak, a plain wooden staff",
+  "the shepherd boy": "about twelve, dark hair, plain tunic and small wool cloak",
+  "the angel": "a tall man of calm, ageless appearance: clean-shaven, short dark hair, a plain white linen robe; no wings, no halo; dignified and still, never cartoonish. Deliberately unlike a stock picture of Jesus (no beard, no long hair). The 'glory of the Lord' (2:9) is a soft white-gold light spreading over the field around the shepherds, not a beam and not a glow around the angel's head",
+  "Mary": "a young Jewish mother of about eighteen, dark hair under a plain blue-grey head covering, simple wool dress; tired and gentle (the same look as v011)",
+  "Joseph": "about thirty, short dark beard, plain brown wool tunic and cloak, a calm, protective manner",
+  "the baby": "Jesus as a newborn (Luke 2:12): wrapped snugly in strips of plain cloth (swaddling bands), lying on straw in a feeding trough; sleeping peacefully, eyes closed, natural newborn proportions; face may be shown (owner approved 2026-12-09)"
+ },
+ "period": "Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+ "shots": [
+  {
+   "id": "n1",
+   "kind": "clip",
+   "covers": "HOOK, face close-up: \"Jesus' birth was announced first to shepherds on the night shift,\" (white hook label 'Shepherds on the night shift' 0-3 s); also the reference picture for the young shepherd",
+   "picture_prompt": "Night in the open hill country near Bethlehem: a tight close-up of the young shepherd (about twenty-five, a lean sun-weathered olive face, short dark beard, dark curly hair under a simple undyed wool head-cloth, a coarse brown wool cloak pulled around his shoulders) sitting awake on a rock, keeping watch, his face lit warmly from below by the glowing red embers of a small low fire just out of frame (no smoke, no tall flames) and coolly from above by faint moonlight; behind him, out of focus, the dark shapes of resting sheep and a low dry-stone wall. Exactly one face in focus, fully inside the frame. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The young shepherd pulls his wool cloak tighter against the night cold and slowly turns his head, scanning the dark field for any danger; the ember light flickers softly on his face; behind him a sheep shifts; the camera pushes in slightly."
+  },
+  {
+   "id": "n2",
+   "kind": "clip",
+   "covers": "\"keeping watch by night over their flock.\" (LUK 2:8 label) and the start of 2:9",
+   "picture_prompt": "A wide view at night of a rocky terraced hillside field near Bethlehem under a dark blue sky with ordinary scattered stars (no single bright star, no comet): a flock of sheep rests inside a low dry-stone sheepfold; three shepherds keep watch beside it: the young shepherd (short dark beard, undyed wool head-cloth, brown wool cloak, wooden staff) standing by the wall, the old shepherd (long grey beard, heavy cream-brown wool cloak, staff) sitting on a rock, and a shepherd boy of about twelve sitting beside him; the glowing embers of a small low fire (no smoke); the distant dark ridge of the hills. Exactly three people, all fully inside the frame. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The young shepherd walks slowly along the sheepfold wall with his staff, looking over the flock; a few sheep lift their heads and settle again; the embers glow; the camera drifts slowly sideways."
+  },
+  {
+   "id": "n3",
+   "kind": "clip",
+   "covers": "\"an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.\" (LUK 2:9 label, high)",
+   "picture_prompt": "The same night hillside by the sheepfold: the angel (a tall man of calm, ageless appearance, clean-shaven, short dark hair, a plain white linen robe; no wings, no halo) stands on the slope a few steps from the shepherds, and a soft, bright white-gold light spreads over the whole field around them, lighting the stones and the sheep as if by dawn (no beam, no rays from the sky, no glow ring around his head); the three shepherds (the young shepherd, the old grey-bearded shepherd and the boy, in coarse wool cloaks) recoil in terror in the lower part of the frame: the young one shields his eyes with his arm, the old one sinks to his knees, the boy clutches the old man's cloak. Exactly three shepherds and one angel, all fully inside the frame. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The white-gold light slowly swells across the field; the shepherds shrink back in fear, the young one raising his arm against the light and the old one dropping to his knees; the sheep startle and bunch together; the angel stands perfectly still and calm. No wings appear, no flying."
+  },
+  {
+   "id": "n4",
+   "kind": "clip",
+   "covers": "\"Don’t be afraid, for behold, I bring you good news of great joy which will be to all the people.\" (LUK 2:10 label)",
+   "picture_prompt": "A medium close-up at night of the angel (a tall man of calm, ageless appearance, clean-shaven, short dark hair, a plain white linen robe; no wings, no halo) standing in the field, softly lit by the white-gold light around him, his face kind and serious, one hand lowered and open in a calming gesture toward someone just below the frame; behind him the dark hills and a dark blue sky. Exactly one person, fully inside the frame. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The angel speaks calmly and kindly, his open hand moving slightly in a reassuring gesture; his face stays gentle and still; the soft light glows steadily; his robe stirs a little in the night breeze. No wings, no flying, no light beams."
+  },
+  {
+   "id": "n5",
+   "kind": "clip",
+   "covers": "\"For there is born to you today, in David’s city, a Savior, who is Christ the Lord.\" (LUK 2:11 = THE VERSE, card high at about y 560 so the faces stay visible)",
+   "picture_prompt": "A close two-shot at night: the young shepherd (lean olive face, short dark beard, undyed wool head-cloth, brown wool cloak) and the old shepherd (long grey beard, deeply lined face, heavy cream-brown wool cloak) kneel side by side in the field, their faces in the lower-middle of the frame, lit by a soft white-gold light from in front of them; their expressions turning from fear to wonder, eyes wide, the old man's lips parted. Dark sky above them. Exactly two faces, both fully inside the frame. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The two shepherds listen; their frightened faces slowly soften into wonder and joy; the old shepherd's eyes glisten and he slowly lifts his head; the young one breathes out and begins to smile; the light on their faces stays soft and steady; the camera stays at face height."
+  },
+  {
+   "id": "n6",
+   "kind": "clip",
+   "covers": "\"The sign? a baby wrapped in strips of cloth, lying in a feeding trough.\" (LUK 2:12 label)",
+   "picture_prompt": "A close view in warm oil-lamp light inside a simple stone-walled room: the newborn baby Jesus (a newborn, natural newborn proportions, sleeping peacefully with eyes closed) wrapped snugly in strips of plain undyed cloth, lying on clean straw in a rough-hewn stone feeding trough; Mary's hand (a young woman's hand, the sleeve of a simple blue-grey wool dress) rests gently on the edge of the trough; a small clay oil lamp on a stone ledge. Exactly one baby; one hand. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The baby sleeps peacefully, breathing softly; his tiny face stays calm; Mary's hand gently tucks the cloth closer around him; the lamp flame flickers softly. Faces and hands stay natural; the baby does not open its eyes or move unnaturally."
+  },
+  {
+   "id": "n7",
+   "kind": "clip",
+   "covers": "\"Then a multitude of the heavenly army: Glory to God in the highest, on earth peace, good will toward men.\" (LUK 2:14 full card)",
+   "picture_prompt": "Night, seen from behind and below: the three shepherds (in coarse wool cloaks, one holding a staff) stand small in the lower part of the frame on the dark hillside by the sheepfold, looking up; above the hills the whole sky is filled with a vast multitude of angels, far away and small, in plain white robes, rank upon rank across the sky like a great army, all bathed in soft white-gold light; no wings, no halos, no harps, no armour, no helmets, no swords or weapons of any kind, no faces close to the camera. The shepherds fully inside the frame. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The vast host in the sky shines softly and steadily; the light slowly brightens; the shepherds lift their faces and the boy points upward; cloaks stir in the night breeze; the camera tilts up slowly. No flying toward the camera, no sudden flashes. No armour or weapons appear."
+  },
+  {
+   "id": "n8",
+   "kind": "clip10",
+   "covers": "10 s clip: \"They came with haste.\" (LUK 2:16 label), \"Good news for all the people, told first to the night shift.\" and the send line, end card over the live, blurred clip",
+   "picture_prompt": "Inside the lower room of a simple stone house in Bethlehem, built against the rock of the hillside, lit by a single oil lamp: Mary (a young Jewish mother of about eighteen, dark hair under a plain blue-grey head covering, simple wool dress) sits on the floor beside a rough-hewn stone feeding trough in which the newborn baby lies wrapped in strips of plain cloth on straw; Joseph (about thirty, short dark beard, plain brown wool tunic and cloak) stands beside her; in the low doorway on the left the three shepherds (the young shepherd with the short dark beard and undyed wool head-cloth, the old grey-bearded shepherd, the boy) have just arrived, out of breath, beginning to kneel. Exactly five people (Mary, Joseph and three shepherds) and one baby, all fully inside the frame; no animals in the foreground. Herodian Judea, about the time of Augustus: the rocky Judean hill country around Bethlehem, small fields, terraces and dry-stone walls; historically plausible clothing (coarse undyed wool tunics and cloaks); no modern objects.",
+   "clip_prompt": "The shepherds step in from the doorway and kneel down slowly before the trough, the old one taking off his head-cloth; Mary looks up at them and smiles softly; Joseph nods in welcome; the baby sleeps; the lamp flame flickers; the camera pushes in very slowly. Hands and faces stay natural.",
+   "qc_note": "As built: the picture prompt asks for exactly five people, but the clip shows more men arriving at the doorway and coming in (read as more shepherds; Luke gives no number), and the boy drifts out of frame. Kept: a retake ($0.42) was over the approval."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Jesus' Birth Was Announced First to Shepherds | Luke 2 #shorts",
+  "alt_titles": [
+   "The First Christmas Announcement Went to the Night Shift | Luke 2 #shorts",
+   "Good News of Great Joy Came to the Night Shift | Luke 2 #shorts"
+  ],
+  "alt_titles_note": "Statement titles, no 'why' (review R7: a 'why' title invites the debated 'shepherds were outcasts' claim, which the Short does not make). 'First' is true within Luke's account (review R6); the description says 'In Luke's account'.",
+  "youtube_description": "On a night shift in the fields near Bethlehem, shepherds were \"keeping watch by night over their flock\". In Luke's account they are the first people told that Jesus has been born: \"good news of great joy which will be to all the people.\" The sign they were given: \"a baby wrapped in strips of cloth, lying in a feeding trough.\"\n\nRead the context: Luke 2:1–20 (the census and the birth, 2:1–7; the shepherds and the angel, 2:8–12; the heavenly army, 2:13–14; the shepherds go \"with haste\" and find Mary, Joseph and the baby, 2:15–16; they spread the news and return praising God, 2:17–20). Luke doesn't say how many shepherds there were, or that the angels sang (2:13 says \"praising God and saying\"). The \"inn\" of 2:7 translates a Greek word (kataluma) that can also mean a guest room; many readers picture the baby laid in the lower room of a house where animals were kept, or in a cave, as early tradition says. The video shows one such reading. The star belongs to Matthew's account of the wise men (Matthew 2), not to Luke's shepherds.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more. Merry Christmas.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Christmas #Luke2 #Shepherds #VerseInContext",
+  "hashtags": [
+   "#Bible",
+   "#Christmas",
+   "#Luke2",
+   "#Shepherds",
+   "#VerseInContext"
+  ],
+  "tiktok_caption": "In Luke's account, the first people told Jesus was born? Shepherds on the night shift. \"…good news of great joy which will be to all the people.\" Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "pinned_comment": "Read the whole scene in Luke 2:1–20. Luke says the shepherds came \"with haste\", found Mary, Joseph and the baby, then returned \"glorifying and praising God\" (2:16, 2:20). Merry Christmas from Verse in Context.",
+  "post_window": "SCHEDULED 2026-12-11 (owner: \"Sure\"): Dec 25 9 AM CT YouTube, 11 AM CT TikTok.",
+  "scheduled": {
+   "r2_url": "https://pub-cbc0fc51ac104c4597ce921a2b72dcde.r2.dev/d4d1eeb9be316e6d/verse_v015_c3.mp4",
+   "sha256_prefix": "6da1ac58a0933cbe",
+   "youtube": {
+    "buffer_post_id": "6b1c7ba5a005c256b618ddfb",
+    "dueAt": "2026-12-25T09:00:00-06:00"
+   },
+   "tiktok": {
+    "buffer_post_id": "6b1c7ba88f298016c6680315",
+    "dueAt": "2026-12-25T11:00:00-06:00"
+   }
+  }
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py (15 OK). The hook's 'announced first to shepherds' holds within Luke (the first people told the birth has happened; Zechariah and Mary were told of births to come) and the description says 'In Luke's account'. Not narrated: 'no room at the inn', a star (Matthew), 'sang' (Luke: 'saying'), any number of shepherds or angels, any claim that shepherds were despised or outcasts. Claims about who Jesus is are quoted (2:11), not asserted. Visuals: the angel is a clean-shaven man with short hair in a plain white linen robe, no wings, no halo (unlike a stock Jesus figure); the 'glory of the Lord' is a soft light over the field. n3's first clip take grew wings, rays and smoke and was retaken. The heavenly army is shown as a distant multitude in white robes, no armour or weapons. The birthplace is the lower room of a stone house built against the hillside (one plausible reading, said so in the description), with a stone feeding trough. The baby's face is shown (owner-approved), sleeping. Three shepherds are shown in the field (an illustration; Luke gives no number); in the closing shot (n8, whose picture prompt asked for exactly five people) the built clip shows more men arriving at the doorway and coming in, read as more shepherds arriving; the kneeling and the head-cloth gesture are illustration (2:16 says only that they came and found them). No star: n7's clip drifts a bright star into the top edge from ~1.5 s; build_track MOVE['n7'] frames it out.",
+ "shot_timing_note": "AS BUILT: EDIT['15'] in episodes/verse/ai/shots.py, on build/v015_words.json. 8 Kling clips (n1-n7 5 s, n8 10 s), forward only, 9 shots. n3 0.85x, n4 0.985x, n5 0.87x, n6 0.93x, n7 0.89x; n2's unused tail bridges the baby and the heavenly army; n8 at 1.0x to the end, under the blurred live end card from 40.80 s. Actual cost $2.90: 10 pictures (8 + 2 re-frames) $0.80, 8 clips $1.89, 1 clip retake (n3) $0.21."
+}
