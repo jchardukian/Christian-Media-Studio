@@ -9,7 +9,7 @@ Alternatives:
 - Rembrandt's Prodigal Son: Look at the Father's Hands | Luke 15 #shorts
 
 **YouTube description:**
-> Why does Rembrandt hide the son's face? In The Return of the Prodigal Son, one of his last paintings, the son kneels with his back to us: shaved head, torn clothes, one sandal off, his face pressed into his father's chest. The Hermitage, which holds the painting, says the father "is blinded by tears as he forgives his son." Look at the father's hands too. They don't match, and some writers (Henri Nouwen among them) see a father's hand and a mother's hand.
+> Why does Rembrandt hide the son's face? In The Return of the Prodigal Son, one of his last paintings, the son kneels with his back to us: shaved head, torn clothes, one sandal off, his face pressed against his father. The Hermitage, which holds the painting, says the father "is blinded by tears as he forgives his son." Look at the father's hands too. They don't match, and some writers (Henri Nouwen among them) see a father's hand and a mother's hand.
 >
 > In Luke's story, "while he was still far off, his father saw him and was moved with compassion, and ran, fell on his neck, and kissed him" (Luke 15:20). Rembrandt paints the moment after the running. Why the face is hidden is our reading, not a documented fact: perhaps so it could be anyone's.
 >

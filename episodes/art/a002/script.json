@@ -15,17 +15,17 @@
  "kicker": "PAINTINGS EXPLAINED",
  "hook_title": {
   "lines": [
-   "A dragon at the birth"
+   "Revelation 12: a birth and a dragon"
   ],
-  "note": "White hook label 0-3 s; the spoken hook, not scripture."
+  "note": "White hook label 0-3 s. Points to the text, not to the painting (the Blake sheet shows Rev 12:12-14, after the birth): independent review 2026-12-12."
  },
  "beats": [
   {
    "id": "h1",
    "scene": "hook",
    "kind": "commentary",
-   "text": "There's a Christmas scene in Revelation, and it has a dragon in it.",
-   "source_note": "'Christmas scene' is our framing of Revelation 12:1-5 (a woman gives birth to a son); the next beats say plainly that reading the child as Jesus is an interpretation."
+   "text": "Many Christians see a Christmas scene in Revelation, and it has a dragon in it.",
+   "source_note": "Hedged hook (independent review 2026-12-12, MUST-FIX): the Christmas reading is attributed to 'many Christians', not asserted. Revelation 12:1-5: a woman gives birth to a son."
   },
   {
    "id": "h2",
@@ -73,7 +73,7 @@
    "id": "h5",
    "scene": "scontrast",
    "kind": "scripture",
-   "text": "Many Christians read this child as Jesus. That's an interpretation, but rod of iron echoes Psalm 2. [[PSA 2:9|You shall break them with a rod of iron.]]",
+   "text": "Why read this child as Jesus? It's an interpretation, but rod of iron echoes Psalm 2. [[PSA 2:9|You shall break them with a rod of iron.]]",
    "cards": [
     {
      "ref": "PSA 2:9",

@@ -18,8 +18,8 @@ for b in T["beats"]:
         t0 = next((w["s"] for w in ws if key(w["w"]) == first), b["start"]) - 0.3
         cards.append({"ref": scripture.pretty_ref(c["ref"]), "src": c["ref"], "label": c.get("style") == "label", "main": bool(c.get("main")),
                       "y": c.get("y"), "size": c.get("size"), "t0": round(t0, 3), "t1": round(b["end"] + 0.35, 3)})
-for a_, b_ in zip(cards, cards[1:]): a_["t1"] = round(min(a_["t1"], b_["t0"] - 0.05), 3)   # never two cards at once
+for a_, b_ in zip(cards, cards[1:]): a_["t1"] = round(min(a_["t1"], b_["t0"] - 0.35), 3)   # never two cards at once (a label fades out over 0.25 s)
 art = {"ref": S["reference_pill"], "kicker": S.get("kicker", "PAINTINGS EXPLAINED"),
-       "hook": {"lines": S["hook_title"]["lines"], "label": True, "shrink": F.get("hook_shrink", 2.7)}, "cards": cards}
+       "hook": {"lines": S["hook_title"]["lines"], "label": True, "shrink": F.get("hook_shrink", 2.7), "labelSize": F.get("hook_label_size", 50)}, "cards": cards}
 json.dump({"words": W, "art": art}, open(B / "extra.json", "w"), ensure_ascii=False, indent=1)
 print(ep.name, len(W), "words,", sum(w["hl"] for w in W), "highlighted;", len(cards), "cards:", ", ".join(f"{c['ref']} {c['t0']:.2f}-{c['t1']:.2f}" for c in cards))

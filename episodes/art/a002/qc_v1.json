@@ -1,7 +1,7 @@
 {
  "format": {
   "duration_s": 47.77,
-  "size_mb": 37.4,
+  "size_mb": 37.6,
   "streams": [
    {
     "codec_name": "h264",
@@ -24,19 +24,19 @@
  "decode_errors": 0,
  "freezes_1s": 0,
  "asr": {
-  "matched": 141,
-  "words": 142,
+  "matched": 142,
+  "words": 143,
   "differences": [
    [
     "twelve",
     "12"
    ]
   ],
-  "transcript": "There's a Christmas scene in Revelation, and it has a dragon in it.  Chapter 12, a woman clothed with the sun and the moon under her feet.  The dragon stood before the woman who was about to give birth,  so that when she gave birth, he might devour her child.  She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.  Many Christians read this child as Jesus.  That's an interpretation, but Rod of Iron echoes Psalm 2.  You shall break them with a rod of iron.  William Blake painted this around 1805.  The sun in her hair, the moon under her feet, and wings, which the chapter gives her later.  In the chapter, the child is caught up to God, and the dragon is thrown down.  Follow for more paintings explained."
+  "transcript": "Many Christians see a Christmas scene in Revelation, and it has a dragon in it.  Chapter 12, a woman clothed with the sun and the moon under her feet.  The dragon stood before the woman who was about to give birth,  so that when she gave birth, he might devour her child.  She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.  Why read this child as Jesus?  It's an interpretation, but Rod of Iron echoes Psalm 2.  You shall break them with a rod of iron.  William Blake painted this around 1805.  The sun in her hair, the moon under her feet, and wings, which the chapter gives her later.  In the chapter, the child is caught up to God, and the dragon is thrown down.  Follow for more paintings explained."
  },
  "scripture": {
   "verified": 8,
   "problems": []
  },
- "chimes": "chimes: 5 -> 2 at 0.30, 15.53"
+ "chimes": "chimes: 5 -> 2 at 0.30, 16.39"
 }

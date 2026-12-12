@@ -219,8 +219,14 @@ class Art:
             kind = c["type"]
             if kind in ("tag", "credit"):
                 self.fixed(ov, d, c, t, a); continue
-            cam = next((cm for cm in cams if cm[2]["t0"] <= c["t0"] + 0.01), cams[-1])
+            # a callout belongs to the shot on screen at its start: it follows that shot's camera and is gone (faded over
+            # 0.25 s) before that shot's cut, so it never lingers over the next shot (independent review 2026-12-12)
+            own = next((s_ for s_ in self.shots if s_["t0"] <= c["t0"] + 0.01 < s_["t1"]), None)
+            cam = next((cm for cm in cams if cm[2] is own), None)
+            if cam is None: continue
             v, p, sh = cam
+            a *= 1 - ramp(t, sh["t1"] - 0.25, sh["t1"])
+            if a <= 0.003: continue
             A = self.affine(v, p, c.get("depth", 0.0), sh); s = A[0] ** 2 + A[3] ** 2; s = math.sqrt(s)
             u, q = self.to_screen(A, c["at"][0] * self.Pw, c["at"][1] * self.Ph)
             if kind == "ring":

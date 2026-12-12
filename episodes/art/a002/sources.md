@@ -50,5 +50,5 @@ Provenance (NGA): Butts; Robson; Newton; Lessing J. Rosenwald, gift 1943.
 - **Interpretation, labelled in speech and with an on-screen "INTERPRETATION" tag:** "Many Christians read this child as Jesus."
   - The stated reason is only the verbal echo "rod of iron" (Rev 12:5 / Ps 2:9).
   - The New Testament applies Psalm 2:7 to Jesus (Acts 13:33; Heb 1:5). That is in the description, not the video.
-- "There's a Christmas scene in Revelation" is our hook framing of 12:1–5. The next lines make clear it rests on that reading.
+- The hook is hedged: "Many Christians see a Christmas scene in Revelation" (changed after the independent review, which flagged the v1 wording "There's a Christmas scene…" as asserting the interpretation). The hook label points to the text ("Revelation 12: a birth and a dragon"), not the painting.
 - There is no date-setting, no end-times prediction, and no claim about who the woman is. Readers take her as Israel, Mary or the church; the description says so briefly.
