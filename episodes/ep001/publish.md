@@ -142,3 +142,20 @@ Both: YouTube Short, Education, not made for kids, AI-generated Yes; TikTok AI-g
 - Deleted from R2: `ep001_longform.mp4` and `ep001_short.mp4` (both now 404). Kept: `ep001_short2.mp4` and `ep001_short3.mp4` (Shorts 2–3 post Dec 9 and Dec 11), all ep002+ and verse files, and the bucket. The Dec 12 check-in removes the remaining ep001 files only; the bucket stays for later episodes.
 - Buffer still shows the AI label off on both YouTube ep001 posts (long-form and Short); the TikTok post has it on. Owner step: set "Altered or synthetic content" to Yes in YouTube Studio for both.
 - Owner Studio steps still open: thumbnail, pinned poll comment, `.srt` upload, tags, and the Short's related video set to the long-form.
+
+## Check-in 2026-12-12 (scheduled)
+
+All four Shorts 2–3 posts were sent. Metrics are from Buffer at about 01:00–05:00 UTC on Dec 12, so these are early numbers, especially for the TikTok copy of Short 3.
+
+| Short | Platform | Posted (CT) | Link | Views | Likes | Comments | Avg watch | Eng. rate |
+|---|---|---|---|---|---|---|---|---|
+| 2 "What Forgiveness Is NOT" | YouTube | Dec 9, 12:07 PM | `RIdS4UV7-60` | 253 | 10 | 0 | — | 3.95% |
+| 2 "What Forgiveness Is NOT" | TikTok | Dec 9, 7:04 PM | `7717474475947822349` | 74 | 5 | 0 | 6.0 s | 8.11% (1 share) |
+| 3 "What If They Never Apologize?" | YouTube | Dec 11, 12:06 PM | `RaYiNqdVAC0` | 232 | 20 | 2 | — | 9.48% |
+| 3 "What If They Never Apologize?" | TikTok | Dec 11, 7:05 PM | `7718216861082504461` | 52 | 1 | 0 | 6.0 s | 1.92% |
+
+**Hosting.** Deleted from R2: `ep001_short2.mp4` and `ep001_short3.mp4`. Both deletes returned success, and no ep001 objects remain. The ep002 files, all other objects and the bucket are untouched.
+
+**AI label.** Buffer shows the AI label off on both YouTube Shorts. Owner step: in YouTube Studio, set "Altered or synthetic content" to Yes for these Shorts and for the ep001 long-form.
+
+**Related video.** Owner step: set each Short's related video to the long-form `KuD5yJNbcB8`.
