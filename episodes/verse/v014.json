@@ -103,9 +103,9 @@
   {
    "id": "u7",
    "scene": "send",
-   "text": "Part 3: Elisha and a borrowed ax.",
+   "text": "Part 3 is next: a borrowed ax. Follow so you don't miss it.",
    "kind": "commentary",
-   "source_note": "Series order follows the text: Part 3 is the ax head (2 Kings 6, v013). The review's send line ends 'Follow for more.'; it is dropped from the narration to stay inside 45 s (the notes' own first trim) and shown on the end card instead."
+   "source_note": "Series order follows the text: Part 3 is the ax head (2 Kings 6, v013). The review's send line ends 'Follow for more.'; it is dropped from the narration to stay inside 45 s (the notes' own first trim) and shown on the end card instead. Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md): the send line names the next part and asks to follow. Spoken 'ax' = 'axe' (narration and cards use the WEB spelling)."
   }
  ],
  "characters": {
@@ -198,11 +198,10 @@
  "endcard": {
   "kicker": "ELIJAH & ELISHA · 2 of 3",
   "lines": [
-   "Part 3:",
-   "Elisha and",
+   "Part 3 is next:",
    "a borrowed ax"
   ],
-  "follow": "Follow for more",
+  "follow": "Follow so you don't miss it",
   "note": "Opt-in end card text (endcard.js): matches the send line."
  }
 }

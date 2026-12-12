@@ -237,13 +237,16 @@ EDIT = {
  '14': [(0.00, 'z1', 0.00, 0.951), (5.30, 'z2', 0.00, 0.85), (8.30, 'z3', 0.00, 1.0), (11.90, 'z2', 2.55, 1.0),
         (14.38, 'z4', 0.00, 0.98), (18.00, 'z5', 0.00, 0.94), (21.40, 'z6', 0.00, 0.94), (26.75, 'z7', 0.00, 0.91),
         (30.05, 'z8', 0.00, 1.0), (34.70, 'z3', 3.60, 1.0), (36.05, 'z4', 3.56, 0.85), (37.75, 'z8', 4.65, 1.0),
-        (40.27, 'z8', 7.17, 0.78, True)],
+        (40.27, 'z8', 7.17, 0.565, True)],   # follow CTA (2026-12-12): the longer send line runs to 45.33 s, so z8's tail
+        # under the blurred end card is slowed from 0.78x to 0.565x to reach the clip's end (10.03 of 10.04 s) without a hold
  # v013 (2026-12-10): QC trims, all $0 (no clip-retake money left): t4 throws the WHOLE ax (head and handle) into the river
  # from ~2.35 s, so it plays the swing to 2.25 s, cuts away to Elisha turning (t2's middle) and comes back for the splash
  # only (from 3.40 s); t6 raises a whole ax WITH a handle from ~2.5 s, so it is used only to 2.45 s (the dark iron breaking
  # the surface) and t7 (the floating iron head alone) carries 'made the iron float'; in t7 Elisha's staff grows an ax head
  # from ~1.8 s, hidden by build_track MOVE['t7'] (a 1.5x push-in on the young prophet). t7 is a 5 s clip, so it ends in the
  # opt-in hold under the blurred end card (2.1 s), as v012 does.
+ # Follow CTA (2026-12-12): the send line 'Follow for the next story in context.' makes the hold 3.36 s; finish.sh END_DRIFT
+ # gives the blurred end card background a slow push-in, so the held frame is never a still (audit: <= 5 s with drift).
  '13': [(0.00, 't1', 0.00, 0.90), (2.90, 't2', 0.00, 0.88), (5.45, 't3', 0.00, 0.95), (10.50, 't4', 0.00, 1.0),
         (12.75, 't2', 2.244, 1.0), (13.55, 't4', 3.40, 0.95), (15.25, 't1', 2.61, 1.0), (17.45, 't5', 0.00, 1.0),
         (19.10, 't2', 3.044, 0.86), (21.40, 't6', 0.00, 0.86), (24.25, 't7', 0.00, 0.88), (26.60, 't5', 1.65, 0.9417),

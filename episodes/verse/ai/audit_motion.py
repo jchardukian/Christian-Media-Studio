@@ -23,12 +23,16 @@ def audit_edit(n):
     print(f'== v{int(n):03d} (forward-only edit): {pl[-1][2]:.2f} s, {len({e[0] for e in pl})} clips, {sum(not e[5] for e in pl)} shots')
     import re as _re                                              # Shorts whose end card is blurred over the live track
     LIVE = (_re.search(r'LIVE_END=\$\{LIVE_END-"([^"]*)"\}', (bt.HERE / 'finish.sh').read_text()) or [None, ''])[1].split()
+    DRIFT = (_re.search(r'END_DRIFT=\$\{END_DRIFT-"([^"]*)"\}', (bt.HERE / 'finish.sh').read_text()) or [None, ''])[1].split()
     holds = []
     for i, (cid, t0, t1, cin, sp, cont) in enumerate(pl):
         if sp == 0:                                               # opt-in end-card hold (2026-12-10): only under the blurred end card
             print(f'    {t0:6.2f}-{t1:6.2f} hold  {cid} last frame, under the blurred end card')
-            if not (i == len(pl) - 1 and cont and t0 >= OFF - 0.01 and str(int(n)) in LIVE and t1 - t0 <= 3.0 + 1e-6):
-                bad.append(f'{cid} @ {t0:.2f}: hold allowed only as the last entry, under the blurred live end card, at most 3 s')
+            # follow CTA (2026-12-12): with finish.sh END_DRIFT the blurred end card background pushes in slowly, so the held
+            # frame keeps moving on screen; the hold may then run up to the owner's 5 s still limit (else 3 s as before)
+            hmax = 5.0 if str(int(n)) in DRIFT else 3.0
+            if not (i == len(pl) - 1 and cont and t0 >= OFF - 0.01 and str(int(n)) in LIVE and t1 - t0 <= hmax + 1e-6):
+                bad.append(f'{cid} @ {t0:.2f}: hold allowed only as the last entry, under the blurred live end card, at most {hmax:.0f} s')
             holds.append((t0, t1)); continue
         clip = bt.src(cid)[1]; cl = bt.dur(clip) if clip.exists() else (10.04 if bt.byid[cid][2] == 'clip10' else 5.0417)
         c1 = cin + (t1 - t0) * sp

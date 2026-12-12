@@ -87,9 +87,9 @@
   {
    "id": "s5",
    "scene": "send",
-   "text": "Follow for more.",
+   "text": "Follow for the next story in context.",
    "kind": "commentary",
-   "source_note": "Last part of the series (order follows the text), so no tease."
+   "source_note": "Last part of the series (order follows the text), so no tease. Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md): the send line names the next part and asks to follow."
   }
  ],
  "characters": {
@@ -174,7 +174,9 @@
  "endcard": {
   "kicker": "ELIJAH & ELISHA · 3 of 3",
   "lines": [
-   "Follow for more"
+   "Follow for",
+   "the next story",
+   "in context"
   ],
   "note": "Opt-in end card text (endcard.js): matches the send line."
  }

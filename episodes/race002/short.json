@@ -214,8 +214,9 @@
    "id": "s10",
    "scene": "rend",
    "kind": "commentary",
-   "text": "Follow for more.",
-   "endcard": true
+   "text": "A new Bible race every Sunday and Wednesday. Follow so you don't miss the next one.",
+   "endcard": true,
+   "note": "Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md)."
   }
  ]
 }

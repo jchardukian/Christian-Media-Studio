@@ -103,8 +103,11 @@ def build(kind):
                                                                                "Regions as the source defines them · only its years are data"]}},
         "captions": {"words": None, "x": 540, "y": 1600, "size": 52, "max_chars": 20, "stroke": 7, "start": 0},
         "hook": {"t1": 2.9, "card": False, "y": 960, "size": 104, "lines": [""], "gold_lines": [], "scrim": 420},
-        "endcard": {"t0": round(endc, 3), "dur": round(dur - endc, 3), "kicker": "THE BIBLE, LIVED", "kicker_y": 700, "y": 900, "size": 104,
-                    "lines": ["Follow", "for more"], "brand": "Christians by continent · 1900 to 2050", "brand_size": 34, "brand_gap": 140},
+        "endcard": {"t0": round(endc, 3), "dur": round(dur - endc, 3), "kicker": "THE BIBLE, LIVED", "kicker_y": 640, "y": 820, "size": 92,
+                    # follow CTA (owner approval 2026-12-12): the card matches the spoken close; the longer card (~7 s) pushes in
+                    # 14% (about the old 6%-in-2.7 s pace), so it never reads as a still
+                    "lines": ["A new race", "every Sunday", "& Wednesday"], "follow": "Follow so you don’t miss the next one", "follow_size": 46, "follow_gap": 50, "zoom": 0.14,
+                    "brand": "Christians by continent · 1900 to 2050", "brand_size": 34, "brand_gap": 170},
     }
     tend = kf[-1][0]
     cfg["hold_zoom"] = {"t0": tend, "t1": endc + 0.5, "amount": 0.025, "ease": False, "center": [540, 900]}

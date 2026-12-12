@@ -87,9 +87,9 @@
   {
    "id": "q6",
    "scene": "send",
-   "text": "Part 2: a general, a river, and seven dips. Follow for more.",
+   "text": "Part 2 is next: Naaman. Follow so you don't miss it.",
    "kind": "commentary",
-   "source_note": "Series order follows the text: Part 2 is Naaman (2 Kings 5, v014), Part 3 the ax head (2 Kings 6, v013)."
+   "source_note": "Series order follows the text: Part 2 is Naaman (2 Kings 5, v014), Part 3 the ax head (2 Kings 6, v013). Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md): the send line names the next part and asks to follow."
   }
  ],
  "characters": {
@@ -182,11 +182,10 @@
  "endcard": {
   "kicker": "ELIJAH & ELISHA · 1 of 3",
   "lines": [
-   "Part 2:",
-   "a general, a river,",
-   "and seven dips"
+   "Part 2 is next:",
+   "Naaman"
   ],
-  "follow": "Follow for more",
+  "follow": "Follow so you don't miss it",
   "note": "Opt-in end card text (endcard.js): matches the send line."
  }
 }

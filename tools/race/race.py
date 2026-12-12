@@ -942,7 +942,7 @@ class Race:
         if not hasattr(self, "_ec_bg"):
             base = self.frame(int(ec["t0"] * self.fps), for_endcard=True)
             self._ec_bg = ImageEnhance.Brightness(base.filter(ImageFilter.GaussianBlur(S(16)))).enhance(0.42)
-        u = t - ec["t0"]; z = 1 + 0.06 * u / max(1, ec.get("dur", 3)); W, H = self._ec_bg.size
+        u = t - ec["t0"]; z = 1 + ec.get("zoom", 0.06) * u / max(1, ec.get("dur", 3)); W, H = self._ec_bg.size   # zoom: opt-in push-in (follow CTA 2026-12-12)
         cw, ch = int(W / z), int(H / z); im = self._ec_bg.crop(((W - cw) // 2, (H - ch) // 2, (W + cw) // 2, (H + ch) // 2)).resize((W, H), Image.BILINEAR)
         d = ImageDraw.Draw(im, "RGBA"); self.draw_particles(d, t, 1)
         up = lambda d0: (ease_out(ramp(u, d0, d0 + 0.8)), 24 * (1 - ease_out(ramp(u, d0, d0 + 0.8))))
