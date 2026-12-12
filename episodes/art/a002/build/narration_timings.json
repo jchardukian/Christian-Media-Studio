@@ -1,0 +1,198 @@
+{
+ "voice": "kokoro:bm_george",
+ "speed": 1.13,
+ "duration": 48.555,
+ "chars": 730,
+ "compute_seconds": 13.1,
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "start": 0.25,
+   "end": 3.846,
+   "sentences": [
+    {
+     "text": "There's a Christmas scene in Revelation, and it has a dragon in it.",
+     "start": 0.25,
+     "end": 3.846
+    }
+   ],
+   "quotes": [],
+   "cards": []
+  },
+  {
+   "id": "h2",
+   "scene": "hook",
+   "kind": "scripture",
+   "start": 4.196,
+   "end": 8.37,
+   "sentences": [
+    {
+     "text": "Chapter twelve: a woman clothed with the sun, and the moon under her feet.",
+     "start": 4.196,
+     "end": 8.37
+    }
+   ],
+   "quotes": [
+    {
+     "ref": "REV 12:1",
+     "pretty": "Revelation 12:1",
+     "text": "a woman clothed with the sun, and the moon under her feet",
+     "full_verse": "A great sign was seen in heaven: a woman clothed with the sun, and the moon under her feet, and on her head a crown of twelve stars."
+    }
+   ],
+   "cards": [
+    {
+     "ref": "REV 12:1",
+     "text": "a woman clothed with the sun, and the moon under her feet",
+     "display_text": "…a woman clothed with the sun, and the moon under her feet…",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": "smath",
+   "kind": "scripture",
+   "start": 8.82,
+   "end": 15.328,
+   "sentences": [
+    {
+     "text": "The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.",
+     "start": 8.82,
+     "end": 15.328
+    }
+   ],
+   "quotes": [
+    {
+     "ref": "REV 12:4",
+     "pretty": "Revelation 12:4",
+     "text": "The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.",
+     "full_verse": "His tail drew one third of the stars of the sky, and threw them to the earth. The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child."
+    }
+   ],
+   "cards": [
+    {
+     "ref": "REV 12:4",
+     "text": "The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.",
+     "display_text": "…The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "smath",
+   "kind": "scripture",
+   "start": 15.678,
+   "end": 21.307,
+   "sentences": [
+    {
+     "text": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.",
+     "start": 15.678,
+     "end": 21.307
+    }
+   ],
+   "quotes": [
+    {
+     "ref": "REV 12:5",
+     "pretty": "Revelation 12:5",
+     "text": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.",
+     "full_verse": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron. Her child was caught up to God and to his throne."
+    }
+   ],
+   "cards": [
+    {
+     "ref": "REV 12:5",
+     "text": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.",
+     "display_text": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "scontrast",
+   "kind": "scripture",
+   "start": 21.757,
+   "end": 30.516,
+   "sentences": [
+    {
+     "text": "Many Christians read this child as Jesus.",
+     "start": 21.757,
+     "end": 24.572
+    },
+    {
+     "text": "That's an interpretation, but rod of iron echoes Psalm 2: You shall break them with a rod of iron.",
+     "start": 24.712,
+     "end": 30.516
+    }
+   ],
+   "quotes": [
+    {
+     "ref": "PSA 2:9",
+     "pretty": "Psalm 2:9",
+     "text": "You shall break them with a rod of iron.",
+     "full_verse": "You shall break them with a rod of iron. You shall dash them in pieces like a potter’s vessel.”"
+    }
+   ],
+   "cards": [
+    {
+     "ref": "PSA 2:9",
+     "text": "You shall break them with a rod of iron.",
+     "display_text": "You shall break them with a rod of iron.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h6",
+   "scene": "sfree",
+   "kind": "commentary",
+   "start": 30.966,
+   "end": 40.344,
+   "sentences": [
+    {
+     "text": "William Blake painted this around 1805: the sun in her hair, the moon under her feet, and wings, which the chapter gives her later.",
+     "start": 30.966,
+     "end": 40.344
+    }
+   ],
+   "quotes": [],
+   "cards": []
+  },
+  {
+   "id": "h7",
+   "scene": "sfree",
+   "kind": "commentary",
+   "start": 40.694,
+   "end": 45.232,
+   "sentences": [
+    {
+     "text": "In the chapter, the child is caught up to God, and the dragon is thrown down.",
+     "start": 40.694,
+     "end": 45.232
+    }
+   ],
+   "quotes": [],
+   "cards": []
+  },
+  {
+   "id": "h8",
+   "scene": "send",
+   "kind": "commentary",
+   "start": 45.682,
+   "end": 47.855,
+   "sentences": [
+    {
+     "text": "Follow for more paintings explained.",
+     "start": 45.682,
+     "end": 47.855
+    }
+   ],
+   "quotes": [],
+   "cards": []
+  }
+ ]
+}

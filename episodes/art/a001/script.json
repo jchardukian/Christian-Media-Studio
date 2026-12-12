@@ -1,0 +1,85 @@
+{
+ "episode": "art-a001",
+ "series": "Paintings Explained (pilot)",
+ "working_title": "Why Does Rembrandt Hide the Prodigal Son's Face?",
+ "status": "v1 pilot (2026-12-12): built and QC'd for the owner's review. Not scheduled, not uploaded.",
+ "painting": {
+  "title": "The Return of the Prodigal Son",
+  "artist": "Rembrandt Harmensz van Rijn",
+  "date": "1663–1665 (the Hermitage's own dating on Google Arts & Culture); often dated c. 1668–69",
+  "medium": "oil on canvas, 262 × 205 cm",
+  "holder": "The State Hermitage Museum, St Petersburg",
+  "image": "see sources.md"
+ },
+ "reference_pill": "Luke 15:20",
+ "kicker": "PAINTINGS EXPLAINED",
+ "hook_title": {
+  "lines": [
+   "Why is his face hidden?"
+  ],
+  "note": "White hook label 0-3 s; the spoken hook, not scripture."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Why does this painting hide the son's face?"
+  },
+  {
+   "id": "h2",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "This is Rembrandt's Return of the Prodigal Son, one of the last paintings he made.",
+   "source_note": "'one of the last': Wikipedia (citing Durham, p. 176): 'among the Dutch master's final works, likely completed within two years of his death in 1669'. The Hermitage's text speaks of 'the broad, sketchy brushstrokes of the artist's late style'."
+  },
+  {
+   "id": "h3",
+   "scene": "smath",
+   "kind": "commentary",
+   "text": "The son kneels with his back to us. Shaved head, torn clothes, one sandal off. His face is pressed into his father's chest, half in shadow.",
+   "source_note": "Visible in the painting (checked on the image): shaved head, ragged garment, bare left foot with its sandal off behind it, a worn sandal on the right foot, and the face turned into the father's chest with only a shadowed profile showing."
+  },
+  {
+   "id": "h4",
+   "scene": "smath",
+   "kind": "commentary",
+   "text": "The Hermitage, where it hangs, says the old man is blinded by tears as he forgives.",
+   "source_note": "Hermitage text (Google Arts & Culture, partner: The State Hermitage Museum): 'The old man is blinded by tears as he forgives his son, just as God forgives all those who repent.'"
+  },
+  {
+   "id": "h5",
+   "scene": "smath",
+   "kind": "commentary",
+   "text": "Now look at his hands. They don't match. Some writers see a father's hand and a mother's.",
+   "source_note": "The two hands visibly differ. 'His hands seem to suggest mothering and fathering at once' (Wikipedia, citing Sawyer p. 313); the same reading is made at length by Henri Nouwen, The Return of the Prodigal Son (1992). Labelled as 'some writers'."
+  },
+  {
+   "id": "h6",
+   "scene": "sfree",
+   "kind": "scripture",
+   "text": "In Luke's story, [[LUK 15:20|while he was still far off, his father saw him and was moved with compassion, and ran, fell on his neck, and kissed him.]]",
+   "cards": [
+    {
+     "ref": "LUK 15:20",
+     "text": "while he was still far off, his father saw him and was moved with compassion, and ran, fell on his neck, and kissed him.",
+     "display_text": "…while he was still far off, his father saw him and was moved with compassion, and ran, fell on his neck, and kissed him.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "h7",
+   "scene": "scontrast",
+   "kind": "commentary",
+   "text": "Rembrandt paints the moment after the running. And the hidden face? One reading: it could be anyone's.",
+   "source_note": "'the moment after': the painting shows the embrace, not the run (Luke 15:20 has the run first). The hidden-face line is labelled as one reading (on screen: 'ONE READING'). It fits the Hermitage's own line that the parable 'in Rembrandt's treatment is addressed to the heart of everyone', but no source says that is why the face is hidden."
+  },
+  {
+   "id": "h8",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Follow for more paintings explained."
+  }
+ ]
+}
