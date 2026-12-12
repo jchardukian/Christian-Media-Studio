@@ -73,7 +73,7 @@
    "id": "h5",
    "scene": "scontrast",
    "kind": "scripture",
-   "text": "Many Christians read this child as Jesus. That's an interpretation, but rod of iron echoes Psalm 2: [[PSA 2:9|You shall break them with a rod of iron.]]",
+   "text": "Many Christians read this child as Jesus. That's an interpretation, but rod of iron echoes Psalm 2. [[PSA 2:9|You shall break them with a rod of iron.]]",
    "cards": [
     {
      "ref": "PSA 2:9",
@@ -89,7 +89,8 @@
    "scene": "sfree",
    "kind": "commentary",
    "text": "William Blake painted this around 1805: the sun in her hair, the moon under her feet, and wings, which the chapter gives her later.",
-   "source_note": "Date: NGA 'c. 1805'. The NGA's own description: 'Her long blond hair flies up around her upturned face like stylized rays of sunlight'; 'She rests on a crescent moon'; 'her pale, apricot-colored wings'. Wings: Rev 12:14 'Two wings of the great eagle were given to the woman, that she might fly into the wilderness to her place'. So this watercolour shows the dragon descending on the winged woman (Rev 12:12-14), not the birth itself; the script never says the painting shows the birth."
+   "source_note": "Date: NGA 'c. 1805'. The NGA's own description: 'Her long blond hair flies up around her upturned face like stylized rays of sunlight'; 'She rests on a crescent moon'; 'her pale, apricot-colored wings'. Wings: Rev 12:14 'Two wings of the great eagle were given to the woman, that she might fly into the wilderness to her place'. So this watercolour shows the dragon descending on the winged woman (Rev 12:12-14), not the birth itself; the script never says the painting shows the birth.",
+   "tts_note": "TTS reads '1805' as 'one thousand eight hundred and five'; narration uses --say 1805=eighteen-oh-five (episodes/art/a002/narrate.args). Captions keep 1805."
   },
   {
    "id": "h7",
