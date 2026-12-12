@@ -9,3 +9,4 @@ episodes/*/ai/out/
 episodes/*/ai/img/raw/
 episodes/*/ai/clip/raw/
 episodes/*/ai/*.log
+episodes/*/*/build/
