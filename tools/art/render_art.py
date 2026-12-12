@@ -6,7 +6,7 @@ writes EPDIR/build/track.mp4 (1080x1920, 30 fps, picture only). The text frame (
 word captions) is laid over it by tools/art/finish.sh with the verse Shorts' engine overlay, so the look matches them.
 
 What moves (owner rule: first 10 s fully animated, never a still > 5 s; detail crops <= 4 s each):
-  * camera: every shot is an eased push / pan / rotate between two views of the painting. The easing keeps 20 % linear
+  * camera: every shot is an eased push / pan / rotate between two views of the painting. The easing keeps 35 % linear
     speed, so the camera never stops, even at a shot's ends; a shot keeps moving through the cross-dissolve into the next.
   * 2.5D parallax: hand-drawn, feathered polygon masks cut the painting into depth layers. Each layer is moved with its
     own extra push and offset, over a background plate in which the cut-outs were filled (normalized-convolution blur
@@ -23,7 +23,7 @@ the painting's height, so h 1.0 shows the full height; rot in degrees):
   "shots": [{"t": 0.0, "a": [cx, cy, h, rot], "b": [cx, cy, h, rot], "par": [dx, dy], "zpar": 0.05, "xf": 0.22, "note": ""}],
   "callouts": [{"type": "ring", "t0": 2.0, "t1": 4.0, "at": [x, y], "r": 0.06, "label": "SHAVED HEAD", "lpos": [dx, dy]}],
   "rays": {"from": [0.15, -0.1], "strength": 0.16}, "dust": 90}
-Times may be numbers or word anchors "regex#k+off" (k-th caption word matching regex, from words.json), e.g. "dragon#2-0.3".
+Times may be numbers or word anchors "regex#k+off" (case-sensitive) (k-th caption word matching regex, from words.json), e.g. "dragon#2-0.3".
 A shot runs from its t to the next shot's t (the last to the end). usage: render_art.py EPDIR [--from S --to S] [--stills 3,8]
 """
 import argparse, json, math, pathlib, re, subprocess, sys
@@ -40,7 +40,7 @@ FONTS = ROOT / "assets/fonts"
 
 def clamp(x, a=0.0, b=1.0): return max(a, min(b, x))
 def smooth(x): x = clamp(x); return x * x * (3 - 2 * x)
-def ease(p): return 0.8 * smooth(p) + 0.2 * clamp(p)          # never fully still: 20 % linear speed at the ends
+def ease(p): return 0.65 * smooth(p) + 0.35 * clamp(p)        # never fully still: 35 % linear speed at the ends
 def ramp(t, a, b): return smooth((t - a) / (b - a)) if b != a else float(t >= a)
 def font(name, size): return ImageFont.truetype(str(FONTS / name), size)
 
@@ -49,7 +49,7 @@ def resolve_time(v, words):
     if isinstance(v, (int, float)): return float(v)
     m = re.match(r"^(.+?)#(\d+)([+-][\d.]+)?$", v) or re.match(r"^(.+?)()([+-][\d.]+)?$", v)
     rx, k, off = m[1], int(m[2] or 1), float(m[3] or 0)
-    hits = [w for w in words if re.search(rx, w["w"], re.I)]
+    hits = [w for w in words if re.search(rx, w["w"])]   # case-sensitive: "This" is not "this"
     if len(hits) < k: raise SystemExit(f"time anchor {v!r}: only {len(hits)} words match")
     return hits[k - 1]["s"] + off
 
@@ -225,10 +225,10 @@ class Art:
             u, q = self.to_screen(A, c["at"][0] * self.Pw, c["at"][1] * self.Ph)
             if kind == "ring":
                 r = c.get("r", 0.05) * self.Ph / s * (1 + 0.03 * math.sin(t * 5))
-                k = ramp(t, c["t0"], c["t0"] + 0.55); ang0 = -90 + c.get("rot0", 0)
-                box = [u - r, q - r, u + r, q + r]
-                dg.arc(box, ang0, ang0 + 360 * k, fill=GOLD + (int(230 * a),), width=16)
-                d.arc(box, ang0, ang0 + 360 * k, fill=(255, 226, 150, int(255 * a)), width=5)
+                k = ramp(t, c["t0"], c["t0"] + 0.55); ang0 = -90 + c.get("rot0", 0); sw = c.get("sweep", 360)
+                ry = r * c.get("aspect", 1.0); box = [u - r, q - ry, u + r, q + ry]   # optional part-arc / ellipse
+                dg.arc(box, ang0, ang0 + sw * k, fill=GOLD + (int(230 * a),), width=16)
+                d.arc(box, ang0, ang0 + sw * k, fill=(255, 226, 150, int(255 * a)), width=5)
             elif kind == "glow":
                 r = c.get("r", 0.08) * self.Ph / s
                 spr = self.sprite(r / 4).copy(); al = spr.getchannel("A").point(lambda x: int(x * a * (0.75 + 0.25 * math.sin(t * 3))))
@@ -272,11 +272,13 @@ class Art:
             d.rounded_rectangle([x - tw / 2 - 30, y - 36 + yo, x + tw / 2 + 30, y + 36 + yo], radius=36, fill=GOLD + (int(240 * a),))
             self.spaced(d, (x, y + yo), s, self.f_tag, (20, 26, 51, int(255 * a)), 6)
         else:   # credit plate: italic title, then artist · date · museum
-            l1, l2 = c["title"], c["line2"]
-            w1, w2 = self.f_cr1.getlength(l1), self.f_cr2.getlength(l2); bw = max(w1, w2) + 70
-            d.rounded_rectangle([x - bw / 2, y - 62 + yo, x + bw / 2, y + 62 + yo], radius=22, fill=NAVY + (int(200 * a),), outline=GOLD + (int(230 * a),), width=2)
-            d.text((x, y - 20 + yo), l1, font=self.f_cr1, fill=CREAM + (int(255 * a),), anchor="mm")
-            d.text((x, y + 30 + yo), l2, font=self.f_cr2, fill=GOLD + (int(255 * a),), anchor="mm")
+            t1s = c["title"].split("\n"); l2 = c["line2"]
+            bw = max([self.f_cr1.getlength(l) for l in t1s] + [self.f_cr2.getlength(l2)]) + 70
+            hh = 52 * len(t1s) + 50; top = y - hh / 2 + yo
+            d.rounded_rectangle([x - bw / 2, top - 10, x + bw / 2, top + hh + 10], radius=22, fill=NAVY + (int(200 * a),), outline=GOLD + (int(230 * a),), width=2)
+            for i, l in enumerate(t1s):
+                d.text((x, top + 30 + 52 * i), l, font=self.f_cr1, fill=CREAM + (int(255 * a),), anchor="mm")
+            d.text((x, top + 52 * len(t1s) + 24), l2, font=self.f_cr2, fill=GOLD + (int(255 * a),), anchor="mm")
 
     # ------------------------------------------------------------------ frame
     def frame(self, f):
@@ -311,7 +313,7 @@ def _work(args):
     ep, f0, f1, out = args
     A = Art(ep)
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p", str(out)], stdin=subprocess.PIPE)
     for f in range(f0, f1):
         ff.stdin.write(A.frame(f).tobytes())
     ff.stdin.close(); ff.wait()
@@ -335,6 +337,7 @@ def main():
     (tmp / "parts.txt").write_text("".join(f"file '{p.name}'\n" for p in parts))
     out = B / ("track.mp4" if a.t0 is None and a.t1 is None else "track_part.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(tmp / "parts.txt"), "-c", "copy", str(out)], check=True)
+    for p in parts: pathlib.Path(p).unlink()      # disk is tight: keep only the joined track
     print("track", out, (f1 - f0) / FPS, "s")
 
 

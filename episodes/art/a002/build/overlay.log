@@ -1,0 +1,35 @@
+[w0] 0.0s  (0.0 fps)
+[w3] 36.4s  (0.0 fps)
+[w1] 12.1s  (0.0 fps)
+[w2] 24.3s  (0.0 fps)
+[vost#0:0/qtrle @ 0x559d3c569ec0] Error submitting a packet to the muxer: No space left on device
+[out#0/mov @ 0x559d3c568600] Error muxing a packet
+[out#0/mov @ 0x559d3c568600] Error writing trailer: No space left on device
+[out#0/mov @ 0x559d3c568600] Error closing file: No space left on device
+[vost#0:0/qtrle @ 0x55c3f047bec0] Error submitting a packet to the muxer: No space left on device
+[out#0/mov @ 0x55c3f047a600] Error muxing a packet
+[vost#0:0/qtrle @ 0x5583669f4ec0] Error submitting a packet to the muxer: No space left on device
+[out#0/mov @ 0x5583669f3600] Error muxing a packet
+[out#0/mov @ 0x55c3f047a600] Error writing trailer: No space left on device
+[out#0/mov @ 0x55c3f047a600] Error closing file: No space left on device
+[out#0/mov @ 0x5583669f3600] Error writing trailer: No space left on device
+[out#0/mov @ 0x5583669f3600] Error closing file: No space left on device
+node:events:497
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: write EPIPE
+    at WriteWrap.onWriteComplete [as oncomplete] (node:internal/stream_base_commons:87:19)
+    at WriteWrap.callbackTrampoline (node:internal/async_hooks:130:17)
+Emitted 'error' event on Socket instance at:
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:89:21) {
+  errno: -32,
+  code: 'EPIPE',
+  syscall: 'write'
+}
+
+Node.js v22.23.5
+[out#0/mov @ 0x565512b8f600] Error writing trailer: No space left on device
+[out#0/mov @ 0x565512b8f600] Error closing file: No space left on device

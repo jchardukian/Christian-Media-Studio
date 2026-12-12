@@ -1,0 +1,31 @@
+# a002 publish pack (DRAFT, not scheduled): Blake's Great Red Dragon (Revelation 12)
+
+**Status:** v1 pilot for the owner's review. Nothing uploaded or scheduled; Buffer untouched. Cost $0. Suggested window: Dec 21–22 (Christmas week).
+
+**YouTube title:** The Christmas Scene in Revelation Has a Dragon in It #shorts
+
+Alternatives:
+- Revelation 12: The Birth, the Woman and the Dragon | William Blake #shorts
+- William Blake Painted the Dragon of Revelation 12 #shorts
+
+**YouTube description:**
+> Revelation 12 has a birth in it, and a dragon. "A woman clothed with the sun, and the moon under her feet" (12:1). "The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child" (12:4). "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron" (12:5).
+>
+> Many Christians read this child as Jesus. That's an interpretation, not something the verse says outright. One reason given is the phrase "rod of iron", which echoes Psalm 2:9 ("You shall break them with a rod of iron"). The New Testament applies Psalm 2 to Jesus elsewhere (Acts 13:33; Hebrews 1:5). Readers differ on who the woman is (Israel, Mary, the church, or more than one). Revelation is symbolic; this video sets no dates and makes no predictions.
+>
+> Read the context: Revelation 12:1–17. The child is "caught up to God and to his throne" (12:5); the dragon is "thrown down" (12:9); the woman is given "two wings of the great eagle" to escape (12:14), which is why Blake gives her wings.
+>
+> Painting: William Blake, The Great Red Dragon and the Woman Clothed with the Sun, c. 1805, pen and gray ink with watercolor over graphite. National Gallery of Art, Washington, Rosenwald Collection (open access, CC0).
+>
+> Paintings Explained looks at one great Bible painting at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice; the motion and graphics are made in code from the public-domain painting. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Revelation #Christmas #WilliamBlake #ArtHistory #PaintingsExplained
+
+**Pinned comment (YouTube and TikTok):** Read Revelation 12:1–17 for the whole scene. Blake painted this chapter more than once; this one (National Gallery of Art) shows the woman with the wings of 12:14. Who do you think the woman is? Readers have said Israel, Mary or the church.
+
+**TikTok caption:** There's a Christmas scene in Revelation, and it has a dragon in it. "She gave birth to a son… who is to rule all the nations with a rod of iron" (Rev 12:5). Many read the child as Jesus; here's why. #Bible #Revelation #Christmas #WilliamBlake #BibleTok (Synthetic voice; public-domain painting, National Gallery of Art; Scripture: WEB, public domain.)
+
+**AI label:** YouTube "altered or synthetic content": yes, because of the synthetic voice. TikTok: AI-generated content label on.
