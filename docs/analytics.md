@@ -31,3 +31,22 @@ Channel: **10 subscribers**. Last 28 days: **1.0K views, 5.1 watch hours**.
 - Views are low, because YouTube is still showing each Short to small test audiences.
 - The deciding numbers are "viewed vs swiped away" and average % viewed. I've asked the owner for the Studio Shorts analytics screens.
 - The ep001 Short grew from 515 to 810 views between Dec 8 and Dec 10, so Shorts keep picking up views for days after posting.
+
+## Owner Studio screenshot, 2026-12-12 (about 2:33 PM CT)
+Source: owner's YouTube Studio app (`docs/analytics-screens/studio-2026-12-12.jpg`).
+
+**Channel**
+- Subscribers: 17 (14 earlier this week).
+- Last 28 days: 1.5K views, 6.2 watch hours.
+
+**Latest Shorts**
+
+| Short | Age | Views | Likes | Comments | Likes per view |
+|---|---|---|---|---|---|
+| v007 "David's First Giant Was His Own Brother…" (proven-topic Short) | 2 h 30 m | 156 | 17 | 0 | 10.9% |
+| ep001 Short 3 "What If They Never Apologize?" | 1 d 2 h | 355 | 24 | 2 | 6.8% |
+
+**Notes**
+- v007's first-hours like rate is the best we have recorded. It is the first Short moved up because of the proven-topic research (owner, 2026-12-09).
+- The sample is small and the two Shorts are at different ages.
+- For the weekly review: get "viewed vs swiped away" and average % viewed from Studio for v007 and ep001 Short 3.
