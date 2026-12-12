@@ -133,3 +133,14 @@ Total for the four Shorts: **$10.02** of the $10.10 approved. Owner approvals, b
 | Dec 2026 (to Dec 11) | **$135.93** | $4 test (Dec 4), ep001 v6 conversion, ep002 ($18.01), ep003 ($18.23), ep004 ($18.80), verse v001–v003 ($3.27), ep005 v1 ($18.53, incl. $1.40 mom fix), verse batch 2 v004–v006 ($4.72), proven-topic v007–v010 ($12.35, $2.94 of it lost to a full disk), Christmas + Elijah/Elisha v011–v014 ($10.02), race001 portraits ($2.56), race002 portraits ($0.96), verse v015 Christmas Day Short ($2.90) | about $100. Owner, 2026-12-08: "Yes I'm fine with going slightly over." |
 
 ep004 was approved at a $20 cap and used $18.80; December stands at $80.62, under the target.
+
+## Budget rule, 2026-12-12 (owner)
+The owner turned down a proposed ~$200 sprint through Jan 31: "No I don't approve $200 for one month of videos. That's absurd unless they're getting real traction. I agree to raise weekly budget to $50/week if a short gets 100k views at all and $100/week if it gets 100k views in the first 48 hours. Until then stick with the budget as we figure out what style of videos performs best."
+
+| Condition | Weekly budget |
+|---|---|
+| Now (no trigger met) | Unchanged; each paid batch still needs the owner's yes |
+| Any Short reaches 100K views | $50 per week |
+| A Short reaches 100K views within 48 hours of posting | $100 per week |
+
+The weekly review checks the triggers. Before the higher budget is used, record here which Short met a trigger, on which platform, and when.
