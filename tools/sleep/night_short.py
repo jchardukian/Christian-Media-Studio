@@ -6,7 +6,7 @@ precision and scaled to 1080x1920 with a slow camera move (push-in and sideways 
 
 Changes against the long video, all for a short phone watch: the picture starts at once (no fade from black), the moon is
 larger and sits in the window, more fireflies, the light shifts from dusk towards night over the Short (palette updated
-every frame), and the vignette is re-centred on the vertical window.
+every frame), the vignette is re-centred on the vertical window, and the exposure is lifted for phone screens.
 usage: night_short.py EPDIR --range T0 T1 --raw [--fps 30]    raw rgb24 1080x1920 frames to stdout
        night_short.py EPDIR --still T OUT.png"""
 import argparse, json, math, pathlib, sys
@@ -45,10 +45,13 @@ class NightShort:
 
     def moon_pos(self, t):
         f = min(max(t / self.L, 0), 1)                    # rises slowly up and to the right, inside the window
-        return (0.405 + 0.03 * f) * CW, (0.205 - 0.035 * f) * CH
+        return (0.418 + 0.016 * f) * CW, (0.275 - 0.03 * f) * CH   # below the series tag, glitter path in the lake
 
     def frame(self, t):
-        img = Image.fromarray(self.N.frame(t))
+        # exposure lift for phone screens (the long video is watched dim, in a dark room; a Short is seen in a feed):
+        # a tanh curve lifts the shadows and mid-tones and rolls off the highlights (moon, window, fireflies) without clipping
+        x = self.N.frame(t).astype(np.float32) / 255; x = np.tanh(x * 1.2) / np.tanh(1.2)
+        img = Image.fromarray((x * 255 + 0.5).astype(np.uint8))
         f = min(max(t / self.L, 0), 1); e = f * f * (3 - 2 * f)
         z = 1 + PUSH * (0.35 * f + 0.65 * e)
         h = CH / z; w = h * 9 / 16
