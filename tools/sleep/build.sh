@@ -26,15 +26,19 @@ fi
 python3 tools/sleep/captions.py $EP
 L=$(python3 -c "import json;print(json.load(open('$B/narration_timings.json'))['duration'])")
 N=$(python3 -c "print(int(round($L*24)))")
-rm -f $B/chunk_*.mp4 $B/chunks.txt
-for i in $(seq 0 $((JOBS-1))); do
-  F0=$((N*i/JOBS)); F1=$((N*(i+1)/JOBS)); T0=$(python3 -c "print($F0/24)"); T1=$(python3 -c "print($F1/24)")
-  ( nice python3 tools/sleep/night.py $EP --range $T0 $T1 --raw | nice ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 1280x720 -r 24 -i - \
-      -vf "scale=1920:1080:flags=lanczos,setpts=PTS+$T0/TB,ass=$B/subs.ass:fontsdir=$FONTS,setpts=PTS-STARTPTS" \
-      -c:v libx264 -preset medium -crf 18 -x264-params aq-mode=3 -pix_fmt yuv420p -threads 2 -g 240 $B/chunk_$i.mp4 ) &
-  echo "file 'chunk_$i.mp4'" >> $B/chunks.txt
-done
-wait
+# picture in 120 s chunks, JOBS at a time; a finished chunk is kept (resumable), so an interrupted render picks up again
+mkdir -p $B/chunks; NC=$(( (N + 2879) / 2880 )); rm -f $B/chunks.txt
+render_chunk() {  # i
+  set -o pipefail; i=$1; F0=$((i*2880)); F1=$(( (i+1)*2880 < N ? (i+1)*2880 : N )); C=$B/chunks/c$(printf %03d $i).mp4
+  [ -f $C.done ] && return 0
+  T0=$(python3 -c "print($F0/24)"); T1=$(python3 -c "print($F1/24)")
+  nice python3 tools/sleep/night.py $EP --range $T0 $T1 --raw | nice ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 1280x720 -r 24 -i - \
+    -vf "scale=1920:1080:flags=lanczos,setpts=PTS+$T0/TB,ass=$B/subs.ass:fontsdir=$FONTS,setpts=PTS-STARTPTS" \
+    -c:v libx264 -preset faster -crf 18 -x264-params aq-mode=3 -pix_fmt yuv420p -threads 1 -g 240 $C && touch $C.done
+}
+export -f render_chunk; export B EP N FONTS
+seq 0 $((NC-1)) | xargs -P $JOBS -I{} bash -c 'render_chunk {}'
+for i in $(seq 0 $((NC-1))); do C=$B/chunks/c$(printf %03d $i).mp4; [ -f $C.done ] || { echo "missing $C"; exit 1; }; echo "file 'chunks/c$(printf %03d $i).mp4'" >> $B/chunks.txt; done
 ffmpeg -v error -y -f concat -safe 0 -i $B/chunks.txt -i $B/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -ar 48000 -shortest -movflags +faststart $OUT
-rm -f $B/chunk_*.mp4 $B/chunks.txt
+rm -rf $B/chunks $B/chunks.txt
 ls -la $OUT
