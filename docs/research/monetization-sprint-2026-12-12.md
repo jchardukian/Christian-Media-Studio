@@ -375,3 +375,8 @@ A fast start means YouTube is still widening distribution, so speed matters.
 - **The Christmas search peak is assumed.** Google Trends daily data was not readable for free.
 - **Not fetched:** the Library of Congress Matson collection rights page (403), and the primary source for the "588K channel demonetized" report.
 - **Probabilities are judgement calls** grounded in §1. Review them weekly with Studio data: viewed-vs-swiped, subscribers per Short.
+
+## Addendum 2026-12-13: owner-shared example, God's Perspective (@GodsPerspective29)
+
+Owner screenshot (`docs/analytics-screens/competitor-godsperspective-2026-12-13.jpg`): 1.73K subscribers, 25 videos. Latest uploads are all ~19–21 min long-forms with "N Signs…" reassurance titles ("5 Signs You're Already on the Narrow Road — And Why You Can Rest": **127K views in 2 days**; neighbours 2.5K–4.5K). Thumbnails: bright cartoon, a simple white figure with a worried face and Jesus, 2–4 bold red/black words.
+Takeaways: (1) one long-form hit can clear the 4,000-hour bar alone (127K views × even ~2 min average ≈ 4,200 h); (2) the topic is pastoral reassurance ("you're OK, here's why"), not story retelling; (3) the format is 20-min long-form, which is where watch hours come from. Owner: "We need this to happen to us."
