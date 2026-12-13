@@ -563,7 +563,7 @@
    "psalm": 131,
    "verse": 1,
    "scene": "psa131",
-   "look": "night",
+   "look": "dusk",
    "kind": "verse",
    "text": "[[PSA 131:1|LORD, my heart isn’t arrogant, nor my eyes lofty; nor do I concern myself with great matters, or things too wonderful for me.]]"
   },
@@ -572,7 +572,7 @@
    "psalm": 131,
    "verse": 2,
    "scene": "psa131",
-   "look": "night",
+   "look": "dusk",
    "kind": "verse",
    "text": "[[PSA 131:2]]"
   },
@@ -581,7 +581,7 @@
    "psalm": 131,
    "verse": 3,
    "scene": "psa131",
-   "look": "night",
+   "look": "dusk",
    "kind": "verse",
    "text": "[[PSA 131:3]]"
   },
@@ -1414,6 +1414,204 @@
    "text": "[[PSA 19:14]]"
   },
   {
+   "id": "p33v1",
+   "psalm": 33,
+   "verse": 1,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:1]]"
+  },
+  {
+   "id": "p33v2",
+   "psalm": 33,
+   "verse": 2,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:2]]"
+  },
+  {
+   "id": "p33v3",
+   "psalm": 33,
+   "verse": 3,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:3]]"
+  },
+  {
+   "id": "p33v4",
+   "psalm": 33,
+   "verse": 4,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:4]]"
+  },
+  {
+   "id": "p33v5",
+   "psalm": 33,
+   "verse": 5,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:5]]"
+  },
+  {
+   "id": "p33v6",
+   "psalm": 33,
+   "verse": 6,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:6]]"
+  },
+  {
+   "id": "p33v7",
+   "psalm": 33,
+   "verse": 7,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:7]]"
+  },
+  {
+   "id": "p33v8",
+   "psalm": 33,
+   "verse": 8,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:8]]"
+  },
+  {
+   "id": "p33v9",
+   "psalm": 33,
+   "verse": 9,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:9]]"
+  },
+  {
+   "id": "p33v10",
+   "psalm": 33,
+   "verse": 10,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:10]]"
+  },
+  {
+   "id": "p33v11",
+   "psalm": 33,
+   "verse": 11,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:11]]"
+  },
+  {
+   "id": "p33v12",
+   "psalm": 33,
+   "verse": 12,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:12]]"
+  },
+  {
+   "id": "p33v13",
+   "psalm": 33,
+   "verse": 13,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:13]]"
+  },
+  {
+   "id": "p33v14",
+   "psalm": 33,
+   "verse": 14,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:14]]"
+  },
+  {
+   "id": "p33v15",
+   "psalm": 33,
+   "verse": 15,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:15]]"
+  },
+  {
+   "id": "p33v16",
+   "psalm": 33,
+   "verse": 16,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:16]]"
+  },
+  {
+   "id": "p33v17",
+   "psalm": 33,
+   "verse": 17,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:17]]"
+  },
+  {
+   "id": "p33v18",
+   "psalm": 33,
+   "verse": 18,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:18]]"
+  },
+  {
+   "id": "p33v19",
+   "psalm": 33,
+   "verse": 19,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:19]]"
+  },
+  {
+   "id": "p33v20",
+   "psalm": 33,
+   "verse": 20,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:20]]"
+  },
+  {
+   "id": "p33v21",
+   "psalm": 33,
+   "verse": 21,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:21]]"
+  },
+  {
+   "id": "p33v22",
+   "psalm": 33,
+   "verse": 22,
+   "scene": "psa33",
+   "look": "night",
+   "kind": "verse",
+   "text": "[[PSA 33:22]]"
+  },
+  {
    "id": "p84v1",
    "psalm": 84,
    "verse": 1,
@@ -1625,7 +1823,7 @@
    "psalm": 43,
    "verse": 1,
    "scene": "psa43",
-   "look": "deep",
+   "look": "night",
    "kind": "verse",
    "text": "[[PSA 43:1]]"
   },
@@ -1634,7 +1832,7 @@
    "psalm": 43,
    "verse": 2,
    "scene": "psa43",
-   "look": "deep",
+   "look": "night",
    "kind": "verse",
    "text": "[[PSA 43:2]]"
   },
@@ -1643,7 +1841,7 @@
    "psalm": 43,
    "verse": 3,
    "scene": "psa43",
-   "look": "deep",
+   "look": "night",
    "kind": "verse",
    "text": "[[PSA 43:3]]"
   },
@@ -1652,7 +1850,7 @@
    "psalm": 43,
    "verse": 4,
    "scene": "psa43",
-   "look": "deep",
+   "look": "night",
    "kind": "verse",
    "text": "[[PSA 43:4]]"
   },
@@ -1661,7 +1859,7 @@
    "psalm": 43,
    "verse": 5,
    "scene": "psa43",
-   "look": "deep",
+   "look": "night",
    "kind": "verse",
    "text": "[[PSA 43:5]]"
   },
@@ -2150,6 +2348,249 @@
    "look": "deep",
    "kind": "verse",
    "text": "[[PSA 85:13]]"
+  },
+  {
+   "id": "p61v1",
+   "psalm": 61,
+   "verse": 1,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:1|Hear my cry, God. Listen to my prayer.]]"
+  },
+  {
+   "id": "p61v2",
+   "psalm": 61,
+   "verse": 2,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:2]]"
+  },
+  {
+   "id": "p61v3",
+   "psalm": 61,
+   "verse": 3,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:3]]"
+  },
+  {
+   "id": "p61v4",
+   "psalm": 61,
+   "verse": 4,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:4]]"
+  },
+  {
+   "id": "p61v5",
+   "psalm": 61,
+   "verse": 5,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:5]]"
+  },
+  {
+   "id": "p61v6",
+   "psalm": 61,
+   "verse": 6,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:6]]"
+  },
+  {
+   "id": "p61v7",
+   "psalm": 61,
+   "verse": 7,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:7]]"
+  },
+  {
+   "id": "p61v8",
+   "psalm": 61,
+   "verse": 8,
+   "scene": "psa61",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 61:8]]"
+  },
+  {
+   "id": "p116v1",
+   "psalm": 116,
+   "verse": 1,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:1]]"
+  },
+  {
+   "id": "p116v2",
+   "psalm": 116,
+   "verse": 2,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:2]]"
+  },
+  {
+   "id": "p116v3",
+   "psalm": 116,
+   "verse": 3,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:3]]"
+  },
+  {
+   "id": "p116v4",
+   "psalm": 116,
+   "verse": 4,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:4]]"
+  },
+  {
+   "id": "p116v5",
+   "psalm": 116,
+   "verse": 5,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:5]]"
+  },
+  {
+   "id": "p116v6",
+   "psalm": 116,
+   "verse": 6,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:6]]"
+  },
+  {
+   "id": "p116v7",
+   "psalm": 116,
+   "verse": 7,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:7]]"
+  },
+  {
+   "id": "p116v8",
+   "psalm": 116,
+   "verse": 8,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:8]]"
+  },
+  {
+   "id": "p116v9",
+   "psalm": 116,
+   "verse": 9,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:9]]"
+  },
+  {
+   "id": "p116v10",
+   "psalm": 116,
+   "verse": 10,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:10]]"
+  },
+  {
+   "id": "p116v11",
+   "psalm": 116,
+   "verse": 11,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:11]]"
+  },
+  {
+   "id": "p116v12",
+   "psalm": 116,
+   "verse": 12,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:12]]"
+  },
+  {
+   "id": "p116v13",
+   "psalm": 116,
+   "verse": 13,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:13]]"
+  },
+  {
+   "id": "p116v14",
+   "psalm": 116,
+   "verse": 14,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:14]]"
+  },
+  {
+   "id": "p116v15",
+   "psalm": 116,
+   "verse": 15,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:15]]"
+  },
+  {
+   "id": "p116v16",
+   "psalm": 116,
+   "verse": 16,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:16]]"
+  },
+  {
+   "id": "p116v17",
+   "psalm": 116,
+   "verse": 17,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:17]]"
+  },
+  {
+   "id": "p116v18",
+   "psalm": 116,
+   "verse": 18,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:18]]"
+  },
+  {
+   "id": "p116v19",
+   "psalm": 116,
+   "verse": 19,
+   "scene": "psa116",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 116:19]]"
   },
   {
    "id": "p138v1",
@@ -2762,6 +3203,51 @@
    "look": "deep",
    "kind": "verse",
    "text": "[[PSA 113:9]]"
+  },
+  {
+   "id": "p125v1",
+   "psalm": 125,
+   "verse": 1,
+   "scene": "psa125",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 125:1|Those who trust in the LORD are as Mount Zion, which can’t be moved, but remains forever.]]"
+  },
+  {
+   "id": "p125v2",
+   "psalm": 125,
+   "verse": 2,
+   "scene": "psa125",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 125:2]]"
+  },
+  {
+   "id": "p125v3",
+   "psalm": 125,
+   "verse": 3,
+   "scene": "psa125",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 125:3]]"
+  },
+  {
+   "id": "p125v4",
+   "psalm": 125,
+   "verse": 4,
+   "scene": "psa125",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 125:4]]"
+  },
+  {
+   "id": "p125v5",
+   "psalm": 125,
+   "verse": 5,
+   "scene": "psa125",
+   "look": "deep",
+   "kind": "verse",
+   "text": "[[PSA 125:5]]"
   },
   {
    "id": "p130v1",
