@@ -1,0 +1,45 @@
+{
+ "video": "deliverables/review/videos/race007_short_v1.mp4",
+ "date": "2026-12-13",
+ "duration": 50.767,
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1523
+ },
+ "decode_errors": 0,
+ "motion": {
+  "freezes": [],
+  "note": "chart moves from frame 0 (no title card); lead changes at 0.7, 1.23, 2.37, 5.33, 6.53, 7.97, 9.8, 14.67 s; freezedetect: none"
+ },
+ "loudness": {
+  "lufs": -14.3,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.2
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   19.33
+  ]
+ },
+ "asr": {
+  "match": "109/110 (99.1%)",
+  "diffs": [
+   [
+    "first",
+    "1 (ASR writes 'First Chronicles' as '1 Chronicles')"
+   ]
+  ]
+ },
+ "pronunciation_fixes": {
+  "cherubim": "kˈɛɹəbɪm"
+ },
+ "scripture": "no scripture quotations in the narration (word counts only)",
+ "facts": "python3 tools/race/count_numbers.py: finals and lead changes as in docs/research/race-number-words-method.md; second WEB edition agrees",
+ "labeling": "on screen: 'Number words as written · World English Bible · 66 books' / 'Two to twelve + forty · “one” left out (mostly “no one”, “the one who”)'",
+ "contact_sheet": "deliverables/review/race007_short_v1_contact.png",
+ "pass": true
+}
