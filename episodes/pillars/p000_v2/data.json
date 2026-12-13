@@ -72,5 +72,6 @@
   "end_hold": 3.3,
   "ruler": 100,
   "ruler_fmt": "{} YRS",
-  "end_caption": "THE LONGEST LIFE IN THE BIBLE"
+  "end_caption": "THE LONGEST LIFE IN THE BIBLE",
+  "end_caption_y": 250
 }

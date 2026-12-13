@@ -5,7 +5,7 @@ loudness -14 LUFS / true peak <= -2.0 dBTP, H.264 MP4.
 usage: python3 tools/pillars/finish.py DATA.json FRAMES_DIR OUT.mp4 [--keep]
 FRAMES_DIR holds f_0001.jpg ... and render_info.json from tools/pillars/pillars.py.
 DATA.json optional keys: kicker, hook (a big number line above the title, e.g. "969 YEARS": the opening frame leads with
-the number), title, subline, header_out_t (s), end_caption, end_caption_t (s), end_caption2 + end_caption2_t (a second
+the number), title, subline, header_out_t (s), end_caption, end_caption_t (s), end_caption_y (px, default 1560), end_caption2 + end_caption2_t (a second
 caption that replaces the first), chimes [[t, freq], ...].
 """
 import argparse, json, os, pathlib, re, subprocess, sys, tempfile
@@ -132,9 +132,10 @@ def main():
     with tempfile.TemporaryDirectory() as td:
         header_png(D, W, H, f"{td}/header.png")
         cap_t = D.get("end_caption_t", fin["label"] + 0.2)
-        caption_png(D.get("end_caption", "THE LONGEST LIFE IN THE BIBLE"), W, H, f"{td}/cap.png")
+        cy = D.get("end_caption_y", 1560)   # 1560 = lower third; ~300 = in the sky above the hero (clear of its ruler)
+        caption_png(D.get("end_caption", "THE LONGEST LIFE IN THE BIBLE"), W, H, f"{td}/cap.png", y=cy)
         cap2 = D.get("end_caption2"); cap2_t = D.get("end_caption2_t", cap_t + 1.8)
-        caption_png(cap2 or " ", W, H, f"{td}/cap2.png")
+        caption_png(cap2 or " ", W, H, f"{td}/cap2.png", y=cy)
         music(dur, fin["top_found"] - 0.15, f"{td}/music.wav", td)
         x, _ = sf.read(f"{td}/music.wav")
         chimes = D.get("chimes", [[0.25, 660], [fin["top_found"], 880]])[:2]   # owner cap: 2 chimes at most
