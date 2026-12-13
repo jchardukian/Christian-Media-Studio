@@ -4,7 +4,7 @@ loudness -14 LUFS / true peak <= -1.5 dBTP, H.264 MP4.
 
 usage: python3 tools/pillars/finish.py DATA.json FRAMES_DIR OUT.mp4 [--keep]
 FRAMES_DIR holds f_0001.jpg ... and render_info.json from tools/pillars/pillars.py.
-DATA.json optional keys: kicker, title, subline, end_caption, end_caption_t (s), chimes [[t, freq], ...].
+DATA.json optional keys: kicker, title, subline, header_out_t (s), end_caption, end_caption_t (s), chimes [[t, freq], ...].
 """
 import argparse, json, os, pathlib, re, subprocess, sys, tempfile
 import numpy as np, soundfile as sf, mido
@@ -136,7 +136,8 @@ def main():
         ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
               f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{td}/mix.wav", "-af", ln + ",aresample=48000", "-ar", "48000", f"{td}/final.wav"], check=True)
-        fc = (f"[0:v][1:v]overlay=0:0[v1];[2:v]format=rgba,fade=t=in:st={cap_t:.2f}:d=0.5:alpha=1[cap];"
+        hdr_out = D.get("header_out_t", fin["wide"] - 0.6)   # header leaves before the wide shot / crown would collide with it
+        fc = (f"[1:v]format=rgba,fade=t=out:st={hdr_out:.2f}:d=0.5:alpha=1[hd];[0:v][hd]overlay=0:0[v1];[2:v]format=rgba,fade=t=in:st={cap_t:.2f}:d=0.5:alpha=1[cap];"
               f"[v1][cap]overlay=0:0:shortest=1,format=yuv420p[v]")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(a.frames, "f_%04d.jpg"),
                         "-loop", "1", "-framerate", str(FPS), "-i", f"{td}/header.png",

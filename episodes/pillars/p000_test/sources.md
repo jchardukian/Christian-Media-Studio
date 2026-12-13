@@ -17,3 +17,9 @@ Every biblical number was checked verbatim against the World English Bible (`dat
 
 Order on screen (ascending): Moses 120, Calment 122, Abraham 175, Enoch 365, Shem 600, Lamech 777, Adam 930, Noah 950, Methuselah 969.
 No faces or AI images: labels, numbers and small emblems made from 3D primitives (tablets, globe, star, light beam, tent, scroll, tree, ark, hourglass).
+
+## Build (all $0, code only)
+
+- `blender -b -P tools/pillars/pillars.py -- episodes/pillars/p000_test/data.json FRAMES_DIR --samples 8` (Blender 4.0 Eevee, CPU/software GL, 1080x1920, 30 fps; ~2 h wall clock on 3 parallel processes while another render shared the CPU)
+- `python3 tools/pillars/finish.py episodes/pillars/p000_test/data.json FRAMES_DIR deliverables/review/videos/pillars_p000_test.mp4` (header, end caption, original music bed, 2 chimes, -14 LUFS)
+- `python3 tools/pillars/qc.py VIDEO CONTACT.png` → `qc.json`, `qc_contact.jpg`

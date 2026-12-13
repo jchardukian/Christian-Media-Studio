@@ -483,7 +483,7 @@ def set_numbers(t):
     for i, (o, v) in enumerate(NUMS):
         a, b = count_window(i)
         cur = int(round(v * ease((t - a) / (b - a)))) if t < b else v
-        o.data.body = str(cur)
+        o.data.body = "???" if t < a and i == N - 1 else str(cur)   # the hero is a tease until its count, never a stray "0"
 
 
 # ---- render -----------------------------------------------------------------------------------------------------
