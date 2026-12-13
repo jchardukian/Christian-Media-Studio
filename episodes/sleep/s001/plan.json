@@ -71,7 +71,7 @@
   },
   {
    "psalm": 86,
-   "look": "deep"
+   "look": "night"
   },
   {
    "psalm": 32,
@@ -119,7 +119,7 @@
   },
   {
    "psalm": 130,
-   "look": "predawn"
+   "look": "deep"
   },
   {
    "psalm": 126,
@@ -127,6 +127,14 @@
   },
   {
    "psalm": 127,
+   "look": "predawn"
+  },
+  {
+   "psalm": 128,
+   "look": "predawn"
+  },
+  {
+   "psalm": 133,
    "look": "predawn"
   },
   {

@@ -11,16 +11,17 @@ if [ -z "$SKIP_AUDIO" ]; then
   python3 tools/sleep/narrate_sleep.py $EP
   (cd $B && python3 ../../../../tools/align_words.py narration.wav narration_timings.json words.json)
   python3 tools/sleep/music_sleep.py $EP
-  # voice: 48 kHz, a soft high shelf (-2 dB above 6 kHz) for a calmer top end; music bed about 14 dB under the voice
-  ffmpeg -v error -y -i $B/narration.wav -af "aresample=48000,highshelf=f=6000:g=-2,loudnorm=I=-17:TP=-3:LRA=11:linear=true" -ac 1 $B/voice48.wav
+  # voice: 48 kHz, a soft high shelf (-2 dB above 6 kHz) for a calmer top end, linear gain to -17 LUFS (measured);
+  # the music bed sits about 14 dB under it; a limiter catches Kokoro's peaks
+  I=$(ffmpeg -nostats -i $B/narration.wav -af ebur128 -f null - 2>&1 | grep -A3 Summary | grep -oP "I:\s+\K-?[\d.]+")
+  ffmpeg -v error -y -i $B/narration.wav -af "aresample=48000,highshelf=f=6000:g=-2,volume=$(python3 -c "print(round(-17-($I),2))")dB" -ac 1 -c:a pcm_s16le $B/voice48.wav
   ffmpeg -v error -y -i $B/voice48.wav -i $B/music.wav -filter_complex \
-    "[0:a]pan=stereo|c0=c0|c1=c0[v];[v][1:a]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.75:attack=5:release=80:level=false[m]" \
-    -map "[m]" -ar 48000 $B/premix.wav
-  # final level: one linear gain to -16 LUFS integrated (measured first), true peak kept under -1.5 dBTP
-  M=$(ffmpeg -nostats -i $B/premix.wav -af loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/^{/,/^}/p')
-  G=$(python3 -c "import json,sys;d=json.loads(sys.argv[1]);print(round(-16-float(d['input_i']),2))" "$M")
-  ffmpeg -v error -y -i $B/premix.wav -af "volume=${G}dB,alimiter=limit=0.82:attack=3:release=60:level=false" -ar 48000 -c:a pcm_s16le $B/mix.wav
-  rm -f $B/premix.wav $B/voice48.wav
+    "[0:a]pan=stereo|c0=c0|c1=c0[v];[v][1:a]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.70:attack=4:release=80:level=false[m]" \
+    -map "[m]" -ar 48000 -c:a pcm_f32le $B/premix.wav
+  # final level: one linear gain to -16 LUFS integrated (measured), then a limiter keeps true peak under -1.5 dBTP
+  I=$(ffmpeg -nostats -i $B/premix.wav -af ebur128 -f null - 2>&1 | grep -A3 Summary | grep -oP "I:\s+\K-?[\d.]+")
+  ffmpeg -v error -y -i $B/premix.wav -af "volume=$(python3 -c "print(round(-16-($I),2))")dB,alimiter=limit=0.78:attack=3:release=60:level=false" -ar 48000 -c:a pcm_s16le $B/mix.wav
+  rm -f $B/premix.wav $B/voice48.wav $B/music.wav   # disk is tight (music is rebuilt deterministically)
 fi
 python3 tools/sleep/captions.py $EP
 L=$(python3 -c "import json;print(json.load(open('$B/narration_timings.json'))['duration'])")

@@ -19,7 +19,7 @@ START = {4: "Answer me when I call", 23: "The LORD is my shepherd", 121: "I will
          19: "The heavens declare", 84: "How lovely are your dwellings", 42: "As the deer pants", 43: None,
          86: "Hear, LORD", 32: "Blessed is he", 65: "Praise waits for you", 85: "LORD, you have been favorable",
          138: "I will give you thanks", 145: "I will exalt you", 146: None, 147: None, 113: None,
-         130: "Out of the depths", 126: "When the LORD brought back", 127: "Unless the LORD builds", 134: "Look!",
+         130: "Out of the depths", 126: "When the LORD brought back", 127: "Unless the LORD builds", 134: "Look!", 128: "Blessed is everyone", 133: "See how good",
          33: None, 116: None, 125: "Those who trust", 61: "Hear my cry, God"}
 SCENES = ["dusk", "night", "deep", "predawn"]
 
