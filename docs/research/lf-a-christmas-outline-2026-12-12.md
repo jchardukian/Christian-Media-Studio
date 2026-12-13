@@ -1,5 +1,7 @@
 # LF-A outline: "The Christmas Story in the Bible, Start to Finish" (draft, 2026-12-12)
 
+**Status: SHELVED by the owner 2026-12-13** ("Shelve the Xmas long form since long forms aren't proving to get any views yet"). Kept for reference only.
+
 Status: **outline only.** Nothing is built, scheduled or published. Publishing (proposed Sat Dec 19, 11 AM CT) is an
 exception to the weekly long-form cadence and needs the owner's OK. Cost: **$0** (Kokoro narration, owned clips,
 public-domain paintings, code-drawn map). No production code changes are part of this outline.
