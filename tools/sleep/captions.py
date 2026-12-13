@@ -35,7 +35,7 @@ def phrases(ws):
     # merge a dangling 1-2 word phrase into its neighbour when it fits
     m = []
     for p in out:
-        if m and len(" ".join(x["w"] for x in m[-1] + p)) <= MAXC and (len(p) <= 2 or len(m[-1]) <= 2) and not re.search(r'[.!?]["”’]?$', m[-1][-1]["w"]):
+        if m and len(" ".join(x["w"] for x in m[-1] + p)) <= MAXC + (8 if len(p) == 1 else 0) and (len(p) <= 2 or len(m[-1]) <= 2) and not re.search(r'[.!?]["”’]?$', m[-1][-1]["w"]):
             m[-1] = m[-1] + p
         else:
             m.append(p)
