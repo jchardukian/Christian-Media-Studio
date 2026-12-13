@@ -1,6 +1,14 @@
-# a002 publish pack (DRAFT, not scheduled): Blake's Great Red Dragon (Revelation 12)
+# a002 publish pack (SCHEDULED, one-off test): Blake's Great Red Dragon (Revelation 12)
 
-**Status:** v1 pilot for the owner's review. Nothing uploaded or scheduled; Buffer untouched. Cost $0. Suggested window: Dec 21–22 (Christmas week).
+**Status (2026-12-13):** owner approved posting this **once** as a test: "We can do it once and only post more if it gets over 5k views in the first 48 hours." The owner felt the format is less polished than the other Shorts. a001 (Rembrandt) will not be posted.
+
+| Platform | Buffer post | Time (CT) | File |
+|---|---|---|---|
+| TikTok | 6b1de23c2efac0defce720a2 | Mon Dec 21, 12:00 PM | R2 `art_a002_v1.mp4` (md5 a8aad807…, = review copy) |
+| YouTube Short | 6b1de23974fb1334092011a0 | Mon Dec 21, 6:00 PM | same |
+
+YouTube: category 27, AI label on, not made for kids. The description's "Paintings Explained" line became "Follow The Bible, Lived for more." and the last tag #PaintingsExplained became #Shorts. TikTok: AI label on; "here's the link" became "here's why" (TikTok captions have no links).
+48 h check scheduled for Dec 23, 6:15 PM CT. More painting Shorts only if it passes 5,000 views in 48 h.
 
 **YouTube title:** Revelation 12 Has a Birth and a Dragon | William Blake #shorts
 
