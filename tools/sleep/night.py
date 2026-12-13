@@ -94,10 +94,13 @@ class Night:
             if extra: extra(d, ss)
             return np.asarray(im.resize((W, H), Image.LANCZOS), np.float32) / 255
         # back range: a few distinct peaks (height, position, steepness) with fractal detail on the ridge line
-        PEAKS = [(0.30, 0.43, 0.85), (0.22, 0.60, 1.0), (0.19, 0.76, 0.9), (0.13, 0.13, 0.8), (0.10, 0.93, 0.8)]
-        prof = np.stack([0.62 * H - hgt * H + np.abs(X - px * W) * sl * H / W * 1.15 for hgt, px, sl in PEAKS])
+        PEAKS = [(0.29, 0.43, 0.95, 0.70), (0.21, 0.61, 0.8, 1.05), (0.18, 0.77, 0.75, 0.9), (0.12, 0.13, 0.7, 0.8), (0.10, 0.94, 0.8, 0.7)]
+        def peak(hgt, px, sl_l, sl_r):
+            d = (X - px * W) / W; sl = np.where(d < 0, sl_l, sl_r)
+            return 0.62 * H - hgt * H + (np.abs(d) ** 0.82) * sl * H * 0.62     # slightly concave flanks
+        prof = np.stack([peak(*p_) for p_ in PEAKS]); self._prof = prof
         self.peak_k = np.argmin(prof, 0); self.peaks = PEAKS
-        self.back_y = prof.min(0) + (ridge(W, 13, 0, 0.035 * H, 1.3, 1.0, 1.0) + 0.0175 * H)
+        self.back_y = prof.min(0) + ridge(W, 13, 0, 0.05 * H, 1.15, 1.0, 1.0) + 0.025 * H
         self.far_y = ridge(W, 3, 0.615 * H, 0.09 * H, 1.7, 1.0)
         self.mid_y = ridge(W, 8, 0.655 * H, 0.085 * H, 1.5, 0.8) - 0.03 * H * np.exp(-((X - 0.24 * W) / (0.2 * W)) ** 2)
         hx = int(0.25 * W); hy = float(self.mid_y[hx])
@@ -129,12 +132,15 @@ class Night:
         self.tex = (0.88 + 0.24 * tex)[..., None]
         # mountain faces: each peak's left face catches the moonlight, its right face is in shadow; the crease runs down
         # from the summit and softens with depth, with faint gullies from the painterly texture (classic painted range)
-        pxs = np.array([px * W for _, px, _ in PEAKS])[self.peak_k]
-        side = np.tanh((X - pxs) / (5 * s))
+        wk = np.exp(-(prof - prof.min(0)) / (0.07 * H)); wk /= wk.sum(0)      # soft blend where two peaks meet in a valley
+        down = np.clip(Y[:, None] - self.back_y[None, :], 0, None)            # pixels below the ridge line
+        side = np.zeros((H, W), np.float32)
+        for k_, (p_, lean) in enumerate(zip(PEAKS, (0.45, -0.35, 0.3, -0.3, 0.35))):   # creases lean as they run down
+            side += wk[k_][None, :] * np.tanh((X[None, :] - p_[1] * W - lean * down) / (9 * s))
         depth = np.clip((Y[:, None] - self.back_y[None, :]) / (0.22 * H), 0, 1)
         gul = fft_noise(H, W, 1.4, 23, 1.0, 5.0) - 0.5
-        fac = (-side[None, :] * (1 - depth) ** 1.2 + 0.5 * gul * (1 - depth))
-        fac = np.asarray(Image.fromarray(np.clip((fac + 1) * 127.5, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2.0 * s)), np.float32) / 127.5 - 1
+        fac = (-side * (1 - depth) ** 1.2 + 0.5 * gul * (1 - depth))
+        fac = np.asarray(Image.fromarray(np.clip((fac + 1) * 127.5, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(4.0 * s)), np.float32) / 127.5 - 1
         self.shade_back = (np.clip(1.06 - 0.4 * (Y[:, None] - self.back_y[None, :]) / (0.2 * H), 0.72, 1.06) * (1 + 0.14 * fac))[..., None].astype(np.float32)
         self.shade_far = np.clip(1.15 - 0.55 * (Y[:, None] - self.far_y[None, :]) / (0.2 * H), 0.6, 1.15)[..., None].astype(np.float32)
         self.shade_mid = np.clip(1.1 - 0.5 * (Y[:, None] - self.mid_y[None, :]) / (0.1 * H), 0.65, 1.1)[..., None].astype(np.float32)
@@ -175,7 +181,7 @@ class Night:
         yy, xx = np.mgrid[-g:g + 1, -g:g + 1].astype(np.float32); self.mg = g
         self.m_dist = np.sqrt(xx ** 2 + yy ** 2)
         mar = fft_noise(2 * g + 1, 2 * g + 1, 1.4, 51)
-        self.m_body = (0.82 + 0.18 * mar) * np.sqrt(np.clip(1 - (self.m_dist / R) ** 2, 0, 1)) ** 0.25
+        self.m_body = (0.82 + 0.18 * mar) * (0.84 + 0.16 * np.sqrt(np.clip(1 - (self.m_dist / R) ** 2, 0, 1)))   # soft limb, no dark ring
         G = int(420 * s); yy, xx = np.mgrid[-G:G + 1, -G:G + 1].astype(np.float32); dd = np.sqrt(xx ** 2 + yy ** 2)
         halo = 0.22 * np.exp(-(dd / (42 * s)) ** 2) + 0.10 * np.exp(-(dd / (120 * s)) ** 2) + 0.045 * np.exp(-(dd / (210 * s)) ** 2)
         self.halo = np.clip(halo - halo[0, G], 0, None).astype(np.float32)   # zero at the sprite edge: no box seams
