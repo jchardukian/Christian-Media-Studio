@@ -333,11 +333,11 @@ def emblem(kind, x, top):
         parts.append(box("lintel", 1.05, 0.7, 0.08, (x, 0, z + 0.66), M_GOLD, bevel=0.015))
         parts.append(prim(bpy.ops.mesh.primitive_cone_add, "roof", M_STONE, (x, 0, z + 0.82), (0.75, 0.5, 1), (0, 0, math.pi / 4), vertices=4, radius1=1.0, depth=0.26))
     elif kind == "sword":
-        parts.append(box("blade", 0.1, 0.03, 1.0, (x, 0, z + 0.78), M_STONE, bevel=0.01))
-        parts.append(prim(bpy.ops.mesh.primitive_cone_add, "tip", M_STONE, (x, 0, z + 1.36), (1, 0.3, 1), vertices=4, radius1=0.07, depth=0.16))
-        parts.append(box("guard", 0.5, 0.08, 0.07, (x, 0, z + 0.26), M_GOLD, bevel=0.02))
-        parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "grip", M_PLINTH, (x, 0, z + 0.13), (0.04, 0.04, 0.1), vertices=16))
-        parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "pommel", M_GOLD, (x, 0, z + 0.03), (0.065,) * 3, segments=20, ring_count=10))
+        parts.append(box("blade", 0.16, 0.04, 1.05, (x, 0, z + 0.8), M_GOLD, bevel=0.012))
+        parts.append(prim(bpy.ops.mesh.primitive_cone_add, "tip", M_GOLD, (x, 0, z + 1.42), (1, 0.28, 1), vertices=4, radius1=0.115, depth=0.2))
+        parts.append(box("guard", 0.62, 0.1, 0.09, (x, 0, z + 0.27), M_CAP, bevel=0.025))
+        parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "grip", M_PLATE, (x, 0, z + 0.14), (0.05, 0.05, 0.1), vertices=16))
+        parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "pommel", M_CAP, (x, 0, z + 0.04), (0.08,) * 3, segments=20, ring_count=10))
     elif kind == "wings":
         for sgn in (-1, 1):
             parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "wing", M_GOLD, (x + sgn * 0.3, 0, z + 0.55), (0.34, 0.05, 0.16),
@@ -346,12 +346,13 @@ def emblem(kind, x, top):
                               (0, sgn * math.radians(-30), 0), segments=32, ring_count=16))
         parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "stand", M_GOLD, (x, 0, z + 0.06), (0.12, 0.12, 0.06), vertices=32))
         parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "orb", M_LIGHT, (x, 0, z + 0.3), (0.09,) * 3, segments=24, ring_count=12))
-    elif kind == "statue":
-        parts.append(box("ped", 0.42, 0.42, 0.14, (x, 0, z + 0.07), M_STONE, bevel=0.02))
-        parts.append(prim(bpy.ops.mesh.primitive_cone_add, "robe", M_GOLD, (x, 0, z + 0.48), (1, 0.8, 1), vertices=40, radius1=0.2, radius2=0.1, depth=0.68))
-        parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "head", M_GOLD, (x, 0, z + 0.92), (0.1, 0.1, 0.12), segments=24, ring_count=12))
+    elif kind == "statue":   # faceless robed figure, 1.5x the usual emblem size (it is the hero of its Short)
+        g = 1.5
+        parts.append(box("ped", 0.42 * g, 0.42 * g, 0.14 * g, (x, 0, z + 0.07 * g), M_STONE, bevel=0.02))
+        parts.append(prim(bpy.ops.mesh.primitive_cone_add, "robe", M_GOLD, (x, 0, z + 0.48 * g), (1, 0.8, 1), vertices=40, radius1=0.2 * g, radius2=0.1 * g, depth=0.68 * g))
+        parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "head", M_GOLD, (x, 0, z + 0.92 * g), (0.1 * g, 0.1 * g, 0.12 * g), segments=24, ring_count=12))
         for sgn in (-1, 1):
-            parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "arm", M_GOLD, (x + sgn * 0.15, 0, z + 0.62), (0.035, 0.035, 0.19), (0, sgn * 0.25, 0), vertices=12))
+            parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "arm", M_GOLD, (x + sgn * 0.17 * g, 0, z + 0.52 * g), (0.035 * g, 0.035 * g, 0.2 * g), (0, -sgn * 0.12, 0), vertices=12))
     elif kind == "bed":
         parts.append(box("frame", 1.1, 0.5, 0.1, (x, 0, z + 0.25), M_PLATE, bevel=0.02))
         parts.append(box("mattress", 1.0, 0.44, 0.08, (x, 0, z + 0.33), M_STONE, bevel=0.03))
@@ -408,8 +409,9 @@ if D.get("ruler"):
 # crown light on the last pillar
 XL, HL = PX[-1], PH[-1]
 crown = bpy.data.objects.new("crown", bpy.data.lights.new("crown", "POINT")); sc.collection.objects.link(crown)
-crown.location = (XL, -0.4, HL + 1.6); crown.data.color = (1.0, 0.82, 0.5); crown.data.shadow_soft_size = 0.6
+crown.location = (XL, -0.4 - D.get("crown_dz", 0) * 0.5, HL + 1.6 + D.get("crown_dz", 0)); crown.data.color = (1.0, 0.82, 0.5); crown.data.shadow_soft_size = 0.6
 halo = prim(bpy.ops.mesh.primitive_torus_add, "crown_halo", M_LIGHT, (XL, 0, HL + 1.55), (1, 1, 1), (0, 0, 0), major_radius=0.62, minor_radius=0.025)
+if not D.get("hero_halo", True): halo.hide_render = True   # e.g. no halo over an idol (p001)
 
 # ---- ground, dunes, mountains -----------------------------------------------------------------------------------
 def terrain(name, x0, x1, y0, y1, nx, ny, fz, m):
@@ -548,7 +550,7 @@ for f in range(1, NF + 2):
         r.rotation_euler = (0, 0, 0.35 * math.sin(t * 0.55 + k) + (t * 0.25 if ITEMS[k].get("emblem") in ("globe", "star", "hourglass") else 0))
         r.keyframe_insert("rotation_euler", frame=f)
     kf = max(0.0, min(1.0, (t - (F_TOP - 1.0)) / 2.2))
-    crown.data.energy = 30 + 2400 * kf * kf * (3 - 2 * kf)
+    crown.data.energy = 30 + D.get("crown_energy", 2400) * kf * kf * (3 - 2 * kf)
     crown.data.keyframe_insert("energy", frame=f)
     halo.scale = (1 + 0.6 * kf,) * 3; halo.keyframe_insert("scale", frame=f)
     halo.rotation_euler = (0.25 * math.sin(t), 0.2 * math.cos(t * 0.7), t * 0.4); halo.keyframe_insert("rotation_euler", frame=f)

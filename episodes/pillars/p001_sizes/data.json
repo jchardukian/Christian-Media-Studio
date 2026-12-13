@@ -65,5 +65,9 @@
       "sub": "60 CUBITS · DANIEL 3:1",
       "emblem": "statue"
     }
-  ]
+  ],
+  "hero_halo": false,
+  "end_caption_y": 250,
+  "crown_energy": 700,
+  "crown_dz": 1.4
 }
