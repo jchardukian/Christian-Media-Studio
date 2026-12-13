@@ -1,6 +1,8 @@
 # Psalms for Sleep (s001): publishing draft
 
-**Status:** v1 built 2026-12-13 for the owner's review only. Nothing uploaded, scheduled or published. Spend: $0 (Kokoro voice, FluidSynth music, code-drawn picture; no paid API).
+**Status:** APPROVED by the owner 2026-12-13 as a one-off test ("fine with everything as a one off test. If it performs well we can do another"). Defaults kept: title 1, dim captions, -16 LUFS, code-drawn look. **Blocked:** YouTube allows uploads over 15 min only after the channel's phone verification (youtube.com/verify), an owner step that also unlocks custom thumbnails and live streaming. Not uploaded or scheduled until that is done. Spend: $0.
+
+**Next:** after verification, upload to R2, schedule one Buffer YouTube post in an evening slot, set the custom thumbnail, upload the .srt, then link a Short to it as its related video. Measure 7- and 28-day watch hours, average view duration, returning viewers and subscriber conversion separately from the narrative uploads.
 
 **Why:** YouTube watch hours count only from long-form; sleep Scripture is watched in long sessions.
 
