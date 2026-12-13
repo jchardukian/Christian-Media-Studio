@@ -70,9 +70,12 @@ def ridge(w, seed, base, amp, beta=1.6, sx=1.0, damp=0.25):
 
 
 class Night:
-    def __init__(self, ep, W=1280, H=720, timeline=None, pan=0):
+    def __init__(self, ep, W=1280, H=720, timeline=None, pan=0, layout=None):
         """W x H is the canvas; with pan > 0 the output is (W - 2*pan) wide and the view drifts slowly sideways across
-        the canvas (sub-pixel, +-pan px over ~3.5 min): a calm camera drift so the whole picture is alive."""
+        the canvas (sub-pixel, +-pan px over ~3.5 min): a calm camera drift so the whole picture is alive.
+        layout (opt-in, teaser Short 2026-12-13): overrides for the scene's placements (peaks, pines, cottage_x, bump_x,
+        dip_x, dip_w, ff_x, ff_n, moon_r); without it the scene is exactly the long video's."""
+        LY = layout or {}; self.fade_in, self.fade_out, self.pal_step = 0.6, 18.0, 0.5
         self.W, self.H = W, H; s = H / 720; self.s = s; self.pan = pan; self.OW = W - 2 * pan
         if timeline is None:
             T = json.loads((pathlib.Path(ep) / "build/narration_timings.json").read_text())
@@ -96,7 +99,7 @@ class Night:
             if extra: extra(d, ss)
             return np.asarray(im.resize((W, H), Image.LANCZOS), np.float32) / 255
         # back range: a few distinct peaks (height, position, steepness) with fractal detail on the ridge line
-        PEAKS = [(0.29, 0.43, 0.95, 0.70), (0.21, 0.61, 0.8, 1.05), (0.18, 0.77, 0.75, 0.9), (0.12, 0.13, 0.7, 0.8), (0.10, 0.94, 0.8, 0.7)]
+        PEAKS = LY.get("peaks", [(0.29, 0.43, 0.95, 0.70), (0.21, 0.61, 0.8, 1.05), (0.18, 0.77, 0.75, 0.9), (0.12, 0.13, 0.7, 0.8), (0.10, 0.94, 0.8, 0.7)])
         def peak(hgt, px, sl_l, sl_r):
             d = (X - px * W) / W; sl = np.where(d < 0, sl_l, sl_r)
             return 0.62 * H - hgt * H + (np.abs(d) ** 0.82) * sl * H * 0.62     # slightly concave flanks
@@ -104,8 +107,8 @@ class Night:
         self.peak_k = np.argmin(prof, 0); self.peaks = PEAKS
         self.back_y = prof.min(0) + ridge(W, 13, 0, 0.05 * H, 1.15, 1.0, 1.0) + 0.025 * H
         self.far_y = ridge(W, 3, 0.615 * H, 0.09 * H, 1.7, 1.0)
-        self.mid_y = ridge(W, 8, 0.655 * H, 0.085 * H, 1.5, 0.8) - 0.03 * H * np.exp(-((X - 0.24 * W) / (0.2 * W)) ** 2)
-        hx = int(0.25 * W); hy = float(self.mid_y[hx])
+        self.mid_y = ridge(W, 8, 0.655 * H, 0.085 * H, 1.5, 0.8) - 0.03 * H * np.exp(-((X - LY.get("bump_x", 0.24) * W) / (0.2 * W)) ** 2)
+        hx = int(LY.get("cottage_x", 0.25) * W); hy = float(self.mid_y[hx])
         self.cottage = (hx, hy)
         def cottage(d, ss):
             u = 1.0 * s * ss; x0, y0 = hx * ss, (hy + 2 * s) * ss
@@ -148,14 +151,14 @@ class Night:
         self.shade_mid = np.clip(1.1 - 0.5 * (Y[:, None] - self.mid_y[None, :]) / (0.1 * H), 0.65, 1.1)[..., None].astype(np.float32)
         # ---- foreground shore with reeds and pines
         shore = 0.835 * H + 0.04 * H * np.sin(X / W * 2.3 + 0.7) + 0.012 * H * np.sin(X / W * 9.1)
-        shore -= 0.11 * H * np.exp(-((X - 0.92 * W) / (0.12 * W)) ** 2)
+        shore -= 0.11 * H * np.exp(-((X - LY.get("dip_x", 0.92) * W) / (LY.get("dip_w", 0.12) * W)) ** 2)
         def fg_extra(d, ss):
             rr = np.random.default_rng(5)
             for _ in range(int(260 * W / 1280)):                     # reeds and grass blades along the shore
                 x = rr.uniform(0, W); y0 = np.interp(x, X, shore) + rr.uniform(0, 6) * s; hgt = rr.uniform(8, 34) * s * (1.4 if rr.random() < 0.2 else 1)
                 lean = rr.uniform(-6, 6) * s
                 d.polygon([((x - 1.3 * s) * ss, y0 * ss), ((x + lean) * ss, (y0 - hgt) * ss), ((x + 1.3 * s) * ss, y0 * ss)], fill=255)
-            for (px, ph) in ((0.885, 0.34), (0.94, 0.42), (0.975, 0.29), (0.83, 0.22), (0.05, 0.2), (0.02, 0.27)):   # pines
+            for (px, ph) in LY.get("pines", ((0.885, 0.34), (0.94, 0.42), (0.975, 0.29), (0.83, 0.22), (0.05, 0.2), (0.02, 0.27))):   # pines
                 x = px * W; base = np.interp(x, X, shore) + 4 * s; top = base - ph * H; tiers = 11
                 for k in range(tiers):
                     f = k / tiers; yk = top + (base - top) * f * 0.92; wk = (4 + 0.12 * ph * H * f) * s ** 0 * (0.8 + 0.4 * rr.random())
@@ -180,7 +183,7 @@ class Night:
         self.s_w = r.uniform(0.5, 2.2, n); self.s_ph = r.uniform(0, 2 * np.pi, n); self.s_amp = r.uniform(0.15, 0.45, n)
         self.s_col = np.stack([r.uniform(0.85, 1, n), r.uniform(0.88, 1, n), np.ones(n)], 1).astype(np.float32)
         # ---- moon sprites
-        R = 17 * s; self.moonR = R; g = int(R * 2 + 6)
+        R = 17 * s * LY.get("moon_r", 1.0); self.moonR = R; g = int(R * 2 + 6)
         yy, xx = np.mgrid[-g:g + 1, -g:g + 1].astype(np.float32); self.mg = g
         self.m_dist = np.sqrt(xx ** 2 + yy ** 2)
         mar = fft_noise(2 * g + 1, 2 * g + 1, 1.4, 51)
@@ -194,8 +197,9 @@ class Night:
         self.mist1 = fft_noise(int(0.16 * H), 2 * W, 1.7, 81, 6.0, 1.0); self.mist2 = fft_noise(int(0.2 * H), 2 * W, 1.6, 91, 6.0, 1.0)
         self.glit = fft_noise(H - self.wl, W, 1.0, 101, 3.0, 1.0); self.glit2 = fft_noise(H - self.wl, W, 1.0, 111, 3.0, 1.0)
         # ---- fireflies (slow lissajous paths over the shore)
-        self.ff = [(r.uniform(0.08, 0.92) * W, r.uniform(0.74, 0.93) * H, r.uniform(20, 60) * s, r.uniform(8, 20) * s, r.uniform(0.03, 0.07),
-                    r.uniform(0.04, 0.09), r.uniform(0, 6.3), r.uniform(0.6, 1.3), r.uniform(0, 6.3)) for _ in range(9)]
+        fx0, fx1 = LY.get("ff_x", (0.08, 0.92)); rf = np.random.default_rng(LY["ff_seed"]) if "ff_seed" in LY else r
+        self.ff = [(rf.uniform(fx0, fx1) * W, rf.uniform(0.74, 0.93) * H, rf.uniform(20, 60) * s, rf.uniform(8, 20) * s, rf.uniform(0.03, 0.07),
+                    rf.uniform(0.04, 0.09), rf.uniform(0, 6.3), rf.uniform(0.6, 1.3), rf.uniform(0, 6.3)) for _ in range(LY.get("ff_n", 9))]
         yy, xx = np.mgrid[-8:9, -8:9].astype(np.float32); self.ff_spr = np.exp(-(xx ** 2 + yy ** 2) / (2 * (2.2 * s) ** 2)).astype(np.float32)
         # ---- precomputed pieces for the fast frame path
         rows = lambda m: int(np.argmax(m.max(axis=1) > 1e-3))
@@ -274,7 +278,7 @@ class Night:
     # ---------------------------------------------------------------- one frame
     def frame(self, t):
         W, H, s, wl = self.W, self.H, self.s, self.wl
-        if self._cache_t is None or abs(t - self._cache_t) >= 0.5:
+        if self._cache_t is None or abs(t - self._cache_t) >= self.pal_step:
             self._cache_t = t; self.P = self.palette(t); self.st = self.statics(self.P)
         P, S = self.P, self.st
         img = np.zeros((H, W, 3), np.float32)   # zeros, not empty: reused memory can hold NaN bit patterns
@@ -353,7 +357,7 @@ class Night:
         if self.pan:
             x = self.pan * (1 + 0.95 * math.sin(2 * math.pi * t / 210.0)); x0 = int(x); fr = np.float32(x - x0); OW = self.OW
             img = img[:, x0:x0 + OW] * (1 - fr) + img[:, x0 + 1:x0 + 1 + OW] * fr
-        f = min(1.0, t / 0.6) * min(1.0, max(0.0, (self.L - t) / 18.0))
+        f = min(1.0, t / self.fade_in if self.fade_in > 0 else 1.0) * min(1.0, max(0.0, (self.L - t) / self.fade_out))
         img *= self.vig * (255 * f); img += self.dither
         np.clip(img, 0, 255, out=img)
         return img.astype(np.uint8)

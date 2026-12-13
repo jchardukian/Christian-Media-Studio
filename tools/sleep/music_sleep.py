@@ -4,8 +4,9 @@
 Warm pad and slow strings hold each chord for 14 s (D major, the key of the channel's underscore), with smooth voice
 leading; a soft piano plays one low-register note per chord (sometimes a second, a step away), always the chord tone
 nearest the last note, so there are no melodic jumps. No percussion, no bells or chimes, no high register.
-usage: music_sleep.py EPDIR   -> EPDIR/build/music.wav (48 kHz stereo, about -31 LUFS)"""
-import json, pathlib, random, subprocess, sys
+usage: music_sleep.py EPDIR   -> EPDIR/build/music.wav (48 kHz stereo, about -31 LUFS)
+opt-in (teaser Short, 2026-12-13): FADE_IN / FADE_OUT env (seconds; defaults 4 and 20 as for the long video)"""
+import json, os, pathlib, random, subprocess, sys
 import mido
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -20,6 +21,7 @@ PROG_B = [("G", 43, [55, 59, 62, 66]), ("D/F#", 42, [54, 57, 62, 66]), ("Em", 40
 def main():
     ep = ROOT / sys.argv[1]; B = ep / "build"
     total = json.loads((B / "narration_timings.json").read_text())["duration"] + 2
+    FI, FO = float(os.environ.get("FADE_IN", 4)), float(os.environ.get("FADE_OUT", 20))
     BPM = 60; tpb = 480; sec = lambda x: int(round(x * tpb))            # 1 beat = 1 s
     mid = mido.MidiFile(ticks_per_beat=tpb); ev = {"pad": [], "str": [], "bass": [], "pno": []}
     rnd = random.Random(23); t = 0.0; k = 0; last = 62
@@ -56,7 +58,7 @@ def main():
     midp = B / "music_sleep.mid"; mid.save(midp); raw = B / "music_raw.wav"
     subprocess.run(["fluidsynth", "-ni", "-g", "0.6", "-r", "48000", "-F", str(raw), SF2, str(midp)], check=True, capture_output=True)
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(raw), "-af",
-                    f"atrim=0:{total},afade=t=in:d=4,afade=t=out:st={total - 20}:d=20,highpass=f=45,lowpass=f=5000,"
+                    f"atrim=0:{total},afade=t=in:d={FI},afade=t=out:st={total - FO}:d={FO},highpass=f=45,lowpass=f=5000,"
                     "equalizer=f=2500:t=q:w=1.2:g=-5,loudnorm=I=-31:TP=-6:LRA=7", "-ar", "48000", "-ac", "2", str(B / "music.wav")], check=True)
     raw.unlink()
     print("music:", B / "music.wav", f"{total:.1f}s, {k} chords")
