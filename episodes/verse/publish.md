@@ -403,16 +403,18 @@ Alternatives:
 
 ## v018: Matthew 2:1–16
 
+**Revised 2026-12-13** (coordinator review): softer hook, timing spoken as inference, no trough clip under the later-visit line.
+
 **Files:** `deliverables/review/videos/verse_v018_v1.mp4` · contact sheet `deliverables/review/verse_v018_contact.png` · script `episodes/verse/v018.json`
 
-**YouTube title:** The Wise Men Never Saw the Manger #shorts
+**YouTube title:** The Bible Never Puts the Wise Men at the Manger #shorts
 
 Alternatives:
+- The Wise Men Weren't at the Manger | Matthew 2 #shorts
 - The Bible Never Says There Were 3 Wise Men #shorts
-- Where Did the Wise Men Find Jesus? | Matthew 2 #shorts
 
 **YouTube description:**
-> Nativity scenes put the wise men at the manger, but in the Bible they never meet there. The manger ("feeding trough" in the WEB) is in Luke 2, where the shepherds come that same night (Luke 2:8-16). The wise men are in Matthew 2: Herod asks them when the star appeared (2:7), and they find Jesus in "the house", a "young child" with Mary (2:11). Herod's order later covers boys "from two years old and under, according to the exact time which he had learned from the wise men" (2:16). Matthew gives no date, so the timing is an inference many readers draw; he also counts three gifts (gold, frankincense and myrrh) but never says how many wise men came.
+> Nativity scenes put the wise men at the manger, but the Bible never does. The manger ("feeding trough" in the WEB) is in Luke 2, where the shepherds come that same night (Luke 2:8-16). The wise men are in Matthew 2: Herod asks them when the star appeared (2:7), and they find Jesus in "the house", a "young child" with Mary (2:11). Herod's order later covers boys "from two years old and under, according to the exact time which he had learned from the wise men" (2:16). Matthew gives no date, so the timing is an inference many readers draw; he also counts three gifts (gold, frankincense and myrrh) but never says how many wise men came.
 >
 > Read the context: Luke 2:1-20; Matthew 2:1-23.
 >
@@ -423,6 +425,6 @@ Alternatives:
 >
 > #Bible #WiseMen #Epiphany #Matthew2 #VerseInContext
 
-**TikTok caption:** The wise men never saw the manger. Matthew 2:11: a house, a young child. #Bible #WiseMen #Epiphany #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+**TikTok caption:** The Bible never puts the wise men at the manger. Matthew 2:11: "the house", a "young child". #Bible #WiseMen #Epiphany #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
 
 **AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations (clips re-used from earlier Verse in Context Shorts).
