@@ -32,7 +32,8 @@
  "hook": "'40 days of fear / cost them 40 years' big title from frame 0 over a moving clip, spoken as the first sentence",
  "contact_sheet": "deliverables/review/verse_v016_contact.png",
  "weak_spots": [
-  "the 'twelve scouts' clip (j2, from v009) shows a larger group than twelve"
+  "j2 is upscaled ~1.8x for the tight framing (slightly softer under 'Twelve scouts')"
  ],
- "pass": true
+ "pass": true,
+ "revision": "2026-12-13 coordinator fix: j2 ('Twelve scouts', 3.70-9.55 s) reframed tight (1.75-1.85x push-in, build_track MOVE_EP for v016 only) so about nine men show, never a countable crowd above twelve. Audio unchanged. Re-QC: decode 0, -14.1 LUFS, -1.5 dBTP, ASR unchanged, motion audit 0."
 }
