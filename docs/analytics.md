@@ -50,3 +50,16 @@ Source: owner's YouTube Studio app (`docs/analytics-screens/studio-2026-12-12.jp
 - v007's first-hours like rate is the best we have recorded. It is the first Short moved up because of the proven-topic research (owner, 2026-12-09).
 - The sample is small and the two Shorts are at different ages.
 - For the weekly review: get "viewed vs swiped away" and average % viewed from Studio for v007 and ep001 Short 3.
+
+## ep001 at 7 days (Buffer metrics refreshed 2026-12-13 03:37–04:14 UTC; read 2026-12-13 22:20 UTC)
+| Post | Platform | Views | Likes | Comments | Eng. rate | Avg watch |
+|---|---|---|---|---|---|---|
+| Long-form "How to Forgive Someone Who Never Said Sorry" (`KuD5yJNbcB8`) | YouTube | 0 | 0 | 0 | 0% | — |
+| Short 1 "A Debt That Would Take 164,000 Years to Repay" | YouTube | 810 | 57 | 2 | 7.28% | — |
+| Short 1 | TikTok | 429 (reach 412) | 48 | 0 | 11.19% | 19.3 s of 59.4 s |
+| Short 2 "What Forgiveness Is NOT" | YouTube | 252 | 10 | 0 | 3.97% | — |
+| Short 2 | TikTok | 74 | 5 | 0 (1 share) | 8.11% | 5.9 s of 44.0 s |
+| Short 3 "What If They Never Apologize?" | YouTube | 369 | 24 | 2 | 7.05% | — |
+| Short 3 | TikTok | 61 | 1 | 0 | 1.64% | 5.5 s of 51.2 s |
+
+Takeaways: the long-form still has 0 views after 7 days. The number-hook Short (164,000 years) beats the two concept Shorts on both platforms (TikTok average watch 19 s vs about 6 s), matching the viewed-vs-swiped finding.
