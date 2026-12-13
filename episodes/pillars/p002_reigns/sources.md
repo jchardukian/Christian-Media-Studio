@@ -16,7 +16,7 @@
 
 ## Claims in the captions
 - "LONGEST REIGN IN ISRAEL OR JUDAH": 55 years is the longest reign the Bible gives any king of Judah or of the northern kingdom. Next: Uzziah/Azariah 52; the longest in the north is Jeroboam II, 41 years (2 Kings 14:23). Saul: the WEB reads "forty-two years" in 1 Samuel 13:1 (the Hebrew number there is damaged) and Acts 13:21 gives forty; below 55 either way.
-- "HE DID GREAT EVIL, YET HE REPENTED · 2 CHR 33": 2 Chronicles 33:2 "He did that which was evil in the LORD's sight…"; 33:9 "…so that they did more evil than did the nations whom the LORD destroyed…"; 33:12–13 "When he was in distress, he begged the LORD his God, and humbled himself greatly… He prayed to him; and he was entreated by him, and heard his supplication… Then Manasseh knew that the LORD was God."
+- "EVIL KING, YET HE REPENTED · 2 CHR 33": 2 Chronicles 33:2 "He did that which was evil in the LORD's sight…"; 33:9 "…so that they did more evil than did the nations whom the LORD destroyed…"; 33:12–13 "When he was in distress, he begged the LORD his God, and humbled himself greatly… He prayed to him; and he was entreated by him, and heard his supplication… Then Manasseh knew that the LORD was God."
 
 Hook (frame 1): "55 YEARS". Order on screen (ascending): Rehoboam 17, Jehoshaphat 25, Hezekiah 29, Josiah 31, David 40, Solomon 40, Asa 41, Uzziah 52, Manasseh 55.
 Ruler on the hero pillar: 10 YRS … 40 YRS, same scale as the pillars.

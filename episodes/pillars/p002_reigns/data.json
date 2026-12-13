@@ -16,7 +16,7 @@
   "ruler": 10,
   "ruler_fmt": "{} YRS",
   "end_caption": "LONGEST REIGN IN ISRAEL OR JUDAH",
-  "end_caption2": "HE DID GREAT EVIL, YET HE REPENTED · 2 CHR 33",
+  "end_caption2": "EVIL KING, YET HE REPENTED · 2 CHR 33",
   "items": [
     {
       "name": "REHOBOAM",
@@ -73,5 +73,8 @@
       "emblem": "crown"
     }
   ],
-  "end_caption_y": 250
+  "end_caption_y": 250,
+  "end_caption_t": 17.9,
+  "end_caption2_t": 19.7,
+  "hero_halo": false
 }
