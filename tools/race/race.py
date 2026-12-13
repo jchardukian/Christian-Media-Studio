@@ -395,6 +395,9 @@ class Race:
         self.proj_k = np.clip(self.pos - (pr - 1), 0, 1) if pr else np.zeros(self.N)
         i0 = np.clip(np.floor(self.pos).astype(int), 0, len(rows) - 2); fr = (self.pos - i0)[:, None]
         self.V = self.M[i0] * (1 - fr) + self.M[i0 + 1] * fr
+        # opt-in value_snap (race006 2026-12-13): number labels (hero and bars) show the value of the data row the chart is
+        # moving to, never an interpolated in-between count; only bar lengths and ranks animate
+        self.VL = self.M[np.clip(np.ceil(self.pos - 0.02).astype(int), 0, len(rows) - 1)] if cfg.get("value_snap") else self.V
         self.ext = cfg.get("extend"); self.ext_k = np.zeros(self.N)
         if self.ext:
             ei = self.ents.index(self.ext["entity"])
@@ -706,7 +709,7 @@ class Race:
         nv = 1.0 if e_old is None else smooth(ramp(k, 0.3, 1))   # the number changes with the name, never under the old name
         if vis > 0.05 and self.card_up(t) < 0.5 and nv > 0.01:
             vis_n = vis * nv
-            val = self.fmtv(self.V[f, self.hero[f]])
+            val = self.fmtv(self.VL[f, self.hero[f]])
             nx, ny = Hc["num_xy"]; fo = font("fraunces", Hc["num_size"], 900)
             if vis_n > 0.999: gradient_text(im, (S(nx), S(ny)), val, fo, "#fff1c8", "#e0a838", anchor=Hc.get("anchor", "ls"))
             else:
@@ -893,9 +896,9 @@ class Race:
                 self.text(d, (x0 + 16, ty), label, nf, (255, 255, 255, At), anchor="ls", shadow=2)
             else:
                 self.text(d, (vx, ty), label, nf, rgb(CREAM, At), anchor="ls", shadow=2); vx += nw + 12
-            self.text(d, (vx, ty + 1), self.fmtv(V[ei]), vf, rgb(GOLD if (h > 0 or ei == leader) else CREAM, At), anchor="ls", shadow=2)
+            self.text(d, (vx, ty + 1), self.fmtv(self.VL[f][ei]), vf, rgb(GOLD if (h > 0 or ei == leader) else CREAM, At), anchor="ls", shadow=2)
             if ext_len > 0 and self.ext.get("note"):
-                self.text(d, (vx + vf.getlength(self.fmtv(V[ei])) / SS + 10, ty), self.ext["note"], font("nunito", L.get("name_size", 24) * 0.75, 900),
+                self.text(d, (vx + vf.getlength(self.fmtv(self.VL[f][ei])) / SS + 10, ty), self.ext["note"], font("nunito", L.get("name_size", 24) * 0.75, 900),
                           rgb(GOLD, int(A * self.ext_k[f])), anchor="ls", shadow=2)
 
     # ------------------------------------------------------------ overlays

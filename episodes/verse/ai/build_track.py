@@ -24,6 +24,9 @@ XFD = {'f2': 1 / 30}                 # v006: hard cut (one frame) from the still
 SPEED = {'k3b': 0.85}                 # v008 k3b (the touch) is forward only for ~5.9 s: slowed to 0.85x rather than reversed (script)
 STILLMAX = 5.0
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
+# opt-in per-Short framing (2026-12-13): (short, clip) -> move, for one re-cut only (other Shorts keep MOVE / CLIPMOVE).
+# v016: 'Twelve scouts' must not show a countable crowd of more than twelve men, so j2 is framed tight on a few walkers.
+MOVE_EP = {('16', 'j2'): ('gentle', 1.75, 1.85, .5, .62, .5, .58)}
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42),
         'x2': ('gentle', 1.10, 1.13, .56, .5, .56, .5),
         't7': ('gentle', 1.50, 1.53, .35, .62, .35, .62),   # v013 t7: Elisha's staff grows an ax head from ~1.8 s (top right); the push-in on the young prophet keeps it out   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame
@@ -113,7 +116,7 @@ def build_edit(n):
         (tmp / f'v{n}_e{gi}.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts))
         run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}_e{gi}.txt', '-c', 'copy', tmp / f'v{n}_e{gi}_raw.mp4')
         nfr = sum(round(e[2] * FPS) - round(e[1] * FPS) for e in g)
-        _, z0, z1, x0, y0, x1, y1 = MOVE.get(g[0][0], CLIPMOVE)
+        _, z0, z1, x0, y0, x1, y1 = MOVE_EP.get((n, g[0][0]), MOVE.get(g[0][0], CLIPMOVE))
         pz = f'(0.5-0.5*cos(PI*on/{max(1, nfr - 1)}))'
         z = f'({z0}+({z1}-{z0})*{pz})'; cx = f'({x0}+({x1}-{x0})*{pz})'; cy = f'({y0}+({y1}-{y0})*{pz})'
         zp = f"zoompan=z='{z}':x='max(0,min(iw-iw/zoom,{cx}*iw-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih-ih/zoom/2))':d=1:s={W}x{H}:fps={FPS}"

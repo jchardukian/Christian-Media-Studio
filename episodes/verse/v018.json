@@ -1,32 +1,105 @@
 {
  "episode": "verse-v018",
- "working_title": "The Wise Men Never Saw the Manger",
- "status": "v1 built 2026-12-13 as a $0 re-cut of v015 (n6, n8) and v011 (w1, w3-w5, w7, w8) clips; new angle: Matthew 2:11 (a house, a young child) and 2:16. Not approved, not scheduled. Suggested for Epiphany (Jan 6).",
+ "working_title": "The Bible Never Puts the Wise Men at the Manger",
+ "status": "v1 revised 2026-12-13 (coordinator review: softer hook, timing framed as inference, no shepherds-at-the-trough clip under the later-visit line)",
  "format": "story Short (Verse in Context frame), $0 re-cut; twist hook (owner analytics 2026-12-13)",
  "reference_pill": "Matthew 2:1–16",
- "hook_title": {"lines": ["The wise men never", "saw the manger"]},
+ "hook_title": {
+  "lines": [
+   "The Bible never puts",
+   "the wise men at the manger"
+  ]
+ },
  "beats": [
-  {"id": "h1", "scene": "hook", "kind": "commentary", "text": "In the Bible, the wise men never come to the manger."},
-  {"id": "h2", "scene": "brother", "kind": "scripture", "text": "The manger is in Luke. That night, shepherds find the baby [[LUK 2:16|lying in the feeding trough]].",
-   "cards": [{"ref": "LUK 2:16", "text": "lying in the feeding trough", "display_text": "…the baby was lying in the feeding trough."}]},
-  {"id": "h3", "scene": "keeper", "kind": "scripture", "text": "The wise men are in Matthew. They come to Jerusalem asking, [[MAT 2:2|Where is he who is born King of the Jews?]]",
-   "cards": [{"ref": "MAT 2:2", "text": "Where is he who is born King of the Jews?", "display_text": "Where is he who is born King of the Jews? …"}]},
-  {"id": "h4", "scene": "king", "kind": "commentary", "text": "Herod asks when the star appeared, and sends them to Bethlehem.",
-   "source_note": "Matt 2:7 ('learned from them exactly what time the star appeared'), 2:8."},
-  {"id": "h5", "scene": "verse", "kind": "scripture", "text": "Then, [[MAT 2:11|They came into the house and saw the young child with Mary, his mother]].",
-   "cards": [{"ref": "MAT 2:11", "main": true, "text": "They came into the house and saw the young child with Mary, his mother", "display_text": "They came into the house and saw the young child with Mary, his mother …"}]},
-  {"id": "h6", "scene": "point", "kind": "scripture", "text": "A house. A young child. And Herod's order later covered boys [[MAT 2:16|from two years old and under]].",
-   "source_note": "Matt 2:16, 'according to the exact time which he had learned from the wise men'."},
-  {"id": "h7", "scene": "point", "kind": "commentary", "text": "So the visit likely came months after the birth. And Matthew counts three gifts, not three men.",
-   "source_note": "Matt 2:11 (gold, frankincense and myrrh); the number of wise men is never given. 'Likely' because Matthew gives no date: the timing is inferred from 2:7, 2:11 and 2:16, as many commentators do."},
-  {"id": "h8", "scene": "send", "kind": "commentary", "text": "Follow for more verses in context."}
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "The Bible never puts the wise men at the manger."
+  },
+  {
+   "id": "h2",
+   "scene": "brother",
+   "kind": "scripture",
+   "text": "The manger is in Luke. That night, shepherds find the baby [[LUK 2:16|lying in the feeding trough]].",
+   "cards": [
+    {
+     "ref": "LUK 2:16",
+     "text": "lying in the feeding trough",
+     "display_text": "…the baby was lying in the feeding trough."
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": "keeper",
+   "kind": "scripture",
+   "text": "The wise men are in Matthew. They come to Jerusalem asking, [[MAT 2:2|Where is he who is born King of the Jews?]]",
+   "cards": [
+    {
+     "ref": "MAT 2:2",
+     "text": "Where is he who is born King of the Jews?",
+     "display_text": "Where is he who is born King of the Jews? …"
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "king",
+   "kind": "commentary",
+   "text": "Herod asks when the star appeared, and sends them to Bethlehem.",
+   "source_note": "Matt 2:7 ('learned from them exactly what time the star appeared'), 2:8."
+  },
+  {
+   "id": "h5",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "Then, [[MAT 2:11|They came into the house and saw the young child with Mary, his mother]].",
+   "cards": [
+    {
+     "ref": "MAT 2:11",
+     "main": true,
+     "text": "They came into the house and saw the young child with Mary, his mother",
+     "display_text": "They came into the house and saw the young child with Mary, his mother …"
+    }
+   ]
+  },
+  {
+   "id": "h6",
+   "scene": "point",
+   "kind": "scripture",
+   "text": "A house. A young child. And Herod's order later covered boys [[MAT 2:16|from two years old and under]].",
+   "source_note": "Matt 2:16, 'according to the exact time which he had learned from the wise men'."
+  },
+  {
+   "id": "h7",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "Matthew gives no date. Many readers infer the visit came later, maybe months after the birth. And he counts three gifts, not three men.",
+   "source_note": "Matt 2:11 (gold, frankincense and myrrh); the number of wise men is never given. Matthew gives no date: the later timing is an inference (from 2:7, 2:11 'the house' and 'young child', and 2:16 'two years old and under'), said as such."
+  },
+  {
+   "id": "h8",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Follow for more verses in context."
+  }
  ],
  "publish": {
-  "youtube_title": "The Wise Men Never Saw the Manger #shorts",
-  "alt_titles": ["The Bible Never Says There Were 3 Wise Men #shorts", "Where Did the Wise Men Find Jesus? | Matthew 2 #shorts"],
-  "youtube_description": "Nativity scenes put the wise men at the manger, but in the Bible they never meet there. The manger (\"feeding trough\" in the WEB) is in Luke 2, where the shepherds come that same night (Luke 2:8-16). The wise men are in Matthew 2: Herod asks them when the star appeared (2:7), and they find Jesus in \"the house\", a \"young child\" with Mary (2:11). Herod's order later covers boys \"from two years old and under, according to the exact time which he had learned from the wise men\" (2:16). Matthew gives no date, so the timing is an inference many readers draw; he also counts three gifts (gold, frankincense and myrrh) but never says how many wise men came.\n\nRead the context: Luke 2:1-20; Matthew 2:1-23.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #WiseMen #Epiphany #Matthew2 #VerseInContext",
-  "hashtags": ["#Bible", "#WiseMen", "#Epiphany", "#Matthew2", "#VerseInContext"],
-  "tiktok_caption": "The wise men never saw the manger. Matthew 2:11: a house, a young child. #Bible #WiseMen #Epiphany #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+  "youtube_title": "The Bible Never Puts the Wise Men at the Manger #shorts",
+  "alt_titles": [
+   "The Wise Men Weren't at the Manger | Matthew 2 #shorts",
+   "The Bible Never Says There Were 3 Wise Men #shorts"
+  ],
+  "youtube_description": "Nativity scenes put the wise men at the manger, but the Bible never does. The manger (\"feeding trough\" in the WEB) is in Luke 2, where the shepherds come that same night (Luke 2:8-16). The wise men are in Matthew 2: Herod asks them when the star appeared (2:7), and they find Jesus in \"the house\", a \"young child\" with Mary (2:11). Herod's order later covers boys \"from two years old and under, according to the exact time which he had learned from the wise men\" (2:16). Matthew gives no date, so the timing is an inference many readers draw; he also counts three gifts (gold, frankincense and myrrh) but never says how many wise men came.\n\nRead the context: Luke 2:1-20; Matthew 2:1-23.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #WiseMen #Epiphany #Matthew2 #VerseInContext",
+  "hashtags": [
+   "#Bible",
+   "#WiseMen",
+   "#Epiphany",
+   "#Matthew2",
+   "#VerseInContext"
+  ],
+  "tiktok_caption": "The Bible never puts the wise men at the manger. Matthew 2:11: \"the house\", a \"young child\". #Bible #WiseMen #Epiphany #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
  },
- "sensitivity_note": "Herod's killing of the boys (2:16) is named only as 'Herod's order', with no picture. 'Likely ... months after' is hedged; the description says it is an inference. The w8 clip shows more than three travellers bowing, which fits 'not three men' without claiming a number."
+ "sensitivity_note": "Herod's killing of the boys (2:16) is named only as 'Herod's order', with no picture. The timing is spoken as an inference ('Matthew gives no date. Many readers infer ...'), the house and the young child as text (2:11). The w8 clip shows more than three travellers bowing, which fits 'not three men' without claiming a number."
 }

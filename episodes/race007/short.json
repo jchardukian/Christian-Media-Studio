@@ -1,6 +1,6 @@
 {
  "episode": "race007-short",
- "working_title": "Where Does Seven Finish Among the Bible's Number Words?",
+ "working_title": "Seven Finishes 3rd of 12 Bible Number Words",
  "race_start": "GEN 2:1",
  "opening_note": "Chart and Two's spotlight on screen from frame 0 (after Gen 1:16, 'two great lights'); the Genesis 5 ages pour in while the question is spoken, so Seven, Eight and Five take first place in turn within the first 2-3 s. Every value on screen is a real cumulative count at a real verse (verse-level table); movement between verses is animation.",
  "beats": [
@@ -8,7 +8,7 @@
    "id": "s1",
    "scene": "rhook",
    "kind": "commentary",
-   "text": "Seven is the Bible's most famous number. But it doesn't even finish second.",
+   "text": "Seven is the Bible's most famous number. But of these twelve number words, it doesn't even finish second.",
    "sync": [
     [
      "is",

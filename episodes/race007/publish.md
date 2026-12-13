@@ -4,17 +4,19 @@ File: `deliverables/review/videos/race007_short_v1.mp4` · contact sheet `delive
 Method, rules and every claim checked: `docs/research/race-number-words-method.md` (`python3 tools/race/count_numbers.py`).
 
 ## YouTube Short
-**Title (50/60):** Seven Doesn't Even Finish 2nd in the Bible #shorts
+**Title (51/60):** Seven Finishes 3rd of 12 Bible Number Words #shorts
+
+(Revised 2026-12-13: the title and spoken hook now compare the twelve selected words, not every number in the Bible.)
 
 **Description:**
-Seven is the Bible's most famous number, but it doesn't even finish second. We raced twelve number words verse by verse,
+Seven is the Bible's most famous number, but of these twelve number words it doesn't even finish second. We raced them verse by verse,
 Genesis to Revelation: two, three, four, five, six, seven, eight, nine, ten, eleven, twelve and forty. Seven takes first
 place at the flood and again in Pharaoh's dream; two takes it at the tabernacle's cherubim (Exodus 25:19) and never gives
 it back; three passes seven in 1 Chronicles 23; Revelation adds 55 sevens, and seven still ends 26 short of three.
 Final count: two 842 · three 492 · seven 466.
 
 How we counted: World English Bible (WEB), all 66 books, number words exactly as written. Only these twelve words; whole
-words, so "twenty-seven" counts one seven, but not seventh, seventy or sevenfold. "One" is left out because in English it
+words, and compounds count (on screen too): "twenty-seven" counts one seven, but not seventh, seventy or sevenfold. "One" is left out because in English it
 is mostly a pronoun ("no one", "the one who"); counting it would not change the result (seven would be fourth). Numbers
 on screen are the real running count at the verse shown; movement between verses is animation. A word count, not a
 ranking of which number matters most.
@@ -28,8 +30,8 @@ English Bible (WEB), public domain.
 **Category:** Education · Made for kids: no · Altered or synthetic content: yes (synthetic voice)
 
 ## TikTok caption
-Seven is the Bible's most famous number, but it doesn't even finish second. Two 842 · three 492 · seven 466. Number words
-as written in the World English Bible, two to twelve plus forty ("one" left out: mostly "no one"). #Bible #BibleFacts
+Of 12 Bible number words, seven finishes 3rd. Two 842 · three 492 · seven 466. Number words
+as written in the World English Bible, two to twelve plus forty; compounds count (twenty-seven adds a seven); "one" left out (mostly "no one"). #Bible #BibleFacts
 #BibleTok #Christian #BibleNumbers (Synthetic voice; chart and numerals drawn in code; Scripture: WEB, public domain.)
 
 ## Pinned comment

@@ -94,8 +94,9 @@ def build(kind):
         "sections": [[1, "The First Count · Sinai"], [2, "The Second Count · Moab"]],
         "backdrops": [[1, "episodes/verse/ai/img/j4.png"], [2, "episodes/verse/ai/img/j1.png"]],
         "w": 1080, "h": 1920,
-        "layout": {"top": 1030, "pitch": 42, "bar_h": 31, "bar_x": 92, "bar_max": 640, "rank_x": 50, "avatar_scale": 1.4,
-                   "name_size": 23, "value_size": 24, "tick_size": 16, "rank_size": 24, "tick_labels_dominant": True},
+        "layout": {"top": 1004, "pitch": 46, "bar_h": 35, "bar_x": 96, "bar_max": 610, "rank_x": 50, "avatar_scale": 1.36,
+                   "name_size": 28, "value_size": 28, "tick_size": 18, "rank_size": 27, "tick_labels_dominant": True},
+        "value_snap": True,   # QC 2026-12-13: labels show the verse's number, never an interpolated count
         "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [540, 288], "kicker_size": 24, "lines": ["Which Tribe Lost 37,100 Men?"],
                    "title_xy": [540, 348], "size": 52},
         "hero": {"x": 292, "y": 590, "size": 320, "ribbon_xy": [292, 762], "ribbon_size": 22,

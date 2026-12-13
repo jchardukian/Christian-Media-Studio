@@ -140,8 +140,8 @@ def build(kind):
                 "sections": SECTIONS, "backdrops": BACKDROPS})
     if short:
         cfg.update({"w": 1080, "h": 1920, "top_n": 12, "min_scale": 5, "leader_hold": 0.3, "hero_follow_highlights": True,
-            "layout": {"top": 1030, "pitch": 42, "bar_h": 31, "bar_x": 92, "bar_max": 660, "rank_x": 50, "avatar_scale": 1.4,
-                       "name_size": 23, "value_size": 24, "tick_size": 16, "rank_size": 24, "tick_labels_dominant": True},
+            "layout": {"top": 1004, "pitch": 46, "bar_h": 35, "bar_x": 96, "bar_max": 630, "rank_x": 50, "avatar_scale": 1.36,
+                       "name_size": 28, "value_size": 28, "tick_size": 18, "rank_size": 27, "tick_labels_dominant": True},
             "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [540, 288], "kicker_size": 24, "lines": ["Where Does Seven Finish?"],
                        "title_xy": [540, 348], "size": 50},
             "hero": {"x": 292, "y": 590, "size": 320, "ribbon_xy": [292, 762], "ribbon_size": 22,
@@ -149,8 +149,8 @@ def build(kind):
                      "num_xy": [500, 718], "num_size": 108, "unit_xy": [506, 760], "unit": "TIMES IN THE BIBLE", "unit_size": 19},
             "panel": {"section_xy": [540, 836], "section_size": 22, "label_xy": [540, 908], "label_size": 64, "label_maxw": 860, "label_anim": 0.22,
                       "show_sublabel": False, "strip": [96, 930, 888, 12], "strip_split": 39, "strip_label_size": 15,
-                      "footnote": {"xy": [540, 388], "size": 18, "lines": ["Number words as written · World English Bible · 66 books",
-                                                                                   "Two to twelve + forty · “one” left out (mostly “no one”, “the one who”)"]}},
+                      "footnote": {"xy": [540, 388], "size": 18, "lines": ["Number words as written · World English Bible · 66 books · compounds count: “twenty-seven” adds a seven",
+                                                                                   "Only two to twelve + forty · “one” left out (mostly “no one”, “the one who”)"]}},
             "captions": {"words": None, "x": 540, "y": 1600, "size": 52, "max_chars": 20, "stroke": 7, "start": 0},
             "hook": {"t1": 2.9, "card": False, "y": 960, "size": 104, "lines": [""], "scrim": 420},
             "endcard": {"t0": round(endc, 3), "dur": round(dur - endc, 3), "kicker": "THE BIBLE, LIVED", "kicker_y": 640, "y": 820, "size": 92,
