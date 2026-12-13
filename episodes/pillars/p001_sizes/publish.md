@@ -13,15 +13,15 @@ Alternative: "Goliath vs a 90-Foot Statue: Bible Sizes #shorts"
 >
 > References: 1 Samuel 17:4 · Deuteronomy 3:11 · 1 Kings 6:23 · 1 Kings 6:16, 20 · 1 Kings 6:2 · Esther 5:14; 7:9 · Daniel 3:1, 18.
 >
-> Animation drawn in code by us (3D, no AI images, no voice). Music: original.
+> 3D animation drawn in code by us, no voice. The pictures on the pillars (Goliath, the bed, the cherubim, the temple, the gallows, the image) are AI-generated illustrations (artistic impressions). Music: original.
 > Scripture quotations are from the World English Bible (WEB), which is in the public domain.
 >
 > #Bible #Goliath #Daniel #BibleFacts #Shorts
 
 **Tags:** bible, goliath height, cubits to feet, nebuchadnezzar statue, daniel 3, solomon's temple, og's bed, bible facts, bible sizes, christian
 
-**TikTok caption:** 90 feet of gold: Bible sizes to scale, from Goliath (9¾ ft) to Nebuchadnezzar's golden image (60 cubits). 1 cubit ≈ 18 in; Goliath's height varies by manuscript (some say ~6¾ ft). Refs: 1 Sam 17:4; Deut 3:11; 1 Kgs 6; Esth 5:14; Dan 3:1. Scripture: World English Bible (public domain). #Bible #BibleTok #Goliath #Christian #BibleFacts
+**TikTok caption:** 90 feet of gold: Bible sizes to scale, from Goliath (9¾ ft) to Nebuchadnezzar's golden image (60 cubits). 1 cubit ≈ 18 in; Goliath's height varies by manuscript (some say ~6¾ ft). Refs: 1 Sam 17:4; Deut 3:11; 1 Kgs 6; Esth 5:14; Dan 3:1. Scripture: World English Bible (public domain). #Bible #BibleTok #Goliath #Christian #BibleFacts (AI-generated pictures.)
 
-**AI-label note:** No AI images and no synthetic voice: a code-rendered 3D animation (Blender) with original code-made music. YouTube "altered or synthetic content": No (not realistic, not AI-generated). TikTok AI-generated label: not required; turn it on only if the channel wants every post labelled.
+**AI-label note (updated 2026-12-13, pictures added):** The 3D animation and music are made in code, no synthetic voice, but each pillar now carries an AI-generated photoreal picture. YouTube "altered or synthetic content": **Yes** (AI-generated pictures), as on the race Shorts with AI portraits. TikTok: turn the AI-generated content label **on**.
 
 YouTube category Education, not made for kids.
