@@ -37,3 +37,10 @@ Psalm 23 companion: post 1–2 days after the sleep video goes live, Related vid
 - race006: "Judah still first" caption sits close to the last row.
 - v018: Luke-line clip shows one older kneeling shepherd.
 - Pillars: last ~2.5 s is a slow push; header briefly covers distant pillar tops; p001 Goliath manuscript note is tiny on a phone (full note in description); p001/p002 numbers count up as each label arrives.
+
+## Pillar re-render with pictures (owner-authorized spend, 2026-12-13)
+- Owner feedback: pillars "all look the same", asked for faces/color.
+- Authorization: I asked "Can I rent the 16-processor server (about 15¢) and spend about $1.50 on portraits, so about $1.65 total?" Owner: "Yes go with the 16 processor one."
+- Server rental: not done (the session could not connect to a rented server); $0 spent there.
+- Images: 16 at $0.08 = **$1.28**, inside the $1.50 approval. Ledger in each `episodes/pillars/*/sources.md`. Separate from earlier lab costs.
+- Revised masters replace the same filenames (`pillars_p000_v2.mp4`, `pillars_p001_sizes.mp4`, `pillars_p002_reigns.mp4`); the earlier reviewed versions are in git history at 1c0a68d. No further paid variants.
