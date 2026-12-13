@@ -17,7 +17,7 @@
   "ruler": 10,
   "ruler_fmt": "{} FT",
   "end_caption": "60 CUBITS OF GOLD · DANIEL 3:1",
-  "end_caption2": "THE IMAGE THEY REFUSED TO BOW TO · DAN 3:18",
+  "end_caption2": "3 MEN REFUSED TO BOW · DAN 3:18",
   "items": [
     {
       "name": "GOLIATH",
@@ -69,5 +69,7 @@
   "hero_halo": false,
   "end_caption_y": 250,
   "crown_energy": 700,
-  "crown_dz": 1.4
+  "crown_dz": 1.4,
+  "end_caption_t": 14.7,
+  "end_caption2_t": 16.5
 }
