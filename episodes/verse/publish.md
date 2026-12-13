@@ -345,3 +345,84 @@ Alternatives:
 **Pinned comment (YouTube and TikTok):** Read the whole scene in Luke 2:1–20. Luke says the shepherds came "with haste", found Mary, Joseph and the baby, then returned "glorifying and praising God" (2:16, 2:20). Merry Christmas from Verse in Context.
 
 **TikTok caption:** In Luke's account, the first people told Jesus was born? Shepherds on the night shift. "…good news of great joy which will be to all the people." Luke 2 in context. Merry Christmas. #Bible #Christmas #Luke2 #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+# v016–v018: re-cut Shorts from owned footage (2026-12-13), DRAFT publish pack
+
+**Status: built and QC'd at $0; NOT scheduled; awaiting the owner's review.** Batch summary and suggested dates: `docs/research/batch-2026-12-13-shorts.md`. QC: `episodes/verse/qc_v016.json`, `qc_v017.json`, `qc_v018.json`.
+
+## v016: Numbers 13–14 · Joshua 14
+
+**Files:** `deliverables/review/videos/verse_v016_v1.mp4` · contact sheet `deliverables/review/verse_v016_contact.png` · script `episodes/verse/v016.json`
+
+**YouTube title:** 40 Days of Fear Cost Israel 40 Years #shorts
+
+Alternatives:
+- At 85, Caleb Asked for the Giants' Mountain #shorts
+- Why Israel Wandered 40 Years | Numbers 14 #shorts
+
+**YouTube description:**
+> Twelve scouts spent forty days in the promised land (Numbers 13:25). Ten came back afraid of the giants, the people wanted to go back to Egypt (14:4), and God turned the forty days into forty years: "for every day a year" (14:34). Every man twenty and older would die in the wilderness, except Caleb and Joshua (14:29-30). Forty-five years later, at eighty-five, Caleb asked for the very hill country where the Anakim (the giants) lived (Joshua 14:10-12).
+>
+> Read the context: Numbers 13-14; Numbers 26:63-65; Joshua 14:6-15.
+>
+> Verse in Context explains one well-known Bible passage at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Caleb #Numbers14 #VerseInContext #Christian
+
+**TikTok caption:** 40 days of fear cost Israel 40 years. Then Caleb, at 85, asked for the giants' mountain. Numbers 14 & Joshua 14 in context. #Bible #Caleb #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+**AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations (clips re-used from earlier Verse in Context Shorts).
+
+## v017: 1 Kings 19
+
+**Files:** `deliverables/review/videos/verse_v017_v1.mp4` · contact sheet `deliverables/review/verse_v017_contact.png` · script `episodes/verse/v017.json`
+
+**YouTube title:** Elijah Thought He Was Alone. God Said 7,000 #shorts
+
+Alternatives:
+- "I Alone Am Left" vs. God's 7,000 | 1 Kings 19 #shorts
+
+**YouTube description:**
+> After the fire on Mount Carmel, Jezebel swore to kill Elijah. He ran, asked to die, was fed by an angel, and walked forty days to Horeb (1 Kings 19:1-8). There he told God twice, "I, even I only, am left" (19:10, 19:14), though Obadiah had told him about one hundred of the LORD's prophets hidden in caves (18:4, 18:13). God's answer: "Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal" (19:18), and Elisha to carry on his work (19:16, 19:19-21).
+>
+> Read the context: 1 Kings 18:1-19:21. Paul quotes this answer in Romans 11:2-5.
+>
+> Verse in Context explains one well-known Bible passage at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; if you feel alone or hopeless, please talk with a pastor, priest, counselor or someone you trust, and in a crisis call or text your local emergency or crisis line.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Elijah #1Kings19 #VerseInContext #Christian
+
+**TikTok caption:** Elijah said "I, even I only, am left." God said 7,000. 1 Kings 19 in context. #Bible #Elijah #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+**AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations (clips re-used from earlier Verse in Context Shorts).
+
+## v018: Matthew 2:1–16
+
+**Files:** `deliverables/review/videos/verse_v018_v1.mp4` · contact sheet `deliverables/review/verse_v018_contact.png` · script `episodes/verse/v018.json`
+
+**YouTube title:** The Wise Men Never Saw the Manger #shorts
+
+Alternatives:
+- The Bible Never Says There Were 3 Wise Men #shorts
+- Where Did the Wise Men Find Jesus? | Matthew 2 #shorts
+
+**YouTube description:**
+> Nativity scenes put the wise men at the manger, but in the Bible they never meet there. The manger ("feeding trough" in the WEB) is in Luke 2, where the shepherds come that same night (Luke 2:8-16). The wise men are in Matthew 2: Herod asks them when the star appeared (2:7), and they find Jesus in "the house", a "young child" with Mary (2:11). Herod's order later covers boys "from two years old and under, according to the exact time which he had learned from the wise men" (2:16). Matthew gives no date, so the timing is an inference many readers draw; he also counts three gifts (gold, frankincense and myrrh) but never says how many wise men came.
+>
+> Read the context: Luke 2:1-20; Matthew 2:1-23.
+>
+> Verse in Context explains one well-known Bible passage at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #WiseMen #Epiphany #Matthew2 #VerseInContext
+
+**TikTok caption:** The wise men never saw the manger. Matthew 2:11: a house, a young child. #Bible #WiseMen #Epiphany #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+**AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations (clips re-used from earlier Verse in Context Shorts).

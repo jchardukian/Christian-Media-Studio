@@ -1,0 +1,38 @@
+{
+ "video": "deliverables/review/videos/verse_v018_v1.mp4",
+ "date": "2026-12-13",
+ "duration": 40.867,
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1226
+ },
+ "decode_errors": 0,
+ "motion": {
+  "audit_motion": "episodes/verse/ai/audit_motion.py 18: VIOLATIONS 0 (forward only, no reuse, 0.85-1x before end card, 9 clips, no stills in first 10 s)",
+  "freezes": []
+ },
+ "loudness": {
+  "lufs": -14.2,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.1
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   20.58
+  ]
+ },
+ "asr": {
+  "match": "114/114 (100%)"
+ },
+ "scripture": "tools/scripture.py episodes/verse/v018.json: OK, 7 quotations verbatim (WEB)",
+ "hook": "'The wise men never / saw the manger' big title from frame 0 over the moving caravan clip, spoken as the first sentence (twist hook, no number)",
+ "contact_sheet": "deliverables/review/verse_v018_contact.png",
+ "weak_spots": [
+  "'So the visit likely came months after the birth' plays over the v015 shepherds-at-the-trough clip (n8); an older kneeling shepherd could be misread as a wise man"
+ ],
+ "pass": true
+}
