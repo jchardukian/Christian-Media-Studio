@@ -17,7 +17,10 @@ g = lambda k: float(re.search(k + r":\s+(-?[\d.]+)", e)[1])
 Q["loudness"] = {"integrated_lufs": g("I"), "true_peak_dbtp": g("Peak"), "lra_lu": g("LRA")}
 Q["decode_errors"] = len([l for l in sh("ffmpeg", "-v", "error", "-i", video, "-f", "null", "-").stderr.splitlines() if l.strip()])
 fz = sh("ffmpeg", "-i", video, "-map", "0:v", "-vf", "freezedetect=n=0.001:d=2,blackdetect=d=1:pix_th=0.04", "-f", "null", "-").stderr
-Q["freezes_2s"] = re.findall(r"freeze_start: ([\d.]+)", fz)
+fd = [float(x) for x in re.findall(r"freeze_duration: ([\d.]+)", fz)]
+# ffmpeg freezedetect (-60 dB whole-frame noise, 2 s): info only for this format, whose motion is slow and local
+# (stars, ripples, clouds); the owner's motion rule is judged by audit_motion.py
+Q["freezedetect_info"] = {"spans_over_2s": len(fd), "longest_s": round(max(fd or [0]), 2), "spans_over_5s": sum(1 for x in fd if x > 5)}
 Q["black_spans"] = [(float(a), float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", fz)]
 # audio: 16 kHz mono via ffmpeg, read with soundfile (the other QC scripts' workaround)
 wav = B / "qc_16k.wav"; sh("ffmpeg", "-y", "-v", "error", "-i", video, "-map", "0:a", "-ac", "1", "-ar", "16000", wav)

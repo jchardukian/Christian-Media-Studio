@@ -64,9 +64,25 @@ def phrases(ws):
 
 
 ev = []
+MINDUR = 1.1   # a caption on screen for less than this (short phrase, or squeezed word timings) blinks: merge it
 for a, b_, beat in bounds:
-    for p in phrases(W[a:b_]):
-        ev.append([p[0]["s"] - 0.12, p[-1]["e"] + 0.45, " ".join(x["w"] for x in p)])
+    ps = phrases(W[a:b_])
+    k = 0
+    while k < len(ps):   # merge a too-short phrase into the next one of the same verse (or the previous, at the end)
+        dur = ps[k][-1]["e"] - ps[k][0]["s"]
+        if dur < MINDUR and len(ps) > 1:
+            if k + 1 < len(ps): ps[k:k + 2] = [ps[k] + ps[k + 1]]
+            else: ps[k - 1:k + 1] = [ps[k - 1] + ps[k]]; k -= 1
+            continue
+        k += 1
+    for p in ps:
+        t = " ".join(x["w"] for x in p)
+        if len(t) > MAXC + 2:   # a merge made it long: two balanced lines
+            wds = t.split()
+            j = min(range(1, len(wds)), key=lambda i: abs(len(" ".join(wds[:i])) - len(" ".join(wds[i:]))) * 0.5
+                    + (0 if re.search(r'[.!?,;:]["”’]?$', wds[i - 1]) else 8) + (10 if key(wds[i - 1]) in WEAK else 0))
+            t = " ".join(wds[:j]) + "\\N" + " ".join(wds[j:])
+        ev.append([p[0]["s"] - 0.12, p[-1]["e"] + 0.45, t])
 for k in range(len(ev)):
     nxt = ev[k + 1][0] if k + 1 < len(ev) else END
     ev[k][1] = min(max(ev[k][1], ev[k][0] + 1.2), nxt - 0.08, END - 1)
@@ -114,7 +130,7 @@ def lines(txt):
     return " ".join(w[:best]) + "\n" + " ".join(w[best:])
 
 
-(PUB / f"sleep_{ep.name}.en.srt").write_text("".join(f"{k + 1}\n{ts_srt(s)} --> {ts_srt(e)}\n{lines(t)}\n\n" for k, (s, e, t) in enumerate(ev)))
+(PUB / f"sleep_{ep.name}.en.srt").write_text("".join(f"{k + 1}\n{ts_srt(s)} --> {ts_srt(e)}\n{lines(t.replace(chr(92) + "N", " "))}\n\n" for k, (s, e, t) in enumerate(ev)))
 fmt = lambda t: f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{int(t % 60):02d}" if t >= 3600 else f"{int(t // 60)}:{int(t % 60):02d}"
 (B / "chapters.json").write_text(json.dumps([{"t": round(t, 2), "stamp": fmt(t), "title": n} for t, n in chapters], indent=1))
 print(len(ev), "captions; longest", max(len(t) for _, _, t in ev), "chars;", len(chapters), "chapters")
