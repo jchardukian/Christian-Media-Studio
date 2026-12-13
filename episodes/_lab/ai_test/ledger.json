@@ -1,6 +1,6 @@
 {
  "cap": 4.0,
- "total": 1.72,
+ "total": 3.0,
  "items": [
   {
    "time": "2026-12-04T03:03:50Z",
@@ -85,6 +85,166 @@
    "prompt": "Hand-painted storybook animation, keep the painterly 2D style. The stern king looks at the kneeling servant; his face slowly softens into compassion, he rises from the throne and tears the scroll in two with both hands. The kneeling servant looks up in disbelief, hands still clasped. Dust motes drift in the warm light shafts, the oil lamp flames flicker. Slow gentle camera push-in. Faces stay consistent.",
    "cost": 0.35,
    "secs": 253.6
+  },
+  {
+   "time": "2026-12-13T20:31:45Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Methuselah.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. An extremely old patriarch from before the flood, very long flowing white beard and white hair, deeply lined gentle face, patient wise eyes, plain undyed wool robe and mantle, rolling hills at dusk softly blurred behind (Genesis 5:27).",
+   "cost": 0.08,
+   "secs": 17.3
+  },
+  {
+   "time": "2026-12-13T20:31:54Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Shem.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. Noah's son Shem as a strong patriarch in his prime, dark beard with first streaks of grey, steady earnest eyes, layered brown wool mantle, mountains of Ararat and weathered timber softly blurred behind (Genesis 11:10).",
+   "cost": 0.08,
+   "secs": 9.1
+  },
+  {
+   "time": "2026-12-13T20:32:06Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Lamech.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. Lamech, Noah's father, an old farmer-patriarch, grey beard, weathered sun-darkened face, weary but hopeful eyes, plain coarse brown robe, ploughed fields at dusk softly blurred behind (Genesis 5:29).",
+   "cost": 0.08,
+   "secs": 11.6
+  },
+  {
+   "time": "2026-12-13T20:32:19Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Rehoboam.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Rehoboam of Judah in his early forties, son of Solomon, proud stubborn expression, neat black beard, gold crown, rich crimson-and-gold royal robe, Jerusalem palace stonework softly blurred behind (1 Kings 12).",
+   "cost": 0.08,
+   "secs": 12.6
+  },
+  {
+   "time": "2026-12-13T20:32:30Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Jehoshaphat.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Jehoshaphat of Judah in his fifties, devout and steady, greying dark beard, calm resolute eyes, gold crown, deep blue royal robe with gold trim, Jerusalem stonework softly blurred behind (2 Chronicles 17).",
+   "cost": 0.08,
+   "secs": 10.7
+  },
+  {
+   "time": "2026-12-13T20:32:42Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Josiah.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Josiah of Judah as a young man in his twenties, earnest reverent face, short dark beard, simple gold circlet, white-and-blue royal robe, holding an old scroll of the Law, temple stonework softly blurred behind (2 Kings 22).",
+   "cost": 0.08,
+   "secs": 12.0
+  },
+  {
+   "time": "2026-12-13T20:32:55Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Asa.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Asa of Judah, an older king in his sixties, white-streaked beard, stern faithful face, gold crown, olive-green and gold royal robe, Jerusalem walls softly blurred behind (1 Kings 15).",
+   "cost": 0.08,
+   "secs": 12.5
+  },
+  {
+   "time": "2026-12-13T20:33:06Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Uzziah.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Uzziah of Judah in his fifties, strong builder-king, trimmed greying beard, confident face, gold crown, purple-and-gold royal robe, stone watchtowers of Jerusalem softly blurred behind (2 Chronicles 26).",
+   "cost": 0.08,
+   "secs": 10.7
+  },
+  {
+   "time": "2026-12-13T20:33:18Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "KingManasseh.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Manasseh of Judah, a crowned king in his forties, heavy brows, hard proud unsmiling face, black beard, ornate gold crown, dark crimson royal robe, dim palace with braziers softly blurred behind (2 Kings 21). An ordinary human king, no halo, no glow.",
+   "cost": 0.08,
+   "secs": 12.4
+  },
+  {
+   "time": "2026-12-13T20:33:29Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Goliath.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. Goliath the Philistine champion, a giant warrior shown from the waist up, bronze helmet, bronze scale armour, bronze javelin across his shoulders, thick dark beard, fierce face, Valley of Elah battlefield softly blurred behind (1 Samuel 17:4-7). Only this one man, two arms, natural anatomy.",
+   "cost": 0.08,
+   "secs": 10.8
+  },
+  {
+   "time": "2026-12-13T20:33:42Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "OgsBed.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. An enormous ancient bedstead made of dark forged iron (Deuteronomy 3:11), far longer than a man, heavy plain iron frame and legs with simple Bronze-Age rivets, standing in a dim stone hall, a small clay oil lamp on the floor beside it for scale. No people.",
+   "cost": 0.08,
+   "secs": 12.2
+  },
+  {
+   "time": "2026-12-13T20:33:53Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Cherubim.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. The two great cherubim of olive wood overlaid with gold inside the Most Holy Place of Solomon's temple (1 Kings 6:23-28), standing side by side, their outstretched wings touching the walls and each other in the middle, dim interior lit by warm lamplight. No people.",
+   "cost": 0.08,
+   "secs": 10.7
+  },
+  {
+   "time": "2026-12-13T20:34:05Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "MostHolyPlace.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. Interior of the Most Holy Place of Solomon's temple, a cube-shaped room lined with cedar overlaid with pure gold (1 Kings 6:20), carved palm trees and open flowers on the walls, the ark of the covenant beneath two large golden cherubim, dim warm lamplight. No people.",
+   "cost": 0.08,
+   "secs": 12.1
+  },
+  {
+   "time": "2026-12-13T20:34:16Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "SolomonsTemple.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. Exterior of Solomon's temple in Jerusalem, a tall rectangular cut-stone sanctuary with a high porch and two great bronze pillars at the entrance (1 Kings 6-7), stone courtyard and bronze altar in front, golden late-afternoon light. No people.",
+   "cost": 0.08,
+   "secs": 10.5
+  },
+  {
+   "time": "2026-12-13T20:34:28Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "HamansGallows.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. A towering bare wooden pole structure of rough timber, about 75 feet tall, rising high above the courtyard of a wealthy Persian house in Susa (Esther 5:14), ominous dusk sky. No people, no rope, nothing hanging, not graphic.",
+   "cost": 0.08,
+   "secs": 11.6
+  },
+  {
+   "time": "2026-12-13T20:34:40Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "GoldenImage.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. A very tall, slender, plain gold statue of a standing robed figure with a simple featureless face on a stone base on the plain of Dura near Babylon (Daniel 3:1), about ten times taller than it is wide, seen from far away under hazy desert light, a tiny crowd of standing people at its base for scale. Plain and austere, not glorified, no worship, no bowing, no glow, no rays.",
+   "cost": 0.08,
+   "secs": 12.4
   }
  ]
 }

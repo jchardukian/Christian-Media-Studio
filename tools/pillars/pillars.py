@@ -3,17 +3,21 @@
 The camera glides sideways past gold/stone pillars that grow taller (height proportional to the value); each pillar
 carries a navy name plate, a big counting number, a unit line and a small sub-label (e.g. the verse). The last (largest)
 pillar gets the finale: the camera dives to its base, tilts up to find the top, then cranes up to its label while a light
-blooms on its crown. Small emblems made from primitives sit on top of each pillar (no faces, no AI images).
+blooms on its crown. Each pillar can carry its own stone/metal tint ("tint") and a framed picture standing on its cap,
+flush with the front face ("portrait": a PNG path relative to the repo root); pillars without a picture keep a small
+emblem made from primitives. Numbers show their real final value from the first frame (no count-up); only the hero
+shows "???" until the camera finds its top.
 
 usage:
   blender -b -P tools/pillars/pillars.py -- DATA.json OUTDIR [--from F] [--to F] [--step N] [--frames 1,90,300] [--scale 0.5] [--samples 32]
 Frames are written as OUTDIR/f_0001.jpg ... (JPEG q92, to keep disk use small); tools/pillars/finish.py adds the 2D
 header, the music bed and encodes the MP4.
 
-DATA.json keys: items [{name, value, sub, emblem, display?, unit?, sub2?}], unit, w, h, fps, duration (or "auto"),
+DATA.json keys: items [{name, value, sub, emblem, display?, unit?, sub2?, tint?, portrait?}], unit, w, h, fps, duration (or "auto"),
 dt (s between pillar focus times, default 1.0), dwell (0..0.8: how much the glide slows at each label, default 0),
 hmax (tallest pillar in m, default 19.5), ruler (tick step on the hero pillar, in value units) and ruler_fmt ("{} YRS").
-display is the final text of the number (e.g. "9¾"); the counter runs on value. emblem is one of
+display is the final text of the number (e.g. "9¾"). tint is one of the TINTS keys below (default gold);
+portrait_size (m, default 1.2) and cam_lift (m, raises the glide camera to fit the picture under the header). emblem is one of
 tablets, globe, star, beam, tent, scroll, tree, ark, hourglass, crown, harp, temple, sword, wings, statue, bed, cube
 (anything else -> a gold medallion).
 """
@@ -131,6 +135,50 @@ def add_fog(m):
 
 
 M_PILLAR = mat("pillar", srgb("#d9a85a"), 0.33, 0.6, noise_col=(srgb("#cf9b52"), srgb("#e2b870")), bump=0.03, nscale=1.3)
+# per-pillar tints: (base, noise lo, noise hi, roughness, metallic, trim colour, light text?)
+TINTS = {
+    "gold":      ("#d9a85a", "#cf9b52", "#e2b870", 0.33, 0.6, "#f2c14e", False),
+    "marble":    ("#e9e4dc", "#d3ccc1", "#f4f1ec", 0.26, 0.0, "#f2c14e", False),
+    "silver":    ("#c3c8cf", "#b0b6be", "#d6dae0", 0.27, 0.9, "#e4e8ee", False),
+    "pewter":    ("#9aa0a9", "#878e97", "#adb3bb", 0.36, 0.85, "#d5d9df", False),
+    "iron":      ("#4b5058", "#3d4249", "#5a6068", 0.42, 0.85, "#aeb4bc", True),
+    "lapis":     ("#2b4a90", "#21397a", "#3b62ae", 0.3, 0.1, "#f2c14e", True),
+    "verdigris": ("#5f9e8d", "#4c8979", "#7ab5a4", 0.5, 0.2, "#f2c14e", False),
+    "jade":      ("#3d8a5b", "#2d7349", "#58a474", 0.3, 0.05, "#f2c14e", True),
+    "porphyry":  ("#7e2f35", "#69262b", "#94404a", 0.32, 0.1, "#f2c14e", True),
+    "bronze":    ("#9a6234", "#83512a", "#ae7643", 0.38, 0.85, "#d79a5c", True),
+    "rose":      ("#c98c7c", "#b97b6b", "#d9a08f", 0.3, 0.8, "#e8b4a2", False),
+    "amethyst":  ("#6a4a8c", "#563a76", "#7f5ea3", 0.3, 0.1, "#f2c14e", True),
+}
+_TM = {}
+
+
+def tint_mats(name):
+    """(pillar, trim, number text, small text) materials for a tint, made once."""
+    if name not in _TM:
+        b, lo, hi, r, me, trim, light = TINTS[name]
+        mp = M_PILLAR if name == "gold" else mat("pillar_" + name, srgb(b), r, me, noise_col=(srgb(lo), srgb(hi)), bump=0.03, nscale=1.3)
+        mt = M_CAP if trim == "#f2c14e" else mat("trim_" + name, srgb(trim), 0.22, 1.0)
+        if light:
+            tx = mat("txt_light_" + name, srgb("#f6eedd"), 0.4, 0.0, emit=srgb("#f6eedd"), estr=0.35)
+            tx2 = mat("txt_light2_" + name, srgb("#eadfca"), 0.45, 0.0, emit=srgb("#eadfca"), estr=0.25)
+        else:
+            tx, tx2 = M_TXT_NAVY, M_TXT_NAVY2
+        _TM[name] = (mp, mt, tx, tx2)
+    return _TM[name]
+
+
+def picture_mat(path):
+    """A picture that reads on a phone: the image as base colour plus a matching emission, so it never falls into shadow."""
+    m = bpy.data.materials.new("pic_" + os.path.basename(path)); m.use_nodes = True
+    nt = m.node_tree; b = nt.nodes["Principled BSDF"]
+    tex = nt.nodes.new("ShaderNodeTexImage"); tex.image = bpy.data.images.load(os.path.join(ROOT, path))
+    tex.interpolation = "Cubic"
+    nt.links.new(tex.outputs["Color"], b.inputs["Base Color"]); nt.links.new(tex.outputs["Color"], b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = D.get("portrait_glow", 0.55)
+    b.inputs["Roughness"].default_value = 0.5; b.inputs["Specular IOR Level"].default_value = 0.2
+    add_fog(m)
+    return m
 M_PLINTH = mat("plinth", srgb("#5b4430"), 0.75, 0.0, noise_col=(srgb("#4a3624"), srgb("#6e543a")), bump=0.3, nscale=9)
 M_CAP = mat("cap", srgb("#f2c14e"), 0.2, 1.0)
 M_GOLD = mat("gold", srgb("#f2c14e"), 0.22, 1.0, emit=srgb("#f2c14e"), estr=0.15)
@@ -259,10 +307,26 @@ def collect(objs, parent):
     for o in objs: o.parent = parent; o.matrix_parent_inverse = parent.matrix_world.inverted()
 
 
+PSIZE = D.get("portrait_size", 1.2)   # picture side (m); the frame adds a border
+
+
+def picture(path, x, top, trim):
+    """Framed picture standing on the cap, flush with the front face: base step, trim frame, navy mat, the image."""
+    y = FACE_Y + 0.16; fw = PSIZE + 0.16
+    box("pic_base", fw + 0.1, 0.34, 0.1, (x, y + 0.05, top + 0.05), trim, bevel=0.02)
+    zc = top + 0.1 + fw / 2
+    box("pic_frame", fw, 0.12, fw, (x, y + 0.06, zc), trim, bevel=0.025)
+    box("pic_mat", PSIZE + 0.05, 0.02, PSIZE + 0.05, (x, y - 0.005, zc), M_PLATE)
+    o = prim(bpy.ops.mesh.primitive_plane_add, "pic", picture_mat(path), (x, y - 0.02, zc), (PSIZE / 2, PSIZE / 2, 1), (math.pi / 2, 0, 0))
+    return top + 0.1 + fw
+
+
 def emblem(kind, x, top):
     """Small primitive emblem on a pillar top; returns a spinning root empty."""
     root = bpy.data.objects.new("emb_" + kind, None); sc.collection.objects.link(root)
     root.location = (x, 0, top); z = top; parts = []
+    if kind == "none":
+        return root
     if kind == "tablets":
         for dx in (-0.2, 0.2):
             parts.append(box("tab", 0.34, 0.09, 0.56, (x + dx, 0, z + 0.3), M_STONE, bevel=0.05))
@@ -373,13 +437,14 @@ def emblem(kind, x, top):
 
 
 # ---- pillars ----------------------------------------------------------------------------------------------------
-NUMS, ROOTS = [], []
+NUMS, ROOTS, PTOP = [], [], []   # PTOP: top of whatever stands on each cap
 for i, e in enumerate(ITEMS):
     x, h = PX[i], PH[i]
+    mp, mt, mtx, mtx2 = tint_mats(e.get("tint", "gold"))
     box("plinth", PW + 0.5, PW + 0.5, 0.26, (x, 0, 0.13), M_PLINTH, bevel=0.05)
-    box("pillar", PW, PW, h, (x, 0, h / 2), M_PILLAR, bevel=0.07, segs=4)
-    box("cap", PW + 0.18, PW + 0.18, 0.16, (x, 0, h + 0.08), M_CAP, bevel=0.04)
-    box("band", PW + 0.06, PW + 0.06, 0.08, (x, 0, h - 0.18), M_CAP, bevel=0.02)
+    box("pillar", PW, PW, h, (x, 0, h / 2), mp, bevel=0.07, segs=4)
+    box("cap", PW + 0.18, PW + 0.18, 0.16, (x, 0, h + 0.08), mt, bevel=0.04)
+    box("band", PW + 0.06, PW + 0.06, 0.08, (x, 0, h - 0.18), mt, bevel=0.02)
     top = max(h, HMIN_LABEL)
     # name plate (navy) with gold name
     pz = top - 0.56
@@ -387,13 +452,18 @@ for i, e in enumerate(ITEMS):
     text(e["name"], 0.27, (x, FACE_Y - 0.065, pz - 0.005), M_TXT_GOLD, extrude=0.006, maxw=PW - 0.36)
     nz = pz - 0.62
     disp = e.get("display", str(e["value"]))
-    t = text(disp, 0.78, (x, FACE_Y - 0.02, nz), M_TXT_NAVY, extrude=0.012, maxw=PW - 0.2)
+    t = text(disp, 0.78, (x, FACE_Y - 0.02, nz), mtx, extrude=0.012, maxw=PW - 0.2)
     NUMS.append((t, e["value"], disp))
-    text(e.get("unit", UNIT), 0.2, (x, FACE_Y - 0.015, nz - 0.47), M_TXT_NAVY, extrude=0.006, maxw=PW - 0.3)
-    text(e.get("sub", ""), 0.15, (x, FACE_Y - 0.015, nz - 0.74), M_TXT_NAVY2, extrude=0.004, maxw=PW - 0.24)
+    text(e.get("unit", UNIT), 0.2, (x, FACE_Y - 0.015, nz - 0.47), mtx, extrude=0.006, maxw=PW - 0.3)
+    text(e.get("sub", ""), 0.15, (x, FACE_Y - 0.015, nz - 0.74), mtx2, extrude=0.004, maxw=PW - 0.24)
     if e.get("sub2"):
-        text(e["sub2"], 0.12, (x, FACE_Y - 0.015, nz - 0.93), M_TXT_NAVY2, extrude=0.004, maxw=PW - 0.24)
-    ROOTS.append(emblem(e.get("emblem", ""), x, h + 0.16))
+        text(e["sub2"], 0.12, (x, FACE_Y - 0.015, nz - 0.93), mtx2, extrude=0.004, maxw=PW - 0.24)
+    if e.get("portrait"):
+        PTOP.append(picture(e["portrait"], x, h + 0.16, mt))
+        ROOTS.append(emblem("none", x, h + 0.16))
+    else:
+        PTOP.append(h + 0.16)
+        ROOTS.append(emblem(e.get("emblem", ""), x, h + 0.16))
 
 # ruler ticks up the hero's face (something to read while the camera climbs it)
 if D.get("ruler"):
@@ -409,8 +479,13 @@ if D.get("ruler"):
 # crown light on the last pillar
 XL, HL = PX[-1], PH[-1]
 crown = bpy.data.objects.new("crown", bpy.data.lights.new("crown", "POINT")); sc.collection.objects.link(crown)
-crown.location = (XL, -0.4 - D.get("crown_dz", 0) * 0.5, HL + 1.6 + D.get("crown_dz", 0)); crown.data.color = (1.0, 0.82, 0.5); crown.data.shadow_soft_size = 0.6
-halo = prim(bpy.ops.mesh.primitive_torus_add, "crown_halo", M_LIGHT, (XL, 0, HL + 1.55), (1, 1, 1), (0, 0, 0), major_radius=0.62, minor_radius=0.025)
+HERO_PIC = bool(ITEMS[-1].get("portrait"))
+if HERO_PIC:   # light just behind the picture: the bloom rims its frame and the cap, and never washes out the face
+    crown.location = (XL, 0.45, PTOP[-1] + 0.2 + D.get("crown_dz", 0))
+else:
+    crown.location = (XL, -0.4 - D.get("crown_dz", 0) * 0.5, HL + 1.6 + D.get("crown_dz", 0))
+crown.data.color = (1.0, 0.82, 0.5); crown.data.shadow_soft_size = 0.6
+halo = prim(bpy.ops.mesh.primitive_torus_add, "crown_halo", M_LIGHT, (XL, 0, (PTOP[-1] + 0.45) if HERO_PIC else HL + 1.55), (1, 1, 1), (0, 0, 0), major_radius=0.62, minor_radius=0.025)
 if not D.get("hero_halo", True): halo.hide_render = True   # e.g. no halo over an idol (p001)
 
 # ---- ground, dunes, mountains -----------------------------------------------------------------------------------
@@ -479,7 +554,7 @@ def label_z(i): return max(PH[i], HMIN_LABEL) - 1.05
 
 def pose_track(i, dist=D.get("cam_dist", 5.4), yaw=22.0):
     """Camera pose looking at pillar i's label from front-left (pos, target)."""
-    zl = label_z(i); y = math.radians(yaw)
+    zl = label_z(i) + D.get("cam_lift", 0.0); y = math.radians(yaw)
     tgt = Vector((PX[i] + 0.55, FACE_Y, zl + 0.35))
     pos = Vector((PX[i] - dist * math.sin(y), FACE_Y - dist * math.cos(y), zl - 0.35))
     return pos, tgt
@@ -499,12 +574,13 @@ F_WIDE, F_CLIMB, F_TOP, F_LABEL = tn + 1.8, tn + 3.2, tn + 4.9, tn + 6.2
 DUR = D["duration"] if isinstance(D.get("duration"), (int, float)) else round(F_LABEL + D.get("end_hold", 3.3), 2)
 NF = int(round(DUR * FPS)); sc.frame_start, sc.frame_end = 1, NF
 zc = max(0.3 * HL, 3.0)
+FL = Vector((0, 0, D.get("finale_lift", 0.5 if HERO_PIC else 0.0)))   # keeps the hero's picture clear of the end caption
 keys += [
     (F_WIDE, Vector((xl - 12.0, FACE_Y - 21.0 * SC, 8.5 * SC)), Vector((xl - 7.0, FACE_Y, 8.0 * SC))),   # pull back: the whole row
     (F_CLIMB, Vector((xl - 2.8, FACE_Y - 6.4, zc)), Vector((xl + 0.1, FACE_Y, zc + 1.6))),               # low on the hero shaft, ruler in view
-    (F_TOP, Vector((xl - 2.7, FACE_Y - 6.6, HL - 4.6)), Vector((xl + 0.05, FACE_Y, HL + 0.4))),         # find the top
-    (F_LABEL, Vector((xl - 2.0, FACE_Y - 6.0, HL - 1.5)), Vector((xl + 0.05, FACE_Y, HL - 0.6))),       # face the label
-    (DUR + 0.3, Vector((xl - 1.0, FACE_Y - 5.5, HL - 1.05)), Vector((xl, FACE_Y, HL - 0.55))),          # slow push
+    (F_TOP, Vector((xl - 2.7, FACE_Y - 6.6, HL - 4.6)) + FL, Vector((xl + 0.05, FACE_Y, HL + 0.4)) + FL),         # find the top
+    (F_LABEL, Vector((xl - 2.0, FACE_Y - 6.0, HL - 1.5)) + FL, Vector((xl + 0.05, FACE_Y, HL - 0.6)) + FL),       # face the label
+    (DUR + 0.3, Vector((xl - 1.0, FACE_Y - 5.5, HL - 1.05)) + FL, Vector((xl, FACE_Y, HL - 0.55)) + FL),          # slow push
 ]
 
 
@@ -559,20 +635,11 @@ for act in [o.animation_data.action for o in bpy.data.objects if o.animation_dat
         for kp in fc.keyframe_points: kp.interpolation = "LINEAR"
 
 
-def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
-
-
-def count_window(i):
-    if i == N - 1: return F_TOP - 0.6, F_LABEL - 0.1
-    tf = T0 + DT * i
-    return (-0.25, 0.45) if i == 0 else (tf - 0.75 * DT, tf - 0.2 * DT)
-
-
 def set_numbers(t):
+    """Every label shows its real number from the first frame (a count-up showed values such as Goliath "7" that read as
+    measurements). Only the hero is a "???" tease until the camera finds its top (the chime), then its real number."""
     for i, (o, v, disp) in enumerate(NUMS):
-        a, b = count_window(i)
-        cur = str(int(v * ease((t - a) / (b - a)))) if t < b else disp
-        o.data.body = "???" if t < a and i == N - 1 else cur   # the hero is a tease until its count, never a stray "0"
+        o.data.body = "???" if (i == N - 1 and t < F_TOP) else disp
 
 
 # ---- render -----------------------------------------------------------------------------------------------------

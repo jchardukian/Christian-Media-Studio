@@ -22,59 +22,78 @@
       "name": "REHOBOAM",
       "value": 17,
       "sub": "1 KINGS 14:21",
-      "emblem": "crown"
+      "emblem": "crown",
+      "tint": "porphyry",
+      "portrait": "episodes/pillars/portraits/Rehoboam.png"
     },
     {
       "name": "JEHOSHAPHAT",
       "value": 25,
       "sub": "1 KINGS 22:42",
-      "emblem": "sword"
+      "emblem": "sword",
+      "tint": "lapis",
+      "portrait": "episodes/pillars/portraits/Jehoshaphat.png"
     },
     {
       "name": "HEZEKIAH",
       "value": 29,
       "sub": "2 KINGS 18:2",
-      "emblem": "star"
+      "emblem": "star",
+      "tint": "verdigris",
+      "portrait": "episodes/race001/portraits/Hezekiah.png"
     },
     {
       "name": "JOSIAH",
       "value": 31,
       "sub": "2 KINGS 22:1",
-      "emblem": "scroll"
+      "emblem": "scroll",
+      "tint": "marble",
+      "portrait": "episodes/pillars/portraits/Josiah.png"
     },
     {
       "name": "DAVID",
       "value": 40,
       "sub": "1 KINGS 2:11",
-      "emblem": "harp"
+      "emblem": "harp",
+      "tint": "bronze",
+      "portrait": "episodes/race001/portraits/David.png"
     },
     {
       "name": "SOLOMON",
       "value": 40,
       "sub": "1 KINGS 11:42",
-      "emblem": "temple"
+      "emblem": "temple",
+      "tint": "amethyst",
+      "portrait": "episodes/race001/portraits/Solomon.png"
     },
     {
       "name": "ASA",
       "value": 41,
       "sub": "1 KINGS 15:10",
-      "emblem": "crown"
+      "emblem": "crown",
+      "tint": "jade",
+      "portrait": "episodes/pillars/portraits/Asa.png"
     },
     {
       "name": "UZZIAH",
       "value": 52,
       "sub": "2 CHRONICLES 26:3",
-      "emblem": "crown"
+      "emblem": "crown",
+      "tint": "silver",
+      "portrait": "episodes/pillars/portraits/Uzziah.png"
     },
     {
       "name": "MANASSEH",
       "value": 55,
       "sub": "2 KINGS 21:1",
-      "emblem": "crown"
+      "emblem": "crown",
+      "tint": "gold",
+      "portrait": "episodes/pillars/portraits/KingManasseh.png"
     }
   ],
   "end_caption_y": 250,
   "end_caption_t": 17.9,
   "end_caption2_t": 19.7,
-  "hero_halo": false
+  "hero_halo": false,
+  "cam_lift": 0.7
 }

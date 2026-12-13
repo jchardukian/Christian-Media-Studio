@@ -14,56 +14,74 @@
       "name": "MOSES",
       "value": 120,
       "sub": "DEUTERONOMY 34:7",
-      "emblem": "tablets"
+      "emblem": "tablets",
+      "tint": "marble",
+      "portrait": "episodes/race001/portraits/Moses.png"
     },
     {
       "name": "JEANNE CALMENT",
       "value": 122,
       "sub": "MODERN RECORD (1875–1997)",
       "emblem": "globe",
-      "modern": true
+      "modern": true,
+      "tint": "iron",
+      "portrait": "episodes/pillars/portraits/ModernRecord.png"
     },
     {
       "name": "ABRAHAM",
       "value": 175,
       "sub": "GENESIS 25:7",
-      "emblem": "star"
+      "emblem": "star",
+      "tint": "lapis",
+      "portrait": "episodes/race001/portraits/Abraham.png"
     },
     {
       "name": "ENOCH",
       "value": 365,
       "sub": "GEN 5:23 · GOD TOOK HIM",
-      "emblem": "beam"
+      "emblem": "beam",
+      "tint": "silver",
+      "portrait": "episodes/race001/portraits/Enoch.png"
     },
     {
       "name": "SHEM",
       "value": 600,
       "sub": "GENESIS 11:10–11",
-      "emblem": "tent"
+      "emblem": "tent",
+      "tint": "verdigris",
+      "portrait": "episodes/pillars/portraits/Shem.png"
     },
     {
       "name": "LAMECH",
       "value": 777,
       "sub": "GENESIS 5:31",
-      "emblem": "scroll"
+      "emblem": "scroll",
+      "tint": "porphyry",
+      "portrait": "episodes/pillars/portraits/Lamech.png"
     },
     {
       "name": "ADAM",
       "value": 930,
       "sub": "GENESIS 5:5",
-      "emblem": "tree"
+      "emblem": "tree",
+      "tint": "jade",
+      "portrait": "episodes/race001/portraits/Adam.png"
     },
     {
       "name": "NOAH",
       "value": 950,
       "sub": "GENESIS 9:29",
-      "emblem": "ark"
+      "emblem": "ark",
+      "tint": "bronze",
+      "portrait": "episodes/race001/portraits/Noah.png"
     },
     {
       "name": "METHUSELAH",
       "value": 969,
       "sub": "GENESIS 5:27",
-      "emblem": "hourglass"
+      "emblem": "hourglass",
+      "tint": "gold",
+      "portrait": "episodes/pillars/portraits/Methuselah.png"
     }
   ],
   "hook": "969 YEARS",
@@ -73,5 +91,6 @@
   "ruler": 100,
   "ruler_fmt": "{} YRS",
   "end_caption": "THE LONGEST LIFE IN THE BIBLE",
-  "end_caption_y": 250
+  "end_caption_y": 250,
+  "cam_lift": 0.7
 }
