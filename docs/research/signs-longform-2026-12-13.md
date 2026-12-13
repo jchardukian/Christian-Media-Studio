@@ -274,3 +274,12 @@ Other features checked:
 - **Odds, honestly:** in this sample ~2.4% of long-forms reach 10× their channel median. A single pilot from a channel with near-zero long-form history is a low-probability shot at a breakout, and a cheap way to learn.
 
 **Watch-hour context:** to reach 4,000 h by Jan 31, a 15-min video with a ~4-min average view needs **~60K views** (§4.1 of the sprint plan). The 127K hit shows it can happen to a 3-week-old channel. The sprint plan's ≤3% odds for 4,000 h are unchanged by one pilot.
+
+## Addendum 2026-12-13 (owner): format reference and three more "5 …" ideas
+
+**Format reference (owner screen recording, 2 min):** "Best selling shoe brands", a 3D size comparison. The camera glides past ascending gold pillars, each with the object on top, its name, a big number and a flag, building to the biggest at the end (2.8K likes on X). The owner: "These type of videos always do well too kinda like the race charts." Frames: `docs/research/refs/owner-ref-3d-pillars-2026-12-13.png`. Fit for us: a $0 code-drawn 3D variant of our race Shorts, for example the oldest people in Genesis (up to Methuselah, 969), the tallest structures or largest armies in the Bible, or Bible translations by number of languages. A pitch for later, not built.
+
+**Three more number-led long-form ideas** (asked for "ideas people want to click"; each built on a topic in §4 with demand evidence; original titles, not copied):
+1. **5 Signs Your "Wasted Years" Weren't Wasted to God**: Joel 2:25, Luke 23:42–43, Peter after the denial (John 21), Phil 3:13–14. Evidence: GodsPerspective10's regret video got 547K.
+2. **5 Things God Says About the Sin You Can't Forgive Yourself For**: 1 John 1:9, Ps 103:12, Rom 8:1 and 8:33–34, David in Ps 51. Low saturation; autocomplete shows demand.
+3. **5 Signs You're Carrying Something God Never Asked You to Carry**: Matt 11:28–30, Elijah under the broom tree (1 Kings 19:4–8), Moses and Jethro (Exod 18:17–18), 1 Pet 5:7, Gal 6:2 and 6:5. Evidence: a 43K video on the same worry. We already own Elijah clips.
