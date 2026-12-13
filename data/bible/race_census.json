@@ -1,0 +1,47 @@
+{
+ "first": {
+  "Reuben": 46500,
+  "Simeon": 59300,
+  "Gad": 45650,
+  "Judah": 74600,
+  "Issachar": 54400,
+  "Zebulun": 57400,
+  "Ephraim": 40500,
+  "Manasseh": 32200,
+  "Benjamin": 35400,
+  "Dan": 62700,
+  "Asher": 41500,
+  "Naphtali": 53400
+ },
+ "second": {
+  "Reuben": 43730,
+  "Simeon": 22200,
+  "Gad": 40500,
+  "Judah": 76500,
+  "Issachar": 64300,
+  "Zebulun": 60500,
+  "Manasseh": 52700,
+  "Ephraim": 32500,
+  "Benjamin": 45600,
+  "Dan": 64400,
+  "Asher": 53400,
+  "Naphtali": 45400
+ },
+ "change": {
+  "Reuben": -2770,
+  "Simeon": -37100,
+  "Gad": -5150,
+  "Judah": 1900,
+  "Issachar": 9900,
+  "Zebulun": 3100,
+  "Ephraim": -8000,
+  "Manasseh": 20500,
+  "Benjamin": 10200,
+  "Dan": 1700,
+  "Asher": 11900,
+  "Naphtali": -8000
+ },
+ "first_total": 603550,
+ "second_total": 601730,
+ "source": "eng-web_vpl.txt"
+}

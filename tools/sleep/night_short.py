@@ -45,7 +45,7 @@ class NightShort:
 
     def moon_pos(self, t):
         f = min(max(t / self.L, 0), 1)                    # rises slowly up and to the right, inside the window
-        return (0.418 + 0.016 * f) * CW, (0.275 - 0.03 * f) * CH   # below the series tag, glitter path in the lake
+        return (0.408 + 0.016 * f) * CW, (0.275 - 0.03 * f) * CH   # below the series tag, glitter path in the lake
 
     def frame(self, t):
         # exposure lift for phone screens (the long video is watched dim, in a dark room; a Short is seen in a feed):

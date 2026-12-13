@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Finish a pillars Short: 2D header (race-Short text frame), end caption, original music bed + at most 2 chimes,
-loudness -14 LUFS / true peak <= -1.5 dBTP, H.264 MP4.
+loudness -14 LUFS / true peak <= -2.0 dBTP, H.264 MP4.
 
 usage: python3 tools/pillars/finish.py DATA.json FRAMES_DIR OUT.mp4 [--keep]
 FRAMES_DIR holds f_0001.jpg ... and render_info.json from tools/pillars/pillars.py.
-DATA.json optional keys: kicker, title, subline, header_out_t (s), end_caption, end_caption_t (s), chimes [[t, freq], ...].
+DATA.json optional keys: kicker, hook (a big number line above the title, e.g. "969 YEARS": the opening frame leads with
+the number), title, subline, header_out_t (s), end_caption, end_caption_t (s), end_caption2 + end_caption2_t (a second
+caption that replaces the first), chimes [[t, freq], ...].
 """
 import argparse, json, os, pathlib, re, subprocess, sys, tempfile
 import numpy as np, soundfile as sf, mido
@@ -39,19 +41,27 @@ def header_png(D, W, H, path):
     S = 2; im = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
     # soft navy veil behind the header so it reads over bright sky
     veil = Image.new("L", (W * S, H * S), 0); vd = ImageDraw.Draw(veil)
-    for y in range(0, 560 * S):
-        a = int(150 * (1 - y / (560 * S)) ** 1.6); vd.line([(0, y), (W * S, y)], fill=a)
+    hook = D.get("hook"); vh = 640 if hook else 560
+    for y in range(0, vh * S):
+        a = int(160 * (1 - y / (vh * S)) ** 1.6); vd.line([(0, y), (W * S, y)], fill=a)
     im.paste(Image.new("RGBA", im.size, NAVY + (255,)), (0, 0), veil)
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
     d = ImageDraw.Draw(im)
     kf = font("Nunito[wght].ttf", 30 * S, 900); tf = font("Fraunces[SOFT,WONK,opsz,wght].ttf", 78 * S, 800)
     sf_ = font("Nunito[wght].ttf", 30 * S, 800)
     cx = W * S // 2
+    ys = (222, 0, 312, 362) if not hook else (214, 372, 456, 504)   # kicker, hook, title, subline baselines
+    hf = font("NunitoBlack-static.ttf", 150 * S)
+    if hook:
+        while d.textlength(hook, font=hf) > 980 * S: hf = font("NunitoBlack-static.ttf", int(hf.size * 0.95))
+    if not hook: ys = (262, 0, 352, 404)
     for dd, fill in ((sd, (0, 0, 0, 200)), (d, None)):
         off = 4 * S if dd is sd else 0
-        spaced(dd, (cx + off, 262 * S + off), D.get("kicker", "THE BIBLE, LIVED"), kf, fill or GOLD + (255,), 7 * S)
-        dd.text((cx + off, 352 * S + off), D["title"], font=tf, fill=fill or CREAM + (255,), anchor="ms")
-        dd.text((cx + off, 404 * S + off), D.get("subline", ""), font=sf_, fill=fill or (CREAM + (225,)), anchor="ms")
+        spaced(dd, (cx + off, ys[0] * S + off), D.get("kicker", "THE BIBLE, LIVED"), kf, fill or GOLD + (255,), 7 * S)
+        if hook:
+            dd.text((cx + off, ys[1] * S + off), hook, font=hf, fill=fill or GOLD + (255,), anchor="ms")
+        dd.text((cx + off, ys[2] * S + off), D["title"], font=tf, fill=fill or CREAM + (255,), anchor="ms")
+        dd.text((cx + off, ys[3] * S + off), D.get("subline", ""), font=sf_, fill=fill or (CREAM + (225,)), anchor="ms")
     sh = sh.filter(ImageFilter.GaussianBlur(6 * S))
     out = Image.alpha_composite(sh, im)
     out.resize((W, H), Image.LANCZOS).save(path)
@@ -60,6 +70,7 @@ def header_png(D, W, H, path):
 def caption_png(text, W, H, path, y=1560):
     S = 2; im = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     f = font("NunitoBlack-static.ttf", 50 * S)
+    while d.textlength(text, font=f) > 940 * S: f = font("NunitoBlack-static.ttf", int(f.size * 0.95))
     tw = d.textlength(text, font=f); pad = 34 * S
     box = [W * S / 2 - tw / 2 - pad, (y - 62) * S, W * S / 2 + tw / 2 + pad, (y + 26) * S]
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle(box, radius=44 * S, fill=(0, 0, 0, 150))
@@ -122,6 +133,8 @@ def main():
         header_png(D, W, H, f"{td}/header.png")
         cap_t = D.get("end_caption_t", fin["label"] + 0.2)
         caption_png(D.get("end_caption", "THE LONGEST LIFE IN THE BIBLE"), W, H, f"{td}/cap.png")
+        cap2 = D.get("end_caption2"); cap2_t = D.get("end_caption2_t", cap_t + 1.8)
+        caption_png(cap2 or " ", W, H, f"{td}/cap2.png")
         music(dur, fin["top_found"] - 0.15, f"{td}/music.wav", td)
         x, _ = sf.read(f"{td}/music.wav")
         chimes = D.get("chimes", [[0.25, 660], [fin["top_found"], 880]])[:2]   # owner cap: 2 chimes at most
@@ -129,19 +142,24 @@ def main():
             c = np.asarray(chime(f)) * 0.9; i = int(t0 * SR); m = min(len(c), len(x) - i)
             x[i:i + m] += c[:m, None]
         sf.write(f"{td}/mix.wav", x, SR)
-        # two-pass loudnorm to -14 LUFS / -1.5 dBTP
-        p = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{td}/mix.wav", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json",
+        # two-pass loudnorm to -14 LUFS / -2.0 dBTP
+        p = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{td}/mix.wav", "-af", "loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json",
                             "-f", "null", "-"], capture_output=True, text=True)
         m = json.loads(p.stderr[p.stderr.rfind("{"):])
-        ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
+        ln = (f"loudnorm=I=-14:TP=-2.0:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}"
               f":measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{td}/mix.wav", "-af", ln + ",aresample=48000", "-ar", "48000", f"{td}/final.wav"], check=True)
         hdr_out = D.get("header_out_t", fin["wide"] - 0.6)   # header leaves before the wide shot / crown would collide with it
-        fc = (f"[1:v]format=rgba,fade=t=out:st={hdr_out:.2f}:d=0.5:alpha=1[hd];[0:v][hd]overlay=0:0[v1];[2:v]format=rgba,fade=t=in:st={cap_t:.2f}:d=0.5:alpha=1[cap];"
-              f"[v1][cap]overlay=0:0:shortest=1,format=yuv420p[v]")
+        fc = (f"[1:v]format=rgba,fade=t=out:st={hdr_out:.2f}:d=0.5:alpha=1[hd];[0:v][hd]overlay=0:0[v1];[2:v]format=rgba,fade=t=in:st={cap_t:.2f}:d=0.5:alpha=1")
+        if cap2:   # the first caption hands over to the second
+            fc += (f",fade=t=out:st={cap2_t:.2f}:d=0.35:alpha=1[cap];[v1][cap]overlay=0:0:shortest=1[v2];"
+                   f"[4:v]format=rgba,fade=t=in:st={cap2_t + 0.15:.2f}:d=0.4:alpha=1[cap2];[v2][cap2]overlay=0:0:shortest=1,format=yuv420p[v]")
+        else:
+            fc += "[cap];[v1][cap]overlay=0:0:shortest=1,format=yuv420p[v]"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(a.frames, "f_%04d.jpg"),
                         "-loop", "1", "-framerate", str(FPS), "-i", f"{td}/header.png",
                         "-loop", "1", "-framerate", str(FPS), "-i", f"{td}/cap.png", "-i", f"{td}/final.wav",
+                        "-loop", "1", "-framerate", str(FPS), "-i", f"{td}/cap2.png",
                         "-filter_complex", fc, "-map", "[v]", "-map", "3:a", "-frames:v", str(info["frames"]),
                         "-c:v", "libx264", "-preset", "slow", "-crf", "19", "-profile:v", "high", "-pix_fmt", "yuv420p",
                         "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", a.out], check=True)

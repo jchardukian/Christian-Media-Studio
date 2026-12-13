@@ -8,7 +8,7 @@
 VERSE_SHORT({
   ref: 'Psalm 23',
   kicker: 'PSALMS FOR SLEEP',
-  hook: { lines: ['Can’t sleep?', 'Let Psalm 23', 'calm you.'], size: 112, y: 800, shrink: 3.0 },
+  hook: { lines: ['Can’t sleep?', 'Let Psalm 23', 'calm you.'], size: 112, y: 800, shrink: 3.0, scrim: 0.4 },
   cards: [],
 });
 (function () {

@@ -68,7 +68,7 @@
       tg.setAttribute('transform', `translate(540,${y.toFixed(1)}) scale(${sc.toFixed(4)})`);
       tg.setAttribute('opacity', (1 - ease.inOut(inv(HS + 0.25, HS + 0.6, t))).toFixed(3));
       title.update(t + 0.6, 99, 0.12);                            // fully legible from frame 0 (no fade-in on the hook)
-      scrim.setAttribute('opacity', (1 - ramp(t, HS, HS + 0.6)).toFixed(3));
+      scrim.setAttribute('opacity', ((H.scrim === undefined ? 1 : H.scrim) * (1 - ramp(t, HS, HS + 0.6))).toFixed(3));   // H.scrim: opt-in (sleep Short 2026-12-13, dark night scene)
       hookL.setAttribute('display', t > HS + 0.7 ? 'none' : 'inline');
     });
     }

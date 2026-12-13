@@ -1,0 +1,76 @@
+{
+  "id": "pillars_p000_v2",
+  "note": "v2 of the p000 look test: slower glide (owner 2026-12-13: names hard to read), hook number on frame 1, ruler on the hero, shorter finale tilt. Pillar height is proportional to years lived. Sorted ascending at build time.",
+  "kicker": "THE BIBLE, LIVED",
+  "title": "Who Lived the Longest?",
+  "subline": "Biblical lifespans, as recorded in the Bible (WEB)",
+  "unit": "YEARS",
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "duration": "auto",
+  "items": [
+    {
+      "name": "MOSES",
+      "value": 120,
+      "sub": "DEUTERONOMY 34:7",
+      "emblem": "tablets"
+    },
+    {
+      "name": "JEANNE CALMENT",
+      "value": 122,
+      "sub": "MODERN RECORD (1875–1997)",
+      "emblem": "globe",
+      "modern": true
+    },
+    {
+      "name": "ABRAHAM",
+      "value": 175,
+      "sub": "GENESIS 25:7",
+      "emblem": "star"
+    },
+    {
+      "name": "ENOCH",
+      "value": 365,
+      "sub": "GEN 5:23 · GOD TOOK HIM",
+      "emblem": "beam"
+    },
+    {
+      "name": "SHEM",
+      "value": 600,
+      "sub": "GENESIS 11:10–11",
+      "emblem": "tent"
+    },
+    {
+      "name": "LAMECH",
+      "value": 777,
+      "sub": "GENESIS 5:31",
+      "emblem": "scroll"
+    },
+    {
+      "name": "ADAM",
+      "value": 930,
+      "sub": "GENESIS 5:5",
+      "emblem": "tree"
+    },
+    {
+      "name": "NOAH",
+      "value": 950,
+      "sub": "GENESIS 9:29",
+      "emblem": "ark"
+    },
+    {
+      "name": "METHUSELAH",
+      "value": 969,
+      "sub": "GENESIS 5:27",
+      "emblem": "hourglass"
+    }
+  ],
+  "hook": "969 YEARS",
+  "dt": 1.6,
+  "dwell": 0.5,
+  "end_hold": 3.3,
+  "ruler": 100,
+  "ruler_fmt": "{} YRS",
+  "end_caption": "THE LONGEST LIFE IN THE BIBLE"
+}

@@ -6,12 +6,16 @@ pillar gets the finale: the camera dives to its base, tilts up to find the top, 
 blooms on its crown. Small emblems made from primitives sit on top of each pillar (no faces, no AI images).
 
 usage:
-  blender -b -P tools/pillars/pillars.py -- DATA.json OUTDIR [--from F] [--to F] [--step N] [--scale 0.5] [--samples 32]
+  blender -b -P tools/pillars/pillars.py -- DATA.json OUTDIR [--from F] [--to F] [--step N] [--frames 1,90,300] [--scale 0.5] [--samples 32]
 Frames are written as OUTDIR/f_0001.jpg ... (JPEG q92, to keep disk use small); tools/pillars/finish.py adds the 2D
 header, the music bed and encodes the MP4.
 
-DATA.json keys: items [{name, value, sub, emblem}], unit, w, h, fps, duration. emblem is one of
-tablets, globe, star, beam, tent, scroll, tree, ark, hourglass (anything else -> a gold medallion).
+DATA.json keys: items [{name, value, sub, emblem, display?, unit?, sub2?}], unit, w, h, fps, duration (or "auto"),
+dt (s between pillar focus times, default 1.0), dwell (0..0.8: how much the glide slows at each label, default 0),
+hmax (tallest pillar in m, default 19.5), ruler (tick step on the hero pillar, in value units) and ruler_fmt ("{} YRS").
+display is the final text of the number (e.g. "9¾"); the counter runs on value. emblem is one of
+tablets, globe, star, beam, tent, scroll, tree, ark, hourglass, crown, harp, temple, sword, wings, statue, bed, cube
+(anything else -> a gold medallion).
 """
 import bpy, bmesh, json, math, os, random, sys, time
 from mathutils import Vector, noise
@@ -21,20 +25,21 @@ FONT = os.path.join(ROOT, "assets/fonts/NunitoBlack-static-noverlap.ttf")  # ove
 
 argv = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []
 DATA, OUT = argv[0], argv[1]
-opt = {"--from": None, "--to": None, "--step": "1", "--scale": "1", "--samples": "16", "--fast": "0"}
+opt = {"--frames": None, "--from": None, "--to": None, "--step": "1", "--scale": "1", "--samples": "16", "--fast": "0"}
 for i, a in enumerate(argv):
     if a in opt: opt[a] = argv[i + 1]
 D = json.load(open(DATA))
 ITEMS = sorted(D["items"], key=lambda e: e["value"])
-W, H, FPS, DUR = D.get("w", 1080), D.get("h", 1920), D.get("fps", 30), D.get("duration", 16.5)
-NF = int(round(DUR * FPS))
+W, H, FPS = D.get("w", 1080), D.get("h", 1920), D.get("fps", 30)
 UNIT = D.get("unit", "YEARS")
 
 # ---- layout -----------------------------------------------------------------------------------------------------
 SPACING, PW = 3.3, 1.7                     # pillar spacing and width (m)
 FACE_Y = -PW / 2                           # front face plane
 VMAX = ITEMS[-1]["value"]
-K = 19.5 / VMAX                             # tallest pillar 19.5 m; heights strictly proportional
+HMAX = D.get("hmax", 19.5)
+K = HMAX / VMAX                             # tallest pillar HMAX m; heights strictly proportional
+SC = HMAX / 19.5                            # finale framing was tuned for a 19.5 m hero
 HMIN_LABEL = 2.35
 PX = [i * SPACING for i in range(len(ITEMS))]
 PH = [max(e["value"] * K, 0.2) for e in ITEMS]
@@ -55,7 +60,6 @@ sc.render.engine = "BLENDER_EEVEE"
 sc.render.resolution_x, sc.render.resolution_y = W, H
 sc.render.resolution_percentage = int(float(opt["--scale"]) * 100)
 sc.render.fps = FPS
-sc.frame_start, sc.frame_end = 1, NF
 sc.render.image_settings.file_format = "JPEG"
 sc.render.image_settings.quality = 92
 ee = sc.eevee
@@ -304,6 +308,60 @@ def emblem(kind, x, top):
         for a in range(3):
             ang = a * 2 * math.pi / 3
             parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "post", M_GOLD, (x + 0.3 * math.cos(ang), 0.3 * math.sin(ang), z + 0.55), (0.025, 0.025, 0.47), vertices=12))
+    elif kind == "crown":
+        parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "band", M_GOLD, (x, 0, z + 0.17), (0.34, 0.34, 0.12), vertices=48))
+        parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "cushion", M_PLATE, (x, 0, z + 0.2), (0.3, 0.3, 0.12), vertices=40))
+        for a in range(8):
+            ang = a * math.pi / 4
+            px_, py_ = x + 0.32 * math.cos(ang), 0.32 * math.sin(ang)
+            parts.append(prim(bpy.ops.mesh.primitive_cone_add, "pt", M_GOLD, (px_, py_, z + 0.4), (1, 1, 1), vertices=16, radius1=0.07, radius2=0.0, depth=0.22))
+            parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "pearl", M_LIGHT if a % 2 else M_GOLD, (px_, py_, z + 0.53), (0.045,) * 3, segments=16, ring_count=8))
+    elif kind == "harp":
+        bm = bmesh.new(); vs = [bm.verts.new(v) for v in ((-0.3, 0, 0.0), (0.3, 0, 0.0), (0.38, 0, 0.95), (-0.3, 0, 0.75))]
+        bm.faces.new(vs); me = bpy.data.meshes.new("harp"); bm.to_mesh(me); bm.free()
+        o = add(bpy.data.objects.new("harp", me), M_GOLD); o.location = (x, 0, z + 0.05)
+        w = o.modifiers.new("w", "WIREFRAME"); w.thickness = 0.07
+        parts.append(o)
+        for k in range(5):
+            xx = -0.2 + k * 0.1; top_ = 0.78 + (xx + 0.3) * 0.25
+            parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "str", M_LIGHT, (x + xx, 0, z + 0.05 + top_ / 2), (0.008, 0.008, top_ / 2), vertices=8))
+    elif kind == "temple":
+        parts.append(box("base", 1.05, 0.7, 0.1, (x, 0, z + 0.05), M_STONE, bevel=0.02))
+        for dx in (-0.4, -0.13, 0.13, 0.4):
+            parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "col", M_GOLD, (x + dx, -0.22, z + 0.36), (0.055, 0.055, 0.26), vertices=20))
+        parts.append(box("cella", 0.8, 0.36, 0.5, (x, 0.08, z + 0.35), M_STONE, bevel=0.02))
+        parts.append(box("lintel", 1.05, 0.7, 0.08, (x, 0, z + 0.66), M_GOLD, bevel=0.015))
+        parts.append(prim(bpy.ops.mesh.primitive_cone_add, "roof", M_STONE, (x, 0, z + 0.82), (0.75, 0.5, 1), (0, 0, math.pi / 4), vertices=4, radius1=1.0, depth=0.26))
+    elif kind == "sword":
+        parts.append(box("blade", 0.1, 0.03, 1.0, (x, 0, z + 0.78), M_STONE, bevel=0.01))
+        parts.append(prim(bpy.ops.mesh.primitive_cone_add, "tip", M_STONE, (x, 0, z + 1.36), (1, 0.3, 1), vertices=4, radius1=0.07, depth=0.16))
+        parts.append(box("guard", 0.5, 0.08, 0.07, (x, 0, z + 0.26), M_GOLD, bevel=0.02))
+        parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "grip", M_PLINTH, (x, 0, z + 0.13), (0.04, 0.04, 0.1), vertices=16))
+        parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "pommel", M_GOLD, (x, 0, z + 0.03), (0.065,) * 3, segments=20, ring_count=10))
+    elif kind == "wings":
+        for sgn in (-1, 1):
+            parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "wing", M_GOLD, (x + sgn * 0.3, 0, z + 0.55), (0.34, 0.05, 0.16),
+                              (0, sgn * math.radians(-50), 0), segments=32, ring_count=16))
+            parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "wing2", M_GOLD, (x + sgn * 0.24, 0.04, z + 0.36), (0.26, 0.04, 0.11),
+                              (0, sgn * math.radians(-30), 0), segments=32, ring_count=16))
+        parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "stand", M_GOLD, (x, 0, z + 0.06), (0.12, 0.12, 0.06), vertices=32))
+        parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "orb", M_LIGHT, (x, 0, z + 0.3), (0.09,) * 3, segments=24, ring_count=12))
+    elif kind == "statue":
+        parts.append(box("ped", 0.42, 0.42, 0.14, (x, 0, z + 0.07), M_STONE, bevel=0.02))
+        parts.append(prim(bpy.ops.mesh.primitive_cone_add, "robe", M_GOLD, (x, 0, z + 0.48), (1, 0.8, 1), vertices=40, radius1=0.2, radius2=0.1, depth=0.68))
+        parts.append(prim(bpy.ops.mesh.primitive_uv_sphere_add, "head", M_GOLD, (x, 0, z + 0.92), (0.1, 0.1, 0.12), segments=24, ring_count=12))
+        for sgn in (-1, 1):
+            parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "arm", M_GOLD, (x + sgn * 0.15, 0, z + 0.62), (0.035, 0.035, 0.19), (0, sgn * 0.25, 0), vertices=12))
+    elif kind == "bed":
+        parts.append(box("frame", 1.1, 0.5, 0.1, (x, 0, z + 0.25), M_PLATE, bevel=0.02))
+        parts.append(box("mattress", 1.0, 0.44, 0.08, (x, 0, z + 0.33), M_STONE, bevel=0.03))
+        parts.append(box("head", 0.08, 0.5, 0.36, (x - 0.53, 0, z + 0.36), M_PLATE, bevel=0.02))
+        for dx in (-0.5, 0.5):
+            for dy in (-0.21, 0.21):
+                parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "leg", M_PLATE, (x + dx, dy, z + 0.1), (0.03, 0.03, 0.1), vertices=12))
+    elif kind == "cube":
+        o = box("cube", 0.62, 0.62, 0.62, (x, 0, z + 0.36), M_GOLD, bevel=0.03); parts.append(o)
+        parts.append(prim(bpy.ops.mesh.primitive_torus_add, "halo", M_LIGHT, (x, 0, z + 0.95), (1, 1, 1), (0, 0, 0), major_radius=0.3, minor_radius=0.02))
     else:
         parts.append(prim(bpy.ops.mesh.primitive_cylinder_add, "medal", M_GOLD, (x, 0, z + 0.45), (0.38, 0.38, 0.05), (math.pi / 2, 0, 0), vertices=48))
     for o in parts:
@@ -327,11 +385,25 @@ for i, e in enumerate(ITEMS):
     box("plate", PW - 0.14, 0.05, 0.42, (x, FACE_Y - 0.03, pz), M_PLATE, bevel=0.02)
     text(e["name"], 0.27, (x, FACE_Y - 0.065, pz - 0.005), M_TXT_GOLD, extrude=0.006, maxw=PW - 0.36)
     nz = pz - 0.62
-    t = text(str(e["value"]), 0.78, (x, FACE_Y - 0.02, nz), M_TXT_NAVY, extrude=0.012, maxw=PW - 0.2)
-    NUMS.append((t, e["value"]))
-    text(UNIT, 0.2, (x, FACE_Y - 0.015, nz - 0.47), M_TXT_NAVY, extrude=0.006, maxw=PW - 0.3)
+    disp = e.get("display", str(e["value"]))
+    t = text(disp, 0.78, (x, FACE_Y - 0.02, nz), M_TXT_NAVY, extrude=0.012, maxw=PW - 0.2)
+    NUMS.append((t, e["value"], disp))
+    text(e.get("unit", UNIT), 0.2, (x, FACE_Y - 0.015, nz - 0.47), M_TXT_NAVY, extrude=0.006, maxw=PW - 0.3)
     text(e.get("sub", ""), 0.15, (x, FACE_Y - 0.015, nz - 0.74), M_TXT_NAVY2, extrude=0.004, maxw=PW - 0.24)
+    if e.get("sub2"):
+        text(e["sub2"], 0.12, (x, FACE_Y - 0.015, nz - 0.93), M_TXT_NAVY2, extrude=0.004, maxw=PW - 0.24)
     ROOTS.append(emblem(e.get("emblem", ""), x, h + 0.16))
+
+# ruler ticks up the hero's face (something to read while the camera climbs it)
+if D.get("ruler"):
+    xr, hr, step = PX[-1], PH[-1], D["ruler"]
+    k = 1
+    while step * k * K < hr - 2.7:
+        z = step * k * K
+        box("tick", 0.5, 0.04, 0.06, (xr - PW / 2 + 0.3, FACE_Y - 0.01, z), M_CAP, bevel=0.012)
+        text(D.get("ruler_fmt", "{}").format(step * k), 0.3, (xr - PW / 2 + 0.62, FACE_Y - 0.02, z), M_TXT_NAVY,
+             extrude=0.008, align="LEFT")
+        k += 1
 
 # crown light on the last pillar
 XL, HL = PX[-1], PH[-1]
@@ -387,10 +459,11 @@ MOTES = []
 M_MOTE = mat("mote", (1, 0.9, 0.7, 1), 0.5, 0.0, emit=srgb("#ffe0a0"), estr=3.0)
 M_MOTE.shadow_method = "NONE"   # Eevee: no specks of shadow on the pillars
 for k in range(70):
-    o = prim(bpy.ops.mesh.primitive_ico_sphere_add, "mote", M_MOTE, (0, 0, 0), (1, 1, 1), subdivisions=1, radius=rng.uniform(0.012, 0.03))
+    o = prim(bpy.ops.mesh.primitive_uv_sphere_add, "mote", M_MOTE, (0, 0, 0), (1, 1, 1), segments=16, ring_count=8, radius=rng.uniform(0.01, 0.022))
+    for pg in o.data.polygons: pg.use_smooth = True
     o.visible_shadow = False
-    MOTES.append((o, Vector((rng.uniform(-4, PX[-1] + 4), rng.uniform(-6.5, -1.4), rng.uniform(0.3, PH[-1] + 2))),
-                  Vector((rng.uniform(0.05, 0.25), rng.uniform(-0.05, 0.05), rng.uniform(-0.03, 0.08))), rng.uniform(0, 6.28)))
+    MOTES.append((o, Vector((rng.uniform(-4, PX[-1] + 4), rng.uniform(-4.2, -1.4), rng.uniform(0.3, PH[-1] + 2))),
+                  Vector((rng.uniform(0.05, 0.25), rng.uniform(-0.02, 0.02), rng.uniform(-0.03, 0.08))), rng.uniform(0, 6.28)))
 
 # ---- camera path ------------------------------------------------------------------------------------------------
 cam = bpy.data.objects.new("cam", bpy.data.cameras.new("cam")); sc.collection.objects.link(cam); sc.camera = cam
@@ -402,7 +475,7 @@ cam.data.dof.use_dof = False
 def label_z(i): return max(PH[i], HMIN_LABEL) - 1.05
 
 
-def pose_track(i, dist=5.4, yaw=22.0):
+def pose_track(i, dist=D.get("cam_dist", 5.4), yaw=22.0):
     """Camera pose looking at pillar i's label from front-left (pos, target)."""
     zl = label_z(i); y = math.radians(yaw)
     tgt = Vector((PX[i] + 0.55, FACE_Y, zl + 0.35))
@@ -410,21 +483,34 @@ def pose_track(i, dist=5.4, yaw=22.0):
     return pos, tgt
 
 
-T0, DT = 0.6, 1.0   # focus time of pillar 0 and spacing between focus times
+DT = D.get("dt", 1.0)        # spacing between pillar focus times
+T0 = 0.6 * DT                 # focus time of pillar 0
+DWELL = D.get("dwell", 0.0)   # 0..0.8: the glide slows to (1-DWELL) of its mean speed at each label
 keys = []  # (t, pos, tgt)
 p, tg = pose_track(0); keys.append((0.0, p - Vector((SPACING * 0.62, 0, 0)), tg - Vector((SPACING * 0.62, 0, 0))))
 for i in range(N - 1):
     p, tg = pose_track(i); keys.append((T0 + DT * i, p, tg))
 tn = T0 + DT * (N - 2)          # focus on the second-tallest
 xl = PX[-1]
+# finale: pull back to see the row, swoop to the hero's lower shaft, climb its ruler, find the top, face the label
+F_WIDE, F_CLIMB, F_TOP, F_LABEL = tn + 1.8, tn + 3.2, tn + 4.9, tn + 6.2
+DUR = D["duration"] if isinstance(D.get("duration"), (int, float)) else round(F_LABEL + D.get("end_hold", 3.3), 2)
+NF = int(round(DUR * FPS)); sc.frame_start, sc.frame_end = 1, NF
+zc = max(0.3 * HL, 3.0)
 keys += [
-    (tn + 1.7, Vector((xl - 12.0, FACE_Y - 21.0, 8.5)), Vector((xl - 7.0, FACE_Y, 8.0))),            # pull back: the whole row
-    (tn + 3.4, Vector((xl - 2.5, FACE_Y - 5.6, 1.5)), Vector((xl + 0.2, FACE_Y, 4.2))),              # down to the last base
-    (tn + 5.0, Vector((xl - 2.8, FACE_Y - 6.3, 3.2)), Vector((xl + 0.1, FACE_Y, HL * 0.66))),        # tilt up the shaft
-    (tn + 6.5, Vector((xl - 2.7, FACE_Y - 6.6, HL - 4.6)), Vector((xl + 0.05, FACE_Y, HL + 0.4))),   # find the top
-    (tn + 7.9, Vector((xl - 2.0, FACE_Y - 6.0, HL - 1.5)), Vector((xl + 0.05, FACE_Y, HL - 0.6))),   # face the label
-    (DUR + 0.3, Vector((xl - 1.0, FACE_Y - 5.5, HL - 1.05)), Vector((xl, FACE_Y, HL - 0.55))),       # slow push
+    (F_WIDE, Vector((xl - 12.0, FACE_Y - 21.0 * SC, 8.5 * SC)), Vector((xl - 7.0, FACE_Y, 8.0 * SC))),   # pull back: the whole row
+    (F_CLIMB, Vector((xl - 2.8, FACE_Y - 6.4, zc)), Vector((xl + 0.1, FACE_Y, zc + 1.6))),               # low on the hero shaft, ruler in view
+    (F_TOP, Vector((xl - 2.7, FACE_Y - 6.6, HL - 4.6)), Vector((xl + 0.05, FACE_Y, HL + 0.4))),         # find the top
+    (F_LABEL, Vector((xl - 2.0, FACE_Y - 6.0, HL - 1.5)), Vector((xl + 0.05, FACE_Y, HL - 0.6))),       # face the label
+    (DUR + 0.3, Vector((xl - 1.0, FACE_Y - 5.5, HL - 1.05)), Vector((xl, FACE_Y, HL - 0.55))),          # slow push
 ]
+
+
+def warp(t):
+    """Slow the glide near each label (same path, same arrival times)."""
+    if DWELL <= 0 or t <= T0 or t >= tn: return t
+    u = (t - T0) / DT; k = math.floor(u); fr = u - k
+    return T0 + DT * (k + fr - DWELL * math.sin(2 * math.pi * fr) / (2 * math.pi))
 
 
 def hermite(keys, t, idx):
@@ -441,7 +527,8 @@ def hermite(keys, t, idx):
 
 
 def cam_at(t):
-    pos, tgt = hermite(keys, t, 1), hermite(keys, t, 2)
+    tw = warp(t)
+    pos, tgt = hermite(keys, tw, 1), hermite(keys, tw, 2)
     return pos, tgt
 
 
@@ -460,7 +547,7 @@ for f in range(1, NF + 2):
     for k, r in enumerate(ROOTS):
         r.rotation_euler = (0, 0, 0.35 * math.sin(t * 0.55 + k) + (t * 0.25 if ITEMS[k].get("emblem") in ("globe", "star", "hourglass") else 0))
         r.keyframe_insert("rotation_euler", frame=f)
-    kf = max(0.0, min(1.0, (t - (tn + 4.6)) / 2.4))
+    kf = max(0.0, min(1.0, (t - (F_TOP - 1.0)) / 2.2))
     crown.data.energy = 30 + 2400 * kf * kf * (3 - 2 * kf)
     crown.data.keyframe_insert("energy", frame=f)
     halo.scale = (1 + 0.6 * kf,) * 3; halo.keyframe_insert("scale", frame=f)
@@ -474,27 +561,27 @@ def ease(x): x = max(0.0, min(1.0, x)); return 1 - (1 - x) ** 3
 
 
 def count_window(i):
-    if i == N - 1: return tn + 4.2, tn + 7.4
+    if i == N - 1: return F_TOP - 0.6, F_LABEL - 0.1
     tf = T0 + DT * i
-    return (-0.25, 0.45) if i == 0 else (tf - 0.9, tf - 0.15)
+    return (-0.25, 0.45) if i == 0 else (tf - 0.75 * DT, tf - 0.2 * DT)
 
 
 def set_numbers(t):
-    for i, (o, v) in enumerate(NUMS):
+    for i, (o, v, disp) in enumerate(NUMS):
         a, b = count_window(i)
-        cur = int(round(v * ease((t - a) / (b - a)))) if t < b else v
-        o.data.body = "???" if t < a and i == N - 1 else str(cur)   # the hero is a tease until its count, never a stray "0"
+        cur = str(int(v * ease((t - a) / (b - a)))) if t < b else disp
+        o.data.body = "???" if t < a and i == N - 1 else cur   # the hero is a tease until its count, never a stray "0"
 
 
 # ---- render -----------------------------------------------------------------------------------------------------
 os.makedirs(OUT, exist_ok=True)
 f0 = int(opt["--from"] or 1); f1 = int(opt["--to"] or NF); st = int(opt["--step"])
 t_start = time.time()
-for f in range(f0, f1 + 1, st):
+for f in ([int(x) for x in opt["--frames"].split(",")] if opt["--frames"] else range(f0, f1 + 1, st)):
     sc.frame_set(f); set_numbers((f - 1) / FPS)
     sc.render.filepath = os.path.join(OUT, f"f_{f:04d}.jpg")
     bpy.ops.render.render(write_still=True)
     print(f"PILLARS frame {f}/{f1} {time.time() - t_start:.1f}s", flush=True)
 json.dump({"frames": NF, "fps": FPS, "duration": DUR, "render_s": round(time.time() - t_start, 1),
-           "finale": {"wide": tn + 1.7, "base": tn + 3.4, "top_found": tn + 6.5, "label": tn + 7.9}},
+           "finale": {"wide": F_WIDE, "climb": F_CLIMB, "top_found": F_TOP, "label": F_LABEL}},
           open(os.path.join(OUT, "render_info.json"), "w"), indent=1)

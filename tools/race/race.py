@@ -790,7 +790,7 @@ class Race:
         sc = self.scale[f]; Y = self.Y[f]; V = self.V[f]; vis *= self.chart_a[f]; pk = self.proj_k[f]
         # gridlines that cross-fade between nice steps
         gf = font("nunito", L.get("tick_size", 18), 800)
-        steps = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000]
+        steps = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000]   # race006: census sizes up to 76,500
         ideal = sc / 4.0; j = max(0, min(len(steps) - 2, int(np.searchsorted(steps, ideal)) - 1)); lo, hi = steps[j], steps[j + 1]
         u = smooth(ramp(math.log10(max(ideal, 1e-6)), math.log10(lo), math.log10(hi))); lines = {}
         for step, w in ((lo, 1 - u), (hi, u)):

@@ -1,0 +1,76 @@
+{
+  "id": "pillars_p002_reigns",
+  "note": "Years each king reigned (David's line), as recorded in the WEB. Pillar height is proportional to years reigned. Sorted ascending at build time.",
+  "kicker": "THE BIBLE, LIVED",
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "duration": "auto",
+  "dt": 1.6,
+  "dwell": 0.5,
+  "end_hold": 3.3,
+  "hook": "55 YEARS",
+  "title": "Who Reigned the Longest?",
+  "subline": "Kings of David's line, years reigned (WEB)",
+  "unit": "YEARS",
+  "ruler": 10,
+  "ruler_fmt": "{} YRS",
+  "end_caption": "LONGEST REIGN IN ISRAEL OR JUDAH",
+  "end_caption2": "HE DID GREAT EVIL, YET HE REPENTED · 2 CHR 33",
+  "items": [
+    {
+      "name": "REHOBOAM",
+      "value": 17,
+      "sub": "1 KINGS 14:21",
+      "emblem": "crown"
+    },
+    {
+      "name": "JEHOSHAPHAT",
+      "value": 25,
+      "sub": "1 KINGS 22:42",
+      "emblem": "sword"
+    },
+    {
+      "name": "HEZEKIAH",
+      "value": 29,
+      "sub": "2 KINGS 18:2",
+      "emblem": "star"
+    },
+    {
+      "name": "JOSIAH",
+      "value": 31,
+      "sub": "2 KINGS 22:1",
+      "emblem": "scroll"
+    },
+    {
+      "name": "DAVID",
+      "value": 40,
+      "sub": "1 KINGS 2:11",
+      "emblem": "harp"
+    },
+    {
+      "name": "SOLOMON",
+      "value": 40,
+      "sub": "1 KINGS 11:42",
+      "emblem": "temple"
+    },
+    {
+      "name": "ASA",
+      "value": 41,
+      "sub": "1 KINGS 15:10",
+      "emblem": "crown"
+    },
+    {
+      "name": "UZZIAH",
+      "value": 52,
+      "sub": "2 CHRONICLES 26:3",
+      "emblem": "crown"
+    },
+    {
+      "name": "MANASSEH",
+      "value": 55,
+      "sub": "2 KINGS 21:1",
+      "emblem": "crown"
+    }
+  ]
+}
