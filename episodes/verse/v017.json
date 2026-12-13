@@ -1,0 +1,34 @@
+{
+ "episode": "verse-v017",
+ "working_title": "Elijah Thought He Was the Only One Left. God Said 7,000",
+ "status": "v1 built 2026-12-13 as a $0 re-cut of v012's clips (r1-r8) plus v013's company of prophets and Elisha (t2, t3, t5); new angle: 1 Kings 19:10/14/18 (7,000). Not approved, not scheduled.",
+ "format": "story Short (Verse in Context frame), $0 re-cut; number + twist hook (owner analytics 2026-12-13)",
+ "reference_pill": "1 Kings 19",
+ "hook_title": {"lines": ["The only one left?", "God said 7,000"]},
+ "beats": [
+  {"id": "h1", "scene": "hook", "kind": "commentary", "text": "Elijah told God he was the only one left. God said seven thousand."},
+  {"id": "h2", "scene": "brother", "kind": "commentary", "text": "Right after fire fell on Mount Carmel, Queen Jezebel swore to kill him. He ran for his life, and asked to die.",
+   "source_note": "1 Kings 18:38 (the fire), 19:2 (Jezebel's oath), 19:3 ('ran for his life'), 19:4 (he asked to die)."},
+  {"id": "h3", "scene": "keeper", "kind": "commentary", "text": "An angel fed him, and he walked forty days to God's mountain.",
+   "source_note": "1 Kings 19:5-8 ('forty days and forty nights to Horeb, God's Mountain')."},
+  {"id": "h4", "scene": "king", "kind": "scripture", "text": "There he said it, twice: [[1KI 19:10|I, even I only, am left]].",
+   "source_note": "The same words in 19:10 and 19:14.",
+   "cards": [{"ref": "1KI 19:10", "text": "I, even I only, am left", "display_text": "…I, even I only, am left …"}]},
+  {"id": "h5", "scene": "king", "kind": "scripture", "text": "But he'd already heard of [[1KI 18:13|one hundred men of the LORD’s prophets]], hidden in caves.",
+   "source_note": "Obadiah tells Elijah himself, 1 Kings 18:13 (also 18:4).",
+   "cards": [{"ref": "1KI 18:13", "text": "one hundred men of the LORD’s prophets", "display_text": "…one hundred men of the LORD’s prophets …"}]},
+  {"id": "h6", "scene": "verse", "kind": "scripture", "text": "And God said, [[1KI 19:18|Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal]].",
+   "cards": [{"ref": "1KI 19:18", "main": true, "text": "Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal", "display_text": "Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal …"}]},
+  {"id": "h7", "scene": "point", "kind": "commentary", "text": "Then he gave Elijah a successor: Elisha. Feeling like the only one? Elijah wasn't.",
+   "source_note": "1 Kings 19:16 ('anoint Elisha ... to be prophet in your place'), 19:19-21."},
+  {"id": "h8", "scene": "send", "kind": "commentary", "text": "Follow for more verses in context."}
+ ],
+ "publish": {
+  "youtube_title": "Elijah Thought He Was Alone. God Said 7,000 #shorts",
+  "alt_titles": ["\"I Alone Am Left\" vs. God's 7,000 | 1 Kings 19 #shorts"],
+  "youtube_description": "After the fire on Mount Carmel, Jezebel swore to kill Elijah. He ran, asked to die, was fed by an angel, and walked forty days to Horeb (1 Kings 19:1-8). There he told God twice, \"I, even I only, am left\" (19:10, 19:14), though Obadiah had told him about one hundred of the LORD's prophets hidden in caves (18:4, 18:13). God's answer: \"Yet I reserved seven thousand in Israel, all the knees of which have not bowed to Baal\" (19:18), and Elisha to carry on his work (19:16, 19:19-21).\n\nRead the context: 1 Kings 18:1-19:21. Paul quotes this answer in Romans 11:2-5.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; if you feel alone or hopeless, please talk with a pastor, priest, counselor or someone you trust, and in a crisis call or text your local emergency or crisis line.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Elijah #1Kings19 #VerseInContext #Christian",
+  "hashtags": ["#Bible", "#Elijah", "#1Kings19", "#VerseInContext", "#Christian"],
+  "tiktok_caption": "Elijah said \"I, even I only, am left.\" God said 7,000. 1 Kings 19 in context. #Bible #Elijah #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ },
+ "sensitivity_note": "Elijah asking to die is mentioned in one clause (as v012 did); the description adds a crisis line. The company-of-prophets clips (t3, t5) come from the Elisha story (2 Kings 6) and stand in for 'prophets' in general under the 18:13 line; no caption claims they are Obadiah's hundred. Elisha (t2) is shown as the older prophet of v013; 1 Kings 19:19 first finds him plowing."
+}
