@@ -38,3 +38,6 @@ Credits: 20 used on research. 10 are reserved for this week's two thumbnails, wh
 - Each research call after that is decided one call at a time, and its cost is stated first.
 
 Until Jan 6 the plan is 10 credits for this week's thumbnails, plus 5 for the Dec 20 long-form and 5 for the Dec 27 long-form if those happen. That leaves at least 20 credits in reserve.
+
+## 2026-12-13: "N Signs" long-form research (0 credits)
+Balance checked before and after: **0 credits** (renewable bucket empty until Jan 6, 2027). No vidIQ tools were used; the research ran on free sources (RSS, flat listings, autocomplete, vidIQ's public stats pages). See `docs/research/signs-longform-2026-12-13.md`.
