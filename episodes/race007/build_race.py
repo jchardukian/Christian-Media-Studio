@@ -142,7 +142,7 @@ def build(kind):
         cfg.update({"w": 1080, "h": 1920, "top_n": 12, "min_scale": 5, "leader_hold": 0.3, "hero_follow_highlights": True,
             "layout": {"top": 1030, "pitch": 42, "bar_h": 31, "bar_x": 92, "bar_max": 660, "rank_x": 50, "avatar_scale": 1.4,
                        "name_size": 23, "value_size": 24, "tick_size": 16, "rank_size": 24, "tick_labels_dominant": True},
-            "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [540, 288], "kicker_size": 24, "lines": ["Is Seven the Bible’s Top Number?"],
+            "header": {"kicker": "THE BIBLE, LIVED", "kicker_xy": [540, 288], "kicker_size": 24, "lines": ["Where Does Seven Finish?"],
                        "title_xy": [540, 348], "size": 50},
             "hero": {"x": 292, "y": 590, "size": 320, "ribbon_xy": [292, 762], "ribbon_size": 22,
                      "name_xy": [500, 560], "name_size": 82, "name_maxw": 540, "sub_xy": [504, 606], "sub_size": 21,
