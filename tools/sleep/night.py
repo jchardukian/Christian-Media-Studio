@@ -270,7 +270,7 @@ class Night:
         if self._cache_t is None or abs(t - self._cache_t) >= 0.5:
             self._cache_t = t; self.P = self.palette(t); self.st = self.statics(self.P)
         P, S = self.P, self.st
-        img = np.empty((H, W, 3), np.float32)
+        img = np.zeros((H, W, 3), np.float32)   # zeros, not empty: reused memory can hold NaN bit patterns
         ys = self.sky_rows; sky = img[:ys]; sky[:] = S["sky"]
         # stars (turning sky, twinkle); hidden behind the ridges by the compositing below
         ang = self.s_ang + t * (2 * np.pi / 86400)
