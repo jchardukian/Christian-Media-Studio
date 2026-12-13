@@ -8,11 +8,11 @@ even the stars, ripples or clouds moved). Reports the longest still run, every r
 1 s window of the first 10 s has motion, and the per-second motion share. Fades to/from black count as motion only if
 pixels actually change; the final black tail after the fade is reported separately (not a violation: the video is over).
 Also flags one-frame glitches (a frame unlike both of its neighbours).
-usage: audit_motion.py VIDEO OUT.json"""
+usage: audit_motion.py VIDEO OUT.json [W H FPS]   (opt-in, teaser Short 2026-12-13: 270 480 30 for a vertical 30 fps video)"""
 import json, subprocess, sys
 import numpy as np
 video, out = sys.argv[1], sys.argv[2]
-w, h, fps = 480, 270, 24
+w, h, fps = (int(x) for x in sys.argv[3:6]) if len(sys.argv) > 5 else (480, 270, 24)
 p = subprocess.Popen(["ffmpeg", "-v", "error", "-i", video, "-vf", f"scale={w}:{h}:flags=area,format=gray", "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
 prev = None; prev2 = None; frac = []; mad = []; lum = []; glitch = []; ring = []; win = []
 while True:

@@ -255,7 +255,15 @@ def emblem(kind, name, d, accent):
     yy, xx = np.mgrid[0:D, 0:D]
     bg = _jewel_ground(D, accent, xx, yy)
     dr = ImageDraw.Draw(bg)
-    if kind in ("heart", "cross", "anchor"):
+    if kind.startswith("numeral:"):   # race007: a polished-gold numeral ("numeral:7", "numeral:40") on the jewel ground
+        glow = radial(D, (255, 225, 160, 255), 90, 1.8); bg.alpha_composite(glow)
+        txt = kind.split(":", 1)[1]; m = Image.new("L", (D, D), 0)
+        fo = ImageFont.truetype(str(FONTS / "Fraunces[SOFT,WONK,opsz,wght].ttf"), int(D * (0.56 if len(txt) == 1 else 0.44)))
+        try: fo.set_variation_by_axes([144, 900, 0, 0])
+        except Exception: pass
+        ImageDraw.Draw(m).text((D / 2, D * 0.515), txt, font=fo, fill=255, anchor="mm")
+        _gold_fill(bg, m.filter(ImageFilter.GaussianBlur(K * 0.6)), D, K)
+    elif kind in ("heart", "cross", "anchor"):
         # soft light behind the symbol
         glow = radial(D, (255, 225, 160, 255), 90, 1.8); bg.alpha_composite(glow)
         m = Image.new("L", (D, D), 0); md = ImageDraw.Draw(m)
