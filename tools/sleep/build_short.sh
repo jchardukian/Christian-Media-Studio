@@ -2,7 +2,7 @@
 # Psalms-for-sleep teaser Short (9:16, 30 fps, $0, offline): narration -> words (+ gold key words) -> music -> mix at
 # -14 LUFS -> vertical night scene (night_short.py) -> caption/tag/end-card overlay (engine, verse Shorts' frame) -> mp4.
 # Run from the repo root:  tools/sleep/build_short.sh episodes/sleep/s001_short deliverables/review/videos/sleep_s001_short_v1.mp4
-#   SKIP_AUDIO=1 reuse narration/words/mix;  JOBS=n parallel picture chunks (default 4)
+#   SKIP_AUDIO=1 reuse narration/words/mix;  SKIP_NIGHT=1 reuse build/night.mp4;  JOBS=n parallel picture chunks (default 4)
 # Gold words: HL env (regex on lower-case words), default below. No sound effects (no chimes).
 set -e; EP=${1:?episode dir}; OUT=${2:?output mp4}; B=$EP/build; mkdir -p $B $(dirname $OUT); JOBS=${JOBS:-4}
 HL=${HL:-'^(shepherd|still|restores|comfort|goodness|forever|hour)$'}
@@ -27,6 +27,10 @@ python3 - "$B" "$HL" <<'PY'
 import json, re, sys
 B, hl = sys.argv[1], sys.argv[2]; W = json.load(open(f"{B}/words.json"))
 for w in W: w["hl"] = bool(re.search(hl, w["w"].lower().strip(".,!?:;'\"“”’‘")))
+# no caption blink: when a phrase ends on punctuation and the next starts within 0.6 s, the engine would leave the screen
+# empty for a frame or a few (a group shows from its first word - 0.05 s to its last word + 0.25 s); hold it until the next
+for w, n in zip(W, W[1:]):
+    if re.search(r"[.!?,;:]$", w["w"]) and 0 < n["s"] - w["e"] - 0.3 < 0.6: w["e"] = round(n["s"] - 0.3, 3)
 json.dump({"words": W}, open(f"{B}/extra.json", "w")); print("gold:", " ".join(w["w"] for w in W if w["hl"]))
 PY
 L=$(python3 -c "import json;print(json.load(open('$B/narration_timings.json'))['duration'])")
@@ -34,6 +38,7 @@ L=$(python3 -c "import json;print(json.load(open('$B/narration_timings.json'))['
 cat episodes/verse/ai/verse_common.js $EP/overlay.js > $B/_scenes.js
 node engine/render.js --scenes ../$B/_scenes.js --timings $B/narration_timings.json --extra $B/extra.json --w 1080 --h 1920 --alpha 1 \
   --workers $JOBS --out $B/overlay.mov > $B/overlay.log 2>&1
+if [ -n "$SKIP_NIGHT" ] && [ -f $B/night.mp4 ]; then echo "reusing $B/night.mp4"; else
 # picture: JOBS chunks in parallel, raw frames piped straight into x264 (no frame dumps on disk)
 N=$(python3 -c "print(int(round($L*30)))"); rm -f $B/chunks.txt
 for i in $(seq 0 $((JOBS-1))); do
@@ -44,6 +49,7 @@ for i in $(seq 0 $((JOBS-1))); do
 done
 wait
 ffmpeg -v error -y -f concat -safe 0 -i $B/chunks.txt -c copy $B/night.mp4 && rm -f $B/night_*.mp4 $B/chunks.txt
+fi
 ffmpeg -v error -y -i $B/night.mp4 -i $B/overlay.mov -i $B/mix.wav -filter_complex "[0:v][1:v]overlay=format=auto,format=yuv420p[v]" \
   -map "[v]" -map 2:a -c:v libx264 -preset slow -crf 17 -profile:v high -pix_fmt yuv420p -r 30 -c:a aac -b:a 192k -ar 48000 -t $L -movflags +faststart $OUT
 ls -la $OUT
