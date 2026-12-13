@@ -2,7 +2,7 @@
 """Dim sleep captions (ASS, burned in) + full .srt + chapter list for a Psalms-for-sleep video.
 
 Captions keep the channel's caption look (Nunito Black capitals, navy outline, no box, lower third) but are made for
-sleep: soft off-white at ~55% opacity, a thin translucent outline, one phrase at a time with slow fades, no word-by-word
+sleep: soft off-white at ~65% opacity, a thin translucent outline, one phrase at a time with slow fades, no word-by-word
 highlight, no gold key words, no pop-in scale. Phrases never cross a verse and break at punctuation (one line, at most
 ~40 characters, two lines only for a long unbroken run).
 Psalm titles: a small quiet label at each psalm start (top left; "PSALM" in Nunito Black, spaced, dim gold; the number in
@@ -11,7 +11,7 @@ usage: captions.py EPDIR   -> build/subs.ass, publish/sleep_s001.en.srt, build/c
 import json, pathlib, re, sys
 ep = pathlib.Path(sys.argv[1]); B = ep / "build"; PUB = ep / "publish"; PUB.mkdir(exist_ok=True)
 T = json.loads((B / "narration_timings.json").read_text()); W = json.loads((B / "words.json").read_text())
-END = T["duration"]; MAXC = 40
+END = T["duration"]; MAXC = 44
 
 # word index -> beat (verse) id, so phrases never run across a verse
 bounds = []; i = 0
@@ -20,22 +20,43 @@ for b in T["beats"]:
 assert i == len(W), (i, len(W))
 
 
+WEAK = {"a", "an", "the", "of", "to", "and", "in", "on", "for", "my", "your", "his", "her", "their", "our", "its", "with", "from",
+        "by", "at", "is", "be", "will", "shall", "who", "that", "as", "i", "me", "you", "he", "o", "all", "than", "not", "don't"}
+GOOD_START = {"and", "but", "for", "who", "that", "when", "like", "because", "with", "from", "in", "on", "to", "as", "until",
+              "where", "which", "or", "nor", "so", "than", "into", "before", "over", "under", "through"}
+key = lambda w: re.sub(r"[^a-z']", "", w.lower().replace("’", "'"))
+
+
 def phrases(ws):
-    out, cur = [], []
-    for k, w in enumerate(ws):
-        if cur:
-            txt = " ".join(x["w"] for x in cur)
-            ln = len(txt) + 1 + len(w["w"])
-            hard = re.search(r'[.!?]["”’]?$', cur[-1]["w"])
-            soft = re.search(r'[,;:—]["”’]?$', cur[-1]["w"]) and len(txt) >= 14
-            if hard or soft or ln > MAXC or w["s"] - cur[-1]["e"] > 0.5:
-                out.append(cur); cur = []
+    """Clauses at punctuation (or a pause > 0.5 s); a clause longer than MAXC is split into the fewest near-equal parts,
+    choosing word boundaries that never leave a weak word (of, the, my ...) at the end of a caption and prefer to start
+    the next one with a joining word (and, for, who ...)."""
+    clauses, cur = [], []
+    for w in ws:
+        if cur and (w["s"] - cur[-1]["e"] > 0.5): clauses.append(cur); cur = []
         cur.append(w)
-    if cur: out.append(cur)
-    # merge a dangling 1-2 word phrase into its neighbour when it fits
+        if re.search(r'[.!?,;:—]["”’]?$', w["w"]): clauses.append(cur); cur = []
+    if cur: clauses.append(cur)
+    out = []
+    for c in clauses:
+        txt = lambda xs: " ".join(x["w"] for x in xs)
+        if len(txt(c)) <= MAXC: out.append(c); continue
+        n = -(-len(txt(c)) // MAXC); best = None
+        def split(xs, k):   # best split of xs into k parts
+            if k == 1: return (0 if len(txt(xs)) <= MAXC + 2 else 99 + len(txt(xs)), [xs])
+            res = None
+            for i in range(1, len(xs)):
+                L = txt(xs[:i])
+                if len(L) > MAXC + 2: break
+                pen = abs(len(L) - len(txt(xs)) / k) * 0.15 + (12 if key(xs[i - 1]["w"]) in WEAK else 0) + (0 if key(xs[i]["w"]) in GOOD_START else 3)
+                sub = split(xs[i:], k - 1); sc = pen + sub[0]
+                if res is None or sc < res[0]: res = (sc, [xs[:i]] + sub[1])
+            return res or (999, [xs])
+        out += split(c, n)[1]
+    # merge short neighbours inside one sentence when the result still fits on one line
     m = []
     for p in out:
-        if m and len(" ".join(x["w"] for x in m[-1] + p)) <= MAXC + (8 if len(p) == 1 else 0) and (len(p) <= 2 or len(m[-1]) <= 2) and not re.search(r'[.!?]["”’]?$', m[-1][-1]["w"]):
+        if m and len(txt(m[-1] + p)) <= MAXC and not re.search(r'[.!?]["”’]?$', m[-1][-1]["w"]) and (len(p) <= 2 or len(m[-1]) <= 2):
             m[-1] = m[-1] + p
         else:
             m.append(p)
@@ -60,11 +81,11 @@ ass = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080"
        "[V4+ Styles]",
        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
        # soft off-white (#ECE5D5) at ~55% opacity, navy (#141A33) outline at ~45%: readable on the dark shore, never bright
-       "Style: Cap,Nunito Black,50,&H73D5E5EC,&H73D5E5EC,&H9A331A14,&HFF000000,0,0,0,0,100,100,1.5,0,1,3.2,0,2,220,220,86,1",
-       "Style: Lab,Nunito Black,24,&H904EC1F2,&H904EC1F2,&HB0331A14,&HFF000000,0,0,0,0,100,100,9,0,1,1.5,0,7,130,130,100,1",
-       "Style: Num,Fraunces,64,&H70E4F3FB,&H70E4F3FB,&HA0331A14,&HFF000000,0,0,0,0,100,100,1,0,1,2,0,7,130,130,128,1",
-       "Style: Title,Fraunces,92,&H50E4F3FB,&H50E4F3FB,&H90331A14,&HFF000000,0,0,0,0,100,100,1,0,1,2.5,0,8,100,100,300,1",
-       "Style: Sub,Nunito Black,26,&H704EC1F2,&H704EC1F2,&HB0331A14,&HFF000000,0,0,0,0,100,100,9,0,1,1.5,0,8,100,100,420,1", "",
+       "Style: Cap,Nunito Black,47,&H59D5E5EC,&H59D5E5EC,&H80331A14,&HFF000000,0,0,0,0,100,100,1.5,0,1,3.2,0,2,220,220,86,1",
+       "Style: Lab,Nunito Black,34,&H604EC1F2,&H604EC1F2,&H90331A14,&HFF000000,0,0,0,0,100,100,10,0,1,2,0,7,130,130,96,1",
+       "Style: Num,Fraunces,92,&H48E4F3FB,&H48E4F3FB,&H80331A14,&HFF000000,0,0,0,0,100,100,1,0,1,2.5,0,7,130,130,138,1",
+       "Style: Title,Fraunces,100,&H38E4F3FB,&H38E4F3FB,&H80331A14,&HFF000000,0,0,0,0,100,100,1,0,1,2.5,0,8,100,100,300,1",
+       "Style: Sub,Nunito Black,38,&H404EC1F2,&H404EC1F2,&H80331A14,&HFF000000,0,0,0,0,100,100,10,0,1,2,0,8,100,100,430,1", "",
        "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 for s, e, t in ev:
     ass.append(f"Dialogue: 0,{ts_ass(s)},{ts_ass(e)},Cap,,0,0,0,,{{\\fad(280,420)}}{esc(t.upper())}")

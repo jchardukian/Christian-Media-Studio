@@ -33,13 +33,13 @@ LOOKS = {
                     near="#14182a", mist="#6c6886", mist_a=0.30, water="#2a2c4a", window=1.0, flies=0.9, moon="#f3dfc0", cloud="#5a5072",
                     rim=0.55),
     "night":   dict(top="#0b1022", mid="#152048", hor="#2b3a6a", low="#3a4a78", stars=0.85, milky=0.25, far="#1e2850", mid_r="#141b3a",
-                    near="#0a0e1e", mist="#3c4c7e", mist_a=0.22, water="#121a38", window=1.0, flies=0.55, moon="#f6f0dc", cloud="#2e3860",
+                    near="#0a0e1e", mist="#3c4c7e", mist_a=0.22, water="#121a38", window=1.0, flies=0.6, moon="#f6f0dc", cloud="#36426e",
                     rim=0.7),
     "deep":    dict(top="#050818", mid="#0a1030", hor="#17214a", low="#1e2a56", stars=1.0, milky=0.55, far="#131b3c", mid_r="#0d132c",
-                    near="#06091a", mist="#28345e", mist_a=0.18, water="#0b1028", window=0.0, flies=0.12, moon="#eef0f4", cloud="#1c2448",
+                    near="#06091a", mist="#28345e", mist_a=0.18, water="#0b1028", window=0.0, flies=0.35, moon="#eef0f4", cloud="#28325e",
                     rim=0.6),
     "predawn": dict(top="#0b1232", mid="#1d2756", hor="#4a527e", low="#7a6a7c", stars=0.45, milky=0.1, far="#2a3160", mid_r="#1a2044",
-                    near="#0b1024", mist="#5a6490", mist_a=0.30, water="#1a2246", window=0.0, flies=0.0, moon="#f0eee8", cloud="#4a4e78",
+                    near="#0b1024", mist="#5a6490", mist_a=0.30, water="#1a2246", window=0.0, flies=0.15, moon="#f0eee8", cloud="#555a86",
                     rim=0.5),
 }
 NUM = ("stars", "milky", "mist_a", "window", "flies", "rim")
@@ -70,8 +70,10 @@ def ridge(w, seed, base, amp, beta=1.6, sx=1.0, damp=0.25):
 
 
 class Night:
-    def __init__(self, ep, W=1280, H=720, timeline=None):
-        self.W, self.H = W, H; s = H / 720; self.s = s
+    def __init__(self, ep, W=1280, H=720, timeline=None, pan=0):
+        """W x H is the canvas; with pan > 0 the output is (W - 2*pan) wide and the view drifts slowly sideways across
+        the canvas (sub-pixel, +-pan px over ~3.5 min): a calm camera drift so the whole picture is alive."""
+        self.W, self.H = W, H; s = H / 720; self.s = s; self.pan = pan; self.OW = W - 2 * pan
         if timeline is None:
             T = json.loads((pathlib.Path(ep) / "build/narration_timings.json").read_text())
         else:   # preview timeline: four equal looks over the given length
@@ -165,7 +167,8 @@ class Night:
         self.sky_tex = (0.94 + 0.12 * fft_noise(H, W, 1.8, 31, 1.0, 1.0))[..., None]
         mw = fft_noise(H, W, 1.2, 41, 1.0, 1.0); band = np.exp(-(((Y[:, None] - 0.62 * H) * 0.8 + (X[None, :] - 0.5 * W) * 0.55) / (0.12 * H)) ** 2)
         self.milky = (np.clip(mw - 0.35, 0, 1) * band * 0.22).astype(np.float32)[..., None] * hexc("#c8cfe8")
-        vy = (Y[:, None] / H - 0.48) / 0.75; vx = (X[None, :] / W - 0.5) / 0.85
+        OX = np.arange(W - 2 * pan, dtype=np.float32)
+        vy = (Y[:, None] / H - 0.48) / 0.75; vx = (OX[None, :] / (W - 2 * pan) - 0.5) / 0.85
         self.vig = np.clip(1 - 0.55 * (vx ** 2 + vy ** 2) ** 1.2, 0.45, 1).astype(np.float32)[..., None]
         self.Yn = (Y / H)[:, None]
         # ---- stars: positions in a sky that slowly turns about a pole above the frame (15 deg/hour, the real rate)
@@ -213,7 +216,10 @@ class Night:
         r_ = int(26 * s); yy, xx = np.mgrid[-r_:r_ + 1, -r_:r_ + 1]
         win = np.exp(-(xx ** 2 + yy ** 2) / (2 * (7 * s) ** 2)) * 0.30; win[(abs(xx) <= 2.2 * s) & (abs(yy) <= 2.6 * s)] = 1.0
         self.win = win.astype(np.float32); self.gold = hexc("#f2c14e") * 0.85; self.fly = hexc("#f6d27a")
-        self.dither = (np.random.default_rng(3).random((H, W, 1), np.float32) - 0.5)
+        self.dither = (np.random.default_rng(3).random((H, self.OW, 1), np.float32) - 0.5)
+        # paper/canvas texture, fixed to the screen like a painting's surface (fine grain + soft blotches, about +-3%)
+        paper = 0.6 * fft_noise(H, self.OW, 0.7, 131) + 0.4 * fft_noise(H, self.OW, 1.5, 141)
+        self.vig = (self.vig * (0.97 + 0.06 * paper[..., None])).astype(np.float32)
         self._cache_t = None
 
     # ---------------------------------------------------------------- palette over time
@@ -246,13 +252,14 @@ class Night:
         back = back_c * self.tex[r0:wl] * self.shade_back[r0:wl] + self.rim_back[r0:wl, :, None] * P["moon"] * 0.06 * P["rim"]
         far = P["far"] * self.tex[r0:wl] * self.shade_far[r0:wl] + self.rim_far[r0:wl, :, None] * P["moon"] * 0.035 * P["rim"]
         mb, mf = self.m_back[r0:wl, :, None], self.m_far[r0:wl, :, None]
-        C1 = back * mb * (1 - mf) + far * mf; A1 = 1 - (1 - mb) * (1 - mf)          # back + far hills, premultiplied
+        far = far * 0.86                                                         # nearer hills darker than the range
+        C1 = back * mb; A1 = mb; C1f = far * mf; A1f = mf                        # premultiplied; the mist goes between
         r2 = self.r_mid; mm = self.m_mid[r2:wl, :, None]
         C2 = (P["mid_r"] * self.tex[r2:wl] * self.shade_mid[r2:wl] + self.rim_mid[r2:wl, :, None] * P["moon"] * 0.03 * P["rim"]) * mm
         r3 = self.r_fg; mg = self.m_fg[r3:, :, None]
         C3 = P["near"] * (0.9 + 0.1 * self.tex[r3:]) * mg
         f32 = lambda x: np.ascontiguousarray(x, np.float32)
-        return dict(sky=f32(sky), C1=f32(C1), A1=f32(1 - A1), C2=f32(C2), A2=f32(1 - mm), C3=f32(C3), A3=f32(1 - mg))
+        return dict(sky=f32(sky), C1=f32(C1), A1=f32(1 - A1), C1f=f32(C1f), A1f=f32(1 - A1f), C2=f32(C2), A2=f32(1 - mm), C3=f32(C3), A3=f32(1 - mg))
 
     def halo_at(self, mx, my):
         """Full-frame moon halo (rows above the water line), cached: the moon moves ~0.2 px/s."""
@@ -292,7 +299,7 @@ class Night:
         sl = img[iy - g: iy + g + 1, ix - g: ix + g + 1]
         sl[:] = sl * (1 - cov[..., None]) + cov[..., None] * (self.m_body[..., None] * P["moon"] * 0.95)
         # clouds: two decks drifting at different speeds, lit near the moon
-        for tex, y_0, spd, amax, thr in ((self.cl1, 0.03, 2.2, 0.55, 0.52), (self.cl2, 0.22, 3.6, 0.45, 0.55)):
+        for tex, y_0, spd, amax, thr in ((self.cl1, 0.03, 3.4, 0.55, 0.50), (self.cl2, 0.22, 5.5, 0.5, 0.53)):
             h = tex.shape[0]; off = t * spd * s; i0 = int(off) % (2 * W); fr = off - int(off)
             cols = (np.arange(W) + i0) % (2 * W); c = tex[:, cols] * (1 - fr) + tex[:, (cols + 1) % (2 * W)] * fr
             a = smooth((c - thr) / 0.25) * amax * self.cl_env[h]
@@ -304,6 +311,7 @@ class Night:
         h = self.mist1.shape[0]; yy = self.mist1_y; off = t * 1.6 * s; i0 = int(off) % (2 * W)
         a = (self.mist1[:, (np.arange(W) + i0) % (2 * W)] * self.mist_env1 * (P["mist_a"] * 1.6))[..., None]
         reg = img[yy:yy + h]; reg *= (1 - a); reg += a * P["mist"]
+        reg = img[r0:wl]; reg *= S["A1f"]; reg += S["C1f"]
         r2 = self.r_mid; reg = img[r2:wl]; reg *= S["A2"]; reg += S["C2"]
         # cottage window: warm gold with a slow candle flicker; it goes out as the night deepens
         hx, hy = self.cottage; wv = float(P["window"])
@@ -341,8 +349,11 @@ class Night:
                 xi, yi = int(x), int(y)
                 if 8 <= xi < W - 9 and 8 <= yi < H - 9:
                     img[yi - 8: yi + 9, xi - 8: xi + 9] += (self.ff_spr * a)[..., None] * self.fly
-        # vignette, fade in from black (first 2.5 s) and out at the end, dither, 8 bit
-        f = min(1.0, t / 2.5) * min(1.0, max(0.0, (self.L - t) / 18.0))
+        # slow camera drift across the canvas (sub-pixel), then vignette + paper, fade in/out, dither, 8 bit
+        if self.pan:
+            x = self.pan * (1 + 0.95 * math.sin(2 * math.pi * t / 210.0)); x0 = int(x); fr = np.float32(x - x0); OW = self.OW
+            img = img[:, x0:x0 + OW] * (1 - fr) + img[:, x0 + 1:x0 + 1 + OW] * fr
+        f = min(1.0, t / 0.6) * min(1.0, max(0.0, (self.L - t) / 18.0))
         img *= self.vig * (255 * f); img += self.dither
         np.clip(img, 0, 255, out=img)
         return img.astype(np.uint8)
@@ -352,9 +363,10 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("episode")
     ap.add_argument("--still", nargs=2); ap.add_argument("--range", nargs=2, type=float); ap.add_argument("--raw", action="store_true")
     ap.add_argument("--preview", type=float, help="no timings yet: preview timeline of this length (s)")
+    ap.add_argument("--pan", type=int, default=0, help="canvas margin for the slow camera drift (output is w-2*pan wide)")
     ap.add_argument("--w", type=int, default=1280); ap.add_argument("--h", type=int, default=720)
     a = ap.parse_args()
-    N = Night(a.episode, a.w, a.h, a.preview)
+    N = Night(a.episode, a.w, a.h, a.preview, a.pan)
     if a.still:
         Image.fromarray(N.frame(float(a.still[0]))).save(a.still[1]); return
     t0, t1 = a.range; out = sys.stdout.buffer

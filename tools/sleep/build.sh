@@ -32,7 +32,7 @@ render_chunk() {  # i
   set -o pipefail; i=$1; F0=$((i*2880)); F1=$(( (i+1)*2880 < N ? (i+1)*2880 : N )); C=$B/chunks/c$(printf %03d $i).mp4
   [ -f $C.done ] && return 0
   T0=$(python3 -c "print($F0/24)"); T1=$(python3 -c "print($F1/24)")
-  nice python3 tools/sleep/night.py $EP --range $T0 $T1 --raw | nice ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 1280x720 -r 24 -i - \
+  nice python3 tools/sleep/night.py $EP --range $T0 $T1 --raw --w 1304 --pan 12 | nice ffmpeg -v error -y -f rawvideo -pix_fmt rgb24 -s 1280x720 -r 24 -i - \
     -vf "scale=1920:1080:flags=lanczos,setpts=PTS+$T0/TB,ass=$B/subs.ass:fontsdir=$FONTS,setpts=PTS-STARTPTS" \
     -c:v libx264 -preset faster -crf 18 -x264-params aq-mode=3 -pix_fmt yuv420p -threads 1 -g 240 $C && touch $C.done
 }
