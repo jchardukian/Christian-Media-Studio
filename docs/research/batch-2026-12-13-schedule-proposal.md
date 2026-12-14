@@ -50,7 +50,7 @@ Revised with pictures (★); earlier reviewed versions recoverable from git at 1
 
 | Master | sha256 |
 |---|---|
-| ★ pillars_p000_v2.mp4 | 156ded2e5af5bcb70ea6d6f59528858a8e053b4907f492a539b864d97cc6607d |
+| ★ pillars_p000_v2.mp4 | e0c3749255c3d258a8ef2f122382ad257282fb9c4a82627e0a62b60f1f399154 |
 | ★ pillars_p001_sizes.mp4 | c51f7b5171e84fb5d482b94399fd7b961432a0fed151498e16e9b50b0f2de5a7 |
 | ★ pillars_p002_reigns.mp4 | df771a04987dcb1c5464b7ffff71ca2152a88f9a3fd9cbdba8ce1b154de5f888 |
 | race006_short_v1.mp4 | 1e28194adc102d974d8e03f2539e5c83d83931220699c7897bc941be655cbe74 |
