@@ -61,3 +61,12 @@ Revised with pictures (★); earlier reviewed versions recoverable from git at 1
 | sleep_s001_short_v1.mp4 (held) | f1d0a8622eda1b6f78380a91e66a3c5d8e0b1e729b0e388f4e384a99103f87cc |
 
 Resumed p001 render: 554/554 frames rendered, encoded video has 553 frames (same as the earlier reviewed p001), no duplicate timestamps, 0 decode errors, no freezes; audio is the music bed added after encoding, so no splice in audio.
+
+## Long-form titles now carry a number (owner rule 2026-12-14)
+Owner: "The long videos from now on should have a number in them." Retitled in Buffer (titles only; schedule, files, descriptions unchanged):
+| Post | Date (CT) | Old title | New title |
+|---|---|---|---|
+| ep003 `6b16d106d4e0b52ed9974833` | Fri Dec 18 4 PM | What the Bible Says About Unanswered Prayer | 3 Things to Do When God Doesn't Answer Your Prayer |
+| ep004 `6b1711debd1ba5eea6f3b49f` | Sat Dec 26 6:30 PM | What the Bible Says When You Keep Failing at the Same Thing | 3 Things to Try When You Keep Failing at the Same Thing |
+| ep005 `6b1773888f7a00e624ea6f03` | Sun Jan 3 4 PM | Is Doubt a Sin? What the Bible Actually Says | Is Doubt a Sin? 3 People in the Bible Who Doubted |
+Each matches a section in the video (3 things to try; Thomas, the father in Mark 9, John the Baptist). No new paid long-forms planned. Live ep002 ("What Jesus Said About Worrying About Tomorrow") can be renamed in Studio by the owner, e.g. "3 Things Jesus Said About Worrying About Tomorrow".
