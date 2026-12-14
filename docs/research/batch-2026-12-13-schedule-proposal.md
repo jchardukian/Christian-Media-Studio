@@ -44,3 +44,20 @@ Psalm 23 companion: post 1–2 days after the sleep video goes live, Related vid
 - Server rental: not done (the session could not connect to a rented server); $0 spent there.
 - Images: 16 at $0.08 = **$1.28**, inside the $1.50 approval. Ledger in each `episodes/pillars/*/sources.md`. Separate from earlier lab costs.
 - Revised masters replace the same filenames (`pillars_p000_v2.mp4`, `pillars_p001_sizes.mp4`, `pillars_p002_reigns.mp4`); the earlier reviewed versions are in git history at 1c0a68d. No further paid variants.
+
+## Release manifest (final masters, sha256) — 2026-12-14
+Revised with pictures (★); earlier reviewed versions recoverable from git at 1c0a68d.
+
+| Master | sha256 |
+|---|---|
+| ★ pillars_p000_v2.mp4 | 156ded2e5af5bcb70ea6d6f59528858a8e053b4907f492a539b864d97cc6607d |
+| ★ pillars_p001_sizes.mp4 | c51f7b5171e84fb5d482b94399fd7b961432a0fed151498e16e9b50b0f2de5a7 |
+| ★ pillars_p002_reigns.mp4 | df771a04987dcb1c5464b7ffff71ca2152a88f9a3fd9cbdba8ce1b154de5f888 |
+| race006_short_v1.mp4 | 1e28194adc102d974d8e03f2539e5c83d83931220699c7897bc941be655cbe74 |
+| race007_short_v1.mp4 | 53a66235e9d3e691c3638b90e0599e61b5f9cd71553f3c9003a64640a5a43384 |
+| verse_v016_v1.mp4 | 3b5c2256d0d3d53ecec876601dd788777617f2e6004865ab737ae16e335ce58f |
+| verse_v017_v1.mp4 | bfc41d59cf4c887119a47aad95a69bbf60f7f2a064b6925007f7e02fb9dbf95d |
+| verse_v018_v1.mp4 | bd365975adab6136fb8496f5544f2b71b83cf5a072f3cf2fa1f14a02ef32e511 |
+| sleep_s001_short_v1.mp4 (held) | f1d0a8622eda1b6f78380a91e66a3c5d8e0b1e729b0e388f4e384a99103f87cc |
+
+Resumed p001 render: 554/554 frames rendered, encoded video has 553 frames (same as the earlier reviewed p001), no duplicate timestamps, 0 decode errors, no freezes; audio is the music bed added after encoding, so no splice in audio.
