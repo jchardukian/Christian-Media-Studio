@@ -97,4 +97,4 @@ The owner asked for "subscribe to see the next race". The YouTube race posts now
 | race006 | 6b1f59925764005428b63512 | Dec 27, 3 PM | race006_short_yt_08f308c8.mp4 |
 | race007 | 6b1f59975764005428b63520 | Jan 3, 12 PM | race007_short_yt_789a8fe4.mp4 |
 
-race005 `_yt` was also built but is not scheduled. It still has 6 chimes, so fix it to 2–3 before it is used.
+race005 `_yt` (YouTube) and `race005_short_v2` (TikTok) are built with 3 chimes; not scheduled yet.
