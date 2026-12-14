@@ -1,6 +1,20 @@
 # 8-Short batch + Psalm 23 companion: release package and proposed slots (2026-12-13)
 
-Status: **awaiting owner approval. Nothing scheduled.** All $0. Use only these masters.
+Status: **owner approved 2026-12-14 ("Yes"). 6 of 8 scheduled; p001 and p002 follow once their slowed re-renders pass QC.** All $0.
+
+## Scheduled in Buffer (2026-12-14, CT)
+| Short | YouTube | TikTok |
+|---|---|---|
+| p000 lifespans (slowed, 25.1 s) | Tue Dec 15 12 PM `6b1f58b44e5641fbccfcb1e0` | Tue Dec 15 **2 PM** `6b1f598cbee0e9daae1a091b` (12 PM TikTok slot already taken) |
+| v017 Elijah | Fri Dec 18 12 PM `6b1f598e409ff95798a8f7bc` | Fri Dec 18 12 PM `6b1f5990cc218f1d97e1fd39` |
+| p001 sizes | Sat Dec 19 5:30 PM, pending slowed render | same |
+| race006 | Sun Dec 27 3 PM `6b1f59925764005428b63512` | Sun Dec 27 3 PM `6b1f5994bee0e9daae1a09a0` |
+| p002 reigns | Tue Dec 29 12 PM, pending slowed render | same |
+| race007 | Sun Jan 3 12 PM `6b1f59975764005428b63520` | Sun Jan 3 12 PM `6b1f599d4e5641fbccfcf2e7` |
+| v018 wise men | Wed Jan 6 12 PM `6b1f599f5f81751efe44711c` | Wed Jan 6 **2 PM** `6b1f59a1409ff95798a90003` (12 PM TikTok slot already taken) |
+| v016 40 days | Fri Jan 8 12 PM `6b1f59a3409ff95798a9006d` | Fri Jan 8 12 PM `6b1f59a55f81751efe4472ce` |
+
+All YouTube: Short, Education, public, not made for kids, AI label on, notify subscribers. All TikTok: AI label on. Titles/descriptions/captions exactly as in each publish pack. Files on R2 with hash-suffixed names (e.g. `pillars_p000_v2_e0c37492.mp4`). Pinned comments for race006/race007 (see their publish.md) go on by hand once live.
 
 | # | Short | Master (deliverables/review/videos/) | Length | YouTube title |
 |---|---|---|---|---|
