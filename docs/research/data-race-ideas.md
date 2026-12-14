@@ -96,3 +96,63 @@ Every Category A race can also run as a single book, a single testament, or a "w
 | 2 | B1: longest lives | Methuselah's 969 | A4: animals |
 | 3 | A3: places | Jerusalem vs Babylon | A16: instruments |
 | 4 | B3: the two censuses | Simeon's collapse | A11: body words |
+
+## Status and pipeline (weekly review, 2026-12-14)
+
+### Built and scheduled
+| Race | Topic (category) | YouTube | TikTok | Faces |
+|---|---|---|---|---|
+| race001 | People named most (A1) | **Posted** Sun Dec 13 | Posted Dec 13 | portraits |
+| race002 | Women named most (A2) | Wed Dec 16, 12 PM | Dec 16, 4 PM | portraits |
+| race003 | Faith vs hope vs love, NT (A14) | Sun Dec 20, 3 PM | Dec 20, 4 PM | emblems |
+| race004 | Christians by continent (C1) | Wed Dec 23, 12 PM | Dec 23, 1 PM | continent emblems |
+| race006 | Tribe sizes, census 1 vs 2 (B3) | Sun Dec 27, 3 PM | Dec 27, 3 PM | tribe banners |
+| race007 | 12 number words (A5) | Sun Jan 3, 12 PM | Jan 3, 12 PM | number emblems |
+| race005 | Peter vs Paul, NT names (A17 variant) | Sun Jan 10, 12 PM | Jan 10, 1 PM | portraits |
+
+**Gaps in the Sun/Wed rhythm:**
+- **Wed Dec 30** has no race. That day carries the ep006 long-form plus 2 Shorts on YouTube. It is better left as is than overloaded.
+- **Wed Jan 6** has no race; it carries v018 and ep005 s4.
+- **Wed Jan 13 onwards: nothing built.**
+
+The built stock covers 4 weeks today (to Jan 10). To stay ≥2 weeks ahead past Jan 10, race008 and race009 should be built this week or next.
+
+### Performance so far (one data point)
+race001 reached 1,351 YouTube views at 25 h. That is the fastest start on the channel, about 1.6× v007 David at a similar age.
+- Likes per 100 views: lowest of the YouTube Shorts (4.3–4.8).
+- Comments: most of any Short (4).
+- TikTok: 67 views at 5 h, average watch 9.1 s.
+- Viewed-vs-swiped and subscribers: not yet known (Studio).
+
+Details are in `docs/analytics.md`. Racing stays at 2 a week. Judge it again after race002–004 (Dec 16, 20, 23) have their 48 h numbers.
+
+### Recommended next builds ($0 unless marked)
+| Slot | Race | Why | Faces / images | Cost |
+|---|---|---|---|---|
+| Wed Jan 13 | **N1 Mountains named most** (Zion, Sinai, Carmel, Olives, Horeb, Moriah…) | A new kind of race (places, not people); a strong visual of each mountain | code-drawn mountain silhouettes, or reuse the continent-emblem style | $0 |
+| Sun Jan 17 | **A12 Prophets named most** | Elijah/Elisha is still the hottest live cluster (tracker: Elijah and Elisha movies gaining 85–88K views a day; "A Raven Brought Him Bread" 372K in 2 days) | Reuse Moses, Samuel, Elijah, Elisha, Isaiah, Jeremiah, Jonah, Balaam, Aaron. Missing: Nathan, Daniel, Ezekiel (+ maybe Hosea) | **$0.24–0.32, needs the owner's yes** |
+| Wed Jan 20 | **A15 Longest books, racing as they are read** | A pure data surprise; a different chart type from the people races | book-spine emblems drawn in code | $0 |
+| Sun Jan 24 | **A13 Kings named most** (David vs Solomon vs Hezekiah vs Ahab…) | Pairs with pillar p002 (reigns) | Reuse David, Solomon, Saul, Hezekiah. About 6–8 missing (Ahab, Jehoshaphat, Josiah, Rehoboam, Jeroboam, Asa, Joash, Uzziah) | $0.48–0.64, needs the owner's yes; or a crown-emblem version for $0 |
+
+Viewer-comment ideas: race001's 4 YouTube comments have not been read here (no watch-page access). The owner can paste them so that suggested races go to the top of this list.
+
+## New ideas added 2026-12-14 (kept separate from the original bank)
+Each idea is a lead to check. Recount everything before scripting, and make the hook true for the exact count shown.
+
+| # | Race | Hook idea (ours; verify) | Source / method note | Images |
+|---|---|---|---|---|
+| N1 | Mountains named most | "Which mountain does the Bible name most?" | WEB, whole-word "Mount X" / "Mountain of X" + bare names; Zion also means the city, so say how it is counted | code-drawn |
+| N2 | Rivers and seas named most (Jordan, Nile/"the River", Euphrates, Red Sea, Galilee) | "The Jordan vs the Nile" | "the River" often means the Euphrates; count only named mentions | code-drawn water emblems |
+| N3 | Angels named in the Bible: Michael vs Gabriel (vs "the angel of the LORD") | "Only two angels are named in the 66 books" (check: Raphael is only in Tobit, which isn't in the 66) | Fits the scan's angel demand (Jude 9, Daniel 10:13 Shorts at 330–360K this month) | 2 portraits ($0.16, owner's yes) or emblems |
+| N4 | Weapons named most: sword, spear, bow, sling, shield | "Sword wins by a mile" (check) | Ties to the "deadliest weapons in the Bible" trend (2.9M, growing 68K/day); count word families | code-drawn icons |
+| N5 | Who did the most recorded miracles: Moses, Elijah, Elisha, Jesus, Peter, Paul | "Elisha's miracles outnumber Elijah's" (often said; counts vary by method) | **Risky:** needs a published list and a declared method; show it as "by our count" | reuse portraits $0 |
+| N6 | Christmas words through the Gospels: star, manger, shepherds, angels, wise men | "Matthew and Luke tell different halves" | **Next Advent only**; scheduled too late for 2026 | emblems |
+| N7 | Sin vs grace vs mercy: OT vs NT | "Grace barely appears in the OT" (check in WEB) | Word families; the WEB OT often uses "favor", so say so | emblems |
+| N8 | Women who speak most (verses with a woman speaking) | — | **Hard to count reliably**; park unless a tagged dataset is found | portraits exist |
+| N9 | Bible translations per century (C4 made concrete) | "More English Bibles since 1950 than in the 400 years before" (verify) | Needs a cited list; define a "translation" | cover emblems |
+| N10 | Feasts and festivals named most (Passover, Tabernacles, Pentecost, Sabbath) | "Sabbath beats Passover" (check) | WEB whole word | code-drawn |
+| N11 | Birds named most: dove, raven, eagle, sparrow (A4 subset) | Raven/Elijah tie-in | WEB | code-drawn |
+| N12 | Gospel-by-Gospel: Jesus' "I am" sayings, or parables per Gospel | "Luke has the most parables" (check against a standard list) | Needs a published parable list | emblems |
+| N13 | "The third day" / "three days" across the Gospels and Acts | "How often does the Bible say 'the third day'?" | From scan #2 (a "number 3 in Jesus' story" Short at 1.48M in 12 days). Count the exact phrase in WEB; no symbolic claims | code-drawn |
+
+With these, the bank holds about 30 unbuilt ideas, about 15 weeks at 2 a week, above the 8-week minimum. Before production, each one needs a method note and a PASS from a recount script.

@@ -100,3 +100,60 @@ Reading:
 - The race reaches the widest, most casual audience: the most views and the most comments, but a lower like rate. The story Shorts move people more per view.
 - For monetization, views, watch time and subscribers count more than likes. So the race format stays.
 - Cheap fix, $0, for future races: end on a direct question viewers can answer in one word ("Who did you guess? Comment the name."). The question goes on screen for the last 2 s and in the pinned comment (race006/007 already have question pins). A one-line "like if you guessed right" is optional, and never begging.
+
+## Weekly review read, 2026-12-14 (Buffer metrics + public RSS; $0)
+Sources:
+- Buffer `list_posts` with metrics. YouTube rows were refreshed 2026-12-14 07:07 UTC and TikTok rows 03:15 UTC.
+- Our channel's public RSS feed, read 2026-12-14 19:25 UTC by `tools/channel_tracker.py`. It gives exact public view counts, more recent than Buffer's.
+- Earlier RSS snapshots (Dec 10 02:28, Dec 12 21:54 UTC) and the owner's Studio screenshots. Together these give views at fixed ages.
+
+Long-forms are judged at 7 days and Shorts at 48 h. Where no read was taken at exactly 48 h, the nearest reads before and after are shown, and the 48 h figure is marked "≈" or "est.".
+
+### YouTube
+| Post | Format | Posted (CT) | Length | Buffer views / likes / comments | RSS views (age) | Views ≈48 h |
+|---|---|---|---|---|---|---|
+| ep001 long-form "How to Forgive Someone Who Never Said Sorry" | story long-form | Sun Dec 6 4:01 PM | 10:06 | 2 / 1 / 0 | 2 (7.9 d) | 7 d: **~1** |
+| ep001 Short 1 "A Debt That Would Take 164,000 Years…" | episode Short (number hook) | Mon Dec 7 12:04 PM | 59 s | 810 / 57 / 2 | 810 (7.1 d) | est. 650–800 (owner ~515 at ~1.3 d; RSS 804 at 56 h) |
+| ep001 Short 2 "What Forgiveness Is NOT" | episode Short (list) | Wed Dec 9 12:08 PM | 44 s | 252 / 10 / 0 | 252 (5.0 d) | ≈250 (207 at 8 h; 253 at 76 h) |
+| v006 "'Be Still' Comes in a Psalm About War" | Verse in Context | Thu Dec 10 5:31 PM | 36 s | 151 / 27 / 0 | 151 (3.8 d) | ≈140 (140 at 46 h) |
+| ep001 Short 3 "What If They Never Apologize?" | episode Short (question) | Fri Dec 11 12:08 PM | 51 s | 390 / 24 / 2 | 389 (3.1 d) | ≈375 (360 at 28 h; 389 at 73 h) |
+| v007 "David's First Giant Was His Own Brother" | proven-topic story Short | Sat Dec 12 12:04 PM | 45 s | 849 / 71 / 0 | 872 (49 h) | **≈870** |
+| race001 "Who's Named Most in the Bible?" | data race | Sun Dec 13 12:04 PM | 55 s | 1,143 / 49 / 4 (at 13 h) | **1,351 (25 h)** | pending (due Dec 15 12 PM CT) |
+| ep002 long-form "What Jesus Said About Worrying About Tomorrow" | story long-form | Sun Dec 13 4:03 PM | 6:02 | 1 / 1 / 0 | 1 (21 h) | 7 d read due Dec 20 |
+| ep002 Short 1 "You Lose a Month a Year to Worry" | episode Short (number hook) | Mon Dec 14 12:10 PM | 37 s | 0 (2 min) | 44 (1.3 h) | pending (Dec 16) |
+
+### TikTok (Buffer, read 2026-12-14 03:15 UTC)
+| Post | Posted (CT) | Age at read | Views | Reach | Likes | Comments | Shares | Avg watch (of length) | Total watch |
+|---|---|---|---|---|---|---|---|---|---|
+| ep001 Short 1 (Debt) | Dec 7 7:03 PM | 6.3 d | 429 | 413 | 48 | 0 | 0 | 19.3 s of 59 s (32%) | 141.8 min |
+| ep001 Short 2 (Forgiveness NOT) | Dec 9 7:04 PM | 4.1 d | 74 | 70 | 5 | 0 | 1 | 5.9 s of 44 s (13%) | 7.8 min |
+| v006 Be Still | Dec 10 4:03 PM | 3.2 d | 57 | 54 | 0 | 0 | 0 | 3.9 s of 36 s (11%) | 3.8 min |
+| ep001 Short 3 (Never Apologize) | Dec 11 7:05 PM | 2.1 d (≈48 h) | 61 | 56 | 1 | 0 | 0 | 5.5 s of 51 s (11%) | 5.7 min |
+| v007 David | Dec 12 7:03 PM | 1.1 d | 64 | (not reported) | 3 | 0 | 0 | 8.1 s of 45 s (18%) | 9.1 min |
+| race001 | Dec 13 4:04 PM | 5.2 h | 67 | (not reported) | 0 | 0 | 0 | 9.1 s of 55 s (17%) | 10.3 min |
+| ep002 long-form | Dec 13 7:04 PM | 2.2 h | 31 | (not reported) | 0 | 0 | 0 | 4.1 s of 6:02 (1%) | 2.3 min |
+
+TikTok has 3 followers and 58 total likes (public profile, Dec 14). Apart from the Debt Short, every post stalls at about 55–75 views, which looks like TikTok's first test batch. The longest average watch times so far are the number-hook Short (19 s), the race (9 s) and David (8 s).
+
+### Race vs story Shorts at about the same age (YouTube)
+Following the PR #1 reviewer's framing. "n/a" means the number is not available from free sources and needs Studio.
+
+| Metric | race001 | v007 David | Debt (ep001 s1) | Never Apologize (s3) |
+|---|---|---|---|---|
+| Views at ~1 day | **1,351 (25 h)** | ~827 (30 h, owner) | ~450 (~1 d, owner) | 360 (28 h) |
+| Views at 48 h | pending | ≈870 | est. 650–800 | ≈375 |
+| Engaged views | n/a | n/a | n/a | n/a |
+| Viewed vs swiped (stayed %) | **n/a (need Studio)** | 44.8% | 53.3% | 33.4% |
+| Avg % viewed | n/a | n/a | n/a | n/a |
+| Likes per 100 views | 4.3 (Buffer) to 4.8 (owner's 55) | 8.4 | 7.0 | 6.2 |
+| Comments per 1,000 views | **3.5** (4) | 0 | 2.5 | 5.1 |
+| Subscribers per 1,000 views | n/a (race001 not yet in the subs screen) | ~10 (7) | ~10 (8) | ~16 (6) |
+
+Reading, with a sample of one race:
+- The race reached the most people fastest. It is the only Short that kept growing strongly on day 2 without a second push: +208 views between 13 h and 25 h.
+- Story Shorts win on likes per view.
+- Whether the race converts viewers to subscribers is still unknown. That is the deciding metric for monetization, so it needs the Studio subscriber screen.
+- Long-forms remain at ~0 organic views (ep001 has 2 views after 8 days). This is a discovery problem, not a retention one: nothing is feeding them impressions yet.
+
+### Budget triggers (spend-ledger rule, 2026-12-12)
+No Short is near 100K views (best: 1,351). No trigger is met, so the budget is unchanged.

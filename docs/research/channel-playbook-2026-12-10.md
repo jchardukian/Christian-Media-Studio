@@ -389,3 +389,57 @@ Screenshot: `img/owner-example-gym-stickfigure-2026-12-10.png`. It is an X post 
 3. **Visible series counters** ("Elijah, part 1 of 3") to drive follow-through.
 
 **Status:** idea logged; to test after the Elijah/Elisha set.
+
+---
+
+## Status update: weekly review 2026-12-14
+Tracker run: 2026-12-14 19:25 UTC, 29 channels, 623 rows appended to `data/research/channel_snapshots.jsonl`. The previous snapshot was 46 h earlier.
+
+### Recommendation status
+| # | Recommendation | Status | Evidence so far (ours) |
+|---|---|---|---|
+| 1 | Question titles on half of Shorts | **Testing** | race001 "Who's Named Most in the Bible?" (question) is our best start: 1,351 views at 25 h. "What If They Never Apologize?" (question) did worse than the statement-twist "David's First Giant Was His Own Brother". Mixed; n is too small. |
+| 2 | Verse reference in story-Short titles | **Not adopted yet** | References are in descriptions only. New evidence for it: "…The Staff Becomes a Serpent \| Exodus 4:2-4" reached 4.0M in 15 days. Proposed for the next unscheduled drafts (see the weekly review). |
+| 3 | Open on a face, 1–3 huge words | **Partly adopted** (v007+) | v007 stayed 44.8% vs Be Still 19.2% (text-card open). Consistent with the rule. |
+| 4 | Saturday long-form | **Testing** | ep004 goes out Sat Dec 26 at 6:30 PM, not 11 AM. Long-forms get ~0 views on any day so far, so the day can't be read yet. |
+| 5 | Tracker at every review | **Adopted** | Run today. It drove the race ideas in the angels/Elijah cluster. |
+| 6 | Shorts mix: ≥2 of 3 story/puzzle | **Adopted** | The queue to Jan 10 is mostly story, race and pillar Shorts. Older Verse-in-Context Shorts v001–v005 are still queued (Dec 17–29). Be Still (verse) is our weakest Short. |
+| 7 | Elijah/Elisha mini-series | **Adopted, scheduled** | v017 Dec 18, v012–v014 Dec 26–30 (parts 1–3). The cluster is still hot (below). |
+| 8 | Christmas-angle Short | **Adopted, scheduled** | a002 Rev 12 Dec 21, v011 wise men Dec 23, v015 shepherds Dec 25, v018 Jan 6. |
+| 9 | "Full story" long-forms | **Testing (variant)** | ep006 "3 Men in the Bible Who NEVER Died?" is a mystery long-form with a number title (Dec 30). ep001 and ep002 long-forms: 2 and 1 views. |
+| 10 | 75–90 s question Short | **Not tested** | |
+| 11 | Recurring visual identity | **Not tested** | Race and pillar Shorts already have a consistent look. |
+| 12 | Giants (canonical only) | **Owner decision pending** | Still the top live topic: Lumiverb "Why Did God Wipe Out the Giants?" is at 4.74M after 36 days and still gaining 88K a day. ep006 is already in "mystery" territory without non-canonical claims. |
+| 13 | Keep cadence, no added volume | **Adopted** | Every day Dec 14–Jan 10 has a post on both platforms. Jan 11–13 are empty so far. |
+| new | Data-race Shorts, 2 a week | **Adopted; early result positive** | race001 is the best start on the channel. Like rate is lower than story Shorts and comments are higher. |
+| new | Numbers in long-form titles | **Adopted** (owner rule 2026-12-14) | ep003–ep006 retitled. No results yet. |
+
+### New patterns this week (tracker; RSS view counts are exact at read time)
+- **Elijah and Elisha keeps compounding.** "A Raven Brought Him Bread" (Animated Bible Stories) reached 372K in 2 days. "Then the Fire of the Lord Fell | 1 Kings 18:37-38" reached 96K in under 2 days. The ELIJAH and ELISHA "movies" are still gaining 85–88K views a day at 14.4M and 6.4M. Our scheduled Elijah Shorts (v017, v012) are well placed.
+- **Scene name + verse reference titles** from a small channel: Animated Bible Stories' "Moses and the Burning Bush: The Staff Becomes a Serpent | Exodus 4:2-4" is at 4.0M in 15 days and is the fastest riser in the set (+369K a day). It is only 16 s long. This strengthens recommendation 2. It also shows that a very short, single-moment Short can break out.
+- **"If X, then why Y?" questions** still lead BELIEFCLIPS's new uploads:
+  - Noah's flood and Everest: 465K in 6 days.
+  - The Ark of the Covenant disappearing: 316K in 7 days.
+  - Pharaoh's hardened heart: 365K in 10 days.
+  - "If only 8 survived the flood, where did Goliath come from?": 304K in 16 days.
+- **Lumiverb "Why did…?" on side-details from the text:**
+  - Michael and the devil arguing over Moses' body (Jude 9): 333K in 11 days.
+  - "What stopped God's answer for 21 days?" (Daniel 10:13): 361K in 19 days.
+  - "Why Was a Dragon Waiting at Jesus' Birth?": 2.79M, still +85K a day in Advent.
+  - Angels and spiritual-realm details in canonical texts are a strong lane.
+- **Church-history human stories** (PastInSeconds, a general channel) rose fast this week:
+  - "The Priest Who Wrestled to Feed 2,000 Children": 227K in 6 days.
+  - "She didn't Marry Him—So He Became a Priest": 180K in 4 days.
+
+  Twist-on-a-real-person stories work outside Scripture too. This is a possible later lane for us; each one needs a solid source.
+- **Long-form: "(2026) The Movie" full biblical movies.** "THE THREE WISE MEN – The Movie (2026)" got 352K in 2 days (Unraveling the Scriptures, Saturday release again). This is seasonal and costly for us at clip prices; no change.
+- **Small new long-form channel:** God's Perspective (small, created 2026-11; 2,320 subscribers) posts about 7 devotional long-forms a week at ~3 AM CT. "5 Signs You're Already on the Narrow Road — And Why You Can Rest" got 193K in 4 days. This is evidence that **number-list devotional long-form titles** can win even from a tiny channel, which supports the owner's number-title rule.
+- **Cadence:** the highest-median Short channels stay at 1.4–5.6 Shorts a week (Lumiverb 1.4, BELIEFCLIPS 5.3, Animated Bible Stories 5.6). High-volume channels (Superbook 14.5 a week, Jesus Story Films 11.5 a week with a median of 7 views, Bible History 7.7 a week with a median of 51) again have the lowest medians. Volume doesn't buy views.
+- **Posting times** (CT) are scattered: Lumiverb 8 PM, BELIEFCLIPS 4–6 PM, Animated Bible Stories 4 PM / 9 PM. No time-of-day signal.
+- **Length:** breakouts this week run from 16 s (burning bush) to ~3 min (BELIEFCLIPS questions). Length isn't the lever; a single clear question or moment is.
+
+### Patterns to try (ours; ideas only, no copying)
+1. Put a verse reference in the title of the next unscheduled story Shorts (e.g. "… | 1 Kings 17:6").
+2. One 15–25 s "single moment" Short, built from clips we already own ($0 re-cut): one miracle beat, no setup.
+3. Canonical angel/spirit-realm details as Verse-in-Context-style questions, kept to the text: Jude 9 and Daniel 10:12–13 are explicit; the interpretation stays separate.
+4. Keep Elijah/Elisha in the mix into January; widow's oil and the raven/Cherith brook are canonical moments we haven't covered.
