@@ -72,7 +72,14 @@ Build: `ai/narrate.sh` (Kokoro bm_george, speed 1.0, TTS-only name fixes) → `t
   - choose the thumbnail frame at about 4:11 or 8:20 (custom thumbnails need phone verification);
   - add the end screen.
 
-## Spin-off Shorts (built 2026-12-14 at $0; NOT uploaded, NOT scheduled; awaiting the owner's review)
+## Spin-off Shorts (built 2026-12-14 at $0; owner approved and SCHEDULED 2026-12-14)
+
+| Short | YouTube | TikTok |
+|---|---|---|
+| 1 Enoch (`ep006_short1_v1_5bfc7ebb.mp4`) | Fri Jan 1 2027 12 PM CT `6b1fff9f19a737144a6415d3` | Fri Jan 1 12 PM CT `6b1fffa219a737144a6415f4` |
+| 2 Moses (`ep006_short2_v1_9427f290.mp4`) | Mon Jan 4 2027 12 PM CT `6b1fffa419a737144a641768` | Mon Jan 4 12 PM CT `6b1fffb44cf49780cd1223c2` |
+
+Owner, in Studio once each Short is live: set its Related video to the ep006 long-form (public from Dec 30) and pin its pinned comment.
 
 Both are $0 re-cuts:
 - Kokoro **bm_george** narration at 1.13 (the verse Shorts' pace);
