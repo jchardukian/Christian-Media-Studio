@@ -43,6 +43,8 @@
     const R = S.rand(seed * 7919), dots = [];
     for (let i = 0; i < 46; i++) dots.push({ x: R() * 1920, y: R() * 1080, r: 1.2 + R() * 3.2, v: 8 + R() * 22, ph: R() * 6, o: 0.15 + R() * 0.45, c: el('circle', { r: 2, fill: R() < 0.8 ? GOLD : CREAM }, root) });
     return u => {
+      // slow constant-speed drift of the whole panel (about 6-7 px/s): graphic screens never sit still (owner motion rule; freezedetect)
+      root.setAttribute('transform', `translate(${(Math.sin(u * 0.55 + seed) * 12).toFixed(2)},${(Math.cos(u * 0.55 + seed) * 9).toFixed(2)})`);
       glow.setAttribute('cx', 960 + Math.sin(u * 0.23 + seed) * 140); glow.setAttribute('cy', 520 + Math.cos(u * 0.19 + seed) * 50);
       for (const d of dots) {
         const y = ((d.y - u * d.v) % 1180 + 1180) % 1180 - 50, x = d.x + Math.sin(u * 0.6 + d.ph) * 18;
@@ -106,7 +108,10 @@
       const dim = el('rect', { x: -10, y: -10, width: 1940, height: 1100, fill: NAVY, opacity: 0 }, root);
       const card = S.scriptureCard(root, Object.assign({ text: ct.c.text, pretty: pretty(ct.c.ref), x: 960, y: 520, w: 1180, size: 54 }, pos));
       const dmax = pos.y ? 0.15 : 0.38;
-      return u => { card.update(u, D); dim.setAttribute('opacity', (dmax * Math.min(inv(0, 0.5, u), 1 - inv(D - 0.5, D, u))).toFixed(3)); };
+      // the Genesis 5:23-24 card sits ~8 s over a graphic (no footage under it): a slow push-in keeps the picture moving
+      const push = ct.c.ref === 'GEN 5:23-24';
+      return u => { card.update(u, D); if (push) { const k = inv(0, D, u), y0 = pos.y || 520; card.g.setAttribute('transform', card.g.getAttribute('transform').replace(/scale\(([\d.]+)\)/, (m, v) => `scale(${(+v * (1 + 0.10 * k)).toFixed(4)})`) + ` translate(0,${(-24 * k).toFixed(2)})`); }
+        dim.setAttribute('opacity', (dmax * Math.min(inv(0, 0.5, u), 1 - inv(D - 0.5, D, u))).toFixed(3)); };
     } });
   }
 
@@ -196,10 +201,12 @@
         for (const r of rows) {
           const on = phase === 2 ? (r.name !== 'Noah' || t >= r.tin) : t >= r.tin;
           const a = phase === 2 && r.name !== 'Noah' ? 1 : ease.out(inv(r.tin, r.tin + 0.45, t));
-          r.gg.setAttribute('opacity', on ? (a * (phase === 2 && t > s('b07', 2, -0.2) && r.name !== 'Enoch' ? 0.55 : 1)).toFixed(3) : 0);
+          // phase 1: while "Start in Genesis chapter five… from Adam to Noah" is said, the whole line shows faintly (no empty panel)
+          const ghost = phase === 1 ? 0.2 * ease.out(inv(t0 + 0.9 + rows.indexOf(r) * 0.22, t0 + 1.5 + rows.indexOf(r) * 0.22, t)) * (1 - inv(s('b04', 2, -0.6), s('b04', 2, 0.1), t)) : 0;
+          r.gg.setAttribute('opacity', on ? (a * (phase === 2 && t > s('b07', 2, -0.2) && r.name !== 'Enoch' ? 0.55 : 1)).toFixed(3) : ghost.toFixed(3));
           r.gg.setAttribute('transform', `translate(${((1 - a) * -40).toFixed(1)},0)`);
           if (r.st) land(r.st, 1300, r.y, t, r.tst);
-          if (r.took) { r.took.setAttribute('transform', `translate(1300,${r.y})`); r.took.setAttribute('opacity', (0.35 + 0.65 * ease.out(inv(tTook, tTook + 0.6, phase === 2 ? 1e9 : t)) * (0.85 + 0.15 * Math.sin(u * 4))).toFixed(3)); }
+          if (r.took) { r.took.setAttribute('transform', `translate(1300,${r.y})`); r.took.setAttribute('opacity', t < r.tin ? 0 : (0.35 + 0.65 * ease.out(inv(tTook, tTook + 0.6, phase === 2 ? 1e9 : t)) * (0.85 + 0.15 * Math.sin(u * 4))).toFixed(3)); }
         }
         if (count) count.setAttribute('opacity', vis(t, s('b07', 1, -0.2), 1e9));
         if (phase === 2) top.setAttribute('opacity', (1 - inv(s('b07', 3, -0.4), s('b07', 3, 0.1), t)).toFixed(3));
@@ -354,6 +361,10 @@
     const ttl = txt(root, { text: 'THE THIRD MAN?', x: 960, y: 150, size: 92, color: GOLD });
     const who = [['MELCHIZEDEK', 'priest-king of Salem', 'crown', 'HEBREWS 7:3'], ['MOSES', 'the lawgiver', 'Moses', 'DEUTERONOMY 34:6'], ['JOHN', 'the apostle', 'scroll', 'JOHN 21:23']];
     let after = s('b19', 1);
+    // empty slots with a "?" while "Now, the third man. Lists don't agree…" is said (no empty panel before the names)
+    const slots = who.map((w, i) => { const gg = g(root);
+      el('rect', { x: -200, y: -250, width: 400, height: 520, rx: 26, fill: 'rgba(251,243,228,0.03)', stroke: 'rgba(242,193,78,0.45)', 'stroke-width': 3, 'stroke-dasharray': '14 10' }, gg);
+      txt(gg, { text: '?', x: 0, y: 40, size: 200, color: 'rgba(242,193,78,0.55)' }); return gg; });
     const C = who.map(([n, sub, k, ref], i) => { const gg = g(root), x = 500 + i * 460;
       el('rect', { x: -200, y: -250, width: 400, height: 520, rx: 26, fill: 'rgba(251,243,228,0.07)', stroke: 'rgba(242,193,78,0.6)', 'stroke-width': 3 }, gg);
       if (k === 'Moses') portrait(gg, 'Moses', 230, true).setAttribute('transform', 'translate(0,-90)'); else icon(gg, k).setAttribute('transform', 'translate(0,-90)');
@@ -364,7 +375,9 @@
       return { gg, x, tt, r, q }; });
     const tr = s('b19', 2, -0.1);
     return u => { bg(u); const t = u + t0; show(ttl, t, s('b19', 0, -0.3), 1e9, 20);
-      C.forEach((c, i) => { const a = ease.out(inv(c.tt - 0.2, c.tt + 0.4, t)); c.gg.setAttribute('opacity', a.toFixed(3)); c.gg.setAttribute('transform', `translate(${c.x},${(600 + (1 - a) * 50).toFixed(1)})`);
+      C.forEach((c, i) => { const a = ease.out(inv(c.tt - 0.2, c.tt + 0.4, t));
+        const sa = ease.out(inv(s('b19', 0, 0.5) + i * 0.35, s('b19', 0, 1.1) + i * 0.35, t)) * (1 - a);
+        slots[i].setAttribute('opacity', sa.toFixed(3)); slots[i].setAttribute('transform', `translate(${c.x},600) scale(${(0.96 + 0.04 * Math.sin(u * 2 + i)).toFixed(4)})`); c.gg.setAttribute('opacity', a.toFixed(3)); c.gg.setAttribute('transform', `translate(${c.x},${(600 + (1 - a) * 50).toFixed(1)})`);
         c.r.setAttribute('opacity', inv(tr + i * 0.5, tr + i * 0.5 + 0.4, t).toFixed(3)); c.q.setAttribute('transform', `rotate(${(Math.sin(u * 1.5 + i) * 6).toFixed(2)},150,-200)`); }); };
   } });
   tag('THIRD MAN? 1 · MELCHIZEDEK', 300, 62, s('b20', 0, -0.2), s('b20', 0, 5.0), { size: 26 });

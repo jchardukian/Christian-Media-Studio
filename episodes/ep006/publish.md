@@ -68,4 +68,20 @@ Build: `ai/narrate.sh` (Kokoro bm_george, speed 1.0, TTS-only name fixes) → `t
 Both pass `tools/scripture.py`. Optional third from the outline (not drafted): "50 Men Searched 3 Days for Elijah" (2 Kings 2:16–18). Each would be a $0 re-cut (Kokoro narration, the same clips, pillars and code-drawn graphics) with at most 2 chimes.
 
 ## QC (v1, 2026-12-14)
-QC_PLACEHOLDER
+Full numbers are in `qc.json`.
+- **Master:** 11:05.2 (665.2 s), 1920×1080, 30 fps, 0 decode errors, 0 freezes over 1 s (freezedetect −60 dB), **−14.0 LUFS**, true peak **−1.4 dBTP**, LRA 1.5. SHA256 `ad65ff66194b…`.
+- **Review copy:** 720p, 90.5 MB, 0 decode errors, 0 freezes, −14.1 LUFS, −1.2 dBTP. SHA256 `43316daa889e…`.
+- **Motion:** the first 10 s are all clips. After that the longest near-still span is 4.7 s (6:18). Stills are Ken Burns by construction, and code-drawn panels drift slowly.
+- **Scripture gate:** passes (68 quotations; Shorts 8 and 6).
+- **Narration:** ASR 98.0% (1586/1618; the misses are mostly numerals; "Abram" is heard as "Abraham"). Word alignment 96.0% exact.
+- **Sound:** 2 chimes in total (Hebrews 11:5 and 2 Kings 2:11).
+- **Captions:** burned captions plus the .srt.
+- **Contact sheet:** `qc_contact.jpg` (viewed).
+- **Fixed in QC:**
+  - empty panels at 0:43 (Genesis list) and 5:03 (third man);
+  - 9 sub-3-second freezes on graphic panels;
+  - an 8 s still on the Genesis 5:23–24 card.
+- **Known minor issues:**
+  - the 2 Chronicles 21:12 card briefly covers the timeline labels (10:01–10:04);
+  - the 2 Kings 2:2 card covers Elisha's eyes in one close-up.
+- **Spend:** $0. No ledger line was added, because `docs/spend-ledger.md` lists paid spend only.

@@ -1,0 +1,87 @@
+{
+ "episode": "ep006",
+ "date": "2026-12-14",
+ "version": "v1",
+ "master": {
+  "file": "episodes/ep006/build/v1/ep006_longform_master.mp4 (git-ignored)",
+  "sha256": "ad65ff66194bd9cdc0979f25e2f45245b3c57a46c4678a5cd0a7b9d44a0ebf1a",
+  "duration_s": 665.2,
+  "video": "1920x1080 H.264 30 fps, CRF 18",
+  "audio": "AAC 192k 48 kHz",
+  "decode_errors": 0,
+  "freezes_over_1s": [],
+  "freezedetect": "n=-60dB:d=1",
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -1.4,
+  "lra": 1.5,
+  "motion_audit": {
+   "method": "mean absolute luma change between frames, 192x108 grey proxy, picture area above the caption band; still = below 0.15",
+   "first_10s_longest_still_s": 0.03,
+   "longest_still_after_10s_s": 4.73,
+   "longest_still_at_s": 378.07,
+   "note": "Every still picture is Ken Burns by construction (build_track.py asserts no still shot > 5 s); code-drawn panels drift slowly (about 6-7 px/s). 263 seconds have mean change < 0.3 (slow panels and slowed clips; the longest such run is 25 s); none is frozen."
+  }
+ },
+ "review_copy": {
+  "file": "deliverables/review/videos/ep006_longform.mp4",
+  "sha256": "43316daa889eb0b7143ad179be660d7dfefdc5917f72f2a1ce2b8f21f5d6b289",
+  "size_bytes": 90462231,
+  "video": "1280x720 H.264 ~950 kbps",
+  "duration_s": 665.216,
+  "decode_errors": 0,
+  "freezes_over_1s": [],
+  "loudness_lufs": -14.1,
+  "true_peak_dbtp": -1.2
+ },
+ "scripture_gate": {
+  "script.json": "OK: 68 quotations verified verbatim (WEB)",
+  "short1.json": "OK: 8",
+  "short2.json": "OK: 6",
+  "command": "python3 tools/scripture.py episodes/ep006/script.json"
+ },
+ "asr": {
+  "engine": "faster-whisper on build/narration.wav",
+  "words": 1618,
+  "matched": 1586,
+  "pct": 98.0,
+  "real_misses": [
+   "'Abram' heard 'Abraham' (x2; Kokoro says AY-bram, ASR bias)",
+   "'translated' heard 'protected' (full pass; spot check of that sentence was 100%)",
+   "'end' heard 'and'",
+   "'raise' heard 'rays'"
+  ],
+  "other_differences": "numerals written as digits (five/5, nine hundred thirty/930, ...)",
+  "name_fixes": "Melchizedek, Methuselah, Lamech, Mahalalel, Jehoram via --phon; LORD's via --say"
+ },
+ "alignment": {
+  "tool": "tools/align_words.py",
+  "exact_matches": "1553/1618 (96.0%)"
+ },
+ "chimes": {
+  "count": 2,
+  "at_s": [
+   141.6,
+   245.14
+  ],
+  "cards": [
+   "HEB 11:5",
+   "2KI 2:11"
+  ]
+ },
+ "captions": {
+  "burned": "395 Short-style word captions (karaoke, gold keywords); words hidden while a scripture card shows them",
+  "srt": "publish/ep006_longform.en.srt (238 cues)"
+ },
+ "contact_sheet": "episodes/ep006/qc_contact.jpg (every 6 s, viewed)",
+ "fixes_after_review": [
+  "Genesis 5 list: the empty panel at 0:43-0:51 now shows the whole line faintly while 'from Adam to Noah' is said",
+  "'The third man?' panel: three '?' slots fill the empty 5 s before the names",
+  "All code-drawn panels drift slowly: 9 freezedetect hits (up to 2.8 s, e.g. the letter timeline and the end card) are now 0",
+  "Genesis 5:23-24 card (8 s over a graphic) pushes in slowly: the longest still went from 8.0 s to 4.7 s"
+ ],
+ "known_minor": [
+  "The 2 Chronicles 21:12 card covers the timeline labels for about 3 s (10:01-10:04)",
+  "The 2 Kings 2:2 card covers Elisha's eyes in a close-up for a few seconds"
+ ],
+ "spend_usd": 0
+}
