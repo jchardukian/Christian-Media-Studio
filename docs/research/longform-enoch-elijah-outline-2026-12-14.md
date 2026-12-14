@@ -2,12 +2,11 @@
 
 Status: **outline only, $0 spent. Nothing produced or scheduled.** The owner asked for it ("Go ahead with the Enoch and Elijah outline"). It is idea #1 in `number-title-longforms-2026-12-14.md`.
 
-## Title (has a number, careful wording)
-- **Main: "2 Men the Bible Says Were Taken by God" (38 chars)**
-- Option B: "The Bible Names Only 2 Men Who Never Died" (41)
-- Option C: "Only 2 People in the Bible Never Died. Who Were They?" (52)
-
-The competitor hits use "3 Men Who NEVER DIED". We say **2** and explain why. The main title uses the Bible's own words: "God took him" (Gen 5:24) and "taken from you" (2 Kgs 2:10). It is accurate even for viewers who think Enoch and Elijah died later.
+## Title (revised 2026-12-14 after research: `never-died-titles-2026-12-14.md`)
+- **Main: "3 Men in the Bible Who NEVER Died? The Third Doesn't Hold Up" (59 chars)**
+- Option B: "The 3 Men in the Bible Who NEVER Died (Enoch, Elijah and…)"
+- Dropped: "2 Men the Bible Says Were Taken by God". "2 men" titles typically get 1.5× their channel's views, against 5.4× for "3 men", and "taken by God" wording gets almost no views.
+- In section 4, lead with Melchizedek, the third man most winning titles name.
 
 ## Length and format
 - **About 9 minutes** (ChatGPT advised a range of 3–13 minutes).
