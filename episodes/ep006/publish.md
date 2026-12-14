@@ -62,6 +62,16 @@ Build: `ai/narrate.sh` (Kokoro bm_george, speed 1.0, TTS-only name fixes) → `t
 - **Until then (auto/Studio frame):** about **4:11** (the separation graphic: Elijah and Elisha with the fire between them) or **8:20** (the scorecard with "TWO MEN, NOT THREE"). Avoid frames with a scripture card.
 - End screen: the last 8 s (from about 10:56) is the end card; its lower half is left empty for YouTube end-screen elements (subscribe + one video).
 
+## Scheduled (owner approved 2026-12-14: "Approved. Schedule whenever you think is best")
+- **YouTube long-form:** Wed Dec 30 2026, 4:00 PM CT. Buffer `6b1ff65c689c97c3d54eaa26`. Regular video, Education, public, not made for kids, AI label Yes, notify subscribers on.
+  - File: the 1080p master `ep006_longform_ad65ff66.mp4` on R2, sha256 `ad65ff66…` (the same as qc.json).
+- **TikTok:** not posted. At 11:05 it is over TikTok's usual 10-minute upload limit; the spin-off Shorts cover TikTok.
+- **Owner, in Studio once it's live:**
+  - upload `publish/ep006_longform.en.srt`;
+  - pin the pinned comment;
+  - choose the thumbnail frame at about 4:11 or 8:20 (custom thumbnails need phone verification);
+  - add the end screen.
+
 ## Spin-off Shorts (drafts, not built)
 1. `short1.json`: **"Every Name in Genesis 5 Ends With 'Then He Died.' Except One"** (about 35 s; Enoch, from section 2).
 2. `short2.json`: **"Moses Never Died? The Bible Says He Did"** (about 40 s; the third-man check, from section 4).
