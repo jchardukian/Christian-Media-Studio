@@ -76,3 +76,10 @@ Takeaways: the long-form still has 0 views after 7 days. The number-hook Short (
 | What Forgiveness Is NOT | 0 | 252 | — |
 
 Read: the two number/twist hooks bring the most subscribers; "Never Apologize" converts best per view despite a weaker swipe rate, so emotional "what do I do" topics may convert viewers who stay. "Forgiveness Is NOT" (list, no hook) brought none. Keep testing hook-first openings on emotional topics.
+
+## Dashboard snapshot (owner screenshot 2026-12-14 ~6:40 PM local, `docs/analytics-screens/yt-dashboard-2026-12-14.png`)
+- 25 subscribers; last 28 days: 2.2K views, 11.3 watch hours.
+- "Who's Named Most in the Bible? #shorts" (race Short): **853 views, 39 likes, 4 comments in its first 6 h 36 min** — the fastest start on the channel so far (the 164,000-year Short took ~3 days to reach 810).
+- "David's First Giant Was His Own Brother": 827 views, 69 likes at 1 d 6 h.
+- ep002 long-form "What Jesus Said About Worrying About Tomorrow": 0 views at 2 h 37 min.
+Read: the data-race format is the strongest early performer; keep Sun/Wed races and prioritise race-style ideas.
