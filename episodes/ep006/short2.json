@@ -1,0 +1,52 @@
+{
+ "episode": "ep006-short2",
+ "status": "DRAFT script only (2026-12-14), $0: not narrated, not built, not scheduled. From ep006 section 4 (the third-man check).",
+ "working_title": "Moses Never Died? The Bible Says He Did",
+ "target_length": "about 40 s",
+ "visual_plan": "first 10 s moving: Moses clips x2/x6 (v010, the same look); then x5, x7 and the Moses pillar (p000, 120); ep006's claim -> verse -> verdict card re-laid for 9:16. At most 2 chimes (open + DEU 34:5 card).",
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Some say Moses never died. Here's why people think so, and what the Bible actually says."
+  },
+  {
+   "id": "h2",
+   "scene": "claim",
+   "kind": "scripture",
+   "text": "No one knows where he was buried: [[DEU 34:6|no man knows where his tomb is to this day]].",
+   "cards": [
+    {
+     "ref": "DEU 34:6",
+     "text": "no man knows where his tomb is to this day"
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": "claim",
+   "kind": "scripture",
+   "text": "And centuries later, on a mountain with Jesus, [[MAT 17:3|Moses and Elijah appeared to them talking with him]]."
+  },
+  {
+   "id": "h4",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "But the same chapter of Deuteronomy says it plainly: [[DEU 34:5|So Moses the servant of the LORD died there in the land of Moab]]. And, [[DEU 34:7|Moses was one hundred twenty years old when he died.]]",
+   "cards": [
+    {
+     "ref": "DEU 34:5",
+     "text": "So Moses the servant of the LORD died there in the land of Moab",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "The mystery is his grave, not his death. So who did the Bible say was taken without dying? Full video on the channel."
+  }
+ ]
+}

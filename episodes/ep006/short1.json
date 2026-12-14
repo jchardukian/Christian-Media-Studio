@@ -1,0 +1,52 @@
+{
+ "episode": "ep006-short1",
+ "status": "DRAFT script only (2026-12-14), $0: not narrated, not built, not scheduled. From ep006 section 2 (Enoch).",
+ "working_title": "Every Name in Genesis 5 Ends With 'Then He Died.' Except One",
+ "target_length": "about 35 s",
+ "visual_plan": "first 10 s moving: the p000 pillar glide (Enoch 365) and ep006's Genesis 5 list with the stamps (code-drawn, 9:16 re-layout); Enoch portrait dissolve; end on Methuselah's pillar. At most 2 chimes (open + GEN 5:24 card).",
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Every life in Genesis five ends with the same three words. Except one."
+  },
+  {
+   "id": "h2",
+   "scene": "list",
+   "kind": "scripture",
+   "text": "Adam, nine hundred thirty years, [[GEN 5:5|then he died]]. Seth, [[GEN 5:8|then he died]]. Jared, [[GEN 5:20|then he died]]."
+  },
+  {
+   "id": "h3",
+   "scene": "enoch",
+   "kind": "scripture",
+   "text": "Then Enoch. [[GEN 5:24|Enoch walked with God, and he was not found, for God took him.]]",
+   "cards": [
+    {
+     "ref": "GEN 5:24",
+     "text": "Enoch walked with God, and he was not found, for God took him.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "enoch",
+   "kind": "scripture",
+   "text": "Hebrews says he [[HEB 11:5|was taken away, so that he wouldn’t see death]].",
+   "cards": [
+    {
+     "ref": "HEB 11:5",
+     "text": "was taken away, so that he wouldn’t see death"
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "send",
+   "kind": "scripture",
+   "text": "Even his son Methuselah, the longest life in the Bible: [[GEN 5:27|nine hundred sixty-nine years, then he died]]. Enoch is remembered for how he walked. Full video on the channel."
+  }
+ ]
+}

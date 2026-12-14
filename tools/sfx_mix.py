@@ -202,6 +202,38 @@ def ep003_events(T):
     return ev
 
 
+def wind(d=6.0):
+    # whirlwind: band-passed noise swelling and fading, with a slow swirl in its centre frequency
+    n = int(d * SR); t = np.arange(n) / SR; x = rng.standard_normal(n)
+    lo, hi = bp(x, 150, 600), bp(x, 600, 2400)
+    k = np.sin(np.pi * t / d) ** 1.5; sw = 0.5 + 0.5 * np.sin(2 * np.pi * 0.7 * t)
+    y = (lo * (1 - sw) + hi * sw) * k
+    return y / np.abs(y).max() * 0.35
+
+
+def ep006_events(T):
+    # ep006 (long-form): a soft whoosh into each scene; a light thud as each "then he died" stamp lands on the Genesis 5
+    # list (b04 sentences 2-7, b06 sentences 3-4); a wind swell under the whirlwind (2KI 2:11); a thud on each verdict
+    # stamp. Chimes: only the two main cards (HEB 11:5, 2KI 2:11), so 2 in the whole video (owner chime rule).
+    B = {b["id"]: b for b in T["beats"]}
+    ev, prev = [], None
+    for b in T["beats"]:
+        if prev is not None and b["scene"] != prev:
+            ev.append((b["start"] - 0.95, whoosh(), 0.35))
+        prev = b["scene"]
+    for bid, idx in (("b04", range(2, 8)), ("b06", (3, 4))):
+        for i in idx:
+            ev.append((B[bid]["sentences"][i]["end"] - 0.45, thud(0.4), 0.38))
+    for t, c in card_list(T):
+        if c.get("main"):
+            ev.append((t + 0.1, chime(880), 0.5))
+    ev.append((B["b15"]["sentences"][1]["start"] + 1.0, wind(9.0), 0.55))
+    for bid in ("b23", "b25", "b27"):
+        s = next(x for x in B[bid]["sentences"] if x["text"].startswith("Verdict"))
+        ev.append((s["start"] + 0.35, thud(0.5), 0.5))
+    return ev
+
+
 def versen_events(T):
     # Verse Shorts batch 2: as shortn, but each whoosh ends 0.1 s before the beat's first word, so it never masks it
     # (v005: the 0.8 s whoosh covered r5's opening "Not", and speech recognition heard "But it's all fine").

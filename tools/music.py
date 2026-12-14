@@ -28,6 +28,9 @@ CUES = [  # scene where cue begins -> mood
     # race001 (bar chart race; scene names unique to it)
     ("rhook", "story"), ("rgen", "story"), ("rlaw", "story"), ("rkings", "warm"), ("rquiet", "reflect"), ("rgospel", "warm"),
     ("rletters", "story"), ("rend", "reflect"),
+    # ep006 (Enoch & Elijah, "never died"); scene names unique to it
+    ("nhook", "night"), ("ngen5", "reflect"), ("nenoch", "warm"), ("nelijah", "story"), ("nwhirl", "tense"), ("nsearch", "reflect"),
+    ("nthird", "story"), ("nmelchi", "reflect"), ("nmoses", "story"), ("nscore", "warm"), ("npuzzle", "reflect"), ("nend", "warm"),
     # Short
     ("hook", "night"), ("smath", "story"), ("sfree", "warm"), ("sgrab", "tense"), ("scontrast", "reflect"), ("send", "warm"),
 ]
