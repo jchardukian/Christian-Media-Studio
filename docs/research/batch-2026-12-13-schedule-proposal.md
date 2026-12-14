@@ -1,6 +1,6 @@
 # 8-Short batch + Psalm 23 companion: release package and proposed slots (2026-12-13)
 
-Status: **owner approved 2026-12-14 ("Yes"). 7 of 8 scheduled; p002 follows once their slowed re-renders pass QC.** All $0.
+Status: **owner approved 2026-12-14 ("Yes"). all 8 scheduled.** All $0.
 
 ## Scheduled in Buffer (2026-12-14, CT)
 | Short | YouTube | TikTok |
@@ -9,7 +9,7 @@ Status: **owner approved 2026-12-14 ("Yes"). 7 of 8 scheduled; p002 follows once
 | v017 Elijah | Fri Dec 18 12 PM `6b1f598e409ff95798a8f7bc` | Fri Dec 18 12 PM `6b1f5990cc218f1d97e1fd39` |
 | p001 sizes (slowed, 21.0 s) | Sat Dec 19 5:30 PM `6b1f5a1b409ff95798a90c9c` | Sat Dec 19 5:30 PM `6b1f5a1f4e5641fbccfd0675` |
 | race006 | Sun Dec 27 3 PM `6b1f59925764005428b63512` | Sun Dec 27 3 PM `6b1f5994bee0e9daae1a09a0` |
-| p002 reigns | Tue Dec 29 12 PM, pending slowed render | same |
+| p002 reigns (slowed, 25.1 s) | Tue Dec 29 12 PM `6b1fdcdc9e4e4b490627a798` | Tue Dec 29 12 PM `6b1fdcf382e66d9765de9803` |
 | race007 | Sun Jan 3 12 PM `6b1f59975764005428b63520` | Sun Jan 3 12 PM `6b1f599d4e5641fbccfcf2e7` |
 | v018 wise men | Wed Jan 6 12 PM `6b1f599f5f81751efe44711c` | Wed Jan 6 **2 PM** `6b1f59a1409ff95798a90003` (12 PM TikTok slot already taken) |
 | v016 40 days | Fri Jan 8 12 PM `6b1f59a3409ff95798a9006d` | Fri Jan 8 12 PM `6b1f59a55f81751efe4472ce` |
@@ -66,7 +66,7 @@ Revised with pictures (★); earlier reviewed versions recoverable from git at 1
 |---|---|
 | ★ pillars_p000_v2.mp4 | e0c3749255c3d258a8ef2f122382ad257282fb9c4a82627e0a62b60f1f399154 |
 | ★ pillars_p001_sizes.mp4 | cbef5ac6abf8cfc129f48f7bbcfb073a1ca6dbd954a02291aaa7ae52ad8be080 |
-| ★ pillars_p002_reigns.mp4 | df771a04987dcb1c5464b7ffff71ca2152a88f9a3fd9cbdba8ce1b154de5f888 |
+| ★ pillars_p002_reigns.mp4 | a0121c0a097404f322dcfc4a7731061ba4725ffde6adf975585415a0091aee3d |
 | race006_short_v1.mp4 | 1e28194adc102d974d8e03f2539e5c83d83931220699c7897bc941be655cbe74 |
 | race007_short_v1.mp4 | 53a66235e9d3e691c3638b90e0599e61b5f9cd71553f3c9003a64640a5a43384 |
 | verse_v016_v1.mp4 | 3b5c2256d0d3d53ecec876601dd788777617f2e6004865ab737ae16e335ce58f |
