@@ -63,3 +63,16 @@ Source: owner's YouTube Studio app (`docs/analytics-screens/studio-2026-12-12.jp
 | Short 3 | TikTok | 61 | 1 | 0 | 1.64% | 5.5 s of 51.2 s |
 
 Takeaways: the long-form still has 0 views after 7 days. The number-hook Short (164,000 years) beats the two concept Shorts on both platforms (TikTok average watch 19 s vs about 6 s), matching the viewed-vs-swiped finding.
+
+## Subscribers, last 28 days (Studio screenshot 2026-12-14, `docs/analytics-screens/yt-subscribers-28d-2026-12-14.png`)
++22 total. Daily: spike of ~7 around Dec 7–8, near 0 on Dec 10, then rising to ~7 on Dec 13.
+
+| Short | Subs | Views (latest known) | Views per sub |
+|---|---|---|---|
+| A Debt That Would Take 164,000 Years to Repay | 8 | 810 | ~100 |
+| David's First Giant Was His Own Brother | 7 | 701 | ~100 |
+| What If They Never Apologize? | 6 | 369 | ~62 |
+| 'Be Still' Comes in a Psalm About War | 2 | — | — |
+| What Forgiveness Is NOT | 0 | 252 | — |
+
+Read: the two number/twist hooks bring the most subscribers; "Never Apologize" converts best per view despite a weaker swipe rate, so emotional "what do I do" topics may convert viewers who stay. "Forgiveness Is NOT" (list, no hook) brought none. Keep testing hook-first openings on emotional topics.
