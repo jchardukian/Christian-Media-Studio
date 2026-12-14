@@ -40,7 +40,9 @@
     S.overlays.push(t => {
       const land = H.label ? 0 : ramp(t, HS + 0.45, HS + 0.65) * (1 - ramp(t, HS + 0.65, HS + 1.0));   // small pulse as the title lands
       pill.setAttribute('transform', `translate(540,${TAG_Y}) scale(${1 + 0.07 * land})`);
-      const vis = (1 - st.card) * (1 - ramp(t, SEND - 0.2, SEND + 0.3));
+      // cfg.tagHide (opt-in, ep006 spin-off Shorts 2026-12-14): [[t0, t1], ...] spans where the tag fades out (e.g. over a portrait)
+      const hid = (cfg.tagHide || []).reduce((m, [a, b]) => Math.max(m, ramp(t, a, a + 0.3) * (1 - ramp(t, b - 0.3, b))), 0);
+      const vis = (1 - st.card) * (1 - ramp(t, SEND - 0.2, SEND + 0.3)) * (1 - hid);
       tag.setAttribute('opacity', vis.toFixed(3)); kick.setAttribute('opacity', 1);
     });
 

@@ -1,0 +1,125 @@
+{
+ "short": "ep006-short2",
+ "date": "2026-12-14",
+ "version": "v1",
+ "file": "deliverables/review/videos/ep006_short2_v1.mp4",
+ "sha256": "9427f290a63c2da0ced080b3d0d948173e301c9eaff1cbc9d8bc08f099e152e4",
+ "size_bytes": 30213270,
+ "duration_s": 36.833,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0"
+  }
+ ],
+ "decode_errors": 0,
+ "freezes_over_1s": [],
+ "freezedetect": "n=-60dB:d=1",
+ "loudness_lufs": -14.2,
+ "true_peak_dbtp": -1.5,
+ "scripture_gate": "OK: 7 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "chimes": "chimes: 4 -> 2 at 0.30, 19.73",
+ "asr_final_audio": {
+  "script_words": 98,
+  "matched": 98,
+  "pct": 100.0,
+  "differences": [],
+  "heard": "Moses never died. Here's why some think so and what the Bible actually says. First, his grave. Deuteronomy says no man knows where his tomb is to this day. Centuries later, on a mountain with Jesus, Moses and Elijah appeared to them talking with him. But the same chapter says it plainly. So Moses, the servant of the Lord, died there in the land of Moab. Two verses later, Moses was 120 years old when he died. The mystery is his grave, not his death. So who was taken without dying? Follow for the full story."
+ },
+ "motion_audit": {
+  "method": "audit_motion.py edit-mode frame checks on the final video (72x128 grey proxy)",
+  "shots": [
+   {
+    "i": 0,
+    "t0": 0.0,
+    "t1": 5.587,
+    "kind": "v",
+    "src": "x2",
+    "how": "clip 0.00-4.98 s at 0.890x"
+   },
+   {
+    "i": 1,
+    "t0": 5.587,
+    "t1": 11.193,
+    "kind": "v",
+    "src": "x5",
+    "how": "clip 0.00-4.98 s at 0.890x"
+   },
+   {
+    "i": 2,
+    "t0": 11.193,
+    "t1": 14.013,
+    "kind": "v",
+    "src": "m1",
+    "how": "clip 0.00-2.80 s at 1.000x"
+   },
+   {
+    "i": 3,
+    "t0": 14.013,
+    "t1": 17.301,
+    "kind": "v",
+    "src": "r1",
+    "how": "clip 0.00-3.30 s at 1.000x"
+   },
+   {
+    "i": 4,
+    "t0": 17.301,
+    "t1": 24.109,
+    "kind": "x",
+    "src": "verdict",
+    "how": "panel 6.80 s"
+   },
+   {
+    "i": 5,
+    "t0": 24.109,
+    "t1": 26.249,
+    "kind": "p",
+    "src": "moses",
+    "how": "pillars 0.00-1.85 s at 0.867x"
+   },
+   {
+    "i": 6,
+    "t0": 26.249,
+    "t1": 28.85,
+    "kind": "v",
+    "src": "x6",
+    "how": "clip 0.00-2.63 s at 1.000x"
+   },
+   {
+    "i": 7,
+    "t0": 28.85,
+    "t1": 31.507,
+    "kind": "v",
+    "src": "x7",
+    "how": "clip 0.00-2.63 s at 1.000x"
+   },
+   {
+    "i": 8,
+    "t0": 31.507,
+    "t1": 36.819,
+    "kind": "v",
+    "src": "r8",
+    "how": "clip 0.00-4.98 s at 0.934x"
+   }
+  ],
+  "frozen_runs_ge_0.3s": 0,
+  "repeated_frames": 0,
+  "min_frame_change": 0.038,
+  "first_10s_longest_low_motion_s": 0,
+  "after_10s_longest_low_motion_s": 0.43,
+  "after_10s_longest_low_motion_at": [
+   17.83,
+   18.27
+  ],
+  "violations": []
+ },
+ "contact_sheet": "episodes/ep006/short2_contact.jpg",
+ "cost_usd": 0
+}

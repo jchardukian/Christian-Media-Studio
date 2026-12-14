@@ -253,6 +253,18 @@ def versen2_events(T):
     return ev
 
 
+def ep006s_events(T):
+    # ep006 spin-off Shorts (2026-12-14): versen2 (whooshes in the gaps, open chime, a chime per card, capped to 2), plus a
+    # light thud as each "THEN HE DIED" / verdict stamp lands on screen: 0.4 s before the end of every sentence ending
+    # "then he died." and of the DEU 34:5 sentence ("...died there in the land of Moab."). Thuds are not chimes.
+    ev = versen2_events(T)
+    for b in T["beats"]:
+        for s in b["sentences"]:
+            if re.search(r"then he died\.?$", s["text"].strip()) or "died there in the land of Moab" in s["text"]:
+                ev.append((s["end"] - 0.4, thud(0.4), 0.38))
+    return ev
+
+
 def race_events(T):
     # race001 bar chart race: a soft chime at 0:00 (hook), a light whoosh + high chime on each narrated overtake
     # ("race_sfx" in the timings copy written by episodes/race001/build_race.py), kept clear of the first word.
@@ -276,7 +288,7 @@ def race_events(T):
 # cap_chimes() then keeps at most --max_chimes of them. It applies only to Shorts: the Short-only event sets, and any
 # set run on a Short's timings (file name starting "short", e.g. ep00N short*_narration_timings.json, raceNNN
 # short_timings_sfx.json). Long-form mixes are untouched unless --cap_chimes on is given.
-SHORT_SETS = {"short", "shortn", "versen", "versen2"}
+SHORT_SETS = {"short", "shortn", "versen", "versen2", "ep006s"}
 CHIME_MIN_GAP = 8.0   # a third chime must be this far from the other kept chimes
 
 

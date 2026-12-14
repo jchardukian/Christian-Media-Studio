@@ -12,7 +12,9 @@ const ALPHA = process.env.ENDCARD_ALPHA === '1';
 // {"kicker": "ELIJAH & ELISHA · 1 of 3", "lines": ["Part 2:", "a general, a river,", "and seven dips"], "follow": "Follow for more"}
 // (first line cream, the rest gold, then the follow line), so the card matches the Short's own last spoken line. Without the
 // block the card is unchanged ("VERSE IN CONTEXT" / "Follow for more verses in context").
-const SJ = path.join(R, 'episodes/verse', `v${N.padStart(3, '0')}.json`);
+// ENDCARD_SPEC / ENDCARD_OUT (opt-in, ep006 spin-off Shorts 2026-12-14): read the "endcard" block from another script file
+// and write the card to another path (ALPHA only); the verse Shorts are unchanged.
+const SJ = process.env.ENDCARD_SPEC || path.join(R, 'episodes/verse', `v${N.padStart(3, '0')}.json`);
 const EC = (fs.existsSync(SJ) && JSON.parse(fs.readFileSync(SJ, 'utf8')).endcard) || null;
 const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const KICK = EC && EC.kicker ? esc(EC.kicker) : 'VERSE IN CONTEXT';
@@ -38,7 +40,7 @@ ${EC ? `h1.ec{${H1CSS}} .f{position:absolute;top:1060px;width:100%;text-align:ce
   const f = path.join(__dirname, 'out', `_end_v${N.padStart(3, '0')}.html`); fs.writeFileSync(f, html);
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: W, height: H } });
   await p.goto('file://' + f); await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(300);
-  const out = path.join(__dirname, 'out', ALPHA ? `endcard_v${N.padStart(3, '0')}_alpha.mov` : `endcard_v${N.padStart(3, '0')}.mp4`);
+  const out = process.env.ENDCARD_OUT || path.join(__dirname, 'out', ALPHA ? `endcard_v${N.padStart(3, '0')}_alpha.mov` : `endcard_v${N.padStart(3, '0')}.mp4`);
   const enc = ALPHA ? ['-c:v', 'png', '-i', '-', '-c:v', 'qtrle', '-pix_fmt', 'argb'] : ['-c:v', 'mjpeg', '-i', '-', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p'];
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', '30', ...enc, out], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let i = 0; i < Math.round(DUR * 30); i++) {

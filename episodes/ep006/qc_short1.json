@@ -1,0 +1,109 @@
+{
+ "short": "ep006-short1",
+ "date": "2026-12-14",
+ "version": "v1",
+ "file": "deliverables/review/videos/ep006_short1_v1.mp4",
+ "sha256": "5bfc7ebb908eadef32c1c6f1a6c0f33f73ac001555afa5e6bfcb6bd6bc7ba33f",
+ "size_bytes": 25875318,
+ "duration_s": 33.572,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0"
+  }
+ ],
+ "decode_errors": 0,
+ "freezes_over_1s": [],
+ "freezedetect": "n=-60dB:d=1",
+ "loudness_lufs": -14.2,
+ "true_peak_dbtp": -1.5,
+ "scripture_gate": "OK: 8 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "chimes": "chimes: 3 -> 2 at 0.30, 12.99",
+ "asr_final_audio": {
+  "script_words": 87,
+  "matched": 87,
+  "pct": 100.0,
+  "differences": [],
+  "heard": "Eight lives in Genesis chapter 5 end the same way. One doesn't. Adam, 930 years, then he died. Seth, then he died. Jared, then he died. Then Enoch. Enoch walked with God, and he was not found, for God took him. Hebrews says he was taken away so that he wouldn't see death. Even his son Methuselah, the longest life in the Bible, 969 years, then he died. Enoch's record ends with a walk, not a death. Follow for the full story."
+ },
+ "motion_audit": {
+  "method": "audit_motion.py edit-mode frame checks on the final video (72x128 grey proxy)",
+  "shots": [
+   {
+    "i": 0,
+    "t0": 0.0,
+    "t1": 5.337,
+    "kind": "v",
+    "src": "g5",
+    "how": "clip 0.00-4.98 s at 0.934x"
+   },
+   {
+    "i": 1,
+    "t0": 5.337,
+    "t1": 12.472,
+    "kind": "x",
+    "src": "list",
+    "how": "panel 7.13 s"
+   },
+   {
+    "i": 2,
+    "t0": 12.472,
+    "t1": 14.589,
+    "kind": "p",
+    "src": "enoch",
+    "how": "pillars 5.95-7.85 s at 0.891x"
+   },
+   {
+    "i": 3,
+    "t0": 14.589,
+    "t1": 16.942,
+    "kind": "x",
+    "src": "dissolve",
+    "how": "panel 2.33 s"
+   },
+   {
+    "i": 4,
+    "t0": 16.942,
+    "t1": 20.625,
+    "kind": "v",
+    "src": "w2",
+    "how": "clip 0.00-3.70 s at 1.000x"
+   },
+   {
+    "i": 5,
+    "t0": 20.625,
+    "t1": 27.833,
+    "kind": "p",
+    "src": "methuselah",
+    "how": "pillars 17.50-24.70 s at 1.000x"
+   },
+   {
+    "i": 6,
+    "t0": 27.833,
+    "t1": 33.572,
+    "kind": "v",
+    "src": "r8",
+    "how": "clip 0.00-4.98 s at 0.869x"
+   }
+  ],
+  "frozen_runs_ge_0.3s": 0,
+  "repeated_frames": 0,
+  "min_frame_change": 0.045,
+  "first_10s_longest_low_motion_s": 0.07,
+  "after_10s_longest_low_motion_s": 0.5,
+  "after_10s_longest_low_motion_at": [
+   16.27,
+   16.77
+  ],
+  "violations": []
+ },
+ "contact_sheet": "episodes/ep006/short1_contact.jpg",
+ "cost_usd": 0
+}
