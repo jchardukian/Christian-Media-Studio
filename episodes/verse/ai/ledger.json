@@ -1,6 +1,6 @@
 {
  "cap": 36.78,
- "total": 36.78,
+ "total": 37.5,
  "reserved": 0.0,
  "items": [
   {
@@ -2715,6 +2715,96 @@
    "request_id": "01a2657e-0f3b-7803-8f91-b1bcf7a6d310",
    "cost": 0.21,
    "time": "2026-12-11T14:25:55Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Jonah.png",
+   "tag": "race005_Jonah",
+   "request_id": "01a27531-c493-7372-9cc9-baadf673ae8b",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Zebedee.png",
+   "tag": "race005_Zebedee",
+   "request_id": "01a27531-c45d-79f0-9287-9dff31e16fb6",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Isaiah.png",
+   "tag": "race005_Isaiah",
+   "request_id": "01a27531-c45f-7792-adc1-fed49293b28b",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Pilate.png",
+   "tag": "race005_Pilate",
+   "request_id": "01a27531-c565-7042-8bf0-a6fff8cd6182",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:42Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Perez.png",
+   "tag": "race005_Perez",
+   "request_id": "01a27532-0525-7a50-9e9e-1e5f44f98f3e",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:58Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Hezron.png",
+   "tag": "race005_Hezron",
+   "request_id": "01a27532-06b7-7473-9296-8615317f7447",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:59Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Amminadab.png",
+   "tag": "race005_Amminadab",
+   "request_id": "01a27532-074d-7b31-9492-3323cc669136",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:59Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Nahshon.png",
+   "tag": "race005_Nahshon",
+   "request_id": "01a27532-0730-7aa1-bead-0e7705824245",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:35:59Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Salmon.png",
+   "tag": "race005_Salmon",
+   "request_id": "01a27532-465c-7342-8391-5ee1a4af64d8",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T15:36:15Z"
   }
  ],
  "cap_note": "Informational; fal.py CAP is the guard. race002 portraits: owner approved under $1 (2026-12-11); cap = 32.92 + 0.96."
