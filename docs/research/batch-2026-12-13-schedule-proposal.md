@@ -1,13 +1,13 @@
 # 8-Short batch + Psalm 23 companion: release package and proposed slots (2026-12-13)
 
-Status: **owner approved 2026-12-14 ("Yes"). 6 of 8 scheduled; p001 and p002 follow once their slowed re-renders pass QC.** All $0.
+Status: **owner approved 2026-12-14 ("Yes"). 7 of 8 scheduled; p002 follows once their slowed re-renders pass QC.** All $0.
 
 ## Scheduled in Buffer (2026-12-14, CT)
 | Short | YouTube | TikTok |
 |---|---|---|
 | p000 lifespans (slowed, 25.1 s) | Tue Dec 15 12 PM `6b1f58b44e5641fbccfcb1e0` | Tue Dec 15 **2 PM** `6b1f598cbee0e9daae1a091b` (12 PM TikTok slot already taken) |
 | v017 Elijah | Fri Dec 18 12 PM `6b1f598e409ff95798a8f7bc` | Fri Dec 18 12 PM `6b1f5990cc218f1d97e1fd39` |
-| p001 sizes | Sat Dec 19 5:30 PM, pending slowed render | same |
+| p001 sizes (slowed, 21.0 s) | Sat Dec 19 5:30 PM `6b1f5a1b409ff95798a90c9c` | Sat Dec 19 5:30 PM `6b1f5a1f4e5641fbccfd0675` |
 | race006 | Sun Dec 27 3 PM `6b1f59925764005428b63512` | Sun Dec 27 3 PM `6b1f5994bee0e9daae1a09a0` |
 | p002 reigns | Tue Dec 29 12 PM, pending slowed render | same |
 | race007 | Sun Jan 3 12 PM `6b1f59975764005428b63520` | Sun Jan 3 12 PM `6b1f599d4e5641fbccfcf2e7` |
@@ -65,7 +65,7 @@ Revised with pictures (★); earlier reviewed versions recoverable from git at 1
 | Master | sha256 |
 |---|---|
 | ★ pillars_p000_v2.mp4 | e0c3749255c3d258a8ef2f122382ad257282fb9c4a82627e0a62b60f1f399154 |
-| ★ pillars_p001_sizes.mp4 | c51f7b5171e84fb5d482b94399fd7b961432a0fed151498e16e9b50b0f2de5a7 |
+| ★ pillars_p001_sizes.mp4 | cbef5ac6abf8cfc129f48f7bbcfb073a1ca6dbd954a02291aaa7ae52ad8be080 |
 | ★ pillars_p002_reigns.mp4 | df771a04987dcb1c5464b7ffff71ca2152a88f9a3fd9cbdba8ce1b154de5f888 |
 | race006_short_v1.mp4 | 1e28194adc102d974d8e03f2539e5c83d83931220699c7897bc941be655cbe74 |
 | race007_short_v1.mp4 | 53a66235e9d3e691c3638b90e0599e61b5f9cd71553f3c9003a64640a5a43384 |
