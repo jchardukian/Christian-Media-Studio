@@ -84,3 +84,17 @@ Owner: "The long videos from now on should have a number in them." Retitled in B
 | ep004 `6b1711debd1ba5eea6f3b49f` | Sat Dec 26 6:30 PM | What the Bible Says When You Keep Failing at the Same Thing | 3 Things to Try When You Keep Failing at the Same Thing |
 | ep005 `6b1773888f7a00e624ea6f03` | Sun Jan 3 4 PM | Is Doubt a Sin? What the Bible Actually Says | Is Doubt a Sin? 3 People in the Bible Who Doubted |
 Each matches a section in the video (3 things to try; Thomas, the father in Mark 9, John the Baptist). No new paid long-forms planned. Live ep002 ("What Jesus Said About Worrying About Tomorrow") can be renamed in Studio by the owner, e.g. "3 Things Jesus Said About Worrying About Tomorrow".
+
+## Dec 14: race YouTube posts swapped to "Subscribe" close
+
+The owner asked for "subscribe to see the next race". The YouTube race posts now use the `_yt` masters, and the TikTok posts keep the Follow masters. Buffer `edit_post` replaced only the assets: times, titles and metadata are unchanged.
+
+| Race | YouTube post | Due (CT) | R2 file |
+|---|---|---|---|
+| race002 | 6b1b698d8c76380bdda88291 | Dec 16, 12 PM | race002_short_yt_b7e99473.mp4 |
+| race003 | 6b1bfb5d36ed94699250e9eb | Dec 20, 3 PM | race003_short_yt_94f89231.mp4 |
+| race004 | 6b1bfb6b36ed94699250f1ac | Dec 23, 12 PM | race004_short_yt_0965c46d.mp4 |
+| race006 | 6b1f59925764005428b63512 | Dec 27, 3 PM | race006_short_yt_08f308c8.mp4 |
+| race007 | 6b1f59975764005428b63520 | Jan 3, 12 PM | race007_short_yt_789a8fe4.mp4 |
+
+race005 `_yt` was also built but is not scheduled. It still has 6 chimes, so fix it to 2–3 before it is used.
