@@ -1,6 +1,6 @@
 {
  "cap": 36.78,
- "total": 39.82,
+ "total": 39.98,
  "reserved": 0.0,
  "items": [
   {
@@ -2962,6 +2962,26 @@
    "request_id": "01a276c3-bddd-7913-b731-2475e2f3bccf",
    "cost": 0.42,
    "time": "2026-12-14T22:55:59Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Miriam.png",
+   "tag": "race009_Miriam",
+   "request_id": "01a276e0-4c5a-7aa0-92f4-ff5d993f3714",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T23:25:49Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Daniel.png",
+   "tag": "race009_Daniel",
+   "request_id": "01a276e0-9447-7063-aed3-0109872a5373",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T23:26:15Z"
   }
  ],
  "cap_note": "Informational; fal.py CAP is the guard. race002 portraits: owner approved under $1 (2026-12-11); cap = 32.92 + 0.96."
