@@ -428,3 +428,44 @@ Alternatives:
 **TikTok caption:** The Bible never puts the wise men at the manger. Matthew 2:11: "the house", a "young child". #Bible #WiseMen #Epiphany #BibleTok #VerseInContext (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
 
 **AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations (clips re-used from earlier Verse in Context Shorts).
+
+
+# v019: Jonah 1:17–2:10 (Jonah's prayer inside the fish), DRAFT publish pack (2026-12-14)
+
+**Status: built and QC'd; NOT scheduled; awaiting the owner's review.** Proposed slot: **Tue Jan 12, 12 PM CT** (YouTube + TikTok; weekly review 2026-12-14 §6 item 2). Proven topic: viral scan 2026-12-14 #A (Jonah in the great fish, 1M+ Shorts on 2+ channels this month); our angle is the prayer, not the swallowing. Packaging per weekly review §6: question title + verse reference, the claim on screen from frame 0, no scripture card in the first 2 s (first card at 8.7 s).
+
+**Files:** `deliverables/review/videos/verse_v019_v1.mp4` (47.7 s, SHA256 `462e1e59cfce1de0feeb9a0c9f27351f0dec3a058829ae8a88736e78dd2e7159`) · contact sheet `deliverables/review/verse_v019_contact.png` · script `episodes/verse/v019.json` · QC `episodes/verse/qc_v019.json`
+
+**Hook (0–4.2 s):** spoken "Jonah prayed from inside the fish like he'd already been rescued." with the big title "Inside the fish, Jonah prayed / like he was already rescued" from frame 0, over Jonah praying inside the fish (moving clip).
+
+**Script in brief:** Jonah ran from God and was thrown into a raging sea; "The LORD prepared a huge fish to swallow up Jonah" (1:17). "Then Jonah prayed … out of the fish's belly" (2:1). It starts "I called because of my affliction to the LORD. He answered me." (2:2, THE VERSE): answered, past tense, while he's still inside the fish. "you have brought my life up from the pit" (2:6); "Salvation belongs to the LORD." (2:9). Only then "the LORD spoke to the fish, and it vomited out Jonah on the dry land." (2:10). Interpretation, hedged: "Many readers see the fish as God's rescue, not a punishment: Jonah was sinking, and God caught him." Close: "Follow for more verses in context." (the v016–v018 convention, blurred live end card).
+
+**YouTube title:** Why Did Jonah Pray Like He Was Already Rescued? | Jonah 2 #shorts
+
+Alternatives:
+- Jonah Said 'He Answered Me' From Inside the Fish | Jonah 2:2 #shorts
+- Jonah's Prayer Inside the Fish Ends in Thanks | Jonah 2 #shorts
+
+**YouTube description:**
+> Jonah 2 opens with Jonah praying "out of the fish's belly" (2:1). But his prayer talks about the rescue as if it has already happened: "I called because of my affliction to the LORD. He answered me" (2:2), "yet you have brought my life up from the pit, LORD my God" (2:6). It ends "with the voice of thanksgiving" and "Salvation belongs to the LORD" (2:9). Only after that does the LORD speak to the fish, which puts Jonah on dry land (2:10).
+>
+> Why past tense? Many readers take the fish itself as God's rescue: Jonah was sinking into the deep (2:3-6), and the fish caught him (1:17), so he gives thanks before he reaches the shore. Others read the fish as a place of discipline, and some scholars think the psalm was written down after the event; the text itself places the prayer inside the fish (2:1). The Hebrew says "great fish", not "whale". Jesus later called this "the sign of Jonah" (Matthew 12:39-40).
+>
+> Read the context: Jonah 1-2 (and the rest of the book, chapters 3-4).
+>
+> Verse in Context explains one well-known Bible passage at a time. Follow for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Jonah #Jonah2 #VerseInContext #Christian
+
+**TikTok caption:** Inside the fish, Jonah prayed like he was already rescued: "He answered me." (Jonah 2:2) #Bible #Jonah #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+**AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations.
+
+**QC (2026-12-14, on the final file):** decode errors 0 · freezedetect (1 s) none · −14.2 LUFS integrated, true peak −1.5 dBTP, LRA 0.9 LU · chimes 2 (0.30 s open, 16.67 s THE VERSE beat; cap 7 → 2) · audit_motion.py 0 violations (7 clips, 10 shots, forward only, no stills in the first 10 s; end-card hold 2.96 s under the blurred live card with drift) · ASR 132/132 on the final mp4 · scripture.py OK, 12 (6 spoken, 6 cards, verbatim WEB). Fixes: y2/y5 band crops ($0), y4 retake (a seaweed ring read as a crown on a stock Jesus figure, $0.08), y2 used only to 4.40 s (an extra sailor slides in later), hook title moved below Jonah's face ($0). Weak spots: brief spray over faces in the storm shot (~7–8 s); y2/y5 are upscaled crops (softer); the fish looks like a whale shark (no species named); Jonah's long-haired look follows the race005 portrait. Details: `qc_v019.json`.
+
+**Spend (ledger `episodes/verse/ai/ledger.json`):** $37.50 → **$39.82**, **$2.32** of the ~$2.40 approved (run under FAL_CAP=39.90): 8 pictures $0.64 (7 + the y4 retake), six 5 s clips $1.26, one 10 s clip $0.42. No errors, no `.part` leftovers, no clip retakes.
+
+**Voice and sound:** Kokoro bm_george (`tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`), `tools/music.py` (night → warm), `tools/sfx_mix.py --events versen2`. Rebuild: `cd episodes/verse/ai && python3 build_track.py 19 && python3 audit_motion.py 19 && bash finish.sh 19 && python3 contact.py 19 ../../../deliverables/review/verse_v019_contact.png` ($0; intermediates were deleted for disk space).

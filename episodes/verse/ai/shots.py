@@ -206,7 +206,8 @@ USABLE = {'g4': 3.40,
           'r7': 5.20,   # QC 2026-12-10: from ~5.4 s a second body in a light robe appears lying where Elijah slept; used to 5.20 s
           'z7': 3.00,   # QC 2026-12-10: from ~3.05 s Naaman's cream undertunic turns brown, his hair grows long and a vapour puff rises; used to 3.00 s
           'z5': 3.20,
-          't6': 2.45}   # QC 2026-12-10: from ~2.5 s a whole ax with its wooden handle rises (6:6: only the iron); used to 2.45 s   # QC 2026-12-10: from ~3.3 s a hood grows on Naaman's cloak, then dust is kicked up and a pillar appears; used to 3.20 s
+          't6': 2.45,
+          'y2': 4.60}   # QC 2026-12-14: from ~4.7 s an extra sailor slides in at the right edge; used to 4.60 s   # QC 2026-12-10: from ~2.5 s a whole ax with its wooden handle rises (6:6: only the iron); used to 2.45 s   # QC 2026-12-10: from ~3.3 s a hood grows on Naaman's cloak, then dust is kicked up and a pillar appears; used to 3.20 s
 EDIT = {
  '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
        (15.58, 'g5', 0.00, 1.0), (20.00, 'g4', 1.72, 0.96), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
@@ -259,6 +260,13 @@ EDIT = {
  '15': [(0.00, 'n1', 0.00, 1.0), (4.04, 'n2', 0.00, 1.0), (6.70, 'n3', 0.00, 0.85), (12.60, 'n4', 0.00, 0.985),
         (17.70, 'n5', 0.00, 0.87), (23.40, 'n6', 0.00, 0.85), (29.30, 'n2', 2.66, 0.9), (31.94, 'n7', 0.00, 0.89),
         (37.53, 'n8', 0.00, 1.0)],
+ # v019 (2026-12-14, Jonah 2): 7 clips (six 5 s + one 10 s, y2 usable to 4.60 s) for 47.66 s, so almost every frame is used:
+ # 0.87x everywhere (y2's storm at 1.0x); y4 and y1 are split (their tails carry 'Answered. Past tense.' / 'still inside the
+ # fish'); y3's tail (Jonah sinking, the fish rising under him) carries 'Salvation belongs to the LORD'; y7 (the shore) runs from
+ # 'Only then' to the end card, slows to 0.5x under it and ends in the opt-in hold (<= 3 s, blurred live end card with drift).
+ '19': [(0.00, 'y1', 0.00, 0.87), (4.60, 'y2', 0.00, 1.0), (9.00, 'y3', 0.00, 0.87), (12.40, 'y4', 0.00, 0.87),
+        (16.65, 'y5', 0.00, 0.87), (22.40, 'y4', 3.70, 0.87), (23.90, 'y1', 4.00, 0.87), (25.05, 'y6', 0.00, 0.87),
+        (30.80, 'y3', 2.96, 0.87), (33.05, 'y7', 0.00, 0.87), (44.40, 'y7', 9.875, 0.5, True), (44.70, 'y7', None, 0, True)],
  # v016-v018 (2026-12-13, batch re-cuts at $0): new scripts cut from footage already owned (v009 j-clips, v012 r-clips +
  # v013 t-clips, v011 w-clips + v015 n-clips). Forward only, 0.85-1x before the end card, <= 9 clips; only the tail under
  # the blurred end card runs slower.
@@ -394,5 +402,21 @@ V15 = [s if s[0] != 'n3' else s[:5] + ("Locked-off camera, no camera movement. T
        "bunch together. The angel stands perfectly still with his arms at his sides; his plain white robe does not change. "
        "The soft white-gold light over the field stays steady. No wings appear at any time, no light rays, no flashes, no "
        "smoke, no new people." + LIVE,) for s in V15]
+# ---- v019 (Jonah 1:17-2:10, Jonah's prayer inside the fish), 2026-12-14, built exactly as v015 (PHOTO, LIVE, forward-only
+# EDIT). Owner approved about $2.40 (2026-12-14): 7 pictures + six 5 s clips + one 10 s clip = $2.24. Reference: the race005
+# Jonah portrait (owned, $0; copied to img/R_jonah.png) for every shot with Jonah (y6 has no people).
+REFNOTE['R_jonah'] = ("Jonah looks exactly like the man in the {w} reference picture (same face, long untidy dark hair streaked "
+                      "with grey, grey-streaked dark beard, coarse dark-brown wool cloak). ")
+V19 = _story2(19, {s: ['R_jonah.png'] for s in ('y1', 'y2', 'y3', 'y4', 'y5', 'y7')}, {s: _FULL for s in ('y1', 'y2', 'y3', 'y4', 'y5', 'y6', 'y7')})   # Jonah 1:17-2:10
+# Picture QC 2026-12-14: y2 and y5 take 1 came back as a sharp band (y 302-1020 / 302-1074) between blurred bands ($0 fix:
+# cropped to 9:16 from the band, x 214-618 / 170-604, and upscaled; originals in img/raw/y2_take1_inset.png, y5_take1_inset.png).
+# y4 take 1 put a ring of seaweed round Jonah's forehead in front of a bright halo-like glow, which read as a crown on a stock
+# Jesus figure (img/raw/y4_take1_crown.png); take 2 ($0.08) edits it out and darkens the glow behind his head.
+REFNOTE['raw/y4_take1_crown'] = ''
+_Y4 = ("Edit the reference picture: keep everything identical (the same man, face, eyes closed, wet hair and beard, pressed hands, "
+       "cloak, framing and lighting on his face) but remove the seaweed from his forehead and head completely: nothing at all on "
+       "his head, no band, no wreath, no crown, no ring; his wet hair falls naturally. Make the background behind his head dark: "
+       "no bright ring, glow or halo behind his head, only dim, dark, wet ribbed walls. ")
+V19 = [s if s[0] != 'y4' else s[:3] + (['raw/y4_take1_crown.png'], PHOTO + ' ' + _Y4 + 'Same photographic style as the reference pictures. ' + _json.loads((ROOT / 'episodes/verse/v019.json').read_text())['shots'][3]['picture_prompt']) + s[5:] for s in V19]
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19}

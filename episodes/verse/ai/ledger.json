@@ -1,7 +1,7 @@
 {
  "cap": 36.78,
- "total": 37.5,
- "reserved": 0.0,
+ "total": 39.82,
+ "reserved": 0.08,
  "items": [
   {
    "kind": "image",
@@ -2805,6 +2805,163 @@
    "refs": [],
    "cost": 0.08,
    "time": "2026-12-14T15:36:15Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y2.png",
+   "tag": "y2",
+   "request_id": "01a276c1-15c6-7672-9e0e-2fb832bad4c7",
+   "refs": [
+    "R_jonah.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-14T22:51:51Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y1.png",
+   "tag": "y1",
+   "request_id": "01a276c1-15f1-7910-a9fe-adffc4eb6675",
+   "refs": [
+    "R_jonah.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-14T22:51:51Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y5.png",
+   "tag": "y5",
+   "request_id": "01a276c1-15a9-76c3-b2ae-79d75dd13f31",
+   "refs": [
+    "R_jonah.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-14T22:51:51Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y4.png",
+   "tag": "y4",
+   "request_id": "01a276c1-15c2-7573-9aca-047c72686438",
+   "refs": [
+    "R_jonah.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-14T22:51:51Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y3.png",
+   "tag": "y3",
+   "request_id": "01a276c1-15c7-7e53-9703-9e3fba508e2b",
+   "refs": [
+    "R_jonah.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-14T22:51:51Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "y6.png",
+   "tag": "y6",
+   "request_id": "01a276c1-55f5-76c2-9951-b1be63a46dc8",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-14T22:52:01Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y7.png",
+   "tag": "y7",
+   "request_id": "01a276c1-5648-7c60-ac41-3307a5c43cec",
+   "refs": [
+    "R_jonah.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-14T22:52:08Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "y4.png",
+   "tag": "y4",
+   "request_id": "01a276c2-7ed0-7cf0-8540-f4797f336403",
+   "refs": [
+    "y4_take1_crown.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-14T22:53:24Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "y1.mp4",
+   "tag": "y1",
+   "request_id": "01a276c2-dfae-7aa2-92b9-fc823e1d9e5b",
+   "cost": 0.21,
+   "time": "2026-12-14T22:54:29Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "y4.mp4",
+   "tag": "y4",
+   "request_id": "01a276c2-dfc0-74c1-81e6-7488156e8927",
+   "cost": 0.21,
+   "time": "2026-12-14T22:54:29Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "y2.mp4",
+   "tag": "y2",
+   "request_id": "01a276c2-dee2-7fc0-a5e7-70b75a3c562e",
+   "cost": 0.21,
+   "time": "2026-12-14T22:54:45Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "y5.mp4",
+   "tag": "y5",
+   "request_id": "01a276c2-e01b-7a43-b09b-08eabc6a4333",
+   "cost": 0.21,
+   "time": "2026-12-14T22:54:45Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "y3.mp4",
+   "tag": "y3",
+   "request_id": "01a276c2-dfdc-7ab3-a491-8f4bea2206ef",
+   "cost": 0.21,
+   "time": "2026-12-14T22:55:01Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "y6.mp4",
+   "tag": "y6",
+   "request_id": "01a276c3-bd29-7673-8b50-d689c68c4443",
+   "cost": 0.21,
+   "time": "2026-12-14T22:55:34Z"
+  },
+  {
+   "kind": "std10",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "y7.mp4",
+   "tag": "y7",
+   "request_id": "01a276c3-bddd-7913-b731-2475e2f3bccf",
+   "cost": 0.42,
+   "time": "2026-12-14T22:55:59Z"
   }
  ],
  "cap_note": "Informational; fal.py CAP is the guard. race002 portraits: owner approved under $1 (2026-12-11); cap = 32.92 + 0.96."
