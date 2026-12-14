@@ -7,9 +7,12 @@ his own book; Nathan: 9th; Micaiah: 11th, on the final chart).
   python3 episodes/race009/make_portraits.py gen NAME.. PAID ($0.08 each, through episodes/verse/ai/fal.py and its hard cap):
                                                         generate raw/<NAME>.png from the prompt below (ledger tag race009_<NAME>)
 
-Owner approved $0.32 (exactly 4 images at $0.08, no redos; commit fd98062). Faces already made are reused: Moses, Samuel,
+Owner approved $0.32 (exactly 4 images at $0.08, no redos; commit fd98062). Generated 2026-12-14, one at a time, each
+checked by eye: all 4 passed (right sex and age, realistic, no text or watermark, hands normal, modest period dress);
+ledger tags race009_<Name>, $0.32 in all (ledger 39.82 -> 40.14). Micaiah's blurred background soldiers look Roman-era
+(soft, small; accepted, as no redos were allowed). Faces already made are reused: Moses, Samuel,
 Elijah, Elisha, Jeremiah, Balaam from episodes/race001/portraits; Isaiah, Jonah from episodes/race005/portraits. Everyone
-else on the chart keeps the code-drawn emblem ("man", or the "woman" cameo for Deborah and Huldah)."""
+else on the chart keeps the code-drawn emblem ("man", or the "woman" cameo for Deborah)."""
 import pathlib, sys
 from PIL import Image
 
@@ -34,7 +37,7 @@ PROMPTS = {
 }
 
 AI_SIZE = 700   # square side cut from each 1024x1024 raw file, eyes placed 40% from the top (as race001/race002/race005)
-AI = {}         # name: eye-centre (x, y) in raw/<name>.png, picked by eye (filled after generation)
+AI = {"Miriam": (518, 378), "Daniel": (512, 405), "Nathan": (512, 365), "Micaiah": (512, 405)}   # eye centres, picked by eye
 
 
 def gen(names):

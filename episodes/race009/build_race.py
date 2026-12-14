@@ -2,7 +2,7 @@
 """race009 (Old Testament prophets named most, Genesis to Revelation): a copy of episodes/race008/build_race.py on the
 verse-level table data/bible/race_prophets_by_verse.csv (tools/race/count_prophets.py: one row per verse where a count
 changes + every chapter end), so every value on screen is a real cumulative count at a real verse; value_snap on.
-Faces reused from episodes/race001/portraits and episodes/race005/portraits ($0); prophets with no portrait show the
+Faces from episodes/race009/portraits (4 new, $0.32), race005 and race001 (reused, $0); prophets with no portrait show the
 code-drawn emblem ("man", or the "woman" cameo). The spotlight follows the narrated name (hero_follow_highlights), since
 Moses leads from Exodus 2 to the end. OT/NT timeline strip. Short only.
 Two kinds: "short" (TikTok master, Follow close, short.json) and "short_yt" (YouTube, Subscribe close, short_yt.json);
