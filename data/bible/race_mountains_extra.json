@@ -1,0 +1,901 @@
+{
+ "source": "eng-web_vpl.txt",
+ "books": 66,
+ "verses": 31103,
+ "final": {
+  "Zion": 24,
+  "Sinai": 21,
+  "Olives": 15,
+  "Seir": 14,
+  "Hor": 12,
+  "Hermon": 8,
+  "Gilboa": 6,
+  "Ebal": 5,
+  "Gerizim": 4,
+  "Carmel": 4,
+  "Tabor": 4,
+  "Gilead": 5,
+  "Horeb": 3,
+  "Nebo": 2,
+  "Paran": 2,
+  "Shepher": 2,
+  "Halak": 2,
+  "Moriah": 1,
+  "Ephron": 1,
+  "Jearim": 1,
+  "Baalah": 1,
+  "Heres": 1,
+  "Lebanon": 1,
+  "Zalmon": 1,
+  "Bethel": 1,
+  "Zemaraim": 1,
+  "Perazim": 1
+ },
+ "final_other_edition": {
+  "Zion": 24,
+  "Sinai": 21,
+  "Olives": 15,
+  "Seir": 14,
+  "Hor": 12,
+  "Hermon": 8,
+  "Gilboa": 6,
+  "Ebal": 5,
+  "Gerizim": 4,
+  "Carmel": 4,
+  "Tabor": 4,
+  "Gilead": 5,
+  "Horeb": 3,
+  "Nebo": 2,
+  "Paran": 2,
+  "Shepher": 2,
+  "Halak": 2,
+  "Moriah": 1,
+  "Ephron": 1,
+  "Jearim": 1,
+  "Baalah": 1,
+  "Heres": 1,
+  "Lebanon": 1,
+  "Zalmon": 1,
+  "Bethel": 1,
+  "Zemaraim": 1,
+  "Perazim": 1
+ },
+ "editions_agree": true,
+ "race_columns": [
+  "Zion",
+  "Sinai",
+  "Olives",
+  "Seir",
+  "Hor",
+  "Hermon",
+  "Gilboa",
+  "Ebal",
+  "Gilead",
+  "Gerizim",
+  "Carmel",
+  "Tabor",
+  "Horeb",
+  "Nebo",
+  "Paran",
+  "Shepher",
+  "Halak"
+ ],
+ "lead_changes_verse_level": [
+  {
+   "ref": "GEN 14:6",
+   "leader": "Seir",
+   "counts": {
+    "Seir": 1
+   }
+  },
+  {
+   "ref": "GEN 31:23",
+   "leader": "Gilead",
+   "counts": {
+    "Seir": 1,
+    "Gilead": 2
+   }
+  },
+  {
+   "ref": "EXO 19:23",
+   "leader": "Sinai",
+   "counts": {
+    "Sinai": 4,
+    "Seir": 1,
+    "Gilead": 3,
+    "Horeb": 1
+   }
+  },
+  {
+   "ref": "JOE 2:32",
+   "leader": "Zion",
+   "counts": {
+    "Zion": 18,
+    "Sinai": 17,
+    "Olives": 1,
+    "Seir": 14,
+    "Hor": 12,
+    "Hermon": 8,
+    "Gilboa": 6,
+    "Ebal": 5,
+    "Gerizim": 4,
+    "Carmel": 4,
+    "Tabor": 4,
+    "Gilead": 5,
+    "Horeb": 3,
+    "Nebo": 2,
+    "Paran": 1,
+    "Shepher": 2,
+    "Halak": 2,
+    "Moriah": 1,
+    "Ephron": 1,
+    "Jearim": 1,
+    "Baalah": 1,
+    "Heres": 1,
+    "Lebanon": 1,
+    "Zalmon": 1,
+    "Bethel": 1,
+    "Zemaraim": 1,
+    "Perazim": 1
+   }
+  }
+ ],
+ "per_book": {
+  "GEN": {
+   "Seir": 1,
+   "Gilead": 3
+  },
+  "EXO": {
+   "Sinai": 10,
+   "Horeb": 2
+  },
+  "LEV": {
+   "Sinai": 4
+  },
+  "NUM": {
+   "Sinai": 2,
+   "Hor": 11,
+   "Shepher": 2
+  },
+  "DEU": {
+   "Seir": 3,
+   "Hor": 1,
+   "Hermon": 2,
+   "Ebal": 3,
+   "Gerizim": 2,
+   "Nebo": 2,
+   "Paran": 1
+  },
+  "JOS": {
+   "Seir": 2,
+   "Hermon": 5,
+   "Ebal": 2,
+   "Gerizim": 1,
+   "Halak": 2,
+   "Ephron": 1,
+   "Jearim": 1,
+   "Baalah": 1
+  },
+  "JDG": {
+   "Gerizim": 1,
+   "Tabor": 3,
+   "Gilead": 1,
+   "Heres": 1,
+   "Lebanon": 1,
+   "Zalmon": 1
+  },
+  "1SA": {
+   "Gilboa": 2,
+   "Bethel": 1
+  },
+  "2SA": {
+   "Olives": 1,
+   "Gilboa": 2
+  },
+  "1KI": {
+   "Carmel": 2,
+   "Horeb": 1
+  },
+  "2KI": {
+   "Zion": 1,
+   "Carmel": 2
+  },
+  "1CH": {
+   "Seir": 1,
+   "Hermon": 1,
+   "Gilboa": 2
+  },
+  "2CH": {
+   "Seir": 3,
+   "Moriah": 1,
+   "Zemaraim": 1
+  },
+  "NEH": {
+   "Sinai": 1
+  },
+  "PSA": {
+   "Zion": 5
+  },
+  "SOL": {
+   "Gilead": 1
+  },
+  "ISA": {
+   "Zion": 10,
+   "Perazim": 1
+  },
+  "JER": {
+   "Tabor": 1
+  },
+  "LAM": {
+   "Zion": 1
+  },
+  "EZE": {
+   "Seir": 4
+  },
+  "JOE": {
+   "Zion": 2
+  },
+  "OBA": {
+   "Zion": 2
+  },
+  "MIC": {
+   "Zion": 1
+  },
+  "HAB": {
+   "Paran": 1
+  },
+  "ZEC": {
+   "Olives": 2
+  },
+  "MAT": {
+   "Olives": 3
+  },
+  "MAR": {
+   "Olives": 3
+  },
+  "LUK": {
+   "Olives": 4
+  },
+  "JOH": {
+   "Olives": 1
+  },
+  "ACT": {
+   "Sinai": 2,
+   "Olives": 1
+  },
+  "GAL": {
+   "Sinai": 2
+  },
+  "HEB": {
+   "Zion": 1
+  },
+  "REV": {
+   "Zion": 1
+  }
+ },
+ "verses_by_name": {
+  "Zion": [
+   [
+    "2KI 19:31",
+    1
+   ],
+   [
+    "PSA 48:2",
+    1
+   ],
+   [
+    "PSA 48:11",
+    1
+   ],
+   [
+    "PSA 74:2",
+    1
+   ],
+   [
+    "PSA 78:68",
+    1
+   ],
+   [
+    "PSA 125:1",
+    1
+   ],
+   [
+    "ISA 4:5",
+    1
+   ],
+   [
+    "ISA 8:18",
+    1
+   ],
+   [
+    "ISA 10:12",
+    1
+   ],
+   [
+    "ISA 10:32",
+    1
+   ],
+   [
+    "ISA 16:1",
+    1
+   ],
+   [
+    "ISA 18:7",
+    1
+   ],
+   [
+    "ISA 24:23",
+    1
+   ],
+   [
+    "ISA 29:8",
+    1
+   ],
+   [
+    "ISA 31:4",
+    1
+   ],
+   [
+    "ISA 37:32",
+    1
+   ],
+   [
+    "LAM 5:18",
+    1
+   ],
+   [
+    "JOE 2:32",
+    1
+   ],
+   [
+    "JOE 3:17",
+    1
+   ],
+   [
+    "OBA 1:17",
+    1
+   ],
+   [
+    "OBA 1:21",
+    1
+   ],
+   [
+    "MIC 4:7",
+    1
+   ],
+   [
+    "HEB 12:22",
+    1
+   ],
+   [
+    "REV 14:1",
+    1
+   ]
+  ],
+  "Sinai": [
+   [
+    "EXO 19:11",
+    1
+   ],
+   [
+    "EXO 19:18",
+    1
+   ],
+   [
+    "EXO 19:20",
+    1
+   ],
+   [
+    "EXO 19:23",
+    1
+   ],
+   [
+    "EXO 24:16",
+    1
+   ],
+   [
+    "EXO 31:18",
+    1
+   ],
+   [
+    "EXO 34:2",
+    1
+   ],
+   [
+    "EXO 34:4",
+    1
+   ],
+   [
+    "EXO 34:29",
+    1
+   ],
+   [
+    "EXO 34:32",
+    1
+   ],
+   [
+    "LEV 7:38",
+    1
+   ],
+   [
+    "LEV 25:1",
+    1
+   ],
+   [
+    "LEV 26:46",
+    1
+   ],
+   [
+    "LEV 27:34",
+    1
+   ],
+   [
+    "NUM 3:1",
+    1
+   ],
+   [
+    "NUM 28:6",
+    1
+   ],
+   [
+    "NEH 9:13",
+    1
+   ],
+   [
+    "ACT 7:30",
+    1
+   ],
+   [
+    "ACT 7:38",
+    1
+   ],
+   [
+    "GAL 4:24",
+    1
+   ],
+   [
+    "GAL 4:25",
+    1
+   ]
+  ],
+  "Olives": [
+   [
+    "2SA 15:30",
+    1
+   ],
+   [
+    "ZEC 14:4",
+    2
+   ],
+   [
+    "MAT 21:1",
+    1
+   ],
+   [
+    "MAT 24:3",
+    1
+   ],
+   [
+    "MAT 26:30",
+    1
+   ],
+   [
+    "MAR 11:1",
+    1
+   ],
+   [
+    "MAR 13:3",
+    1
+   ],
+   [
+    "MAR 14:26",
+    1
+   ],
+   [
+    "LUK 19:29",
+    1
+   ],
+   [
+    "LUK 19:37",
+    1
+   ],
+   [
+    "LUK 21:37",
+    1
+   ],
+   [
+    "LUK 22:39",
+    1
+   ],
+   [
+    "JOH 8:1",
+    1
+   ],
+   [
+    "ACT 1:12",
+    1
+   ]
+  ],
+  "Seir": [
+   [
+    "GEN 14:6",
+    1
+   ],
+   [
+    "DEU 1:2",
+    1
+   ],
+   [
+    "DEU 2:1",
+    1
+   ],
+   [
+    "DEU 2:5",
+    1
+   ],
+   [
+    "JOS 15:10",
+    1
+   ],
+   [
+    "JOS 24:4",
+    1
+   ],
+   [
+    "1CH 4:42",
+    1
+   ],
+   [
+    "2CH 20:10",
+    1
+   ],
+   [
+    "2CH 20:22",
+    1
+   ],
+   [
+    "2CH 20:23",
+    1
+   ],
+   [
+    "EZE 35:2",
+    1
+   ],
+   [
+    "EZE 35:3",
+    1
+   ],
+   [
+    "EZE 35:7",
+    1
+   ],
+   [
+    "EZE 35:15",
+    1
+   ]
+  ],
+  "Hor": [
+   [
+    "NUM 20:22",
+    1
+   ],
+   [
+    "NUM 20:23",
+    1
+   ],
+   [
+    "NUM 20:25",
+    1
+   ],
+   [
+    "NUM 20:27",
+    1
+   ],
+   [
+    "NUM 21:4",
+    1
+   ],
+   [
+    "NUM 33:37",
+    1
+   ],
+   [
+    "NUM 33:38",
+    1
+   ],
+   [
+    "NUM 33:39",
+    1
+   ],
+   [
+    "NUM 33:41",
+    1
+   ],
+   [
+    "NUM 34:7",
+    1
+   ],
+   [
+    "NUM 34:8",
+    1
+   ],
+   [
+    "DEU 32:50",
+    1
+   ]
+  ],
+  "Hermon": [
+   [
+    "DEU 3:8",
+    1
+   ],
+   [
+    "DEU 4:48",
+    1
+   ],
+   [
+    "JOS 11:17",
+    1
+   ],
+   [
+    "JOS 12:1",
+    1
+   ],
+   [
+    "JOS 12:5",
+    1
+   ],
+   [
+    "JOS 13:5",
+    1
+   ],
+   [
+    "JOS 13:11",
+    1
+   ],
+   [
+    "1CH 5:23",
+    1
+   ]
+  ],
+  "Gilboa": [
+   [
+    "1SA 31:1",
+    1
+   ],
+   [
+    "1SA 31:8",
+    1
+   ],
+   [
+    "2SA 1:6",
+    1
+   ],
+   [
+    "2SA 1:21",
+    1
+   ],
+   [
+    "1CH 10:1",
+    1
+   ],
+   [
+    "1CH 10:8",
+    1
+   ]
+  ],
+  "Ebal": [
+   [
+    "DEU 11:29",
+    1
+   ],
+   [
+    "DEU 27:4",
+    1
+   ],
+   [
+    "DEU 27:13",
+    1
+   ],
+   [
+    "JOS 8:30",
+    1
+   ],
+   [
+    "JOS 8:33",
+    1
+   ]
+  ],
+  "Gerizim": [
+   [
+    "DEU 11:29",
+    1
+   ],
+   [
+    "DEU 27:12",
+    1
+   ],
+   [
+    "JOS 8:33",
+    1
+   ],
+   [
+    "JDG 9:7",
+    1
+   ]
+  ],
+  "Carmel": [
+   [
+    "1KI 18:19",
+    1
+   ],
+   [
+    "1KI 18:20",
+    1
+   ],
+   [
+    "2KI 2:25",
+    1
+   ],
+   [
+    "2KI 4:25",
+    1
+   ]
+  ],
+  "Tabor": [
+   [
+    "JDG 4:6",
+    1
+   ],
+   [
+    "JDG 4:12",
+    1
+   ],
+   [
+    "JDG 4:14",
+    1
+   ],
+   [
+    "JER 46:18",
+    1
+   ]
+  ],
+  "Gilead": [
+   [
+    "GEN 31:21",
+    1
+   ],
+   [
+    "GEN 31:23",
+    1
+   ],
+   [
+    "GEN 31:25",
+    1
+   ],
+   [
+    "JDG 7:3",
+    1
+   ],
+   [
+    "SOL 4:1",
+    1
+   ]
+  ],
+  "Horeb": [
+   [
+    "EXO 3:1",
+    1
+   ],
+   [
+    "EXO 33:6",
+    1
+   ],
+   [
+    "1KI 19:8",
+    1
+   ]
+  ],
+  "Nebo": [
+   [
+    "DEU 32:49",
+    1
+   ],
+   [
+    "DEU 34:1",
+    1
+   ]
+  ],
+  "Paran": [
+   [
+    "DEU 33:2",
+    1
+   ],
+   [
+    "HAB 3:3",
+    1
+   ]
+  ],
+  "Shepher": [
+   [
+    "NUM 33:23",
+    1
+   ],
+   [
+    "NUM 33:24",
+    1
+   ]
+  ],
+  "Halak": [
+   [
+    "JOS 11:17",
+    1
+   ],
+   [
+    "JOS 12:7",
+    1
+   ]
+  ],
+  "Moriah": [
+   [
+    "2CH 3:1",
+    1
+   ]
+  ],
+  "Ephron": [
+   [
+    "JOS 15:9",
+    1
+   ]
+  ],
+  "Jearim": [
+   [
+    "JOS 15:10",
+    1
+   ]
+  ],
+  "Baalah": [
+   [
+    "JOS 15:11",
+    1
+   ]
+  ],
+  "Heres": [
+   [
+    "JDG 1:35",
+    1
+   ]
+  ],
+  "Lebanon": [
+   [
+    "JDG 3:3",
+    1
+   ]
+  ],
+  "Zalmon": [
+   [
+    "JDG 9:48",
+    1
+   ]
+  ],
+  "Bethel": [
+   [
+    "1SA 13:2",
+    1
+   ]
+  ],
+  "Zemaraim": [
+   [
+    "2CH 13:4",
+    1
+   ]
+  ],
+  "Perazim": [
+   [
+    "ISA 28:21",
+    1
+   ]
+  ]
+ },
+ "rows": 1317
+}
