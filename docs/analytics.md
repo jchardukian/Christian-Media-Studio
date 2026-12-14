@@ -83,3 +83,20 @@ Read: the two number/twist hooks bring the most subscribers; "Never Apologize" c
 - "David's First Giant Was His Own Brother": 827 views, 69 likes at 1 d 6 h.
 - ep002 long-form "What Jesus Said About Worrying About Tomorrow": 0 views at 2 h 37 min.
 Read: the data-race format is the strongest early performer; keep Sun/Wed races and prioritise race-style ideas.
+
+## Like rate by Short (YouTube, Buffer metrics at 2026-12-14 07:07 UTC; owner note: race001 has the most views but "only 55 likes")
+Screenshot: `analytics-screens/yt-dashboard-2026-12-14b.png`. Channel totals: 3.7K views and 19.9 watch hours over 28 days.
+
+| Short | Views | Likes | Like rate | Comments |
+|---|---|---|---|---|
+| Be Still (v006) | 151 | 27 | 17.9% | 0 |
+| David's brother (v007) | 849 | 71 | 8.4% | 0 |
+| Debt / 164,000 years (ep001 s1) | 810 | 57 | 7.0% | 2 |
+| Never apologize (ep001 s3) | 390 | 24 | 6.2% | 2 |
+| **Who's named most (race001)** | 1,143 | 49 (owner sees 55) | **4.3–4.8%** | **4 (most)** |
+| Forgiveness is NOT (ep001 s2) | 252 | 10 | 4.0% | 0 |
+
+Reading:
+- The race reaches the widest, most casual audience: the most views and the most comments, but a lower like rate. The story Shorts move people more per view.
+- For monetization, views, watch time and subscribers count more than likes. So the race format stays.
+- Cheap fix, $0, for future races: end on a direct question viewers can answer in one word ("Who did you guess? Comment the name."). The question goes on screen for the last 2 s and in the pinned comment (race006/007 already have question pins). A one-line "like if you guessed right" is optional, and never begging.
