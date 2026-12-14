@@ -1,6 +1,6 @@
 # race005 Short: publish notes
 
-Unscheduled. TikTok master: `deliverables/review/videos/race005_short_v3.mp4` (Follow close: "Follow for more."; 3 chimes; real portraits on every single-person bar). YouTube: `deliverables/review/videos/race005_short_yt.mp4` (Subscribe close). `race005_short_v2.mp4` is superseded by v3 (same audio, but 9 names showed the code-drawn emblem); `race005_short_v1.mp4` is superseded (6 chimes).
+Scheduled 2026-12-14 (owner: "Yes"): YouTube Sun Jan 10 2027, 12 PM CT, post 6b2012525ba83063840dc003 (race005_short_yt_9e66fdcf.mp4, title "Paul Wrote 13 Letters, but Peter Is Named More #shorts"); TikTok Jan 10, 1 PM CT, post 6b20128d5ba83063840dea4f (race005_short_v3_0a3b9f4c.mp4). Jan 6 was skipped: it already had 2 posts per platform. TikTok master: `deliverables/review/videos/race005_short_v3.mp4` (Follow close: "Follow for more."; 3 chimes; real portraits on every single-person bar). YouTube: `deliverables/review/videos/race005_short_yt.mp4` (Subscribe close). `race005_short_v2.mp4` is superseded by v3 (same audio, but 9 names showed the code-drawn emblem); `race005_short_v1.mp4` is superseded (6 chimes).
 
 The two older sections below describe earlier builds; their sha256 values are for files since replaced (current values: "Portraits + full re-render" at the end).
 
