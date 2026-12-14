@@ -42,5 +42,30 @@
   "sha256_prefix": "08b16df7ecd27448",
   "cleanup": "Dec 20 check-in deletes the R2 copy once both posts are sent"
  },
- "title_decision": "Owner 2026-12-11: \"Keep the current title\" (after the PR #1 reviewer suggested a metadata-only alternative)."
+ "title_decision": "Owner 2026-12-11: \"Keep the current title\" (after the PR #1 reviewer suggested a metadata-only alternative).",
+ "youtube_close_version": {
+  "file": "deliverables/review/videos/race002_short_yt.mp4",
+  "sha256": "b7e994736b60f91813c03c6bb7473e3f01f57f221ec854ffd916aaee0bcb3c64",
+  "duration_s": 55.933,
+  "made": "2026-12-14, $0 (Kokoro bm_george + local render)",
+  "spoken_close": "A new Bible race every Sunday and Wednesday. Subscribe to see the next one.",
+  "end_card_follow_line": "Subscribe to see the next race",
+  "built_from": "deliverables/review/videos/race002_short_v2_c4_review.mp4",
+  "built_from_sha256": "c7b3d1ed9f27a1c48c8ce10500c2decd4cccb2bf5b40f5db034e4bac1c228e1c",
+  "tiktok": "TikTok keeps the old Follow master (deliverables/review/videos/race002_short_v2_c4_review.mp4, sha256 c7b3d1ed9f27a1c4); do not post the _yt file to TikTok.",
+  "method": "Frames 0-1497 and all audio before the last line are the base file's (frames 0-1249 stream-copied, bit-identical); only the last sentence was re-voiced and the end card re-rendered from frame 1498; music re-faded to the new length, final 0.6 s audio fade-out. Chimes: 3 (unchanged).",
+  "qc": {
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.7,
+   "asr_ok": true,
+   "frames_bit_identical": "1250/1250 (frames 0-1249, stream copy)",
+   "psnr_reencoded_frames": "frames 1250-1497: 50.685256 dB",
+   "frame_50pct": "frame 839: PSNR inf",
+   "audio_before_close": "decoded audio bit-identical to the base"
+  },
+  "asr_last_line": "and Sarah leads with 59. A new Bible race every Sunday and Wednesday. Subscribe to see the next one.",
+  "endcard_contact_sheet": "deliverables/review/race002_short_yt_endcard_contact.jpg"
+ }
 }

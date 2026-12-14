@@ -44,3 +44,10 @@ the chart; the chart and numerals are drawn in code.
 
 ## Suggested slot
 A Sunday or Wednesday race slot: Sun Jan 3 or Wed Jan 6 (see `docs/research/batch-2026-12-13-shorts.md`).
+
+## YouTube version: Subscribe close (2026-12-14)
+- **YouTube file:** `deliverables/review/videos/race007_short_yt.mp4` · sha256 `789a8fe4e4be562af5deccf131213c33cc1cd4a628ad75a9adba3221319974b8` · 52.233 s
+- Spoken close: "A new Bible race every Sunday and Wednesday. Subscribe to see the next one." End card: "A new Bible race / every Sunday / & Wednesday" + "Subscribe to see the next race".
+- **TikTok keeps the old Follow master** `deliverables/review/videos/race007_short_v1.mp4` (sha256 `53a66235e9d3e691`); do not post the _yt file to TikTok.
+- Method: Frames 0-1389 and all audio before the last line are the base file's (frames 0-1249 stream-copied, bit-identical); only the last sentence was re-voiced and the end card re-rendered from frame 1390; music re-faded to the new length, final 0.6 s audio fade-out. Chimes: 2 (unchanged).
+- QC: decode errors 0, no freeze over 1 s, -14.2 LUFS, -1.5 dBTP, ASR hears "Subscribe to see the next one"; 1250/1250 (frames 0-1249, stream copy); frame 783: PSNR inf vs the old master. End-card contact sheet `deliverables/review/race007_short_yt_endcard_contact.jpg`.

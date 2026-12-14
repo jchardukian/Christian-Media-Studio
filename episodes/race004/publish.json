@@ -51,5 +51,30 @@
       "dueAt": "2026-12-23T13:00:00-06:00"
     },
     "note": "TikTok moved from 4 PM to 1 PM CT: the 4 PM TikTok slot already holds ep003 short4."
+  },
+  "youtube_close_version": {
+    "file": "deliverables/review/videos/race004_short_yt.mp4",
+    "sha256": "0965c46d027676d730da6f2e57ec71a70e85051d0fadb010351b74e993e192f9",
+    "duration_s": 57.333,
+    "made": "2026-12-14, $0 (Kokoro bm_george + local render)",
+    "spoken_close": "A new race every Sunday and Wednesday. Subscribe to see the next one.",
+    "end_card_follow_line": "Subscribe to see the next race",
+    "built_from": "deliverables/review/videos/race004_short_v2_c4_review.mp4",
+    "built_from_sha256": "768465c60f64b7db3d575f7bf8379b1189f86643b6643b8fef3d8d4cf6d82883",
+    "tiktok": "TikTok keeps the old Follow master (deliverables/review/videos/race004_short_v2_c4_review.mp4, sha256 768465c60f64b7db); do not post the _yt file to TikTok.",
+    "method": "Frames 0-1551 and all audio before the last line are the base file's (frames 0-1499 stream-copied, bit-identical); only the last sentence was re-voiced and the end card re-rendered from frame 1552; music re-faded to the new length, final 0.6 s audio fade-out. Chimes: 1 (unchanged).",
+    "qc": {
+      "decode_errors": 0,
+      "freezes_over_1s": [],
+      "lufs": -14.1,
+      "true_peak_dbtp": -1.5,
+      "asr_ok": true,
+      "frames_bit_identical": "1500/1500 (frames 0-1499, stream copy)",
+      "psnr_reencoded_frames": "frames 1500-1551: 52.568210 dB",
+      "frame_50pct": "frame 860: PSNR inf",
+      "audio_before_close": "decoded audio bit-identical to the base"
+    },
+    "asr_last_line": "Africa had fewer than ten million. A new race every Sunday and Wednesday. Subscribe to see the next one.",
+    "endcard_contact_sheet": "deliverables/review/race004_short_yt_endcard_contact.jpg"
   }
 }

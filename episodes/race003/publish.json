@@ -44,5 +44,30 @@
       "dueAt": "2026-12-20T16:00:00-06:00"
     },
     "note": "YouTube moved from 12 PM to 3 PM CT: the 12 PM slot already holds the ep003 Short. Question title used (safer than the statement title)."
+  },
+  "youtube_close_version": {
+    "file": "deliverables/review/videos/race003_short_yt.mp4",
+    "sha256": "94f89231de64c653aa7cde47f9153b0ea24de01d1aac37b0b4611bfd3d7683a0",
+    "duration_s": 50.6,
+    "made": "2026-12-14, $0 (Kokoro bm_george + local render)",
+    "spoken_close": "A new Bible race every Sunday and Wednesday. Subscribe to see the next one.",
+    "end_card_follow_line": "Subscribe to see the next race",
+    "built_from": "deliverables/review/videos/race003_short_v1_c4_review.mp4",
+    "built_from_sha256": "6a525fcdf63164c3d34720646498201e2805d4e4a0aac80297f1f559b6649e67",
+    "tiktok": "TikTok keeps the old Follow master (deliverables/review/videos/race003_short_v1_c4_review.mp4, sha256 6a525fcdf63164c3); do not post the _yt file to TikTok.",
+    "method": "Frames 0-1337 and all audio before the last line are the base file's (frames 0-1249 stream-copied, bit-identical); only the last sentence was re-voiced and the end card re-rendered from frame 1338; music re-faded to the new length, final 0.6 s audio fade-out. Chimes: 2 (unchanged).",
+    "qc": {
+      "decode_errors": 0,
+      "freezes_over_1s": [],
+      "lufs": -14.2,
+      "true_peak_dbtp": -1.5,
+      "asr_ok": true,
+      "frames_bit_identical": "1250/1250 (frames 0-1249, stream copy)",
+      "psnr_reencoded_frames": "frames 1250-1337: 53.191966 dB",
+      "frame_50pct": "frame 759: PSNR inf",
+      "audio_before_close": "decoded audio bit-identical to the base"
+    },
+    "asr_last_line": "But Hebrews calls it an anchor of the soul, a new Bible race every Sunday and Wednesday. Subscribe to see the next one.",
+    "endcard_contact_sheet": "deliverables/review/race003_short_yt_endcard_contact.jpg"
   }
 }
