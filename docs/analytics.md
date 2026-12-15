@@ -157,3 +157,27 @@ Reading, with a sample of one race:
 
 ### Budget triggers (spend-ledger rule, 2026-12-12)
 No Short is near 100K views (best: 1,351). No trigger is met, so the budget is unchanged.
+
+## Owner Studio screenshots, 2026-12-15 (~2:49 and 3:14 PM local; `docs/analytics-screens/yt-subscribers-28d-2026-12-15.png`, `yt-dashboard-2026-12-15.png`)
+- **37 total subscribers** (+29 in 28 days). 28-day views 4.7K, watch time 22.9 h.
+- **p000 Lifespans ("Who Lived 969 Years?", $0 3D pillar): 581 views, 31 likes (5.3%), 2 comments at 3 h 9 min.** The fastest start of any Short so far (race001 needed about 10 h for a similar count).
+- Worry month Short (ep002 s1): 920 views, 24 likes at 1 d 3 h. ep002 long-form: 1 view at 1 d 23 h.
+
+### Subscribers per 1,000 views (28-day subs from Studio; views from Buffer 2026-12-15 08:31 UTC, Worry from the owner's screen)
+| Short | Format | Subs | Views | Subs / 1K views |
+|---|---|---|---|---|
+| Never Apologize (ep001 s3) | episode Short, question | 6 | 389 | **15.4** |
+| Be Still (v006) | Verse in Context | 2 | 151 | 13.2 |
+| Debt (ep001 s1) | episode Short, number hook | 8 | 811 | 9.9 |
+| v007 David | proven-topic story | 7 | 875 | 8.0 |
+| Worry month (ep002 s1) | episode Short, number hook | 4 | 920 | 4.3 |
+| race001 | data race | 4 | 1,443 | **2.8** |
+| Forgiveness Is NOT (ep001 s2) | episode Short, list | 0 | 253 | 0 |
+| Long-forms (ep001, ep002) | long-form | 0 | 5 / 1 | — |
+
+Reading (small samples, one Short per format):
+- **Races reach the most people but convert the fewest to subscribers** (2.8 per 1K, about a third of the story Shorts). Keep races for reach, not as the main subscriber engine.
+- **Story and personal Shorts convert best** (8–15 per 1K). For monetization, the story/emotional Shorts carry subscriber growth.
+- The **$0 3D pillar** (lifespans) has the fastest first hours of any Short; check its subscribers at the next review before drawing conclusions.
+- Long-forms still get no impressions.
+- Still needed from Studio: viewed-vs-swiped and average % viewed for race001 and p000.
