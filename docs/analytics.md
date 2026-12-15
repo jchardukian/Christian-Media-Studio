@@ -179,5 +179,6 @@ Reading (small samples, one Short per format):
 - **Races reach the most people but convert the fewest to subscribers** (2.8 per 1K, about a third of the story Shorts). Keep races for reach, not as the main subscriber engine.
 - **Story and personal Shorts convert best** (8–15 per 1K). For monetization, the story/emotional Shorts carry subscriber growth.
 - The **$0 3D pillar** (lifespans) has the fastest first hours of any Short; check its subscribers at the next review before drawing conclusions.
-- Long-forms still get no impressions.
+- Long-forms have very few views (5 and 1); impressions, CTR and traffic sources are unknown until Studio screens show them.
+- Caveat: the ratios mix Studio's 28-day subscriber counts with Buffer view counts taken at a different time; at the next review compare at matched 24 h / 72 h windows from Studio alone.
 - Still needed from Studio: viewed-vs-swiped and average % viewed for race001 and p000.
