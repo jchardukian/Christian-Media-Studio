@@ -283,6 +283,17 @@ def race_events(T):
     return ev
 
 
+def ark_events(T):
+    # pillars p003 (Noah's ark to scale, 2026-12-15): cues listed in the timings copy written for it ("ark_sfx":
+    # [{"t": s, "kind": "thud"|"whoosh"|"chime", "f": Hz}]); used by no other video.
+    ev = []
+    for e in T.get("ark_sfx", []):
+        if e["kind"] == "thud": ev.append((e["t"], thud(0.6), e.get("g", 0.55)))
+        elif e["kind"] == "whoosh": ev.append((e["t"], whoosh(e.get("d", 0.7)), e.get("g", 0.3)))
+        elif e["kind"] == "chime": ev.append((e["t"], chime(e.get("f", 880)), e.get("g", 0.4)))
+    return ev
+
+
 # Chime cap (owner 2026-12-11: "The chime bell is fucking annoying. Maybe 2-3 times max per short"). The events
 # functions still make a chime per card / overtake (so the random draws, and every other effect, stay exactly as before);
 # cap_chimes() then keeps at most --max_chimes of them. It applies only to Shorts: the Short-only event sets, and any
