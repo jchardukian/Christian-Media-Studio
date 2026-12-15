@@ -1,4 +1,4 @@
-# pillars_p003_ark: publish pack (NOT scheduled; owner review first)
+# pillars_p003_ark: publish pack (SCHEDULED Mon Jan 11 2027; owner approved as is 2026-12-15)
 
 Files: `deliverables/review/videos/pillars_p003_ark.mp4` (YouTube: end card "Subscribe to see the next one") and `deliverables/review/videos/pillars_p003_ark_tt.mp4` (TikTok: "Follow to see the next one"; otherwise identical). 1080x1920, 30 fps, H.264 + AAC, 35.0 s. Cost $0 (code-drawn 3D, local TTS, original music).
 
@@ -37,3 +37,8 @@ YouTube category Education (27), not made for kids.
 - Scripture gate: `tools/scripture.py` OK (Gen 6:15, 6:16 verbatim WEB). Cards show the exact WEB text ("ship", as the WEB has it).
 - Looked at: the contact sheet and full-res frames at 2.5, 20, 23.3, 26.9 and 33 s. Fixed before the final: the width and length labels overlapped (11–18 s), the deck labels sat at the frame edge, the "common/royal" labels overlapped, the "people" pin pointed at the ark wall, the end card was nearly still (push-in added), and a light contrast/saturation grade (the raw render read brown-on-brown).
 - Captions: Short style (Nunito Black capitals, navy outline, word-by-word, key words gold, no box); hidden while a Scripture card shows the same words.
+
+## Scheduled (2026-12-15, owner: "I think it's fine")
+- YouTube Mon Jan 11 2027 12:00 PM CT, Buffer 6b2148e46c5820fefbec4d85, R2 `p003_ark_yt_70a7cd3b.mp4`.
+- TikTok Mon Jan 11 2027 1:00 PM CT, Buffer 6b2148e8210ecdf60d135a21, R2 `p003_ark_tt_0502ded8.mp4`.
+- Paid cinematic upgrades deferred: revisit at 100+ subscribers or mid-January 2027, whichever comes first.

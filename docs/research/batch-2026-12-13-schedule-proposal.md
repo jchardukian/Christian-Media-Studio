@@ -108,3 +108,5 @@ race005 `_yt` (YouTube) and `race005_short_v2` (TikTok) are built with 3 chimes;
 | race009 Prophets | Sun Jan 17, YT 12 PM / TT 1 PM | 6b20b43448a3319c551547e7 | 6b20b437de170f7913c83062 |
 
 YouTube races use the `_yt` (Subscribe) files; TikTok uses `_v1` (Follow). Gaps left: Mon Jan 11 and Jan 14–16 have no post.
+
+- 2026-12-15: p003 Noah's ark to scale scheduled Mon Jan 11 (YT 12 PM 6b2148e46c5820fefbec4d85, TT 1 PM 6b2148e8210ecdf60d135a21). Remaining gaps: Jan 14–16.
