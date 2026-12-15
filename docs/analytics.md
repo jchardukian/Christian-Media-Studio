@@ -182,3 +182,7 @@ Reading (small samples, one Short per format):
 - Long-forms have very few views (5 and 1); impressions, CTR and traffic sources are unknown until Studio screens show them.
 - Caveat: the ratios mix Studio's 28-day subscriber counts with Buffer view counts taken at a different time; at the next review compare at matched 24 h / 72 h windows from Studio alone.
 - Still needed from Studio: viewed-vs-swiped and average % viewed for race001 and p000.
+
+### Owner update, 2026-12-15 evening
+- **44 subscribers** (37 at 3:14 PM). The p000 lifespans Short (posted 12 PM CT) is at about 1K views. If most of the +7 came from it, that is roughly **7 subscribers per 1K views**, about 2.5× race001 (2.8) and close to the story Shorts (8–10). To be confirmed with Studio's per-video subscriber screen.
+- Reading: the $0 3D pillar format reaches like a race and may convert closer to a story Short. More 3D pillars are worth making (owner's $0 preference), alongside story Shorts.
