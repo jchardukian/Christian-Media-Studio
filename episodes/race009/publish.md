@@ -1,5 +1,7 @@
 # race009 Short: publish draft (NOT scheduled; owner review first)
 
+**SCHEDULED 2026-12-15 (owner: "Yes"):** YouTube Sun Jan 17 2027, 12 PM CT, post 6b20b43448a3319c551547e7 (race009_short_yt_779c4320.mp4); TikTok Sun Jan 17 2027, 1 PM CT, post 6b20b437de170f7913c83062 (race009_short_v1_8959164d.mp4). Description adds the line "Who surprised you? / Which mountain did you guess? What should we race next?".
+
 Files:
 - `deliverables/review/videos/race009_short_v1.mp4`: TikTok master, Follow close.
 - `deliverables/review/videos/race009_short_yt.mp4`: YouTube, Subscribe close.

@@ -98,3 +98,13 @@ The owner asked for "subscribe to see the next race". The YouTube race posts now
 | race007 | 6b1f59975764005428b63520 | Jan 3, 12 PM | race007_short_yt_789a8fe4.mp4 |
 
 race005 `_yt` (YouTube) and `race005_short_v2` (TikTok) are built with 3 chimes; not scheduled yet.
+
+## Dec 15: Jonah, race008, race009 scheduled (owner: "Yes")
+
+| Short | When (CT) | YouTube | TikTok |
+|---|---|---|---|
+| v019 Jonah | Tue Jan 12, YT 12 PM / TT 1 PM | 6b20b42b48a3319c551547da | 6b20b42ede170f7913c8305e |
+| race008 Mountains | Wed Jan 13, YT 12 PM / TT 1 PM | 6b20b430cc963722844809cc | 6b20b432de170f7913c83060 |
+| race009 Prophets | Sun Jan 17, YT 12 PM / TT 1 PM | 6b20b43448a3319c551547e7 | 6b20b437de170f7913c83062 |
+
+YouTube races use the `_yt` (Subscribe) files; TikTok uses `_v1` (Follow). Gaps left: Mon Jan 11 and Jan 14–16 have no post.

@@ -432,7 +432,7 @@ Alternatives:
 
 # v019: Jonah 1:17–2:10 (Jonah's prayer inside the fish), DRAFT publish pack (2026-12-14)
 
-**Status: built and QC'd; NOT scheduled; awaiting the owner's review.** Proposed slot: **Tue Jan 12, 12 PM CT** (YouTube + TikTok; weekly review 2026-12-14 §6 item 2). Proven topic: viral scan 2026-12-14 #A (Jonah in the great fish, 1M+ Shorts on 2+ channels this month); our angle is the prayer, not the swallowing. Packaging per weekly review §6: question title + verse reference, the claim on screen from frame 0, no scripture card in the first 2 s (first card at 8.7 s).
+**Status: SCHEDULED 2026-12-15 (owner: "Yes"):** YouTube Tue Jan 12 2027 12 PM CT, post 6b20b42b48a3319c551547da; TikTok Jan 12 1 PM CT, post 6b20b42ede170f7913c8305e; file verse_v019_v1_462e1e59.mp4 on R2. (Was: built and QC'd; awaiting the owner's review.) Proposed slot: **Tue Jan 12, 12 PM CT** (YouTube + TikTok; weekly review 2026-12-14 §6 item 2). Proven topic: viral scan 2026-12-14 #A (Jonah in the great fish, 1M+ Shorts on 2+ channels this month); our angle is the prayer, not the swallowing. Packaging per weekly review §6: question title + verse reference, the claim on screen from frame 0, no scripture card in the first 2 s (first card at 8.7 s).
 
 **Files:** `deliverables/review/videos/verse_v019_v1.mp4` (47.7 s, SHA256 `462e1e59cfce1de0feeb9a0c9f27351f0dec3a058829ae8a88736e78dd2e7159`) · contact sheet `deliverables/review/verse_v019_contact.png` · script `episodes/verse/v019.json` · QC `episodes/verse/qc_v019.json`
 
