@@ -1,23 +1,56 @@
 {
  "video": "deliverables/review/videos/verse_v022_v1.mp4",
- "sha256": "afb58d79d679c8fa4392b305e09eecf4a88242e772700d953fe7ec6a0f39ed30",
+ "sha256": "1c0fdc5937adceb3bc9aab35355f7e63f1dd189719009c4dd5a49e3973a33ca6",
  "tiktok_video": "deliverables/review/videos/verse_v022_v1_tt.mp4",
- "tiktok_sha256": "21d1385b499592d671106dff8159225d48cad287dc5d01e2b4fa2caedba6d8bc",
+ "tiktok_sha256": "00e659d1860f1d6fd85fca7a93c6cc6c7736cbf4b5a641525663337842cd4d0e",
  "date": "2026-12-16",
- "duration": {"youtube": 44.533, "tiktok": 44.212},
- "video_info": {"width": 1080, "height": 1920, "fps": 30, "frames": {"youtube": 1336, "tiktok": 1326}, "audio": "AAC 48 kHz"},
- "decode_errors": {"youtube": 0, "tiktok": 0},
+ "duration": {
+  "youtube": 44.533,
+  "tiktok": 44.212
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": {
+   "youtube": 1336,
+   "tiktok": 1326
+  },
+  "audio": "AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
  "motion": {
   "audit_motion": "audit_motion.py 22: VIOLATIONS 0 (8 clips, 10 shots, forward only, speeds 0.85-1.0 before the end card, no stills in the first 10 s; 1336 track frames: 0 frozen runs >= 0.3 s, 0 repeated frames; o7 plays at 0.868x under the blurred live end card)",
   "freezes": "freezedetect (1 s): none in either file"
  },
- "loudness": {"youtube": {"lufs": -14.2, "true_peak_dbtp": -1.5, "lra": 1.3}, "tiktok": {"lufs": -14.2, "true_peak_dbtp": -1.5, "lra": 1.3}},
- "chimes": {"count": 2, "at": [0.3, 9.22], "note": "tools/sfx_mix.py --events versen2, Shorts chime cap 2: the open and THE VERSE (Mark 15:34)"},
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.4,
+   "lra": 1.3
+  },
+  "tiktok": {
+   "lufs": -14.1,
+   "true_peak_dbtp": -1.4,
+   "lra": 1.2
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   8.94
+  ],
+  "note": "tools/sfx_mix.py --events versen2, Shorts chime cap 2: the open and THE VERSE (Mark 15:34). Fix 2026-12-16: the main-verse chime was moved from 9.22 s (over the word 'At', 9.36 s) to 8.94 s, right after h2's last word, and faded to -12 dB by the time 'At' starts (card fields chime_shift -0.28, chime_duck 0.40)."
+ },
  "asr": {
-  "youtube": "115/124 on the whole final mp4: 'At' (9.2 s) is masked by the main-verse chime; 'Eloi, Eloi' is heard as 'Eloe' (Aramaic, expected); whole-file whisper dropped the close, but a segment check of the last 4 s hears 'Subscribe for more versus [verses] in context'. A segment check of 8.8-13 s hears 'The ninth hour, Jesus cried with a loud voice, saying'.",
-  "tiktok": "115/124, same three items; the close segment hears 'Follow for more verses in context.'",
-  "narration_wav": "122/124 on the narration alone (only the two Aramaic words differ)",
-  "method": "faster-whisper small.en; Aramaic words voiced with --phon Eloi/lama/sabachthani"
+  "youtube": "123/124 on the final mp4 (faster-whisper small.en, transcribed in 4 chunks cut in the silent gaps at 9.1, 20.0 and 40.95 s): every word heard, including 'At' and the Aramaic; only 'verses' -> 'versus' in the close (homophone). A single whole-file pass skips the 13-20 s Aramaic stretch (a whisper windowing quirk; the 12.5-20.5 s segment alone hears 'a lowi, a lowi, lama, sabaktani, which is, being interpreted, my god, my god, why have you forsaken me?').",
+  "tiktok": "123/124, the same (close 'Follow for more versus [verses] in context').",
+  "at_fix": "Root cause of the lost 'At': not mainly the chime. Kokoro speaks 'At' almost silently (about -45 dB, 9.33-9.445 s), so the music bed covered it (narration + music with no sfx at all still lost it; narration alone kept it). Fix ($0): --voice_lift 9.33:9.445:12 (+12 dB on that word only, still well below the following words) plus the chime move. Video streams are bit-identical to the previous masters (only the audio was remixed and remuxed).",
+  "method": "faster-whisper small.en against the script words; Aramaic voiced with --phon Eloi/lama/sabachthani"
  },
  "scripture": "tools/scripture.py episodes/verse/v022.json: OK, 9 (spoken quotations and cards verbatim WEB, including Mark 15:34 in full as the main card). Display text checked by hand against data/bible/engwebp_vpl.txt.",
  "second_check": [
@@ -36,10 +69,10 @@
   "o3 take 1: read as a man standing behind a mound -> edit ($0.08).",
   "THE VERSE beat is longer than one clip -> added o3b (second clip from o3, $0.21), placed after an o1 cutaway so no frame repeats.",
   "o5 clip: smoke rises from ~2.2 s -> used only to 2.0 s (USABLE 2.10).",
-  "Overlay anchors moved to beat start - 0.4 s (same lookup bug as v021) and the hook moved to y 1260 clear of the captions; re-rendered ($0)."
+  "Overlay anchors moved to beat start - 0.4 s (same lookup bug as v021) and the hook moved to y 1260 clear of the captions; re-rendered ($0).",
+  "Audio fix 2026-12-16 (coordinator review): 'At' in 'At the ninth hour' was not heard; chime moved off the word and the near-silent TTS 'At' lifted +12 dB; audio remixed, video unchanged ($0)."
  ],
  "weak_spots": [
-  "The main-verse chime at 9.22 s masks the narrator's 'At' ('At the ninth hour').",
   "o5 is on screen only ~2 s.",
   "Jesus' ribs are pronounced (gaunt) but there is no blood; reverent overall.",
   "Aramaic 'Eloi, Eloi, lama sabachthani' is a synthetic-voice approximation."

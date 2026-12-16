@@ -249,8 +249,20 @@ def versen2_events(T):
     B = T["beats"]; ev = []
     for p, b in zip(B, B[1:]):
         d = max(0.2, min(0.8, b["start"] - p["end"] - 0.15)); ev.append((b["start"] - 0.1 - d, whoosh(d), 0.45))
-    ev += [(t + 0.1, chime(880), 0.6) for t in card_times(T)] + [(0.3, chime(660), 0.5)]
+    ev += [card_chime(t, c) for t, c in card_list(T)] + [(0.3, chime(660), 0.5)]
     return ev
+
+
+def card_chime(t, c):
+    # a card's chime at t + 0.1 (as before). Opt-in per card (v022, 2026-12-16: the main-verse chime masked the beat's
+    # first word "At"): "chime_shift" moves it (s, e.g. -0.42 puts its attack in the pause before the beat) and
+    # "chime_duck" (s after the attack) fades it smoothly to -12 dB by then, so its tail stays under the next words.
+    y = chime(880); s = c.get("chime_shift", 0.0); dk = c.get("chime_duck")
+    if dk:
+        tt = np.arange(len(y)) / SR
+        g = np.where(tt < dk, 1 - 0.75 * (0.5 - 0.5 * np.cos(np.pi * np.minimum(tt, dk) / dk)), 0.25)
+        y = (np.asarray(y) * g).view(Chime)
+    return (t + 0.1 + s, y, 0.6)
 
 
 def ep006s_events(T):
@@ -364,6 +376,9 @@ def main():
     ap.add_argument("--cap_chimes", default="auto", choices=["auto", "on", "off"],
                     help="auto: cap only Shorts (Short-only event sets, or timings named short*); on/off: force")
     ap.add_argument("--count_only", action="store_true", help="print the chime count before/after the cap, mix nothing")
+    ap.add_argument("--voice_lift", action="append", default=[], metavar="T0:T1:DB",
+                    help="raise the narration by DB between T0 and T1 s before the mix (v022 2026-12-16: the TTS's near-silent "
+                         "'At' at 9.33-9.445 s was lost under the music; +12 dB on that word only)")
     a = ap.parse_args()
     build = ROOT / a.episode / "build"
     T = json.loads((build / a.timings).read_text())
@@ -387,7 +402,9 @@ def main():
     stereo = np.stack([sfx, sfx], 1) * 0.9
     sf.write(build / "sfx.wav", stereo, SR)
     # mix: narration centred, music ducked under voice (sidechain), sfx
-    fc = (f"[0:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,volume=1.0[v];"
+    lift = "".join(f"volume='if(between(t,{t0},{t1}),{10 ** (float(db) / 20):.4f},1)':eval=frame,"
+                   for t0, t1, db in (s.split(":") for s in a.voice_lift))
+    fc = (f"[0:a]aresample={SR},aformat=channel_layouts=stereo,{lift}highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,volume=1.0[v];"
           f"[v]asplit=2[v1][vsc];"
           f"[1:a]aresample={SR},aformat=channel_layouts=stereo,volume={a.music_db}dB[m];"
           f"[m][vsc]sidechaincompress=threshold=0.03:ratio=5:attack=40:release=600:makeup=1[md];"

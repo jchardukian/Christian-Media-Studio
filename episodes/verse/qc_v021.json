@@ -68,7 +68,7 @@
   "Hook title sat right above the captions -> moved up to y 1200 and re-rendered ($0)."
  ],
  "weak_spots": [
-  "u4 shows an angry crowd while the narration says 'At first they were amazed' (~15.7-16.5 s); the anger fits 4:28 better than 4:22.",
+  "u4 shows an angry crowd while the narration says 'At first they were amazed' (~15.7-16.5 s); the anger fits 4:28 better than 4:22. Checked 2026-12-16 for a $0 fix: the only calm-crowd footage, u3 (seated villagers, one whispering), already plays in full from 9.80 to 15.70 s at the 0.85x minimum speed, right before u4; no other v021 picture or clip shows a calm synagogue crowd, so the cut cannot move later without a new paid clip or a slower speed. Left as is.",
   "u7 (the close) shows Jesus walking toward a hill town; Capernaum is a lakeside town, so the picture is generic rather than Capernaum."
  ],
  "spend": "Part of the shared v020-v022 batch (owner cap $9.00), batch total $7.83. v021's own items: 7 pictures + 1 edit $0.64, six 5 s clips $1.26 + one 10 s clip $0.42 = $2.32.",
