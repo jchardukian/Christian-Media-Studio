@@ -16,7 +16,7 @@ Every quote was checked against the World English Bible (`data/bible/engwebp_vpl
 **"Bedstead of iron"**: the WEB's reading, used as is. Some scholars and translation notes read the Hebrew *ʿeres* as a funerary couch or sarcophagus and "iron" as dark (iron-coloured) basalt. That reading is mentioned only in the description, labelled as an alternative. The bed in the scene is an illustration: the text gives its size and "iron"; the posts, bars, mattress, blanket, pillow and room are ours.
 
 ## The cubit (interpretation, stated on screen)
-- A cubit is a forearm's length (elbow to fingertip) and varied. The verse itself says "after the cubit of a man", i.e. an ordinary forearm cubit, so we use the **common cubit of 18 in (45.7 cm)**: 9 × 4 cubits = **162 × 72 in = 13.5 × 6 ft** (4.11 × 1.83 m). Header: "at an 18-inch cubit"; chip: "1 CUBIT ≈ 18 IN (45.7 CM)".
+- A cubit is a forearm's length (elbow to fingertip) and varied. The verse itself says "after the cubit of a man", i.e. an ordinary forearm cubit, so we use the **common cubit of 18 in (45.7 cm)**: 9 × 4 cubits = **162 × 72 in = 13.5 × 6 ft** (4.11 × 1.83 m), shown as "≈13½ FT" / "≈6 FT". Header: "at an ~18-inch cubit"; chip: "1 CUBIT ≈ 18 IN (45.7 CM)".
 - Checked twice: 9 × 18 = 162 in; 162 / 12 = 13.5 ft; 4 × 18 = 72 in = 6 ft; 162 × 2.54 = 411.5 cm; 72 × 2.54 = 182.9 cm.
 - The longer (Egyptian royal) cubit, about 20.6 in, would give about 15.5 × 6.9 ft; not shown, because the verse names the cubit "of a man". Mentioned in the description.
 - Sources: ISBE, "Cubit" (https://www.biblestudytools.com/encyclopedias/isbe/cubit.html); Wikipedia, "Cubit" (https://en.wikipedia.org/wiki/Cubit). Accessed 2026-12-15 (p003).
@@ -39,12 +39,12 @@ The figures are plain mannequins. In the scene they lie with their heads against
 
 ## Build ($0, all local)
 1. `python3 tools/scripture.py episodes/pillars/p004_og/script.json`
-2. `python3 tools/narrate.py episodes/pillars/p004_og --out short_narration --speed 1.12 --tight --phon "Rephaim=ɹˈɛfeɪˌɪm"` (Kokoro bm_george; the phoneme fix makes "Rephaim" REF-ay-im; plain text was heard as "refame")
+2. Narration opens "King Og's bed was about thirteen and a half feet long." (coordinator 2026-12-16: approximate, as the cubit varies). `python3 tools/narrate.py episodes/pillars/p004_og --out short_narration --speed 1.12 --tight --phon "Rephaim=ɹˈɛfeɪˌɪm"` (Kokoro bm_george; the phoneme fix makes "Rephaim" REF-ay-im; plain text was heard as "refame")
 3. `python3 tools/align_words.py short_narration.wav short_narration_timings.json short_words.json` (run in `build/`)
-4. Timings copy with the SFX cues (`build/short_timings_sfx.json`, "ark_sfx": whoosh + thud as the bed lands (0–0.4 s), a whoosh on each cut and the king bed's slide, chimes at 13.24 s "13½ FT" and 24.06 s "eight foot eleven"); narration padded to 35.3 s (`short_narration_35.wav`)
+4. Timings copy with the SFX cues (`build/short_timings_sfx.json`, "ark_sfx": whoosh + thud as the bed lands (0–0.4 s), a whoosh on each cut and the king bed's slide, chimes at 13.62 s "thirteen" and 24.05 s "eight foot eleven"); narration padded to 35.8 s (`short_narration_35.wav`)
 5. `python3 tools/music.py episodes/pillars/p004_og --timings short_timings_sfx.json` (original, FluidSynth)
 6. `python3 tools/sfx_mix.py episodes/pillars/p004_og --timings short_timings_sfx.json --narration short_narration_35.wav --events ark` (the p003 `ark_events`, unchanged)
-7. `blender -b -P tools/pillars/og.py -- episodes/pillars/p004_og/data.json FRAMES` (1059 frames, Eevee 8 samples; two halves in parallel, ~3.5 h on 4 cores)
+7. `blender -b -P tools/pillars/og.py -- episodes/pillars/p004_og/data.json FRAMES --scale 0.75` (1074 frames, Eevee 8 samples at 810x1440, two halves in parallel, ~2.5 h on 4 shared cores; `ark_finish.py` Lanczos-upscales to 1080x1920 and draws all text at full res)
 8. `python3 tools/pillars/ark_finish.py episodes/pillars/p004_og FRAMES deliverables/review/videos/pillars_p004_og.mp4 --variant yt` (and `--variant tt`); text layout in `overlay.json`
 9. QC: `python3 tools/pillars/qc.py VIDEO episodes/pillars/p004_og/qc_contact.jpg` + `python3 episodes/pillars/p004_og/asr_check.py VIDEO` → `qc.json`
 

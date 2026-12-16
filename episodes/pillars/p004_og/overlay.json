@@ -1,23 +1,23 @@
 {
  "kicker": "THE BIBLE, LIVED",
- "hook": "13½ FT",
+ "hook": "≈13½ FT",
  "title": "King Og's Bed, to Scale",
- "subline": "Deuteronomy 3:11, at an 18-inch cubit",
+ "subline": "Deuteronomy 3:11, at an ~18-inch cubit",
  "header_out": 3.6,
  "tag": "KING OG'S BED · TO SCALE",
  "cards": [
   {
    "ref": "DEUTERONOMY 3:11 (WEB)",
    "text": "Behold, his bedstead was a bedstead of iron.",
-   "t0": 3.65,
-   "t1": 6.95,
+   "t0": 3.95,
+   "t1": 7.25,
    "y": 280,
    "size": 56
   },
   {
    "ref": "DEUTERONOMY 3:11 (WEB)",
    "text": "Nine cubits was its length, and four cubits its width, after the cubit of a man.",
-   "t0": 7.0,
+   "t0": 7.3,
    "t1": 10.6,
    "y": 280,
    "size": 54,
@@ -27,22 +27,22 @@
  "chips": [
   {
    "text": "1 CUBIT ≈ 18 IN (45.7 CM)",
-   "t0": 10.85,
-   "t1": 13.1,
+   "t0": 11.2,
+   "t1": 13.4,
    "y": 330
   }
  ],
  "labels": [
   {
    "anchor": "bed",
-   "t0": 1.3,
+   "t0": 1.6,
    "t1": 3.55,
    "small": "OG'S BED",
-   "big": "13½ FT"
+   "big": "≈13½ FT"
   },
   {
    "anchor": "stand",
-   "t0": 1.9,
+   "t0": 2.2,
    "t1": 3.55,
    "small": "MAN",
    "big": "6 FT",
@@ -50,47 +50,47 @@
   },
   {
    "anchor": "len",
-   "t0": 7.2,
+   "t0": 7.55,
    "t1": 15.45,
    "small": "LENGTH",
    "big": "9 CUBITS",
    "switch": [
     [
-     13.24,
-     "13½ FT"
+     13.62,
+     "≈13½ FT"
     ]
    ]
   },
   {
    "anchor": "wid",
-   "t0": 8.95,
+   "t0": 9.35,
    "t1": 15.45,
    "small": "WIDTH",
    "big": "4 CUBITS",
    "switch": [
     [
-     14.68,
-     "6 FT"
+     15.08,
+     "≈6 FT"
     ]
    ]
   },
   {
    "anchor": "og_mid",
-   "t0": 15.9,
+   "t0": 16.0,
    "t1": 18.4,
    "small": "OG'S BED",
-   "big": "162 IN"
+   "big": "≈162 IN"
   },
   {
    "anchor": "king",
-   "t0": 16.9,
+   "t0": 17.3,
    "t1": 18.4,
    "small": "KING-SIZE BED",
    "big": "80 IN"
   },
   {
    "anchor": "man1",
-   "t0": 18.75,
+   "t0": 18.85,
    "t1": 21.6,
    "small": "MAN",
    "big": "6 FT",
@@ -98,7 +98,7 @@
   },
   {
    "anchor": "man2",
-   "t0": 19.25,
+   "t0": 19.5,
    "t1": 21.6,
    "small": "MAN",
    "big": "6 FT",
@@ -106,50 +106,51 @@
   },
   {
    "anchor": "wad",
-   "t0": 22.1,
+   "t0": 22.3,
    "t1": 27.15,
    "small": "TALLEST MAN ON RECORD",
    "big": "8 FT 11 IN"
   },
   {
    "anchor": "spare",
-   "t0": 25.3,
+   "t0": 25.7,
    "t1": 27.15,
    "small": "TO SPARE",
    "big": "OVER 4 FT",
-   "scale": 0.85
+   "scale": 0.85,
+   "dy": 150
   },
   {
    "anchor": "bed",
-   "t0": 27.4,
-   "t1": 29.55,
+   "t0": 27.5,
+   "t1": 29.85,
    "small": "OG, KING OF BASHAN",
    "big": "LAST OF THE REPHAIM",
    "scale": 0.85
   },
   {
    "anchor": "bed",
-   "t0": 29.65,
-   "t1": 31.6,
+   "t0": 29.95,
+   "t1": 31.95,
    "small": "HIS HEIGHT",
    "big": "NOT GIVEN"
   },
   {
    "anchor": "bed",
-   "t0": 31.65,
-   "t1": 33.0,
+   "t0": 32.0,
+   "t1": 33.3,
    "small": "HIS BED",
-   "big": "13½ × 6 FT"
+   "big": "≈13½ × 6 FT"
   }
  ],
  "captions_hide": [
   [
-   3.7,
+   4.0,
    10.6
   ]
  ],
  "highlight": "^(og's|og|bed|thirteen|half|feet|iron|nine|four|cubits|eighteen|six|twice|king-size|two|six-foot|tallest|eight|eleven|rephaim|height)$",
- "end_t": 33.0,
+ "end_t": 33.3,
  "endcard": {
   "kicker": "KING OG'S BED TO SCALE",
   "ref": "Deuteronomy 3:11",
