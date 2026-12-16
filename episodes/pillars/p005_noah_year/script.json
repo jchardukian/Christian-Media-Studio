@@ -1,14 +1,55 @@
 {
  "episode": "pillars_p005_noahyear",
- "note": "Narration for 'Noah wasn't in the ark for 40 days' (3D, code-drawn, $0, length test <=25 s). Revised 2026-12-16 to docs/research/why-they-went-viral-2026-12-16.md section 4: question hook at 0 s, answer held to the end, one card in the first 10 s, ends on a line turned to the viewer (no spoken CTA; the YouTube end card still says Subscribe). Scripture in [[...]] is checked by tools/scripture.py. No day total is claimed (that needs a calendar assumption): only the Bible's own dates, 'a year and ten days'.",
+ "note": "Narration for 'Noah wasn't in the ark for 40 days' (3D, code-drawn, $0, length test <=25 s). Revised 2026-12-16 to docs/research/why-they-went-viral-2026-12-16.md section 4: question hook at 0 s, answer held to the end, one card in the first 10 s, ends on a line turned to the viewer (no spoken CTA; the YouTube end card still says Subscribe). Scripture in [[...]] is checked by tools/scripture.py. No day total is claimed (that needs a calendar assumption): only the Bible's own dates, 'a year and ten days'. Lead 2026-12-16: the hook and the reveal separate the rain (40 days, 7:12) from the time in the ark (7:11 -> 8:14). Beats are placed at fixed start times (build/place_beats.py) so the rendered 3D timeline stays in sync.",
  "beats": [
-  {"id": "n1", "scene": "rhook", "kind": "commentary", "text": "Noah wasn't in the ark for forty days. So how long was he inside?"},
-  {"id": "n2", "scene": "rhook", "kind": "scripture", "text": "[[GEN 7:24]]",
-   "cards": [{"ref": "GEN 7:24", "text": "The waters flooded the earth one hundred fifty days."}]},
-  {"id": "n3", "scene": "rkings", "kind": "commentary", "text": "It began in the second month, the seventeenth day. The earth was dry the next year, second month, twenty-seventh day.",
-   "cards": [{"ref": "GEN 8:14", "text": "In the second month, on the twenty-seventh day of the month, the earth was dry.", "main": true}]},
-  {"id": "n4", "scene": "rkings", "kind": "commentary", "text": "By Genesis' own dates, a year and ten days."},
-  {"id": "n5", "scene": "rquiet", "kind": "commentary", "text": "Over a year of waiting, inside, for one word from God.",
-   "cards": [{"ref": "GEN 8:16", "text": "Go out of the ship, you, your wife, your sons, and your sons’ wives with you."}]}
+  {
+   "id": "n1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "It rained forty days. But how long was Noah in the ark?"
+  },
+  {
+   "id": "n2",
+   "scene": "rhook",
+   "kind": "scripture",
+   "text": "[[GEN 7:24]]",
+   "cards": [
+    {
+     "ref": "GEN 7:24",
+     "text": "The waters flooded the earth one hundred fifty days."
+    }
+   ]
+  },
+  {
+   "id": "n3",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "It began in the second month, the seventeenth day. The earth was dry the next year, second month, twenty-seventh day.",
+   "cards": [
+    {
+     "ref": "GEN 8:14",
+     "text": "In the second month, on the twenty-seventh day of the month, the earth was dry.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "n4",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "In the ark, by Genesis' own dates, a year and ten days."
+  },
+  {
+   "id": "n5",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "Over a year of waiting, inside, for one word from God.",
+   "cards": [
+    {
+     "ref": "GEN 8:16",
+     "text": "Go out of the ship, you, your wife, your sons, and your sons’ wives with you."
+    }
+   ]
+  }
  ]
 }

@@ -2,6 +2,8 @@
 
 "What was inside the Ark of the Covenant?" A $0 3D Short (Blender, code-drawn, no AI pictures), ~2 min: the **length test** from `docs/research/virality-deep-dive-2026-12-16.md` §5 rank 3 (500K+ small-channel Bible Shorts cluster at ≤25 s or 90–180 s; ours had all been 36–59 s). Angle T8 in that doc. Restructured on 2026-12-16 to the checklist in `docs/research/why-they-went-viral-2026-12-16.md` §4 (question at 0 s, answer held to the last third, second open loop at the midpoint, a line turned to the viewer). Pairs with v020 (Aaron's rod, Jan 14).
 
+**Accuracy fix (lead, 2026-12-16):** the hook no longer says three things were "inside" and two "went missing". It now keeps what is documented apart from what is not: "Hebrews lists three things kept with the Ark of the Covenant. By Solomon's day, only the tablets were inside. What happened to the other two?" The payoff says the Bible never says ("The manna and the rod weren't in it. What happened to them? The Bible never says. Every answer you've heard is a guess."), and the close is "Whatever became of the jar and the rod, the words on those tablets survived." The four changed lines were re-voiced and placed at the same start times as before, so the picture is unchanged.
+
 ## Scripture (explicit text)
 Every quote was checked against the World English Bible (`data/bible/engwebp_vpl.txt`) with `tools/scripture.py` on 2026-12-16 (`OK: 8 scripture quotations verified verbatim`, both `script.json` and `script_tt.json`). Each card was also checked by hand as an exact substring of the verse (the Hebrews 9:4 card starts with "…" and quotes from "in which was").
 

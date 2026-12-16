@@ -1,12 +1,12 @@
 {
  "episode": "pillars_p006_covenant",
- "note": "Narration for 'What was inside the Ark of the Covenant?' (3D, code-drawn, $0; length test, ~2 min). Scripture in [[...]] is checked against the WEB by tools/scripture.py. Interpretation is said as interpretation: the cubit length, the 'before' vs 'in which was' detail, what became of the jar and the rod, and the ark's later fate. Restructured 2026-12-16 to the why-they-went-viral §4 checklist: number + broken assumption at 0 s, open loops (which two? where?), second loop at the midpoint, reveal (1 Kings 8:9, then Revelation 11:19) in the last third, a line turned to the viewer, then a brief Subscribe.",
+ "note": "Narration for 'What was inside the Ark of the Covenant?' (3D, code-drawn, $0; length test, ~2 min). Scripture in [[...]] is checked against the WEB by tools/scripture.py. Interpretation is said as interpretation: the cubit length, the 'before' vs 'in which was' detail, what became of the jar and the rod, and the ark's later fate. Restructured 2026-12-16 to the why-they-went-viral §4 checklist: number + broken assumption at 0 s, open loops (which two? where?), second loop at the midpoint, reveal (1 Kings 8:9, then Revelation 11:19) in the last third, a line turned to the viewer, then a brief Subscribe. Accuracy fix 2026-12-16 (lead): the hook and payoff keep the documented contents (Hebrews 9:4 'with', 1 Kings 8:9 'only the tablets inside') separate from the unknown fate of the jar and rod.",
  "beats": [
   {
    "id": "c1",
    "scene": "rhook",
    "kind": "commentary",
-   "text": "Three things were kept inside the Ark of the Covenant. By King Solomon's day, two of them were gone. Which two? And where did they go?"
+   "text": "Hebrews lists three things kept with the Ark of the Covenant. By Solomon's day, only the tablets were inside. What happened to the other two?"
   },
   {
    "id": "c2",
@@ -42,7 +42,7 @@
    "id": "c6",
    "scene": "rlaw",
    "kind": "commentary",
-   "text": "So what was kept inside? The book of Hebrews names all three."
+   "text": "So what was kept with it? The book of Hebrews names all three."
   },
   {
    "id": "c7",
@@ -104,7 +104,7 @@
    "id": "c14",
    "scene": "rquiet",
    "kind": "commentary",
-   "text": "The manna and the rod were gone. Where did they go? The Bible never says. Every answer you've heard is a guess."
+   "text": "The manna and the rod weren't in it. What happened to them? The Bible never says. Every answer you've heard is a guess."
   },
   {
    "id": "c15",
@@ -134,7 +134,7 @@
    "id": "c18",
    "scene": "rend",
    "kind": "commentary",
-   "text": "The jar and the rod are lost. The words on those tablets aren't. You can still read them today, in Exodus twenty."
+   "text": "Whatever became of the jar and the rod, the words on those tablets survived. You can read them today, in Exodus twenty."
   },
   {
    "id": "c19",

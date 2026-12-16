@@ -1,19 +1,19 @@
 {
  "hook_lines": [
   [
-   "NOT 40 DAYS",
-   150,
+   "IT RAINED 40 DAYS",
+   132,
    "gold"
   ],
   [
-   "So how long was Noah inside?",
-   64,
+   "But how long was Noah in the ark?",
+   60,
    "serif"
   ]
  ],
  "hook_y": 330,
  "hook_veil": 720,
- "header_out": 4.5,
+ "header_out": 4.2,
  "tag": "GENESIS 7–8 · NOAH'S YEAR",
  "kicker": "",
  "gamma": 1.0,
@@ -21,16 +21,16 @@
   {
    "ref": "GENESIS 7:24 (WEB)",
    "text": "The waters flooded the earth one hundred fifty days.",
-   "t0": 4.75,
-   "t1": 8.1,
+   "t0": 4.25,
+   "t1": 7.6,
    "y": 280,
    "size": 56
   },
   {
    "ref": "GENESIS 8:14 (WEB)",
    "text": "In the second month, on the twenty-seventh day of the month, the earth was dry.",
-   "t0": 11.4,
-   "t1": 15.7,
+   "t0": 10.85,
+   "t1": 15.2,
    "y": 280,
    "size": 52,
    "main": true
@@ -38,8 +38,8 @@
   {
    "ref": "GENESIS 8:16 (WEB)",
    "text": "Go out of the ship, you, your wife, your sons, and your sons’ wives with you.",
-   "t0": 19.2,
-   "t1": 22.85,
+   "t0": 19.4,
+   "t1": 23.3,
    "y": 280,
    "size": 52
   }
@@ -47,22 +47,22 @@
  "chips": [
   {
    "text": "THE FLOOD BEGINS (GENESIS 7:11)",
-   "t0": 8.3,
-   "t1": 11.3,
+   "t0": 7.75,
+   "t1": 10.8,
    "y": 720,
    "size": 40
   },
   {
    "text": "600TH YEAR · MONTH 2 · DAY 17",
-   "t0": 8.5,
-   "t1": 11.3,
+   "t0": 7.95,
+   "t1": 10.8,
    "y": 820,
    "size": 46
   },
   {
    "text": "GENESIS 7:11 → 8:14",
-   "t0": 15.8,
-   "t1": 17.3,
+   "t0": 15.35,
+   "t1": 17.4,
    "y": 780,
    "size": 46
   }
@@ -71,48 +71,57 @@
  "counter": {
   "y": 800,
   "size": 130,
-  "strike": [
-   2.45,
-   4.5
-  ],
   "parts": [
    {
-    "t0": 0.25,
-    "t1": 4.5,
+    "t0": 0.15,
+    "t1": 1.6,
     "from": 1,
     "to": 40,
     "run": [
-     0.3,
-     2.0
+     0.2,
+     0.95
     ],
-    "strikeable": true
+    "sub": "IT RAINED"
    },
    {
-    "t0": 4.75,
-    "t1": 8.1,
+    "t0": 1.6,
+    "t1": 4.2,
+    "text": "IN THE ARK: ?",
+    "size": 118,
+    "col": [
+     251,
+     243,
+     228
+    ],
+    "sub": "RAIN: 40 DAYS (GENESIS 7:12)"
+   },
+   {
+    "t0": 4.25,
+    "t1": 7.6,
     "from": 40,
     "to": 150,
     "run": [
-     4.9,
-     7.4
-    ]
+     4.4,
+     6.9
+    ],
+    "sub": "THE WATERS FLOODED"
    },
    {
-    "t0": 17.35,
-    "t1": 19.1,
+    "t0": 17.6,
+    "t1": 19.35,
     "text": "1 YEAR + 10 DAYS",
     "size": 120,
-    "sub": "BY GENESIS' OWN DATES"
+    "sub": "IN THE ARK · BY GENESIS' OWN DATES"
    }
   ]
  },
  "months": {
-  "t0": 11.4,
-  "t1": 17.3,
+  "t0": 10.85,
+  "t1": 17.4,
   "y": 740,
   "fill": [
-   11.5,
-   15.2
+   10.95,
+   14.6
   ]
  },
  "rain": {
@@ -122,12 +131,12 @@
  },
  "captions_hide": [
   [
-   4.75,
-   8.1
+   4.25,
+   7.6
   ]
  ],
- "highlight": "^(noah|forty|ark|hundred|fifty|second|seventeenth|next|year|twenty-seventh|ten|days|god|waiting)$",
- "end_t": 22.95,
+ "highlight": "^(noah|rained|forty|ark|ark\\?|hundred|fifty|second|seventeenth|next|year|twenty-seventh|ten|days|god|waiting)$",
+ "end_t": 23.35,
  "narration_end": 22.9,
  "endcard": {
   "kicker": "NOAH'S YEAR IN THE ARK",

@@ -127,3 +127,6 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narr
 - YouTube long-form "What Jesus Said About Worrying About Tomorrow" published 2026-12-13 4:02 PM CT: https://www.youtube.com/watch?v=6QDrfswg0eY (Buffer `6b159d3453f3e69d92d51d22`, status sent).
 - **Custom thumbnail not set:** the channel is not phone-verified yet (custom thumbnails refused on Dec 6), so no vidIQ credits were used. Once verified, set `deliverables/thumbnails/v6/thumb_worry.jpg` (5 credits).
 - **Owner to check in Studio:** Buffer sent "Altered or synthetic content" as **No**; set it to Yes. Also pin the poll comment, upload the .srt, and add tags.
+
+## 2026-12-16: "3" read as "5" (owner)
+The owner saw that the live Short 2's frame text "3 things to try at 3 a.m." looks like "5 things… at 5 a.m." at thumbnail size: the Fraunces serif "3" has a flat top. The text is correct, but it's hard to read. Fix ($0): a custom thumbnail `deliverables/thumbnails/ep002_short2_3am.jpg` (first frame, "3 THINGS TO TRY / AT 3 A.M." in Nunito Black) for the owner to upload in YouTube Studio. Rule from now on: any on-screen digit uses Nunito, not Fraunces.

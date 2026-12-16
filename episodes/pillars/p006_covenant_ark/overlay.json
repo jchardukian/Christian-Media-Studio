@@ -2,12 +2,12 @@
  "hook": {
   "lines": [
    [
-    "3 THINGS INSIDE.",
+    "3 THINGS WITH THE ARK.",
     148,
     "gold"
    ],
    [
-    "2 WERE GONE.",
+    "WHAT HAPPENED TO 2?",
     128,
     "cream"
    ]
@@ -240,7 +240,7 @@
    115.25
   ]
  ],
- "highlight": "^(three|two|gone|ark|covenant|solomon's|cubits|eighteen|quarter|six-foot|gold|cherubim|manna|rod|tablets|forty|twelve|almonds|ten|before|nothing|horeb|heaven|lost|exodus|twenty|guess|hebrews|strangest|five)$",
+ "highlight": "^(three|hebrews|survived|happened|two|gone|ark|covenant|solomon's|cubits|eighteen|quarter|six-foot|gold|cherubim|manna|rod|tablets|forty|twelve|almonds|ten|before|nothing|horeb|heaven|lost|exodus|twenty|guess|hebrews|strangest|five)$",
  "end_t": 123.3,
  "endcard": {
   "kicker": "WHAT WAS IN THE ARK?",
