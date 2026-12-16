@@ -207,3 +207,18 @@ Reading (small samples, one Short per format):
 - Subscribers by video (28 d): **v008 leper 16**, **p000 lifespans 13**, v007 David 9, Debt 8, Never Apologize 6, Worry month 5.
 - In one day the leper story Short and the $0 3D lifespans pillar became the top two subscriber sources. Verse in Context story Shorts (v007, v008) together: 25.
 - Owner (2026-12-16): Verse in Context "seems to be working well"; build a reusable asset library so these get cheaper over the next month or two.
+
+## 2026-12-16 viewed vs swiped (YouTube Studio, 28 days; owner screenshot `analytics-screens/yt-viewed-vs-swiped-28d-2026-12-16.png`)
+Channel average: stayed to watch 43.2%, swiped away 56.8%.
+
+| Short | Stayed to watch |
+|---|---|
+| A Debt That Would Take 164,000 Years (number) | 53.4% |
+| Why Did Jesus Touch Him Before Healing (story, question) | 50.6% |
+| Who's Named Most in the Bible? (race) | 48.9% |
+| David's First Giant Was His Own Brother (story, twist) | 41.8% |
+| Who Lived 969 Years? Lifespans (3D to scale) | 40.8% |
+| You Lose a Month a Year to Worry (number, advice) | 37.8% |
+| What Forgiveness Is NOT (advice) | 35.3% |
+
+The list was cut off below Forgiveness. Read: question, number and twist hooks hold best, and advice holds worst, which fits the Dec 13 reading. Lifespans has the most views but only 40.8% stayed, so its reach is not coming from the swipe rate. Its first frame (a "969 YEARS" title over a still-looking scene) is the one to improve in the 3D format. The new test Shorts (p005–p008) open on a question or number over moving 3D imagery.
