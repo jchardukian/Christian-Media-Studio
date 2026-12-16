@@ -474,9 +474,24 @@ Alternatives:
 
 ## v020–v022: three story Shorts (2026-12-16), DRAFT publish packs
 
-**Approval:** owner, 2026-12-16 ("If you think they'll perform well and would be smart you can make them"), hard cap **$9.00** for all three, retries included (fal.py CAP 49.14 = 40.14 + 9.00). Built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration, word captions, blurred live end card). **Not scheduled; nothing uploaded.** Each Short has two masters: YouTube (spoken close and end card "Subscribe for more verses in context", owner rule 2026-12-14 on YouTube closes) and TikTok (`_tt`, "Follow for more verses in context"). Proposed slots (America/Chicago): **v020 Thu Jan 14, v022 Fri Jan 15, v021 Sat Jan 16**, YouTube 12 PM / TikTok 1 PM.
+**Approval:** owner, 2026-12-16 ("If you think they'll perform well and would be smart you can make them"), hard cap **$9.00** for all three, retries included (fal.py CAP 49.14 = 40.14 + 9.00). Built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration, word captions, blurred live end card). **Scheduled 2026-12-16 (see table below).** Each Short has two masters: YouTube (spoken close and end card "Subscribe for more verses in context", owner rule 2026-12-14 on YouTube closes) and TikTok (`_tt`, "Follow for more verses in context"). Proposed slots (America/Chicago): **v020 Thu Jan 14, v022 Fri Jan 15, v021 Sat Jan 16**, YouTube 12 PM / TikTok 1 PM.
 
 **Batch spend (ledger `episodes/verse/ai/ledger.json`):** $40.14 → **$47.97**, **$7.83** of the $9.00 cap. CAP lowered to the spend total afterwards (new paid calls need a new approval).
+
+### Scheduled (owner: "Approved to schedule all", 2026-12-16)
+
+Scheduled in Buffer 2026-12-16 (America/Chicago). Text exactly as the packs below. YouTube: Short, Education, not for kids, AI label on. TikTok: AI label on. All R2 files verified at full size before posting.
+
+| Post | When | R2 file | Buffer post ID |
+|---|---|---|---|
+| v020 YouTube | Thu Jan 14, 12 PM | `verse_v020_v1_5da18bee.mp4` | `6b22aeb6c0caded622e2c364` |
+| v020 TikTok | Thu Jan 14, 1 PM | `verse_v020_v1_tt_cb9c7ea8.mp4` | `6b22aec381c285a9a1b332d3` |
+| v022 YouTube | Fri Jan 15, 12 PM | `verse_v022_v1_1c0fdc59.mp4` | `6b22aed280b9cf0bac0ea371` |
+| v022 TikTok | Fri Jan 15, 1 PM | `verse_v022_v1_tt_00e659d1.mp4` | `6b22aed460070559a15b5c58` |
+| v021 YouTube | Sat Jan 16, 12 PM | `verse_v021_v1_9798c031.mp4` | `6b22aeed60070559a15b5e4e` |
+| v021 TikTok | Sat Jan 16, 1 PM | `verse_v021_v1_tt_6cb239f0.mp4` | `6b22aef580b9cf0bac0eb267` |
+
+Buffer reads 43.2–44.5 s (v020/v022) and 40.5–40.8 s (v021), matching the files. The optional $0.21 v021 crowd-timing fix was not approved and was not made.
 
 ### v020: Exodus 7:8–13 (Aaron's rod swallows the magicians' rods)
 

@@ -43,3 +43,7 @@ YouTube category Education (27), not made for kids.
 - Fixed before the final: hook label overlapped the standing figure (moved onto the bed); king-bed shot reframed (first framing put the king bed nearer the camera, so perspective made it look as big as Og's); "to spare" label moved below the Wadlow label; a shadow lift (gamma 0.85) for the night scene.
 - Known, not fixed: in the king-bed shot the window reads as a black rectangle (dark hills fill it from that high angle); captions split "THIRTEEN AND A / HALF FEET LONG." across two groups.
 - Captions: Short style (Nunito Black capitals, navy outline, word-by-word, key words gold, no box); hidden while a Scripture card shows.
+
+## Scheduled (owner: "Approved to schedule all", 2026-12-16)
+- YouTube Thu Jan 14, 4 PM CT: Buffer `6b22aec881c285a9a1b335d2` (R2 `pillars_p004_og_13b4459e.mp4`, Buffer reads 35.8 s).
+- TikTok Thu Jan 14, 5 PM CT: Buffer `6b22aecb80b9cf0bac0ea11a` (R2 `pillars_p004_og_tt_a88da8a4.mp4`, 35.8 s).

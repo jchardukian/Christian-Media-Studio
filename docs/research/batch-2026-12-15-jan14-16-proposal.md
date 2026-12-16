@@ -25,3 +25,5 @@ Total about $7 (3 × ~$2.30, the Jonah Short's actual cost); hard cap $9 includi
 - Proposed slots (not scheduled; owner reviews each): Thu Jan 14 v020 + p004, Fri Jan 15 v022, Sat Jan 16 v021.
 
 - 2026-12-16: all four built and sent to the owner. Proposed slots (not scheduled): Thu Jan 14 v020 YT 12 PM / TT 1 PM and p004 YT 4 PM / TT 5 PM (separate times, per review, so the two formats can be compared); Fri Jan 15 v022; Sat Jan 16 v021.
+
+- 2026-12-16: owner "Approved to schedule all". All 8 posts scheduled in Buffer at the slots above (IDs in `episodes/verse/publish.md` v020–v022 and `episodes/pillars/p004_og/publish.md`). Jan 17 (race, Sun) is next; Jan 18 onward still empty.
