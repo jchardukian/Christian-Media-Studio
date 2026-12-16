@@ -23,3 +23,5 @@ Total about $7 (3 × ~$2.30, the Jonah Short's actual cost); hard cap $9 includi
 - Replaced by **p004 King Og's bed to scale** (Deut 3:11; 9 × 4 cubits ≈ 13.5 × 6 ft at 18 in), a $0 3D pillar. The text gives the bed's size, not Og's height; the video says so.
 - In production: v020 Aaron's staff, v021 Nazareth cliff, v022 cry from the cross (AI story Shorts, hard cap $9 incl. retries, fal CAP 49.14), and p004 ($0).
 - Proposed slots (not scheduled; owner reviews each): Thu Jan 14 v020 + p004, Fri Jan 15 v022, Sat Jan 16 v021.
+
+- 2026-12-16: all four built and sent to the owner. Proposed slots (not scheduled): Thu Jan 14 v020 YT 12 PM / TT 1 PM and p004 YT 4 PM / TT 5 PM (separate times, per review, so the two formats can be compared); Fri Jan 15 v022; Sat Jan 16 v021.
