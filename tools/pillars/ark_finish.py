@@ -180,11 +180,16 @@ _yy, _xx = np.ogrid[:H, :W]
 VIG = np.clip(1 - 0.56 * np.clip(np.sqrt(((_xx - W / 2) / (W / 2)) ** 2 + ((_yy - H / 2) / (H / 2)) ** 2) - 0.55, 0, 1) ** 1.5, 0, 1)[..., None]
 
 
+GAMMA = 1.0   # overlay.json "gamma" (p004 night scene: < 1 lifts the shadows a little); 1.0 = the p003 grade unchanged
+
+
 def grade(im):
     """Light finishing grade: +12% contrast, +12% saturation, soft vignette (the render alone reads brown-on-brown)."""
     from PIL import ImageEnhance
     im = ImageEnhance.Color(ImageEnhance.Contrast(im.convert("RGB")).enhance(1.12)).enhance(1.12)
-    return Image.fromarray((np.asarray(im, np.float32) * VIG).astype(np.uint8))
+    a = np.asarray(im, np.float32)
+    if GAMMA != 1.0: a = 255.0 * (a / 255.0) ** GAMMA
+    return Image.fromarray(np.clip(a * VIG, 0, 255).astype(np.uint8))
 
 
 def main():
@@ -192,6 +197,7 @@ def main():
     ap.add_argument("--variant", default="yt"); ap.add_argument("--frames_only"); ap.add_argument("--png")
     a = ap.parse_args()
     ep = pathlib.Path(a.ep); D = json.load(open(ep / "data.json")); O = json.load(open(ep / "overlay.json"))
+    global GAMMA; GAMMA = O.get("gamma", 1.0)
     fr = pathlib.Path(a.frames); A = json.load(open(fr / "anchors.json"))
     words = json.load(open(ep / "build/short_words.json"))
     NF = int(round(D["duration"] * FPS))
