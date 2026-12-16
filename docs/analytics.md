@@ -201,3 +201,9 @@ Reading (small samples, one Short per format):
 - **v008 leper:** 524 views, **105 likes (20.0%)**, 4 comments at 4 h 59 min. The like rate held at 20% as views grew; highest of any Short.
 - **p000 lifespans:** 1.3K views, 69 likes (5.3%) at 10 h 24 min (growth slowing: +100 views in ~2.5 h).
 - **Worry month (ep002 s1):** 981 views, 26 likes at 1 d 10 h.
+
+## Subscribers, last 28 days (owner screenshot 2026-12-16 ~8:18 AM, `docs/analytics-screens/yt-subscribers-28d-2026-12-16.png`)
+- **+58 in 28 days; 61 total** (owner). Dec 15 alone: about +29 (the chart's spike).
+- Subscribers by video (28 d): **v008 leper 16**, **p000 lifespans 13**, v007 David 9, Debt 8, Never Apologize 6, Worry month 5.
+- In one day the leper story Short and the $0 3D lifespans pillar became the top two subscriber sources. Verse in Context story Shorts (v007, v008) together: 25.
+- Owner (2026-12-16): Verse in Context "seems to be working well"; build a reusable asset library so these get cheaper over the next month or two.
