@@ -62,7 +62,7 @@ sc.view_settings.exposure = D.get("exposure", 0.15)
 # palette keyframes: 0 = storm, 1 = grey calm, 2 = dawn (8:13-14), blended by time in apply()
 FOG_STORM, FOG_GREY, FOG_DAWN = srgb("#3c4656"), srgb("#7d8794"), srgb("#c99a86")
 FOG_NODES = []
-FOG_D, FOG_H = 0.0009, 320.0
+FOG_D, FOG_H = 0.0007, 320.0
 
 
 def add_fog(m, dens=1.0):
@@ -258,22 +258,27 @@ WALL_TOP = BH - 0.9 + 0.03
 ang = math.atan2(0.9, BW / 2 + 0.8)
 for s in (-1, 1):
     box("roof", L + 1.6, (BW / 2 + 0.8) / math.cos(ang), 0.35, (0, s * (BW / 4 + 0.4), WALL_TOP + 0.45), M_ROOF, rot=(s * ang, 0, 0))
+DX = X0 + L * 0.62; DZ = 0.6                 # the door (Gen 6:16): ribs and the lowest rail leave its opening clear
 for k in range(1, 30):
     x = X0 + k * L / 30
     for y in (YN - 0.12, YF + 0.12):
+        if y < 0 and abs(x - DX) < 5.0: continue
         box("rib", 0.5, 0.35, BH - 1.0, (x, y, (BH - 1.0) / 2 + 0.03), M_RIB)
 for z in [0.5 + (BH - 1.0) / 3, 0.5 + 2 * (BH - 1.0) / 3, WALL_TOP - 0.2]:
     for y in (YN - 0.25, YF + 0.25):
+        if y < 0 and z < DZ + 7.6:
+            for xa, xb in ((X0 - 0.25, DX - 4.4), (DX + 4.4, X1 + 0.25)):
+                box("rail", xb - xa, 0.45, 0.45, ((xa + xb) / 2, y, z), M_RIB, bevel=0.08)
+            continue
         box("rail", L + 0.5, 0.45, 0.45, (0, y, z), M_RIB, bevel=0.08)
     for x in (X0 - 0.25, X1 + 0.25):
         box("rail", 0.45, BW + 0.5, 0.45, (x, 0, z), M_RIB, bevel=0.08)
 # the door in the side (Gen 6:16): a dark, warm-lit opening behind a door that swings down as a ramp at "door"
-DX = X0 + L * 0.62; DZ = 0.6
 box("door_frame_l", 0.6, 0.7, 7.4, (DX - 4.1, YN - 0.35, DZ + 3.7), M_RIB)
 box("door_frame_r", 0.6, 0.7, 7.4, (DX + 4.1, YN - 0.35, DZ + 3.7), M_RIB)
 box("door_frame_t", 8.8, 0.7, 0.6, (DX, YN - 0.35, DZ + 7.1), M_RIB)
-box("door_hole", 7.6, 0.2, 6.6, (DX, YN - 0.12, DZ + 3.3), M_DARK)
-box("door_glow", 6.8, 0.1, 5.6, (DX, YN + 0.4, DZ + 3.0), M_GLOW)
+box("door_hole", 7.6, 0.1, 6.6, (DX, YN - 0.08, DZ + 3.3), M_DARK)
+box("door_glow", 6.2, 0.1, 5.4, (DX, YN - 0.16, DZ + 2.9), M_GLOW)       # warm lamplight inside the opening
 HINGE = bpy.data.objects.new("hinge", None); sc.collection.objects.link(HINGE); HINGE.location = (DX, YN - 0.55, DZ)
 door = box("door", 7.6, 0.5, 6.6, (0, 0, 3.3), M_DECK); door.parent = HINGE
 for k in range(5):

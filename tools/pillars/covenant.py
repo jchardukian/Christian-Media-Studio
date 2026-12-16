@@ -105,7 +105,9 @@ def gold(name):
 
 
 M_GOLD = gold("gold")
-M_GOLD_IN = gold("gold_in")
+M_GOLD_IN = gold("gold_in"); M_GOLD_IN.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.5
+for _n in M_GOLD_IN.node_tree.nodes:
+    if _n.type == "MAP_RANGE": _n.inputs["To Min"].default_value, _n.inputs["To Max"].default_value = 0.42, 0.55
 M_POT = gold("pot"); M_POT.node_tree.nodes["Principled BSDF"].inputs["Roughness"].default_value = 0.18
 M_STONE = noisy("stone", srgb("#8d8575"), srgb("#b2aa98"), 0.85, 0.0, nscale=9, bump=0.5)
 M_ROD = noisy("rod", srgb("#4a2f1a"), srgb("#6e4a2b"), 0.75, 0.0, nscale=6, bump=0.3, stretch=(1, 1, 10))

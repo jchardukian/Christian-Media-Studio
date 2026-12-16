@@ -1,45 +1,139 @@
 {
  "episode": "pillars_p007_adam_abraham",
- "note": "Narration for 'Adam to Abraham: who was alive at the same time?' (3D timeline, code-drawn, $0; length test, ~2 min). Years are counted from Adam's creation using the Hebrew (Masoretic) ages in Genesis 5 and 11 as read in the WEB, added up as a continuous chain (our arithmetic, see sources.md). The Septuagint numbers and the possibility of gaps are said in the narration; Abram's birth year is given in both readings (Terah 70 or 130).",
+ "note": "Narration for 'Adam to Abraham: who was alive at the same time?' (3D timeline, code-drawn, $0; length test, ~2 min). Years are counted from Adam's creation using the Hebrew (Masoretic) ages in Genesis 5 and 11 as read in the WEB, added up as a continuous chain (our arithmetic, see sources.md). The Septuagint numbers and the possibility of gaps are said in the narration; Abram's birth year is given in both readings (Terah 70 or 130). Restructured 2026-12-16 to the why-they-went-viral §4 checklist: hook + 'how?' at 0 s, Adam's death year held back, second loop (Methuselah) at the midpoint, the 56-year reveal and the four-lives chain in the last third, a line turned to the viewer, then a brief Subscribe.",
  "beats": [
-  {"id": "a1", "scene": "rhook", "kind": "commentary",
-   "text": "Adam was still alive when Noah's father was born."},
-  {"id": "a2", "scene": "rhook", "kind": "commentary",
-   "text": "Genesis gives each man's age when his son was born, and how long he lived. Add them up, and the lives overlap in ways most people never notice."},
-  {"id": "a3", "scene": "rgen", "kind": "commentary",
-   "text": "We'll use the Hebrew numbers most Bibles follow, and count years from Adam's creation."},
-  {"id": "a4", "scene": "rgen", "kind": "scripture",
-   "text": "[[GEN 5:5|All the days that Adam lived were nine hundred thirty years, then he died.]]",
-   "cards": [{"ref": "GEN 5:5", "text": "All the days that Adam lived were nine hundred thirty years, then he died.", "main": true}]},
-  {"id": "a5", "scene": "rgen", "kind": "commentary",
-   "text": "Seth is born in year one thirty. Then Enosh, Kenan, Mahalalel, Jared, Enoch, Methuselah."},
-  {"id": "a6", "scene": "rgen", "kind": "commentary",
-   "text": "Lamech, Noah's father, arrives in year eight seventy-four. Adam dies in year nine thirty. Fifty-six years at the same time."},
-  {"id": "a7", "scene": "rlaw", "kind": "commentary",
-   "text": "So every man in this line, from Seth down to Lamech, was alive while Adam was. Noah is the first one born after Adam died."},
-  {"id": "a8", "scene": "rlaw", "kind": "commentary",
-   "text": "Methuselah lived nine hundred sixty-nine years, the longest age in the Bible. His life overlapped Adam's by two hundred forty-three years. And his years run out in the very year of the flood. The Bible doesn't say how he died."},
-  {"id": "a9", "scene": "rkings", "kind": "commentary",
-   "text": "Now keep going, past the flood."},
-  {"id": "a10", "scene": "rkings", "kind": "scripture",
+  {
+   "id": "a1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Adam was still alive when Noah's father was born. How is that possible?"
+  },
+  {
+   "id": "a2",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "The first man, alive in the same years as the family of the flood. Genesis' own numbers say so."
+  },
+  {
+   "id": "a3",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "We'll use the Hebrew ages most Bibles follow, and count the years from Adam's creation."
+  },
+  {
+   "id": "a4",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Adam is a hundred thirty when Seth is born. Then come Enosh, Kenan, Mahalalel, Jared, Enoch, Methuselah."
+  },
+  {
+   "id": "a5",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "And Lamech, Noah's father, is born in year eight seventy-four. Hold on to that number."
+  },
+  {
+   "id": "a6",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Because Adam isn't the only surprise. Methuselah, the longest age in the Bible, nine hundred sixty-nine years, runs out in the very year of the flood. The Bible doesn't say how he died."
+  },
+  {
+   "id": "a7",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Now keep going, past the flood."
+  },
+  {
+   "id": "a8",
+   "scene": "rkings",
+   "kind": "scripture",
    "text": "[[GEN 9:28|Noah lived three hundred fifty years after the flood.]]",
-   "cards": [{"ref": "GEN 9:28", "text": "Noah lived three hundred fifty years after the flood."}]},
-  {"id": "a11", "scene": "rkings", "kind": "commentary",
-   "text": "His son Shem, who was on the ark, was born ninety-eight years before the flood. So Shem's life overlapped Methuselah's. And Shem lived six hundred years."},
-  {"id": "a12", "scene": "rquiet", "kind": "commentary",
-   "text": "And Abraham? Here the readings split."},
-  {"id": "a13", "scene": "rquiet", "kind": "scripture",
+   "cards": [
+    {
+     "ref": "GEN 9:28",
+     "text": "Noah lived three hundred fifty years after the flood."
+    }
+   ]
+  },
+  {
+   "id": "a9",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "His son Shem, who was on the ark, was born ninety-eight years before the flood, so he overlapped Methuselah, and he lived six hundred years."
+  },
+  {
+   "id": "a10",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "And Abraham? Here the readings split."
+  },
+  {
+   "id": "a11",
+   "scene": "rquiet",
+   "kind": "scripture",
    "text": "[[GEN 11:26|Terah lived seventy years, and became the father of Abram, Nahor, and Haran.]]",
-   "cards": [{"ref": "GEN 11:26", "text": "Terah lived seventy years, and became the father of Abram, Nahor, and Haran."}]},
-  {"id": "a14", "scene": "rquiet", "kind": "commentary",
-   "text": "If Abram was born that year, Noah was still alive for Abram's first fifty-eight years, and Shem outlived Abraham."},
-  {"id": "a15", "scene": "rquiet", "kind": "commentary",
-   "text": "But Terah died at two hundred five, Abram left Haran at seventy-five, and Acts says he left after his father died. That puts Abram's birth when Terah was one thirty. Then Noah died two years before Abram was born."},
-  {"id": "a16", "scene": "rgospel", "kind": "commentary",
-   "text": "Either way, Shem was alive for at least the first hundred fifty years of Abraham's life."},
-  {"id": "a17", "scene": "rgospel", "kind": "commentary",
-   "text": "So on these numbers, just four lives reach from Adam to Abraham. Adam's overlapped Methuselah's. Methuselah's overlapped Shem's. And Shem's overlapped Abraham's."},
-  {"id": "a18", "scene": "rend", "kind": "commentary",
-   "text": "That assumes the lists have no gaps, which scholars debate. And the Greek Septuagint gives different numbers. Follow to see the next timeline."}
+   "cards": [
+    {
+     "ref": "GEN 11:26",
+     "text": "Terah lived seventy years, and became the father of Abram, Nahor, and Haran."
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "If Abram was born that year, Noah was alive for Abram's first fifty-eight years. But Terah died at two hundred five, and Acts says Abram left Haran, at seventy-five, after his father died. Then Abram was born when Terah was one thirty, two years after Noah died."
+  },
+  {
+   "id": "a13",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "Either way, Shem was alive for at least the first hundred fifty years of Abraham's life."
+  },
+  {
+   "id": "a14",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "Now back to Adam."
+  },
+  {
+   "id": "a15",
+   "scene": "rgospel",
+   "kind": "scripture",
+   "text": "[[GEN 5:5|All the days that Adam lived were nine hundred thirty years, then he died.]]",
+   "cards": [
+    {
+     "ref": "GEN 5:5",
+     "text": "All the days that Adam lived were nine hundred thirty years, then he died.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "a16",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "He dies in year nine thirty. Lamech was born in eight seventy-four. Fifty-six years at the same time."
+  },
+  {
+   "id": "a17",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "So on these numbers, four lives reach from Adam to Abraham: Adam, Methuselah, Shem, and Abraham."
+  },
+  {
+   "id": "a18",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "That assumes no gaps in the lists, which scholars debate, and the Greek Septuagint numbers differ. Four lifetimes, from the first man to Abraham. How many generations of your own family can you name?"
+  },
+  {
+   "id": "a19",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Follow for the next timeline."
+  }
  ]
 }
