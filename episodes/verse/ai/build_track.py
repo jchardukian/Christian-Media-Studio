@@ -26,7 +26,9 @@ STILLMAX = 5.0
 CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slightly in: hides edge artifacts
 # opt-in per-Short framing (2026-12-13): (short, clip) -> move, for one re-cut only (other Shorts keep MOVE / CLIPMOVE).
 # v016: 'Twelve scouts' must not show a countable crowd of more than twelve men, so j2 is framed tight on a few walkers.
-MOVE_EP = {('16', 'j2'): ('gentle', 1.75, 1.85, .5, .62, .5, .58)}
+MOVE_EP = {('16', 'j2'): ('gentle', 1.75, 1.85, .5, .62, .5, .58),
+           ('20', 'q4'): ('gentle', 1.10, 1.12, .5, .45, .5, .45),   # v020: light floor band in the bottom ~8% of q4 / ~3% of q7 framed out
+           ('20', 'q7'): ('gentle', 1.07, 1.09, .5, .46, .5, .46)}
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42),
         'x2': ('gentle', 1.10, 1.13, .56, .5, .56, .5),
         't7': ('gentle', 1.50, 1.53, .35, .62, .35, .62),   # v013 t7: Elisha's staff grows an ax head from ~1.8 s (top right); the push-in on the young prophet keeps it out   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame

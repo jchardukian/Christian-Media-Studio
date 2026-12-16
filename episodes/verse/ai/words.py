@@ -18,7 +18,10 @@ HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'
       '16': r'^(forty|days|years|fear|twelve|ten|giants|egypt|two|caleb|joshua|eighty-five|forty-five|faith|hill)$',
       '17': r'^(elijah|only|seven|thousand|fire|carmel|jezebel|die|angel|forty|twice|hundred|elisha|alone)$',
       '18': r'^(manger|luke|shepherds|matthew|wise|herod|star|bethlehem|house|young|child|two|months|three|gifts)$',
-      '19': r"^(jonah|fish|rescued|raging|prayed|answered|past|tense|still|pit|salvation|dry|rescue|sinking|caught)$"}[n]
+      '19': r"^(jonah|fish|rescued|raging|prayed|answered|past|tense|still|pit|salvation|dry|rescue|sinking|caught)$",
+      '20': r"^(pharaoh's|magicians|copied|miracle|rod|swallowed|serpent|enchantments|serpents|hardened|third|plague|finger)$",
+      '21': r"^(hometown|cliff|nazareth|isaiah|spirit|today|fulfilled|amazed|joseph's|prophet|wrath|brow|middle|capernaum|teaching)$",
+      '22': r"^(cry|cross|psalm|darkness|sixth|ninth|eloi|forsaken|elijah|vinegar|22|david|heard|praise|whole)$"}[n]
 W = json.load(open(B / f'v{int(n):03d}_words.json'))
 for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip('.,!?:;\'"')))
 json.dump({'words': W}, open(B / f'v{int(n):03d}_extra.json', 'w'))

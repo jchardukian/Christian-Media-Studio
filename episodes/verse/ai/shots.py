@@ -207,7 +207,9 @@ USABLE = {'g4': 3.40,
           'z7': 3.00,   # QC 2026-12-10: from ~3.05 s Naaman's cream undertunic turns brown, his hair grows long and a vapour puff rises; used to 3.00 s
           'z5': 3.20,
           't6': 2.45,
-          'y2': 4.60}   # QC 2026-12-14: from ~4.7 s an extra sailor slides in at the right edge; used to 4.60 s   # QC 2026-12-10: from ~2.5 s a whole ax with its wooden handle rises (6:6: only the iron); used to 2.45 s   # QC 2026-12-10: from ~3.3 s a hood grows on Naaman's cloak, then dust is kicked up and a pillar appears; used to 3.20 s
+          'y2': 4.60,
+          'q1': 3.60,   # QC 2026-12-16: from ~3.7 s (take 2) the push-in blurs the floor and the snakes merge; used to 3.60 s
+          'o5': 2.10}   # QC 2026-12-16: from ~2.2 s a wisp of smoke rises from the lamp (house rule: no vapour); used to 2.00 s   # QC 2026-12-14: from ~4.7 s an extra sailor slides in at the right edge; used to 4.60 s   # QC 2026-12-10: from ~2.5 s a whole ax with its wooden handle rises (6:6: only the iron); used to 2.45 s   # QC 2026-12-10: from ~3.3 s a hood grows on Naaman's cloak, then dust is kicked up and a pillar appears; used to 3.20 s
 EDIT = {
  '7': [(0.00, 'g1', 0.00, 0.93), (2.96, 'g2', 0.00, 0.926), (8.40, 'g3', 0.00, 0.923), (13.86, 'g4', 0.00, 1.0),
        (15.58, 'g5', 0.00, 1.0), (20.00, 'g4', 1.72, 0.96), (21.74, 'g6', 0.00, 1.0), (26.48, 'g7', 0.00, 1.0),
@@ -281,6 +283,18 @@ EDIT = {
  '18': [(0.00, 'w4', 0.00, 0.95), (3.80, 'n8', 0.00, 1.0), (9.40, 'w1', 0.00, 0.95), (12.10, 'w3', 0.00, 0.95),
         (16.60, 'w5', 0.00, 0.95), (19.90, 'w4', 3.61, 0.95), (21.30, 'w8', 0.00, 1.0), (27.30, 'w6', 0.00, 0.95),
         (31.80, 'w2', 0.00, 0.95), (37.10, 'w7', 0.00, 0.95), (40.49, 'w8', 6.00, 1.0)],
+ # v020-v022 (2026-12-16): built exactly as v019. v020: q4 and q7 have a light floor band in the bottom ~8% / ~3% (framed out
+ # by build_track MOVE_EP); q6 (Pharaoh) is split: its start under 'Then Pharaoh called his sorcerers', its turn-away under
+ # 7:13. v021: u1 is split (the hook; its tail, Jesus walking out of the crowd, leads into 4:30). v022: o3b (a second clip of
+ # the cross picture) is used from 1.20 s, after a cut to o1's tail, so the two takes never meet; o5 only to 2.00 s (smoke).
+ '20': [(0.00, 'q1', 0.00, 0.857), (4.20, 'q2', 0.00, 0.85), (10.10, 'q3', 0.00, 0.85), (15.95, 'q6', 0.00, 0.87),
+        (17.90, 'q4', 0.00, 0.93), (23.30, 'q5', 0.00, 0.85), (29.20, 'q6', 1.70, 0.85), (33.06, 'q7', 0.00, 1.0),
+        (39.91, 'q7', 6.85, 0.87, True)],
+ '21': [(0.00, 'u1', 0.00, 0.90), (3.90, 'u2', 0.00, 0.85), (9.80, 'u3', 0.00, 0.85), (15.70, 'u4', 0.00, 0.85),
+        (21.60, 'u5', 0.00, 0.85), (27.50, 'u1', 3.51, 0.85), (29.30, 'u6', 0.00, 0.95), (33.00, 'u7', 0.00, 1.0)],
+ '22': [(0.00, 'o1', 0.00, 0.878), (4.10, 'o2', 0.00, 0.90), (9.30, 'o3', 0.00, 0.85), (15.20, 'o1', 3.60, 0.85),
+        (16.88, 'o3b', 1.20, 0.85), (20.10, 'o4', 0.00, 0.85), (26.00, 'o5', 0.00, 0.87), (28.30, 'o6', 0.00, 0.88),
+        (34.00, 'o7', 0.00, 1.0), (40.87, 'o7', 6.87, 0.868, True)],
 }
 # ---- v009 (Numbers 13-14) and v010 (Exodus 3-4), 2026-12-09, built exactly as v007/v008 (PHOTO, LIVE, forward-only EDIT).
 # 7 clips each (six 5 s + one 10 s). References: j3 = Caleb and Joshua (j7 shows them decades later, aged on purpose:
@@ -418,5 +432,82 @@ _Y4 = ("Edit the reference picture: keep everything identical (the same man, fac
        "his head, no band, no wreath, no crown, no ring; his wet hair falls naturally. Make the background behind his head dark: "
        "no bright ring, glow or halo behind his head, only dim, dark, wet ribbed walls. ")
 V19 = [s if s[0] != 'y4' else s[:3] + (['raw/y4_take1_crown.png'], PHOTO + ' ' + _Y4 + 'Same photographic style as the reference pictures. ' + _json.loads((ROOT / 'episodes/verse/v019.json').read_text())['shots'][3]['picture_prompt']) + s[5:] for s in V19]
+# ---- v020-v022 (2026-12-16): three story Shorts built exactly as v019 (PHOTO, LIVE, _FULL, forward-only EDIT). Owner approved
+# 2026-12-16, hard cap $9.00 for all three incl. retries (fal.py CAP 49.14). 7 clips each (six 5 s + one 10 s).
+# v020 Exodus 7:8-13 (+8:18-19): Moses = v010's x2 (empty-handed); Aaron (83, white beard, deep-blue mantle) holds and casts
+# the rod; q2 defines Aaron, Moses and Pharaoh for the later shots, q4 the three magicians.
+REFNOTE['q2'] = ("Aaron (the very old man with the long white beard, deep-blue mantle and the wooden rod), Moses (white-grey beard, dark "
+                 "brown cloak, empty-handed) and Pharaoh (blue-and-gold striped royal headcloth, gold collar) look exactly like in the {w} "
+                 "reference picture, wherever they appear (same faces, beards, clothes); the same palace hall. ")
+REFNOTE['q4'] = ("The three magicians look exactly like the three shaven-headed men in the {w} reference picture (same faces, white linen "
+                 "robes, leopard-skin sashes). ")
+V20 = _story2(20, {'q2': ['x2.png'], 'q1': ['q2.png'], 'q3': ['q2.png'], 'q4': ['q2.png'], 'q6': ['q2.png'], 'q5': ['q4.png'],
+                   'q7': ['q4.png', 'q2.png']}, {s: _FULL for s in ('q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7')})   # Exodus 7:8-13
+# v021 Luke 4:16-30 and v022 Mark 15:33-36 + Psalm 22: Jesus = v008's m1 (face shown, owner 2026-12-09). On the cross he wears
+# no robe (Mark 15:24), so v022 passes m1 as img/R_jesus.png (a symlink to m1.png) whose note takes only his face and hair.
+REFNOTE['u1'] = "The village men look like the angry crowd in the {w} reference picture (same plain tunics, head-cloths and rocky hilltop). "
+REFNOTE['u2'] = "The same small stone synagogue and the same villagers as in the {w} reference picture. "
+V21 = _story2(21, {'u1': ['m1.png'], 'u2': ['m1.png'], 'u3': ['u2.png'], 'u4': ['u2.png'], 'u5': ['m1.png', 'u1.png'],
+                   'u6': ['m1.png', 'u1.png'], 'u7': ['m1.png']}, {s: _FULL for s in ('u1', 'u2', 'u3', 'u4', 'u5', 'u6', 'u7')})   # Luke 4:16-30
+# Picture QC 2026-12-16: u2 take 1 came back as a sharp band (y 398-977) between repeated wall bands (img/raw/u2_take1_bands.png);
+# take 2 re-frames the band (img/raw/u2_inset.png) as one full-frame photo, as v007 g3 / v015 n8 did.
+REFNOTE['raw/u2_inset'] = ''
+_U2 = ("Re-frame the scene in the reference picture as one full-bleed tall vertical photograph that fills the whole frame edge to "
+       "edge: extend it upward (the plain stone wall and one high window with daylight, the wooden roof beams) and downward (the "
+       "stone floor and the stone benches with the seated listeners' backs and feet); no repeated windows, no seams, no blank, "
+       "blurred or repeated bands, no inset picture. Same man reading the scroll, same face, same clothes, same listeners. ")
+V21 = [s if s[0] != 'u2' else s[:3] + (['raw/u2_inset.png', 'm1.png'], s[4].replace(_FULL, _U2)) + s[5:] for s in V21]
+REFNOTE['R_jesus'] = ("Jesus has exactly the face, hair and beard of the man walking in front in the {w} reference picture (take only his "
+                        "face and hair: on the cross he wears no robe and no mantle, only a plain white linen cloth around his waist). ")
+REFNOTE['o1'] = "The same rocky hill, the same three wooden crosses and the same dark sky as in the {w} reference picture. "
+REFNOTE['o5'] = ("David looks exactly like the kneeling king in the {w} reference picture (same face, grey-streaked dark beard, dark-red "
+                 "mantle, thin gold circlet). ")
+V22 = _story2(22, {'o1': ['R_jesus.png'], 'o3': ['R_jesus.png', 'o1.png'], 'o4': ['o1.png'], 'o6': ['o5.png'], 'o7': ['o1.png']},
+              {s: _FULL for s in ('o1', 'o2', 'o3', 'o4', 'o5', 'o6', 'o7')})   # Mark 15:33-36, Psalm 22
+# Picture QC 2026-12-16 (v020/v022): q6 take 1 had a repeated band below y 916 ($0: cropped to 9:16 from y 0-916, x 140-655,
+# upscaled; original img/raw/q6_take1_band.png). q1 and q3 take 1 still showed Aaron's rod (in his hand / lying on the floor)
+# beside his serpent, which contradicts 7:10 ('it became a serpent'); o3 take 1 read as a man standing behind a dirt mound in
+# front of a cross. All three retaken as edits ($0.08 each) from img/raw/*_take1.png.
+for _k in ('raw/q1_take1', 'raw/q3_take1', 'raw/o3_take1'): REFNOTE[_k] = ''
+_ED = "Edit the reference picture: keep everything else identical (the same people, faces, clothes, poses, room, light and framing), but "
+_FIX = {'q1': _ED + ("Aaron, the old man with the white beard and the deep-blue mantle, now holds nothing: remove the wooden rod from his "
+               "hands completely, his hands hang empty at his sides; make the snake nearest to him clearly much larger and thicker than "
+               "the other snakes; no stick or rod anywhere on the floor. "),
+        'q3': _ED + ("remove the loose wooden stick lying on the floor completely: there is no rod or stick anywhere, only the one coiled "
+               "snake at Aaron's feet; Aaron's hands are empty. "),
+        'o3': ("Edit the reference picture into a proper low-angle view of a crucifixion, seen from below and close: keep the same man, "
+               "face, hair, beard and anguished upward look, but his arms are stretched out flat along the wooden crossbeam behind him "
+               "(his hands at the far ends of the beam, out of frame), his body against the upright of the cross; remove the dirt mound "
+               "and the ground from the foreground completely: below his waist only the wooden upright and the dark sky; the two other "
+               "crosses small in the background. No blood, no wounds, no crown. ")}
+for _n, _ids in (('20', ('q1', 'q3')), ('22', ('o3',))):
+    ALL_ = {'20': 'V20', '22': 'V22'}[_n]
+    globals()[ALL_] = [s if s[0] not in _ids else s[:3] + ([f'raw/{s[0]}_take1.png'], PHOTO + ' ' + _FIX[s[0]] + 'Same photographic style as the reference picture. ' + s[4].split('Same photographic style as the reference pictures. ', 1)[-1]) + s[5:] for s in globals()[ALL_]]
+# q5 take 1 had three sharp rectangular patches of white robes pasted over the background (img/raw/q5_take1.png): retaken as an edit.
+REFNOTE['raw/q5_take1'] = ''
+_FIX['q5'] = _ED + ("remove the three pasted rectangular patches of white robes completely: behind the snakes the background is one "
+                    "continuous, softly blurred dark palace hall with a few sandalled feet and white linen hems far back, no rectangles, "
+                    "no panels; in the middle of the floor the large brown snake clearly has the tail of a smaller brown snake in its "
+                    "open jaws, swallowing it. ")
+V20 = [s if s[0] != 'q5' else s[:3] + (['raw/q5_take1.png'], PHOTO + ' ' + _FIX['q5'] + 'Same photographic style as the reference picture. ' + s[4].split('Same photographic style as the reference pictures. ', 1)[-1]) + s[5:] for s in V20]
+# q5 take 2 (edit) kept the patches (img/raw/q5_take2.png); take 3 is a fresh picture with no reference and no people.
+V20 = [s if s[0] != 'q5' else s[:3] + ([], PHOTO + ' ' + _FULL + ("Close to the polished dark stone floor of an ancient Egyptian palace hall "
+       "lit by warm torchlight, low angle: in the middle of the frame a large, thick brown snake has the tail of a smaller brown snake in "
+       "its open jaws and is swallowing it; two more small brown snakes lie nearby on the floor. In the soft-focus background, the base "
+       "of a painted column and a flickering torch. Natural, not gory: no blood. No people, no feet, no clothing anywhere, no writing.")) + s[5:] for s in V20]
+# Clip QC 2026-12-16: q1 take 1 pushed in and grew a second blue-robed Aaron walking forward plus a crowd of extra magicians
+# from ~2.1 s (clip/raw/q1_take1_crowd.mp4); q5 take 1 had a modern man in shorts walk in from the top from ~1.8 s
+# (clip/raw/q5_take1_man.mp4). Both retaken ($0.21 each) with a locked-off camera and no new people.
+_LOCK = ("Locked-off camera, no camera movement, no zoom. No new people appear at any time; nobody walks into the frame; the people "
+         "already in the picture stay where they are. ")
+V20 = [s if s[0] not in ('q1', 'q5') else s[:5] + (_LOCK + {'q1': "The largest snake slides slowly forward across the stone floor toward "
+       "the three smaller snakes, which coil back; the three magicians lean back in alarm where they stand; Aaron stands still, his "
+       "hands empty; the torchlight flickers.", 'q5': "The large snake slowly draws the smaller snake's tail further into its jaws, "
+       "swallowing it; the other small snakes lie still on the floor; the torch flame flickers in the background."}[s[0]] + LIVE,) for s in V20]
+# v022 THE VERSE beat (Mark 15:34) runs ~10.5 s, more than one 5 s clip at >= 0.85x: o3b is a second 5 s clip from the same
+# picture (img/o3b.png is a symlink to o3.png; $0.21, no new picture) that continues the moment after the cry.
+V22 = V22 + [('o3b', 0.0, 'clip', [], '', "Locked-off camera, no camera movement. Jesus, after the cry, slowly lowers his head a "
+              "little, his eyes half closing, breathing heavily; his arms stay stretched along the crossbeam; the dark clouds move "
+              "slowly behind him. No new people appear." + LIVE)]
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19, '20': V20, '21': V21, '22': V22}
