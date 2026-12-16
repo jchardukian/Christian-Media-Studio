@@ -17,3 +17,9 @@ Total about $7 (3 × ~$2.30, the Jonah Short's actual cost); hard cap $9 includi
 - Cross: show the bystanders' guess (Mark 15:35) as their interpretation, separate from Jesus quoting Psalm 22:1; payoff must go beyond the hook.
 - Nazareth: he "passed through the middle of them" (Luke 4:30); show no fall.
 - Codex Gigas: verify the National Library of Sweden's reuse terms first; present the legend as legend, without claiming it disproved.
+
+## Decision (owner, 2026-12-16): "If you think they'll perform well and would be smart you can make them."
+- Devil's Bible dropped (church history, legend-based, licence unclear, matches nothing that has worked for us).
+- Replaced by **p004 King Og's bed to scale** (Deut 3:11; 9 × 4 cubits ≈ 13.5 × 6 ft at 18 in), a $0 3D pillar. The text gives the bed's size, not Og's height; the video says so.
+- In production: v020 Aaron's staff, v021 Nazareth cliff, v022 cry from the cross (AI story Shorts, hard cap $9 incl. retries, fal CAP 49.14), and p004 ($0).
+- Proposed slots (not scheduled; owner reviews each): Thu Jan 14 v020 + p004, Fri Jan 15 v022, Sat Jan 16 v021.

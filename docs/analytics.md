@@ -193,3 +193,5 @@ Reading (small samples, one Short per format):
 - **p000 lifespans ($0 3D pillar):** 1.2K views, 59 likes (4.9%), 2 comments at 7 h 54 min.
 - The +16 came from both Shorts; Studio's per-video subscriber screen is needed to split it.
 - Reading: a proven topic with a twist (v007 David, v008 leper) earns strong likes and comments; the 3D pillar brings reach. Both fit the plan: story Shorts plus $0 3D pillars, races secondary.
+
+- 2026-12-16: owner reports **56 subscribers**.
