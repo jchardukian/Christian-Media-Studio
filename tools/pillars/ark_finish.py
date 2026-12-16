@@ -207,7 +207,9 @@ def main():
     hide = [tuple(h) for h in O["captions_hide"]]
     def frame(f):
         t = (f - 1) / FPS
-        im = grade(Image.open(fr / f"f_{f:04d}.jpg")).convert("RGBA")
+        src = Image.open(fr / f"f_{f:04d}.jpg")
+        if src.size != (W, H): src = src.resize((W, H), Image.LANCZOS)   # frames rendered at --scale < 1 (p004: 0.75)
+        im = grade(src).convert("RGBA")
         if t >= O["end_t"]:
             return end_card(im, t, O, a.variant, O["end_t"])
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)

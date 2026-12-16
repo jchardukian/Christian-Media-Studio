@@ -62,6 +62,8 @@ ee.volumetric_tile_size = "8"; ee.volumetric_samples = 48
 ee.use_volumetric_lights = True; ee.use_volumetric_shadows = True; ee.volumetric_shadow_samples = 24
 sc.view_settings.view_transform = "AgX"; sc.view_settings.look = "AgX - Punchy"
 sc.view_settings.exposure = D.get("exposure", 0.6)
+if "--lite" in argv:   # faster test: smaller shadow maps, fewer volume samples
+    ee.shadow_cube_size = "512"; ee.shadow_cascade_size = "1024"; ee.volumetric_samples = 32; ee.volumetric_shadow_samples = 16
 
 
 # ---- materials ----------------------------------------------------------------------------------------------------
