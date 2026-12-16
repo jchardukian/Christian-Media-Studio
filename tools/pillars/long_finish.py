@@ -16,7 +16,35 @@ from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import ark_finish as AF
-from ark_finish import W, H, FPS, GOLD, CREAM, NAVY, font, ease, env, shadowed, with_alpha, veil, pill, captions, end_card, grade
+from ark_finish import W, H, FPS, GOLD, CREAM, NAVY, font, ease, env, shadowed, with_alpha, veil, pill, captions, grade
+from ark_finish import ImageFilter
+
+
+def end_card(frame, t, O, variant, t0):
+    """ark_finish.end_card, but the reference pill is set in Nunito: Fraunces' flat-top 3 reads as a 5 at phone size
+    (owner, 2026-12-16), so no digit on screen is in Fraunces."""
+    a = ease(t0, t0 + 0.5, t)
+    z = 1 + 0.10 * max(0.0, t - t0) / 3.4
+    cw, ch = W / z, H / z
+    frame = frame.crop((int((W - cw) / 2), int((H - ch) / 2), int((W + cw) / 2), int((H + ch) / 2))).resize((W, H), Image.BICUBIC)
+    bl = frame.filter(ImageFilter.GaussianBlur(18 * a)); dim = Image.new("RGBA", (W, H), (8, 10, 20, int(150 * a)))
+    out = Image.alpha_composite(bl.convert("RGBA"), dim)
+    E = O["endcard"]; lines = E["lines_" + variant]
+    def draw(d, fill, off):
+        o = off
+        AF.spaced(d, W / 2 + o, 560 + o, E["kicker"], font("Nunito[wght].ttf", 34, 900), fill or GOLD + (255,), 8)
+        fr = font("Nunito[wght].ttf", 40, 800); tw = d.textlength(E["ref"], font=fr)
+        if not fill:
+            d.rounded_rectangle([W / 2 - tw / 2 - 30, 590, W / 2 + tw / 2 + 30, 660], 35, fill=(32, 36, 52, 235), outline=GOLD + (255,), width=3)
+            d.text((W / 2, 638), E["ref"], font=fr, fill=CREAM + (255,), anchor="ms")
+        fl = font("Fraunces[SOFT,WONK,opsz,wght].ttf", 104, 800)
+        for i, ln in enumerate(lines):
+            f2 = fl
+            while d.textlength(ln, font=f2) > W - 80: f2 = font("Fraunces[SOFT,WONK,opsz,wght].ttf", f2.size - 4, 800)
+            d.text((W / 2 + o, 900 + 120 * i + o), ln, font=f2, fill=fill or (CREAM if i == 0 else GOLD) + (255,), anchor="ms")
+        AF.spaced(d, W / 2 + o, 1180 + o, "The Bible, Lived", font("Nunito[wght].ttf", 40, 800), fill or CREAM + (235,), 2)
+    txt = with_alpha(shadowed(draw, 8, 170, 4), ease(t0 + 0.15, t0 + 0.65, t))
+    return Image.alpha_composite(out, txt)
 
 
 def hook_layer(O):

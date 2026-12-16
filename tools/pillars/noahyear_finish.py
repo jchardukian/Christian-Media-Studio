@@ -21,12 +21,37 @@ from ark_finish import font, ease, env, spaced, shadowed, with_alpha, veil, GOLD
 RED = (226, 74, 60)
 
 
+# ark_finish.end_card with the reference line in Nunito instead of Fraunces (a Fraunces "3" reads as "5" small)
+def end_card_nunito(frame, t, O, variant, t0):
+    a = ease(t0, t0 + 0.5, t)
+    z = 1 + 0.10 * max(0.0, t - t0) / 3.4                     # slow push-in under the card (keeps the end moving)
+    cw, ch = W / z, H / z
+    frame = frame.crop((int((W - cw) / 2), int((H - ch) / 2), int((W + cw) / 2), int((H + ch) / 2))).resize((W, H), Image.BICUBIC)
+    bl = frame.filter(ImageFilter.GaussianBlur(18 * a)); dim = Image.new("RGBA", (W, H), (8, 10, 20, int(150 * a)))
+    out = Image.alpha_composite(bl.convert("RGBA"), dim)
+    E = O["endcard"]; lines = E["lines_" + variant]
+    def draw(d, fill, off):
+        o = off
+        spaced(d, W / 2 + o, 560 + o, E["kicker"], font("Nunito[wght].ttf", 34, 900), fill or GOLD + (255,), 8)
+        fr = font("Nunito[wght].ttf", 40, 900); tw = d.textlength(E["ref"], font=fr)   # digits in Nunito (owner 2026-12-16)
+        if not fill:
+            d.rounded_rectangle([W / 2 - tw / 2 - 30, 590, W / 2 + tw / 2 + 30, 660], 35, fill=(32, 36, 52, 235), outline=GOLD + (255,), width=3)
+            d.text((W / 2, 638), E["ref"], font=fr, fill=CREAM + (255,), anchor="ms")
+        fl = font("Fraunces[SOFT,WONK,opsz,wght].ttf", 104, 800)
+        d.text((W / 2 + o, 900 + o), lines[0], font=fl, fill=fill or CREAM + (255,), anchor="ms")
+        d.text((W / 2 + o, 1020 + o), lines[1], font=fl, fill=fill or GOLD + (255,), anchor="ms")
+        spaced(d, W / 2 + o, 1180 + o, "The Bible, Lived", font("Nunito[wght].ttf", 40, 800), fill or CREAM + (235,), 2)
+    txt = with_alpha(shadowed(draw, 8, 170, 4), ease(t0 + 0.15, t0 + 0.65, t))
+    return Image.alpha_composite(out, txt)
+
+
 def hook_layer(O):
     lines = O["hook_lines"]
 
     def draw(d, fill, off):
         y = O.get("hook_y", 300)
         for text, size, col in lines:
+            assert col != "serif" or not any(ch.isdigit() for ch in text), "digits must be in Nunito"
             fnt = font("NunitoBlack-static.ttf", size) if col != "serif" else font("Fraunces[SOFT,WONK,opsz,wght].ttf", size, 800)
             while d.textlength(text, font=fnt) > W - 90 and size > 40:
                 size -= 4; fnt = font("NunitoBlack-static.ttf", size) if col != "serif" else font("Fraunces[SOFT,WONK,opsz,wght].ttf", size, 800)
@@ -115,6 +140,7 @@ def main():
     words = json.load(open(ep / "build/short_words.json"))
     NF = int(round(D["duration"] * FPS))
     HOOK, TAG = hook_layer(O), AF.tag_layer(O)
+    assert not any(ch.isdigit() for c in O["cards"] for ch in c["text"]), "card text is set in Fraunces: no digits"
     CARDS = [(c, AF.card_layer(c)) for c in O["cards"]]
     CHIPS = [(c, AF.chip_layer(c["text"], c["y"], c.get("size", 46))) for c in O["chips"]]
     hide = [tuple(h) for h in O["captions_hide"]]
@@ -129,7 +155,7 @@ def main():
             r = rain(t, O["rain"])
             if r: im = Image.alpha_composite(im, r)
         if t >= O["end_t"]:
-            im = AF.end_card(im, t, O, a.variant, O["end_t"])
+            im = end_card_nunito(im, t, O, a.variant, O["end_t"])
         else:
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
             for L in O["labels"]:
