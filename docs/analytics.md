@@ -186,3 +186,10 @@ Reading (small samples, one Short per format):
 ### Owner update, 2026-12-15 evening
 - **44 subscribers** (37 at 3:14 PM). The p000 lifespans Short (posted 12 PM CT) is at about 1K views. If most of the +7 came from it, that is roughly **7 subscribers per 1K views**, about 2.5× race001 (2.8) and close to the story Shorts (8–10). To be confirmed with Studio's per-video subscriber screen.
 - Reading: the $0 3D pillar format reaches like a race and may convert closer to a story Short. More 3D pillars are worth making (owner's $0 preference), alongside story Shorts.
+
+### Owner Studio screenshot, 2026-12-15 ~8 PM local (`docs/analytics-screens/yt-dashboard-2026-12-15-evening.png`)
+- **53 subscribers** (37 at 3:14 PM, 44 later that afternoon): +16 in about 5 hours.
+- **v008 leper ("Why Did Jesus Touch Him Before Healing…"), proven-topic story Short:** 315 views, **62 likes (19.7%)**, 4 comments at 2 h 28 min. Highest like rate of any Short with real reach.
+- **p000 lifespans ($0 3D pillar):** 1.2K views, 59 likes (4.9%), 2 comments at 7 h 54 min.
+- The +16 came from both Shorts; Studio's per-video subscriber screen is needed to split it.
+- Reading: a proven topic with a twist (v007 David, v008 leper) earns strong likes and comments; the 3D pillar brings reach. Both fit the plan: story Shorts plus $0 3D pillars, races secondary.
