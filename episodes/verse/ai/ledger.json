@@ -1,5 +1,5 @@
 {
- "cap": 40.14,
+ "cap": 49.14,
  "total": 40.14,
  "reserved": 0.0,
  "items": [
@@ -3004,5 +3004,6 @@
    "time": "2026-12-14T23:27:00Z"
   }
  ],
- "cap_note": "Mirrors episodes/verse/ai/fal.py CAP (the real guard), 40.22 as of 2026-12-14: last owner approval 'Yes to race008, Jonah and the prophet portraits' (+$2.72: Jonah up to $2.40, race009 portraits up to $0.32). Used $2.32 + $0.32 = $2.64; total 40.14. CAP lowered to the spend total 40.14 on 2026-12-15; any new paid call needs a new owner yes."
+ "cap_note": "Mirrors episodes/verse/ai/fal.py CAP (the real guard), 40.22 as of 2026-12-14: last owner approval 'Yes to race008, Jonah and the prophet portraits' (+$2.72: Jonah up to $2.40, race009 portraits up to $0.32). Used $2.32 + $0.32 = $2.64; total 40.14. CAP lowered to the spend total 40.14 on 2026-12-15; any new paid call needs a new owner yes.",
+ "note": "2026-12-16: owner approved v020-v022 story Shorts, hard cap $9 incl. retries (40.14 + 9.00 = 49.14). Lower CAP to the spend total when the batch ends."
 }
