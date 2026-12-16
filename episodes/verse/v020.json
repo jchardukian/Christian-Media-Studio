@@ -1,0 +1,186 @@
+{
+ "episode": "verse-v020",
+ "working_title": "Pharaoh's Magicians Copied Aaron's Miracle. Then His Rod Swallowed Theirs",
+ "status": "v1 in production (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 for all three, retries included). Not scheduled (proposed slot Thu Jan 14, YT 12 PM / TT 1 PM CT).",
+ "format": "story Short (Verse in Context frame), built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, blurred live end card)",
+ "reference_pill": "Exodus 7:8–13",
+ "hook_title": {
+  "lines": [
+   "Pharaoh’s magicians copied",
+   "Aaron’s miracle. Then his",
+   "rod swallowed theirs"
+  ],
+  "note": "Spoken hook, not scripture, so no quotation marks. 'Copied' = 7:11 'did the same thing with their enchantments'; 'miracle' is 7:9's word for the sign God told Aaron to give. The Short says only what the text says about the magicians (no claim about how they did it)."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Pharaoh's magicians copied Aaron's miracle. Then Aaron's rod swallowed theirs.",
+   "source_note": "Exodus 7:10-12. 'Copied' follows 7:11 ('did the same thing with their enchantments'); 'miracle' is the word of 7:9 ('Perform a miracle!'). Aaron, not Moses, casts the rod (7:9-10)."
+  },
+  {
+   "id": "h2",
+   "scene": "palace",
+   "kind": "scripture",
+   "text": "God had told Moses and Aaron that Pharaoh would say, [[EXO 7:9|Perform a miracle!]]",
+   "cards": [
+    {
+     "ref": "EXO 7:9",
+     "text": "When Pharaoh speaks to you, saying, ‘Perform a miracle!’",
+     "display_text": "When Pharaoh speaks to you, saying, ‘Perform a miracle!’ …",
+     "style": "label"
+    }
+   ],
+   "source_note": "Exodus 7:8-9: 'The LORD spoke to Moses and to Aaron, saying, When Pharaoh speaks to you, saying, Perform a miracle! then you shall tell Aaron, Take your rod, and cast it down before Pharaoh'."
+  },
+  {
+   "id": "h3",
+   "scene": "palace",
+   "kind": "scripture",
+   "text": "So [[EXO 7:10|Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent.]]",
+   "cards": [
+    {
+     "ref": "EXO 7:10",
+     "text": "Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent.",
+     "display_text": "…Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "magicians",
+   "kind": "scripture",
+   "text": "Then Pharaoh called his sorcerers. [[EXO 7:11|They also, the magicians of Egypt, did the same thing with their enchantments.]]",
+   "cards": [
+    {
+     "ref": "EXO 7:11",
+     "text": "They also, the magicians of Egypt, did the same thing with their enchantments.",
+     "display_text": "…They also, the magicians of Egypt, did the same thing with their enchantments.",
+     "style": "label"
+    }
+   ],
+   "source_note": "Exodus 7:11: 'Then Pharaoh also called for the wise men and the sorcerers.'"
+  },
+  {
+   "id": "h5",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "And then, [[EXO 7:12|they each cast down their rods, and they became serpents; but Aaron’s rod swallowed up their rods.]]",
+   "cards": [
+    {
+     "ref": "EXO 7:12",
+     "main": true,
+     "text": "they each cast down their rods, and they became serpents; but Aaron’s rod swallowed up their rods.",
+     "display_text": "For they each cast down their rods, and they became serpents; but Aaron’s rod swallowed up their rods."
+    }
+   ],
+   "source_note": "The card shows the whole verse (verbatim WEB 7:12, starting 'For'); the narration starts at 'they each'."
+  },
+  {
+   "id": "h6",
+   "scene": "hardened",
+   "kind": "scripture",
+   "text": "Even so, [[EXO 7:13|Pharaoh’s heart was hardened, and he didn’t listen to them]].",
+   "cards": [
+    {
+     "ref": "EXO 7:13",
+     "text": "Pharaoh’s heart was hardened, and he didn’t listen to them",
+     "display_text": "Pharaoh’s heart was hardened, and he didn’t listen to them …",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h7",
+   "scene": "finger",
+   "kind": "scripture",
+   "text": "But by the third plague, the magicians couldn't copy it. They told Pharaoh, [[EXO 8:19|This is God’s finger]].",
+   "cards": [
+    {
+     "ref": "EXO 8:19",
+     "text": "Then the magicians said to Pharaoh, “This is God’s finger;”",
+     "display_text": "Then the magicians said to Pharaoh, ‘This is God’s finger’ …",
+     "style": "label"
+    }
+   ],
+   "source_note": "Plagues in order: blood (7:20-22, the magicians 'did the same thing'), frogs (8:6-7, they 'did likewise'), lice (8:16-18: 'The magicians tried with their enchantments to produce lice, but they couldn't'). Then 8:19. The card text is verbatim WEB 8:19 ('This is God’s finger;'); on screen the inner quote takes single marks inside the card's own quotation marks and the trailing ';' is dropped before the ellipsis."
+  },
+  {
+   "id": "h8",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Subscribe for more verses in context.",
+   "tiktok_text": "Follow for more verses in context."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "YouTube master (owner 2026-12-14: 'Subscribe' close for YouTube). The TikTok variant (verse_v020_v1_tt.mp4) is built from the same script with beat h8's tiktok_text and the default card ('Follow for more / verses in context')."
+ },
+ "characters": {
+  "Aaron": "Moses' older brother, eighty-three (Exodus 7:7): a very old man with a long full white beard and long white hair, a lined, weathered olive face, a deep-blue wool mantle over a plain cream tunic, holding a long, plain, straight wooden shepherd's rod; he, not Moses, holds and casts the rod",
+  "Moses": "eighty (Exodus 7:7): the old shepherd of v010 (ai/img/x2.png: white-grey beard and hair, dark brown cloak over a cream tunic), empty-handed in this Short",
+  "Pharaoh": "an Egyptian king in his forties, clean-shaven, the blue-and-gold striped royal headcloth, a broad gold collar, white pleated linen, seated on a gilded throne",
+  "the magicians": "three shaven-headed Egyptian priests in long white linen robes with leopard-skin sashes, each with a plain wooden rod",
+  "the serpents": "real, plain brown desert snakes on the stone floor (no fantasy features); Aaron's is clearly the largest"
+ },
+ "period": "Ancient Egypt, a pharaoh's palace hall with painted columns (no readable hieroglyphs or writing); historically plausible clothing; no modern objects.",
+ "shots": [
+  {
+   "id": "q1",
+   "kind": "clip",
+   "covers": "HOOK (0 s): 'Pharaoh's magicians copied Aaron's miracle. Then Aaron's rod swallowed theirs.' under the big hook title",
+   "picture_prompt": "Inside a vast ancient Egyptian palace hall lit by warm torchlight and shafts of daylight between tall painted columns: on the polished stone floor in the middle of the frame, four brown snakes writhe, one of them much larger than the other three; on the left Aaron stands watching calmly, and behind the snakes three shaven-headed Egyptian magicians in white linen robes lean back in alarm; in the background, Pharaoh sits on a gilded throne on a raised dais. Exactly five people, all fully inside the frame, seen from a low angle near the floor. No writing, no hieroglyphs that could read as text.",
+   "clip_prompt": "The large snake slides forward across the stone floor toward the three smaller snakes; the smaller snakes coil back; the magicians lean back further, wide-eyed; Aaron stands still and calm; torchlight flickers on the columns."
+  },
+  {
+   "id": "q2",
+   "kind": "clip",
+   "covers": "'God had told Moses and Aaron that Pharaoh would say, Perform a miracle!' (EXO 7:9 label)",
+   "picture_prompt": "A vast ancient Egyptian palace hall with tall painted columns and warm daylight: Moses and his older brother Aaron stand side by side in the middle of the frame, seen from behind and a little to the side as they face Pharaoh, who sits on a gilded throne on a raised dais at the far end, with two guards with spears beside him. Aaron (a very old man with a long full white beard and long white hair, a deep-blue wool mantle over a plain cream tunic) holds a long, plain, straight wooden shepherd's rod upright in his right hand; Moses (an old man with a white-grey beard and hair, dark brown cloak over a cream tunic) stands at his left, empty-handed. Pharaoh is a clean-shaven Egyptian king with a blue-and-gold striped royal headcloth, a broad gold collar and white pleated linen. Exactly five people, all fully inside the frame. No writing, no hieroglyphs that could read as text.",
+   "clip_prompt": "Moses and Aaron walk slowly forward toward the throne and stop; Aaron grips his rod; Pharaoh leans back on his throne and looks down at them coldly; the guards stand still; daylight shifts slightly on the columns."
+  },
+  {
+   "id": "q3",
+   "kind": "clip",
+   "covers": "EXO 7:10 label: 'Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent.'",
+   "picture_prompt": "In the ancient Egyptian palace hall: Aaron stands in the middle of the frame, seen from the front at a slight angle, his right arm lowered and his empty hand open after letting go; at his feet on the polished stone floor a large brown snake lies coiled, its head raised; Moses stands just behind his shoulder, empty-handed; two of Pharaoh's servants in white linen kilts at the right edge step back. Exactly four people, all fully inside the frame. No writing.",
+   "clip_prompt": "The large snake at Aaron's feet raises its head higher and slowly uncoils across the floor; Aaron watches it calmly; the two servants step back in fear; Moses stands still."
+  },
+  {
+   "id": "q4",
+   "kind": "clip",
+   "covers": "EXO 7:11 label: 'They also, the magicians of Egypt, did the same thing with their enchantments.'",
+   "picture_prompt": "In the ancient Egyptian palace hall by torchlight: three shaven-headed Egyptian magicians in long white linen robes with leopard-skin sashes stand in a row in the middle of the frame, seen from the front, chanting with their arms raised; on the stone floor in front of their feet lie three brown snakes; Pharaoh on his gilded throne is a dim shape in the background. Exactly four people, all fully inside the frame. No writing, no hieroglyphs that could read as text.",
+   "clip_prompt": "The three magicians chant with raised arms, their lips moving; the three snakes in front of them writhe slowly on the floor; the torchlight flickers."
+  },
+  {
+   "id": "q5",
+   "kind": "clip",
+   "covers": "EXO 7:12 (THE VERSE, full card): 'but Aaron’s rod swallowed up their rods.'",
+   "picture_prompt": "Close to the polished stone floor of the ancient Egyptian palace hall, low angle: a large brown snake in the middle of the frame has its jaws around the tail of a smaller brown snake and is swallowing it; two more small snakes lie nearby; in the soft-focus background, the sandalled feet and white linen hems of the magicians step back. Natural, not gory: no blood. No faces visible.",
+   "clip_prompt": "The large snake slowly swallows the smaller snake, drawing it in; the other two small snakes slide away; the blurred feet in the background step back."
+  },
+  {
+   "id": "q6",
+   "kind": "clip",
+   "covers": "EXO 7:13 label: 'Pharaoh’s heart was hardened, and he didn’t listen to them'",
+   "picture_prompt": "A close-up of Pharaoh seated on his gilded throne: a clean-shaven Egyptian king in his forties with a blue-and-gold striped royal headcloth and a broad gold collar, his face cold and stubborn, jaw set, looking down past the camera; warm torchlight on one side of his face; a painted column behind him, out of focus. Exactly one person. No writing.",
+   "clip_prompt": "Pharaoh narrows his eyes, sets his jaw and slowly turns his face away, unmoved; the torchlight flickers on his gold collar."
+  },
+  {
+   "id": "q7",
+   "kind": "clip10",
+   "covers": "'But by the third plague, the magicians couldn't copy it. They told Pharaoh, This is God’s finger' (EXO 8:19 label), then the end card (10 s)",
+   "picture_prompt": "In the ancient Egyptian palace hall in dim evening light: the three shaven-headed magicians in white linen robes stand before Pharaoh's throne, seen from the side, their shoulders slumped and heads lowered in defeat; the eldest of them speaks to Pharaoh with an open, empty hand turned up; Pharaoh sits on the gilded throne above them, unmoved, staring ahead. Fine dust hangs in the air. Exactly four people, all fully inside the frame. No writing.",
+   "clip_prompt": "The eldest magician speaks quietly to Pharaoh, his open hand trembling; the other two magicians lower their heads further; Pharaoh stares ahead without moving; fine dust drifts slowly through a shaft of light."
+  }
+ ],
+ "publish": {}
+}
