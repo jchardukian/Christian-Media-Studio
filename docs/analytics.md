@@ -195,3 +195,9 @@ Reading (small samples, one Short per format):
 - Reading: a proven topic with a twist (v007 David, v008 leper) earns strong likes and comments; the 3D pillar brings reach. Both fit the plan: story Shorts plus $0 3D pillars, races secondary.
 
 - 2026-12-16: owner reports **56 subscribers**.
+
+### Owner Studio screenshot, 2026-12-15 ~10:30 PM local (`docs/analytics-screens/yt-dashboard-2026-12-15-1030pm.png`)
+- **59 subscribers.**
+- **v008 leper:** 524 views, **105 likes (20.0%)**, 4 comments at 4 h 59 min. The like rate held at 20% as views grew; highest of any Short.
+- **p000 lifespans:** 1.3K views, 69 likes (5.3%) at 10 h 24 min (growth slowing: +100 views in ~2.5 h).
+- **Worry month (ep002 s1):** 981 views, 26 likes at 1 d 10 h.
