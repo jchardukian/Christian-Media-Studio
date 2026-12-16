@@ -1,0 +1,76 @@
+{
+ "video": "deliverables/review/videos/verse_v021_v1.mp4",
+ "sha256": "9798c031c15587c1251fc09bc090b5a24cfda21e28a95b4b19f4c88f3000cfeb",
+ "tiktok_video": "deliverables/review/videos/verse_v021_v1_tt.mp4",
+ "tiktok_sha256": "6cb239f0fb3036c32112a82ccf0b962d4f6e4a72e0e68d765622b8e6414daaae",
+ "date": "2026-12-16",
+ "duration": {
+  "youtube": 40.833,
+  "tiktok": 40.533
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": {
+   "youtube": 1225,
+   "tiktok": 1216
+  },
+  "audio": "AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "motion": {
+  "audit_motion": "audit_motion.py 21: VIOLATIONS 0 (7 clips, 8 shots, forward only, speeds 0.85-1.0, no stills in the first 10 s; 1225 track frames: 0 frozen runs >= 0.3 s, 0 repeated frames; u7 plays at 1.0x under the live end card)",
+  "freezes": "freezedetect (1 s): none in either file"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.1,
+   "true_peak_dbtp": -1.5,
+   "lra": 1.3
+  },
+  "tiktok": {
+   "lufs": -14.1,
+   "true_peak_dbtp": -1.5,
+   "lra": 1.2
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   29.17
+  ],
+  "note": "tools/sfx_mix.py --events versen2, Shorts chime cap 2: the open and THE VERSE (Luke 4:30)"
+ },
+ "asr": {
+  "youtube": "118/118 (100%) on the final mp4",
+  "tiktok": "118/118 (100%) on the final mp4 (close 'Follow for more verses in context.')",
+  "method": "faster-whisper small.en on the final files' audio, against the script words"
+ },
+ "scripture": "tools/scripture.py episodes/verse/v021.json: OK, 12 (spoken quotations and cards verbatim WEB). The 4:29 card shows a verbatim excerpt ('led him to the brow of the hill that their city was built on, that they might throw him off the cliff.'), checked by hand against data/bible/engwebp_vpl.txt.",
+ "second_check": [
+  "Place: Nazareth, 'where he had been brought up' (4:16); he read in the synagogue on the Sabbath from 'the book of the prophet Isaiah' (4:17); 4:18 quotes Isaiah 61:1 (with a phrase from 58:6). 'Read from Isaiah' is accurate.",
+  "'At first they were amazed': 4:22 'All testified about him, and wondered at the gracious words'; then 'Isn't this Joseph's son?'. 'Amazed' paraphrases 'wondered' (narration, not in quotation marks).",
+  "4:24 'no prophet is acceptable in his hometown' quoted verbatim; the Short leaves out the Elijah/Elisha examples (4:25-27) that triggered the anger, and does not claim anything about them.",
+  "4:28-29: they were filled with wrath, threw him out of the city, led him to the brow of the hill 'that they might throw him off the cliff'. The Short shows NO fall and says they tried; nobody is shown falling or being pushed in any shot.",
+  "4:30 verbatim; 'Luke doesn't say how' is true (no mechanism is given). 4:31 'He came down to Capernaum ... He was teaching them on the Sabbath day' supports 'The next verse finds him in Capernaum, teaching again'."
+ ],
+ "hook": "'His own hometown tried to / throw Jesus off a cliff' big title (72 px, y 1200, clear of the captions) from frame 0 over the moving u1 clip (the angry crowd driving Jesus up the hill; nobody falls), spoken as the first sentence",
+ "contact_sheet": "deliverables/review/verse_v021_contact.png",
+ "frame_qc": [
+  "All pictures viewed before animating; every clip viewed as an 8-frame strip; final checked on the contact sheet and full-size frames, plus the TikTok end card.",
+  "u2 take 1: stitched horizontal bands -> re-framed edit of a clean band crop ($0.08).",
+  "First render had no captions and no 4:30 card: the aligned word 'But' (29.04 s) came before the beat start (29.32 s) so the overlay lookup failed -> overlay anchors moved to beat start - 0.4 s and re-rendered ($0).",
+  "Hook title sat right above the captions -> moved up to y 1200 and re-rendered ($0)."
+ ],
+ "weak_spots": [
+  "u4 shows an angry crowd while the narration says 'At first they were amazed' (~15.7-16.5 s); the anger fits 4:28 better than 4:22.",
+  "u7 (the close) shows Jesus walking toward a hill town; Capernaum is a lakeside town, so the picture is generic rather than Capernaum."
+ ],
+ "spend": "Part of the shared v020-v022 batch (owner cap $9.00), batch total $7.83. v021's own items: 7 pictures + 1 edit $0.64, six 5 s clips $1.26 + one 10 s clip $0.42 = $2.32.",
+ "pass": true
+}

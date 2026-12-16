@@ -469,3 +469,127 @@ Alternatives:
 **Spend (ledger `episodes/verse/ai/ledger.json`):** $37.50 → **$39.82**, **$2.32** of the ~$2.40 approved (run under FAL_CAP=39.90): 8 pictures $0.64 (7 + the y4 retake), six 5 s clips $1.26, one 10 s clip $0.42. No errors, no `.part` leftovers, no clip retakes.
 
 **Voice and sound:** Kokoro bm_george (`tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`), `tools/music.py` (night → warm), `tools/sfx_mix.py --events versen2`. Rebuild: `cd episodes/verse/ai && python3 build_track.py 19 && python3 audit_motion.py 19 && bash finish.sh 19 && python3 contact.py 19 ../../../deliverables/review/verse_v019_contact.png` ($0; intermediates were deleted for disk space).
+
+
+
+## v020–v022: three story Shorts (2026-12-16), DRAFT publish packs
+
+**Approval:** owner, 2026-12-16 ("If you think they'll perform well and would be smart you can make them"), hard cap **$9.00** for all three, retries included (fal.py CAP 49.14 = 40.14 + 9.00). Built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration, word captions, blurred live end card). **Not scheduled; nothing uploaded.** Each Short has two masters: YouTube (spoken close and end card "Subscribe for more verses in context", owner rule 2026-12-14 on YouTube closes) and TikTok (`_tt`, "Follow for more verses in context"). Proposed slots (America/Chicago): **v020 Thu Jan 14, v022 Fri Jan 15, v021 Sat Jan 16**, YouTube 12 PM / TikTok 1 PM.
+
+**Batch spend (ledger `episodes/verse/ai/ledger.json`):** $40.14 → **$47.97**, **$7.83** of the $9.00 cap. CAP lowered to the spend total afterwards (new paid calls need a new approval).
+
+### v020: Exodus 7:8–13 (Aaron's rod swallows the magicians' rods)
+
+**Files:** YouTube `deliverables/review/videos/verse_v020_v1.mp4` (43.6 s, SHA256 `5da18beee67b73222af37c788afb3371e0a75538da56ba5f3b977df6ac0899f8`) · TikTok `deliverables/review/videos/verse_v020_v1_tt.mp4` (43.2 s, SHA256 `cb9c7ea83400b60419d74913159cc567dc373ac2d740c441b18412d3d5bfb1ec`) · contact sheet `deliverables/review/verse_v020_contact.png` · script `episodes/verse/v020.json` · QC `episodes/verse/qc_v020.json`
+
+**Hook (0–5.4 s):** spoken "Pharaoh's magicians copied Aaron's miracle. Then Aaron's rod swallowed theirs." with the big title from frame 0 over the snakes on Pharaoh's floor (moving clip).
+
+**Script in brief:** God told Moses and Aaron that Pharaoh would say "Perform a miracle!" (7:9). "Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent." (7:10). Pharaoh called his sorcerers: "They also, the magicians of Egypt, did the same thing with their enchantments." (7:11). THE VERSE: "they each cast down their rods, and they became serpents; but Aaron’s rod swallowed up their rods." (7:12). "Even so, Pharaoh’s heart was hardened, and he didn’t listen to them" (7:13). Payoff: by the third plague the magicians couldn't copy it; they told Pharaoh, "This is God’s finger" (8:18–19).
+
+**YouTube title:** Pharaoh's Magicians Copied Aaron's Miracle… Then His Staff Swallowed Theirs #shorts
+
+Alternatives:
+- Aaron's Staff Swallowed the Magicians' Staffs | Exodus 7 #shorts
+- Why Couldn't Pharaoh's Magicians Copy the Third Plague? | Exodus 8 #shorts
+
+**YouTube description:**
+> In Exodus 7, God tells Moses and Aaron that when Pharaoh says "Perform a miracle!", Aaron is to cast down his rod (7:8-9). "Aaron cast down his rod before Pharaoh and before his servants, and it became a serpent" (7:10). Pharaoh called for his wise men and sorcerers, and "the magicians of Egypt, did the same thing with their enchantments" (7:11). "But Aaron’s rod swallowed up their rods" (7:12). Even so, Pharaoh's heart was hardened (7:13).
+>
+> The magicians matched the first two plagues as well (blood, 7:22; frogs, 8:7). At the third, the lice, "they couldn't" (8:18), and they told Pharaoh, "This is God’s finger" (8:19).
+>
+> The text doesn't explain how the magicians did it: "with their enchantments" is all it says, and readers have long differed on whether that was trickery or real occult power. The WEB says "rod" (many translations say "staff"). The "serpent" of Exodus 7:9-12 is a different Hebrew word (tannin) from the snake of Exodus 4:3 (nachash).
+>
+> Read the context: Exodus 7:1-13, then 7:14-8:19.
+>
+> Verse in Context explains one well-known Bible passage at a time. Subscribe for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Exodus #Moses #VerseInContext #Christian
+
+**TikTok caption:** Pharaoh's magicians copied Aaron's miracle. Then his rod swallowed theirs (Exodus 7:12). #Bible #Exodus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+**AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations.
+
+**QC (2026-12-16, on the final files):** decode errors 0 (both) · freezedetect (1 s) none · −14.2 LUFS, true peak −1.5 dBTP, LRA 1.3 LU (both) · chimes 2 (0.30 s open, 23.30 s THE VERSE) · audit_motion.py 0 violations (7 clips, 8 shots, forward only, no stills in the first 10 s, no end-card hold) · ASR 112/112 on both final mp4s · scripture.py OK, 12 (6 spoken, 6 cards, verbatim WEB; card display text checked by hand). Fixes: Aaron's rod removed from q1/q3 (it had become the serpent, 7:10) by two picture edits ($0.16); q5 picture pasted-panel glitch → fresh picture ($0.16 for two takes); q6 band → $0 crop; q1 clip grew a second Aaron and extra magicians → retake ($0.21), used to 3.60 s; q5 clip had a modern man in shorts walk in → retake ($0.21); q4/q7 floor bands framed out ($0). Weak spots: the THE VERSE snake shot reads as "attacking/swallowing" rather than a clean swallow; q7 shows four magicians where q4 shows three (the Bible gives no number). Details: `qc_v020.json`.
+
+**Spend:** $2.98 (11 pictures incl. 4 retakes $0.88; six 5 s clips + one 10 s clip $1.68; 2 clip retakes $0.42).
+
+### v021: Luke 4:16–30 (Nazareth tries to throw Jesus off a cliff)
+
+**Files:** YouTube `deliverables/review/videos/verse_v021_v1.mp4` (40.8 s, SHA256 `9798c031c15587c1251fc09bc090b5a24cfda21e28a95b4b19f4c88f3000cfeb`) · TikTok `deliverables/review/videos/verse_v021_v1_tt.mp4` (40.5 s, SHA256 `6cb239f0fb3036c32112a82ccf0b962d4f6e4a72e0e68d765622b8e6414daaae`) · contact sheet `deliverables/review/verse_v021_contact.png` · script `episodes/verse/v021.json` · QC `episodes/verse/qc_v021.json`
+
+**Hook (0–3.5 s):** spoken "His own hometown tried to throw Jesus off a cliff." with the big title from frame 0 over the angry crowd pushing Jesus up the hill (moving clip; nobody falls, and no fall is shown anywhere).
+
+**Script in brief:** In Nazareth, where he grew up, Jesus read from Isaiah in the synagogue: "The Spirit of the Lord is on me" (4:18). Then: "Today, this Scripture has been fulfilled in your hearing." (4:21). At first they were amazed; they asked, "Isn’t this Joseph’s son?" (4:22). He told them "no prophet is acceptable in his hometown" (4:24). "They were all filled with wrath" (4:28). They led him to the brow of the hill, "that they might throw him off the cliff." (4:29). THE VERSE: "But he, passing through the middle of them, went his way." (4:30). Luke doesn't say how; the next verse finds him in Capernaum, teaching again (4:31).
+
+**YouTube title:** His Own Hometown Tried to Throw Jesus Off a Cliff | Luke 4 #shorts
+
+Alternatives:
+- Jesus Walked Right Through the Crowd That Wanted Him Dead | Luke 4:30 #shorts
+- Why Did Nazareth Turn on Jesus? | Luke 4 #shorts
+
+**YouTube description:**
+> In Luke 4, Jesus comes to Nazareth, "where he had been brought up" (4:16), and reads from the book of Isaiah in the synagogue: "The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor" (4:18-19; Isaiah 61:1-2). Then he says, "Today, this Scripture has been fulfilled in your hearing" (4:21). At first they all "wondered at the gracious words" and asked, "Isn’t this Joseph’s son?" (4:22).
+>
+> Jesus answers that "no prophet is acceptable in his hometown" (4:24), and reminds them that Elijah was sent to a widow in Zarephath of Sidon, and that of the many lepers in Elisha's time only Naaman the Syrian was cleansed (4:25-27): God's prophets sent to outsiders. "They were all filled with wrath" (4:28). They threw him out of the city and led him to the brow of the hill their city was built on, "that they might throw him off the cliff" (4:29). "But he, passing through the middle of them, went his way" (4:30). Luke doesn't say how. The next verse has him in Capernaum, teaching on the Sabbath (4:31).
+>
+> Matthew 13:53-58 and Mark 6:1-6 also tell of Nazareth rejecting Jesus. The exact spot of the cliff isn't known.
+>
+> Read the context: Luke 4:14-31.
+>
+> Verse in Context explains one well-known Bible passage at a time. Subscribe for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Jesus #Luke4 #VerseInContext #Christian
+
+**TikTok caption:** His own hometown tried to throw Jesus off a cliff. "But he, passing through the middle of them, went his way." (Luke 4:30) #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+**AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations.
+
+**QC (2026-12-16, on the final files):** decode errors 0 (both) · freezedetect (1 s) none · −14.1 LUFS, true peak −1.5 dBTP, LRA 1.3/1.2 LU (YT/TT) · chimes 2 (0.30 s open, 29.17 s THE VERSE) · audit_motion.py 0 violations (7 clips, 8 shots, forward only, no stills in the first 10 s, 0 frozen/repeated frames) · ASR 118/118 on both final mp4s · scripture.py OK, 12 (verbatim WEB; card display text checked by hand). No fall is shown. Fixes: u2 picture stitched bands → re-framed edit ($0.08); first render lost its captions and the 4:30 card (word alignment came before the beat start) → overlay anchors fixed and re-rendered ($0); hook title moved clear of the captions ($0). Weak spots: the crowd in u4 already looks angry while the narration says "At first they were amazed" (~15.7–16.5 s); the closing shot shows a generic hill town, not lakeside Capernaum. Details: `qc_v021.json`.
+
+**Spend:** $2.32 (8 pictures incl. the u2 retake $0.64; six 5 s clips + one 10 s clip $1.68; no clip retakes).
+
+### v022: Mark 15:33–36 and Psalm 22 (the cry from the cross)
+
+**Files:** YouTube `deliverables/review/videos/verse_v022_v1.mp4` (44.5 s, SHA256 `afb58d79d679c8fa4392b305e09eecf4a88242e772700d953fe7ec6a0f39ed30`) · TikTok `deliverables/review/videos/verse_v022_v1_tt.mp4` (44.2 s, SHA256 `21d1385b499592d671106dff8159225d48cad287dc5d01e2b4fa2caedba6d8bc`) · contact sheet `deliverables/review/verse_v022_contact.png` · script `episodes/verse/v022.json` · QC `episodes/verse/qc_v022.json`
+
+**Hook (0–3.6 s):** spoken "Jesus' cry from the cross is the first line of a psalm." with the big title from frame 0 over the three crosses under the dark sky, Jesus crying out (moving clip). Reverent: no blood, no wounds shown.
+
+**Script in brief:** "When the sixth hour had come, there was darkness over the whole land until the ninth hour." (15:33). THE VERSE (15:34, whole verse): "At the ninth hour Jesus cried with a loud voice, saying, 'Eloi, Eloi, lama sabachthani?' which is, being interpreted, 'My God, my God, why have you forsaken me?'" Some who stood by said, "Behold, he is calling Elijah." (15:35); one gave him vinegar on a sponge (15:36). Those are the opening words of Psalm 22, a psalm of David (label: Psalm 22:1). Later that psalm says "when he cried to him, he heard" (22:24), and it ends in praise. Interpretation, labelled: "Many readers believe Jesus was pointing to the whole psalm, not just its cry."
+
+**YouTube title:** Jesus' Cry From the Cross Is the First Line of a Psalm | Mark 15 #shorts
+
+Alternatives:
+- Why Did Jesus Say "My God, Why Have You Forsaken Me?" | Psalm 22 #shorts
+- The Psalm Behind Jesus' Words on the Cross | Mark 15:34 #shorts
+
+**YouTube description:**
+> In Mark 15, darkness covers the land from the sixth hour to the ninth (about noon to 3 PM). Then Jesus cries with a loud voice, "Eloi, Eloi, lama sabachthani?", which Mark translates, "My God, my God, why have you forsaken me?" (15:33-34; Matthew 27:46 has the same cry). Some bystanders think he is "calling Elijah", and one gives him vinegar on a sponge on a reed (15:35-36).
+>
+> Those words are the opening line of Psalm 22, "A Psalm by David" (22:1). The psalm moves from anguish and mockery ("All those who see me mock me", 22:7; "They divide my garments among them. They cast lots for my clothing", 22:18, compare Mark 15:24) to rescue ("when he cried to him, he heard", 22:24) and praise (22:22-31).
+>
+> Many readers believe that by quoting its first line, Jesus was pointing to the whole psalm. That is an interpretation, not something Mark says. Others stress the real anguish of the cry, and many Christians hold both together: the cry is not softened by the psalm's ending.
+>
+> Read the context: Mark 15:22-39 and all of Psalm 22.
+>
+> Verse in Context explains one well-known Bible passage at a time. Subscribe for more.
+>
+> The narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #Jesus #Psalm22 #VerseInContext #Christian
+
+**TikTok caption:** Jesus' cry from the cross is the first line of a psalm: "My God, my God, why have you forsaken me?" (Mark 15:34; Psalm 22:1) #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)
+
+**AI label:** mark "altered or synthetic content: yes" (YouTube) and the AI-generated label (TikTok): synthetic narration voice and AI-generated illustrations.
+
+**QC (2026-12-16, on the final files):** decode errors 0 (both) · freezedetect (1 s) none · −14.2 LUFS, true peak −1.5 dBTP, LRA 1.3 LU (both) · chimes 2 (0.30 s open, 9.22 s THE VERSE) · audit_motion.py 0 violations (8 clips, 10 shots, forward only, no stills in the first 10 s, 0 frozen/repeated frames) · ASR 115/124 on the final mp4s: the chime masks "At" ("At the ninth hour"), "Eloi" is heard as "Eloe" (Aramaic), and whole-file recognition dropped the close, which a segment check hears clearly (YT "Subscribe…", TT "Follow…"); 122/124 on the narration alone · scripture.py OK, 9 (verbatim WEB, Mark 15:34 in full as the main card). The Psalm 22 point is spoken and written as a reading ("Many readers believe…"), not as fact. Reverent: no blood or wounds. Fixes: o3 picture read as a man behind a mound → edit ($0.08); THE VERSE beat longer than one clip → o3b extension clip ($0.21) after an o1 cutaway; o5 used only to 2.0 s (smoke after that); overlay anchors and hook position fixed and re-rendered ($0). Weak spots: the chime over "At"; o5 on screen only ~2 s; Jesus looks gaunt (ribs) though not bloody. Details: `qc_v022.json`.
+
+**Spend:** $2.53 (8 pictures incl. the o3 retake $0.64; seven 5 s clips incl. the o3b extension + one 10 s clip $1.89; no retakes of failed clips).
+
+**Voice and sound (v020–v022):** Kokoro bm_george (`tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`; v022 adds TTS-only phoneme fixes `--phon "Eloi=eɪlˈəʊiː" --phon "lama=lˈɑːmɑː" --phon "sabachthani=sɑːbɑːktˈɑːniː"`, heard by speech recognition as "Eloi, Eloi, lama sabachthani"), `tools/music.py` (night → warm), `tools/sfx_mix.py --events versen2`. TikTok masters: the same script with the close beat's `tiktok_text` and no `endcard` block (default "Follow for more verses in context" card), finished on the same overlay (`KEEP_OVERLAY=1 ENDCARD_SPEC=...`). Rebuild per Short: `cd episodes/verse/ai && python3 build_track.py N && python3 audit_motion.py N && bash finish.sh N && python3 contact.py N ../../../deliverables/review/verse_v0NN_contact.png` ($0; intermediates deleted for disk space).

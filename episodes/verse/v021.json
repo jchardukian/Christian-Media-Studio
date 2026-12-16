@@ -1,7 +1,7 @@
 {
  "episode": "verse-v021",
  "working_title": "His Own Hometown Tried to Throw Jesus Off a Cliff",
- "status": "v1 in production (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 for all three, retries included). Not scheduled (proposed slot Sat Jan 16, YT 12 PM / TT 1 PM CT).",
+ "status": "v1 built and QC'd (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 incl. retries; batch spent $7.83). Masters: deliverables/review/videos/verse_v021_v1.mp4 and deliverables/review/videos/verse_v021_v1_tt.mp4; QC qc_v021.json. NOT uploaded, NOT scheduled (proposed slot Sat Jan 16, YT 12 PM / TT 1 PM CT). Publish pack: publish.md.",
  "format": "story Short (Verse in Context frame), built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, blurred live end card)",
  "reference_pill": "Luke 4:16–30",
  "hook_title": {
@@ -186,5 +186,9 @@
    "clip_prompt": "Jesus walks steadily along the road away from the village, his mantle moving softly; the olive leaves stir in the evening breeze; the camera follows him slowly."
   }
  ],
- "publish": {}
+ "publish": {
+  "proposed_slot": "Sat Jan 16 2027, YouTube 12 PM / TikTok 1 PM America/Chicago",
+  "scheduled": false,
+  "pack": "episodes/verse/publish.md"
+ }
 }

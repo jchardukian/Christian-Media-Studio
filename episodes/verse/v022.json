@@ -1,7 +1,7 @@
 {
  "episode": "verse-v022",
  "working_title": "Jesus' Cry From the Cross Is the First Line of a Psalm",
- "status": "v1 in production (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 for all three, retries included). Not scheduled (proposed slot Fri Jan 15, YT 12 PM / TT 1 PM CT).",
+ "status": "v1 built and QC'd (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 incl. retries; batch spent $7.83). Masters: deliverables/review/videos/verse_v022_v1.mp4 and deliverables/review/videos/verse_v022_v1_tt.mp4; QC qc_v022.json. NOT uploaded, NOT scheduled (proposed slot Fri Jan 15, YT 12 PM / TT 1 PM CT). Publish pack: publish.md.",
  "format": "story Short (Verse in Context frame), built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, blurred live end card). Reverent: no gore, no blood, no wounds shown.",
  "reference_pill": "Mark 15:33–36 · Psalm 22",
  "hook_title": {
@@ -173,5 +173,9 @@
    "clip_prompt": "The clouds slowly part and shafts of pale light spread over the hill; the women stand still, one lowers her head; the wind moves their cloaks; the camera slowly pushes in."
   }
  ],
- "publish": {}
+ "publish": {
+  "proposed_slot": "Fri Jan 15 2027, YouTube 12 PM / TikTok 1 PM America/Chicago",
+  "scheduled": false,
+  "pack": "episodes/verse/publish.md"
+ }
 }

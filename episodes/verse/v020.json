@@ -1,7 +1,7 @@
 {
  "episode": "verse-v020",
  "working_title": "Pharaoh's Magicians Copied Aaron's Miracle. Then His Rod Swallowed Theirs",
- "status": "v1 in production (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 for all three, retries included). Not scheduled (proposed slot Thu Jan 14, YT 12 PM / TT 1 PM CT).",
+ "status": "v1 built and QC'd (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 incl. retries; batch spent $7.83). Masters: deliverables/review/videos/verse_v020_v1.mp4 and deliverables/review/videos/verse_v020_v1_tt.mp4; QC qc_v020.json. NOT uploaded, NOT scheduled (proposed slot Thu Jan 14, YT 12 PM / TT 1 PM CT). Publish pack: publish.md.",
  "format": "story Short (Verse in Context frame), built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, blurred live end card)",
  "reference_pill": "Exodus 7:8–13",
  "hook_title": {
@@ -182,5 +182,9 @@
    "clip_prompt": "The eldest magician speaks quietly to Pharaoh, his open hand trembling; the other two magicians lower their heads further; Pharaoh stares ahead without moving; fine dust drifts slowly through a shaft of light."
   }
  ],
- "publish": {}
+ "publish": {
+  "proposed_slot": "Thu Jan 14 2027, YouTube 12 PM / TikTok 1 PM America/Chicago",
+  "scheduled": false,
+  "pack": "episodes/verse/publish.md"
+ }
 }
