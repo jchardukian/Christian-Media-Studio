@@ -1,0 +1,35 @@
+# pillars_p005_noahyear: publish pack (NOT scheduled; for the owner's review)
+
+Files: `deliverables/review/videos/pillars_p005_noahyear.mp4` (YouTube: end card "Subscribe to see the next one") and `deliverables/review/videos/pillars_p005_noahyear_tt.mp4` (TikTok: end card "Follow to see the next one"; otherwise identical). 1080x1920, 30 fps, H.264 + AAC, __DUR__ s. Cost $0 (code-drawn 3D, local TTS, original music).
+
+**Length test:** ~25 s, the short end of the length barbell (docs/research/virality-deep-dive-2026-12-16.md §2 P5); our earlier Shorts are 36–59 s. Hook and structure follow docs/research/why-they-went-viral-2026-12-16.md §4: the question is the first spoken words (0.05 s), the title, the frame-1 text and the first sentence make the same promise, one card in the first 10 s, the answer ("a year and ten days") is the last claim, and the last spoken line turns to the viewer.
+
+**Spoken close:** per the lead's 2026-12-16 update (checklist rule 7: no exit CTA as the last line), neither master *says* "Subscribe"/"Follow"; the last line is "Over a year of waiting, inside, for one word from God." The YouTube end card still reads "Subscribe to see the next one" (owner rule 2026-12-14), TikTok's "Follow to see the next one". **This departs from the owner's "spoken + end card" Subscribe rule; owner to confirm.** If the owner wants it spoken, a re-mix with "Subscribe to see the next one." after the last line adds ~1.8 s ($0).
+
+**YouTube title (42 chars):** Noah Wasn't in the Ark for 40 Days #shorts
+
+Alternatives: "Noah Was in the Ark Over a Year, Not 40 Days #shorts" · "How Long Was Noah Really in the Ark? #shorts"
+
+Frame-1 text: "NOT 40 DAYS / So how long was Noah inside?" First words: "Noah wasn't in the ark for forty days. So how long was he inside?"
+
+**YouTube description:**
+> How long was Noah really in the ark? The rain lasted forty days (Genesis 7:12), but "the waters flooded the earth one hundred fifty days" (Genesis 7:24). The flood began "in the six hundredth year of Noah's life, in the second month, on the seventeenth day of the month" (7:11), and "in the second month, on the twenty-seventh day of the month, the earth was dry" (8:14) in Noah's 601st year (8:13). Only then did God say, "Go out of the ship" (8:16).
+>
+> By Genesis' own dates that is one year and ten days. In days it depends on the calendar: about 370 days if every month had 30 days (an assumption; the 150 days of 7:24 match five 30-day months). God warned Noah seven days before the rain (7:4, 7:10); Genesis 7:13 says the family entered the ark "in the same day" the flood began, so we count from 7:11.
+>
+> References: Genesis 7:4, 7:10–13, 7:24; 8:3–5, 8:13–18.
+>
+> 3D animation drawn in code by us (no AI pictures). Narration: synthetic voice. Music: original.
+> Scripture quotations are from the World English Bible (WEB), which is in the public domain.
+>
+> #Bible #NoahsArk #Genesis #BibleFacts #Shorts
+
+**Tags:** bible, noah's ark, noah, how long was noah in the ark, the flood, genesis 7, genesis 8, bible facts, 40 days and 40 nights, christian
+
+**TikTok caption:** Noah wasn't in the ark for 40 days. The rain was 40 days; the waters flooded the earth 150 days (Gen 7:24). The flood began year 600, month 2, day 17 (7:11); the earth was dry month 2, day 27 the next year (8:13–14). By Genesis' own dates: a year and ten days. Did you know? #Bible #BibleTok #NoahsArk #Christian #BibleFacts (Synthetic voice; Scripture: World English Bible, public domain.)
+
+**AI label:** YouTube "altered or synthetic content": **Yes** (synthetic narration voice), as on p003/p004. TikTok: AI-generated label **on** (synthetic voice). No AI images.
+
+YouTube category Education (27), not made for kids.
+
+__QC__

@@ -127,7 +127,7 @@ M_RIB = mat("rib", srgb("#3b2614"), 0.75, 0.0, noise_col=(srgb("#2e1d0f"), srgb(
 M_ROOF = mat("roof", srgb("#8a6440"), 0.8, 0.0, noise_col=(srgb("#6a4a2c"), srgb("#a57c52")), bump=0.3, nscale=2.0, planks="X")
 M_DECK = mat("deck", srgb("#b88a55"), 0.7, 0.0, noise_col=(srgb("#9c7243"), srgb("#cf9f68")), bump=0.2, nscale=2.0, planks="X")
 M_DARK = mat("inside", srgb("#120b06"), 0.9, 0.0, fog=False)
-M_GLOW = mat("glow", srgb("#ffcf8a"), 0.5, 0.0, emit=srgb("#ffc070"), estr=6.0, fog=False)
+M_GLOW = mat("glow", srgb("#ffcf8a"), 0.5, 0.0, emit=srgb("#ffb060"), estr=2.2, fog=False)
 
 
 # rock that is dark and wet under water and dries to warm stone and green slopes (value node "dry": 0 wet -> 1 dry)

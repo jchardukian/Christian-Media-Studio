@@ -1,0 +1,144 @@
+{
+ "hook_lines": [
+  [
+   "NOT 40 DAYS",
+   150,
+   "gold"
+  ],
+  [
+   "So how long was Noah inside?",
+   64,
+   "serif"
+  ]
+ ],
+ "hook_y": 330,
+ "hook_veil": 720,
+ "header_out": 4.5,
+ "tag": "GENESIS 7–8 · NOAH'S YEAR",
+ "kicker": "",
+ "gamma": 1.0,
+ "cards": [
+  {
+   "ref": "GENESIS 7:24 (WEB)",
+   "text": "The waters flooded the earth one hundred fifty days.",
+   "t0": 4.75,
+   "t1": 8.1,
+   "y": 280,
+   "size": 56
+  },
+  {
+   "ref": "GENESIS 8:14 (WEB)",
+   "text": "In the second month, on the twenty-seventh day of the month, the earth was dry.",
+   "t0": 11.4,
+   "t1": 15.7,
+   "y": 280,
+   "size": 52,
+   "main": true
+  },
+  {
+   "ref": "GENESIS 8:16 (WEB)",
+   "text": "Go out of the ship, you, your wife, your sons, and your sons’ wives with you.",
+   "t0": 19.2,
+   "t1": 22.85,
+   "y": 280,
+   "size": 52
+  }
+ ],
+ "chips": [
+  {
+   "text": "THE FLOOD BEGINS (GENESIS 7:11)",
+   "t0": 8.3,
+   "t1": 11.3,
+   "y": 720,
+   "size": 40
+  },
+  {
+   "text": "600TH YEAR · MONTH 2 · DAY 17",
+   "t0": 8.5,
+   "t1": 11.3,
+   "y": 820,
+   "size": 46
+  },
+  {
+   "text": "GENESIS 7:11 → 8:14",
+   "t0": 15.8,
+   "t1": 17.3,
+   "y": 780,
+   "size": 46
+  }
+ ],
+ "labels": [],
+ "counter": {
+  "y": 800,
+  "size": 130,
+  "strike": [
+   2.45,
+   4.5
+  ],
+  "parts": [
+   {
+    "t0": 0.25,
+    "t1": 4.5,
+    "from": 1,
+    "to": 40,
+    "run": [
+     0.3,
+     2.0
+    ],
+    "strikeable": true
+   },
+   {
+    "t0": 4.75,
+    "t1": 8.1,
+    "from": 40,
+    "to": 150,
+    "run": [
+     4.9,
+     7.4
+    ]
+   },
+   {
+    "t0": 17.35,
+    "t1": 19.1,
+    "text": "1 YEAR + 10 DAYS",
+    "size": 120,
+    "sub": "BY GENESIS' OWN DATES"
+   }
+  ]
+ },
+ "months": {
+  "t0": 11.4,
+  "t1": 17.3,
+  "y": 740,
+  "fill": [
+   11.5,
+   15.2
+  ]
+ },
+ "rain": {
+  "t0": 0.0,
+  "t1": 5.2,
+  "fade": 0.9
+ },
+ "captions_hide": [
+  [
+   4.75,
+   8.1
+  ]
+ ],
+ "highlight": "^(noah|forty|ark|hundred|fifty|second|seventeenth|next|year|twenty-seventh|ten|days|god|waiting)$",
+ "end_t": 22.95,
+ "narration_end": 22.9,
+ "endcard": {
+  "kicker": "NOAH'S YEAR IN THE ARK",
+  "ref": "Genesis 7:11 – 8:16",
+  "lines_yt": [
+   "Subscribe to see",
+   "the next one"
+  ],
+  "lines_tt": [
+   "Follow to see",
+   "the next one"
+  ]
+ }
+}

@@ -452,7 +452,7 @@ def apply(t):
     up = smooth(0.0, 0.35, k); over = smooth(0.25, 1.0, k)          # lift, then swing to the +y side and down to the floor
     LID.location = LID_HOME + Vector((0, 1.05 * over, 0.45 * up - (ZT + 0.45) * over))
     LID.rotation_euler = (math.radians(-6 * math.sin(math.pi * k)), 0, 0)
-    TOP.data.energy = D.get("top", 40) * smooth(0.2, 0.9, k)
+    TOP.data.energy = D.get("top", 22) * smooth(0.2, 0.9, k)
     # pot + rod: laid "before" the ark, then back in (the detail beat)
     ko = smooth(EV["out"][0], EV["out"][1], t) * (1 - smooth(EV["back"][0], EV["back"][1], t))
     arc = Vector((0, 0, 0.45 * math.sin(math.pi * ko)))

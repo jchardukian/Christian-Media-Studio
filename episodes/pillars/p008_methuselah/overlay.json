@@ -1,0 +1,136 @@
+{
+ "hook_lines": [
+  [
+   "METHUSELAH",
+   124,
+   "gold"
+  ],
+  [
+   "DIED THE YEAR",
+   118,
+   "cream"
+  ],
+  [
+   "OF THE FLOOD",
+   118,
+   "cream"
+  ]
+ ],
+ "hook_y": 300,
+ "hook_veil": 760,
+ "header_out": 3.5,
+ "tag": "GENESIS 5 · BY THE NUMBERS",
+ "kicker": "",
+ "gamma": 1.0,
+ "cards": [
+  {
+   "ref": "GENESIS 5:25 (WEB)",
+   "text": "Methuselah lived one hundred eighty-seven years, then became the father of Lamech.",
+   "t0": 4.0,
+   "t1": 7.35,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "GENESIS 5:27 (WEB)",
+   "text": "All the days of Methuselah were nine hundred sixty-nine years, then he died.",
+   "t0": 16.0,
+   "t1": 20.95,
+   "y": 280,
+   "size": 52,
+   "main": true
+  }
+ ],
+ "chips": [
+  {
+   "text": "187 + 182 + 600 = 969",
+   "t0": 14.3,
+   "t1": 15.95,
+   "y": 1400,
+   "size": 52
+  },
+  {
+   "text": "HEBREW (MASORETIC) NUMBERS",
+   "t0": 21.0,
+   "t1": 23.25,
+   "y": 1400,
+   "size": 36
+  }
+ ],
+ "labels": [
+  {
+   "anchor": "seg1",
+   "t0": 5.3,
+   "t1": 7.3,
+   "small": "METHUSELAH",
+   "big": "187",
+   "ymin": 680,
+   "scale": 1.45
+  },
+  {
+   "anchor": "seg2",
+   "t0": 8.9,
+   "t1": 10.3,
+   "small": "LAMECH",
+   "big": "+182",
+   "ymin": 400,
+   "scale": 1.45
+  },
+  {
+   "anchor": "seg3",
+   "t0": 12.2,
+   "t1": 15.95,
+   "small": "NOAH",
+   "big": "+600",
+   "ymin": 400,
+   "switch": [
+    [
+     14.3,
+     "= 969",
+     "TOTAL"
+    ]
+   ],
+   "scale": 1.45
+  },
+  {
+   "anchor": "life",
+   "t0": 18.7,
+   "t1": 21.0,
+   "small": "METHUSELAH'S LIFE",
+   "big": "969 YEARS",
+   "ymin": 680,
+   "scale": 1.45
+  },
+  {
+   "anchor": "line",
+   "t0": 21.0,
+   "t1": 23.25,
+   "small": "",
+   "big": "THE FLOOD YEAR",
+   "scale": 1.0,
+   "ymin": 400,
+   "dot": false
+  }
+ ],
+ "captions_hide": [
+  [
+   16.0,
+   20.95
+  ]
+ ],
+ "highlight": "^(methuselah|lamech|noah|flood|hundred|eighty-seven|eighty-two|six|sixty-nine|nine|died|math|noticed)$",
+ "end_t": 23.3,
+ "narration_end": 24.4,
+ "endcard": {
+  "kicker": "METHUSELAH AND THE FLOOD",
+  "ref": "Genesis 5:25–27; 7:6",
+  "lines_yt": [
+   "Subscribe to see",
+   "the next one"
+  ],
+  "lines_tt": [
+   "Follow to see",
+   "the next one"
+  ]
+ }
+}
