@@ -31,7 +31,11 @@ Early read (small sample): number/scale and story hooks beat advice Shorts on vi
 ## Log
 Each review adds one line: date, subscribers, 28-day views, 90-day Shorts views (Studio), best new Short.
 - 2026-12-16: 61 subscribers.
-- 2026-12-17: 73 subscribers (+12 in about a day; owner report).
+- 2026-12-17: 73 subscribers (+12 in about a day; owner report). Studio 28 days: +74 (about 2.6 a day).
+  - **Pace needed:** 927 more in 45 days (Dec 17 → Jan 31) = **about 21 a day**.
+  - The +12 day is the best yet, but it is still about half the pace.
+  - Best subscriber sources: leper story Short 21, lifespans 3D 19, David 9, Debt 8, Never Apologize 6, Worry 5.
+  - Scan: `docs/research/scan-2026-12-17.md`.
 
 ### 2026-12-17: ending test (owner decision: "keep them as they are")
 - p005 Noah's year and p008 Methuselah (~25 s): Subscribe end card only, nothing spoken.
