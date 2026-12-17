@@ -37,3 +37,4 @@ Each review adds one line: date, subscribers, 28-day views, 90-day Shorts views 
 - p006 Ark of the Covenant and p007 Adam to Abraham (~2 min): spoken "Subscribe…" (TikTok: "Follow…") after the line turned to the viewer.
 - Record each Short's ending type with its 48 h / 72 h stayed-to-watch rate, views and subscribers gained. This is a combined test (length and ending change together).
 - Before release, confirm in Studio that p006 and p007 have no Content ID claim: they run over 60 s, and a claimed Short over 60 s doesn't count toward YPP.
+- 2026-12-17 owner review: p005 "It Rained 40 Days" is decent. p006, p007 and p008 "kinda suck": the hook is weak and will get a bad swipe rate. Don't post those 3 as they are. All 4 cost $0.
