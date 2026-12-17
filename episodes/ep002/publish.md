@@ -143,7 +143,7 @@ All six ep002 Buffer posts show status `sent`:
 | Short 2 | YouTube | Dec 16 | 6b159d490b3f568c37c48894 | shorts/2RNvn7r4DDE |
 | Short 2 | TikTok | Dec 16 | 6b159d4d53f3e69d92d52fe1 | |
 
-R2 cleanup of the 4 `ep002_*` objects (about 534 MB) is pending owner confirmation, because the deletion was held for approval. ep003+ objects are not touched.
+R2 cleanup done 2026-12-17 (owner approved): the 4 `ep002_*` objects (about 534 MB) are deleted and 0 remain. The 9 ep003 objects are untouched.
 
 Owner Studio steps not yet confirmed:
 - AI label to Yes (Buffer sent No).
