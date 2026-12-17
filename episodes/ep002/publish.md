@@ -130,3 +130,24 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Each is re-cut from narr
 
 ## 2026-12-16: "3" read as "5" (owner)
 The owner saw that the live Short 2's frame text "3 things to try at 3 a.m." looks like "5 things… at 5 a.m." at thumbnail size: the Fraunces serif "3" has a flat top. The text is correct, but it's hard to read. Fix ($0): a custom thumbnail `deliverables/thumbnails/ep002_short2_3am.jpg` (first frame, "3 THINGS TO TRY / AT 3 A.M." in Nunito Black) for the owner to upload in YouTube Studio. Rule from now on: any on-screen digit uses Nunito, not Fraunces.
+
+## Publish check (2026-12-17, scheduled task)
+All six ep002 Buffer posts show status `sent`:
+
+| Post | Platform | Posted | Buffer ID | Link |
+|---|---|---|---|---|
+| Long-form | YouTube | Dec 13 | 6b159d3453f3e69d92d51d22 | youtu.be/6QDrfswg0eY |
+| Long-form | TikTok | Dec 13 | 6b1711cf9b6489a2147d008f | |
+| Short 1 | YouTube | Dec 14 | 6b159d42d2f760b7338c42e6 | shorts/sP_ZjVaLNxA |
+| Short 1 | TikTok | Dec 14 | 6b159d471c3199c0f2b780c1 | |
+| Short 2 | YouTube | Dec 16 | 6b159d490b3f568c37c48894 | shorts/2RNvn7r4DDE |
+| Short 2 | TikTok | Dec 16 | 6b159d4d53f3e69d92d52fe1 | |
+
+R2 cleanup of the 4 `ep002_*` objects (about 534 MB) is pending owner confirmation, because the deletion was held for approval. ep003+ objects are not touched.
+
+Owner Studio steps not yet confirmed:
+- AI label to Yes (Buffer sent No).
+- Pin the poll comment.
+- Upload the .srt.
+- Add tags.
+- Upload the Short 2 thumbnail.
