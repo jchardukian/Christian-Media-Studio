@@ -56,6 +56,23 @@ If an episode's Shorts are noticeably stronger or weaker as content (hook, topic
 | David (v007) | TT | Verse v007 | D 7 PM | Sat | Dec 12 7:03 PM | 64 at 1.1 d | 68 (4) | — | 8.1 s (18%) | — | 4.7 | no | |
 | race001 | TT | race | C 4 PM | Sun | Dec 13 4:04 PM | 67 at 5 h | | | 9.1 s (17%) | — | 0 | no | |
 | ep002 long-form | TT | ep002 | D 7 PM | Sun | Dec 13 7:04 PM | 31 at 2 h | — | — | 4.1 s (1%) | — | 0 | no | |
+| race001 (48 h update) | YT | race | B 12 PM | Sun | Dec 13 12:04 PM | ≈1,450 | 375 (5) | 3.9 | stayed 48.9% | <5 | 4.2 | no | replaces "pending" above |
+| Worry month | YT | ep002 Short 1 | B 12 PM | Mon | Dec 14 12:10 PM | ≈982 (46 h) | 550 (6) | 1.8 | stayed 37.8% | 5 | 2.6 | no | number hook, advice |
+| Lifespans (p000) | YT | 3D pillar | B 12 PM | Tue | Dec 15 12:06 PM | ≈2,130 | 623 (6) | 3.4 | stayed 40.8% | 19 | 6.6 | no | 25 s, $0 3D |
+| Leper (v008) | YT | Verse v008 | C 5:30 PM | Tue | Dec 15 5:31 PM | est. 1,150–1,200 | 926 (6) | ≈1.3 | stayed 50.6% | 21 | 22.4 | no | best slot-C result; content-driven |
+| race002 | YT | race | B 12 PM | Wed | Dec 16 12:09 PM | pending (228 at 23 h) | | | | | 3.1 | no | weak topic vs race001 |
+| ep002 Short 2 (3 a.m.) | YT | ep002 Short 2 | C 5:30 PM | Wed | Dec 16 5:31 PM | pending (101 at 17 h) | | | | | 9.4 | no | list/advice |
+| Phil 4:13 (v003) | YT | Verse v003 | A 7:30 AM | Thu | Dec 17 7:32 AM | pending (115 at 3 h) | | | | | 9.8 | no | first slot-A post |
+| race001 | TT | race | C 4 PM | Sun | Dec 13 4:03 PM | 75 at 3.1 d | — | — | 9.7 s (18%) | — | 2.7 | no | |
+| ep002 long-form | TT | ep002 | D 7 PM | Sun | Dec 13 7:04 PM | 56 at 3.0 d | — | — | 7.1 s (2%) | — | 0 | no | |
+| Worry month | TT | ep002 Short 1 | D 7 PM | Mon | Dec 14 7:04 PM | 7 at 2.0 d | — | — | 1.9 s (5%) | — | 14 | no | reach reported 0 |
+| Leper | TT | Verse v008 | B 12 PM | Tue | Dec 15 12:09 PM | 51 at 1.3 d | — | — | 4.5 s (11%) | — | 2.0 | no | |
+| Lifespans | TT | 3D pillar | 2 PM | Tue | Dec 15 2:05 PM | 87 at 1.2 d | — | — | 5.6 s (22%) | — | 3.4 | no | |
+| race002 | TT | race | C 4 PM | Wed | Dec 16 4:04 PM | 58 at 2 h | — | — | 9.1 s (16%) | — | 0 | no | |
+
+### Interim note (2026-12-17 weekly review)
+- YouTube slot C (5:30 PM) now has 3 posts: Be Still ≈140, Leper est. ~1,175, ep002 s2 pending. The spread is content, not clock. Slot A got its first post today (Phil 4:13, 115 at 3 h, a fast start for a Verse in Context Short).
+- TikTok still clusters at 50–90 views whatever the slot. No slot conclusions on either platform; next read-out mid-January as planned.
 
 ## Read-outs
 - **~4 weeks (mid-Jan):** a directional read per platform. No slot is dropped on two weak posts alone. A slot is only cut after at least 3 non-holiday posts that are consistently at the bottom, and the owner agrees.

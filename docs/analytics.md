@@ -237,3 +237,55 @@ The list was cut off below Forgiveness. Read: question, number and twist hooks h
 | Worry | 5 |
 
 - Read: story-in-context and number/3D Shorts bring nearly all the subscribers. Advice Shorts trail.
+
+## Weekly review read, 2026-12-17 (Buffer metrics + RSS snapshots; $0)
+Sources:
+- Buffer `list_posts` (status sent, with metrics) for YouTube and TikTok only. YouTube metrics refreshed 2026-12-17 14:11 UTC; TikTok 2026-12-17 00:18 UTC (the ep002 Short 2 TikTok row has not been refreshed since before it posted, so its zeros mean nothing yet).
+- Our rows in `data/research/channel_snapshots.jsonl` (RSS snapshots Dec 10, 12, 14, 16 15:54 and 17 16:45 UTC). These give views at fixed ages; the tracker was not re-run.
+- Studio subscriber counts: owner screenshot 2026-12-17 (section above).
+
+Shorts are compared at 48 h, long-forms at 7 days. "≈" means read within ~3 h of the fixed age; "est." means interpolated between two reads.
+
+### YouTube, views at fixed age
+| Post | Format | Posted (CT) | Slot | Length | 48 h / 7 d views | Buffer now (views / likes / comments, age) | Likes % | Stayed % (Studio) | Subs (Studio 28 d) | Subs / 1K views |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ep001 long-form "How to Forgive Someone Who Never Said Sorry" | story long-form | Sun Dec 6 4:01 PM | LF 4 PM | 10:06 | 7 d: ~1 | 10 / 1 / 0 (10.7 d) | — | — | 0 | — |
+| Debt "164,000 Years" (ep001 s1) | episode Short, number | Mon Dec 7 12:04 PM | B | 59 s | est. 650–800 | 811 / 57 / 2 (9.8 d) | 7.0 | 53.4 | 8 | 9.9 |
+| What Forgiveness Is NOT (ep001 s2) | episode Short, list/advice | Wed Dec 9 12:08 PM | B | 44 s | ≈250 | 253 / 10 / 0 | 4.0 | 35.3 | 0 | 0 |
+| Be Still (v006) | Verse in Context | Thu Dec 10 5:31 PM | C | 36 s | ≈140 | 151 / 27 / 0 | 17.9 | 19.2 (Dec 14) | 2 (Dec 16) | 13 |
+| Never Apologize (ep001 s3) | episode Short, question/advice | Fri Dec 11 12:08 PM | B | 51 s | ≈375 | 389 / 24 / 2 | 6.2 | 33.4 (Dec 14) | 6 | 15.4 |
+| David's brother (v007) | Verse in Context story, proven topic | Sat Dec 12 12:04 PM | B | 45 s | ≈870 | 951 / 110 / 0 | 11.6 | 41.8 | 9 | 9.5 |
+| race001 Who's Named Most | data race | Sun Dec 13 12:04 PM | B | 55 s | ≈1,450 (1,443 at 38 h; 1,482 at 70 h) | 1,504 / 63 / 5 | 4.2 | 48.9 | <5 (4 on Dec 15) | ~2.7 |
+| ep002 long-form "What Jesus Said About Worrying About Tomorrow" | story long-form | Sun Dec 13 4:02 PM | LF 4 PM | 6:02 | 7 d due Dec 20 (1 at 3.8 d) | 1 / 1 / 0 | — | — | 0 | — |
+| Worry month (ep002 s1) | episode Short, number/advice | Mon Dec 14 12:10 PM | B | 37 s | ≈982 (46 h) | 982 / 26 / 0 | 2.6 | 37.8 | 5 | 5.1 |
+| Lifespans "Who Lived 969 Years?" (p000) | 3D number/scale pillar ($0) | Tue Dec 15 12:06 PM | B | 25 s | ≈2,130 (2,120 at 47 h) | 2,092 / 138 / 2 | 6.6 | 40.8 | 19 | 9.0 |
+| Leper "Why Did Jesus Touch Him…" (v008) | Verse in Context story, proven topic | Tue Dec 15 5:31 PM | C | 41 s | est. 1,150–1,200 (1,090 at 41 h; 48 h read due Dec 17 5:31 PM CT) | 1,064 / 238 / 4 (39 h) | **22.4** | 50.6 | **21** | **19.3** |
+| race002 Most-Named Woman | data race | Wed Dec 16 12:09 PM | B | 56 s | pending (228 at 23 h; race001 had 1,351 at 25 h) | 228 / 7 / 0 | 3.1 | — | — | — |
+| 3 Things When Worry Wakes You (ep002 s2) | episode Short, list/advice | Wed Dec 16 5:31 PM | C | 45 s | pending (101 at 17 h) | 96 / 9 / 2 | 9.4 | — | — | — |
+| Phil 4:13 Written From Prison (v003) | Verse in Context | Thu Dec 17 7:32 AM | A | 39 s | pending (115 at 3 h) | 82 / 8 / 0 | 9.8 | — | — | — |
+
+Rolling median of the previous 6 YouTube Shorts at 48 h (declared baseline in `posting-time-experiment.md`): race001 375 (n=5) → ratio 3.9; Worry month 550 → 1.8; Lifespans 623 → 3.4; Leper 926 → ≈1.3 (est.).
+
+### TikTok (Buffer, refreshed 2026-12-17 00:18 UTC)
+| Post | Posted (CT) | Age at read | Views | Likes | Avg watch (of length) |
+|---|---|---|---|---|---|
+| Debt | Dec 7 7:03 PM | 9.0 d | 429 | 48 | 19.3 s of 59 s |
+| Forgiveness Is NOT | Dec 9 7:04 PM | 7.0 d | 74 | 5 | 5.9 s of 44 s |
+| Be Still | Dec 10 4:03 PM | 6.1 d | 58 | 0 | 3.8 s of 36 s |
+| Never Apologize | Dec 11 7:05 PM | 5.0 d | 62 | 1 | 5.4 s of 51 s |
+| David | Dec 12 7:03 PM | 4.0 d | 64 | 3 | 8.1 s of 45 s |
+| race001 | Dec 13 4:03 PM | 3.1 d | 75 | 2 | 9.7 s of 55 s |
+| ep002 long-form | Dec 13 7:04 PM | 3.0 d | 56 | 0 | 7.1 s of 6:02 |
+| Worry month | Dec 14 7:04 PM | 2.0 d (≈48 h) | 7 | 1 | 1.9 s of 37 s |
+| Leper | Dec 15 12:09 PM | 1.3 d | 51 | 1 | 4.5 s of 41 s |
+| Lifespans | Dec 15 2:05 PM | 1.2 d | 87 | 3 | 5.6 s of 25 s |
+| race002 | Dec 16 4:04 PM | 2 h | 58 | 0 | 9.1 s of 56 s |
+| ep002 s2 (3 a.m.) | Dec 16 7:05 PM | — | not refreshed | — | — |
+
+TikTok is unchanged: every post except Debt sits at 50–90 views (Worry month at 7). It is not a signal yet.
+
+### Read (small samples: one or two posts per format)
+- **Reach at 48 h:** Lifespans 3D (≈2,130) > race001 (≈1,450) > Leper (est. ~1,175) > Worry month (≈982) > David (≈870) > Debt (est. ~725) > Never Apologize (≈375) > Forgiveness Is NOT (≈250) > Be Still (≈140).
+- **Subscribers:** Leper 21 and Lifespans 19 brought 40 of the 68 subscribers attributed to Shorts. Leper converts at 19 per 1K views, twice anything with comparable reach.
+- **race002 is the week's miss:** 228 views at 23 h against race001's 1,351 at 25 h, 3.1% likes. Same format, same slot, weaker topic.
+- **Long-forms:** still near zero (ep001 10 views in 10.7 d; ep002 1 view in 3.8 d).
