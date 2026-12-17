@@ -1,4 +1,4 @@
-# pillars_p008_methuselah: publish pack (NOT scheduled; for the owner's review)
+# pillars_p008_methuselah: publish pack (scheduled 2026-12-17)
 
 Files: `deliverables/review/videos/pillars_p008_methuselah.mp4` (YouTube: end card "Subscribe to see the next one") and `deliverables/review/videos/pillars_p008_methuselah_tt.mp4` (TikTok: end card "Follow to see the next one"; otherwise identical). 1080x1920, 30 fps, H.264 + AAC, 25.8 s. Cost $0 (code-drawn 3D, local TTS, original music).
 
@@ -54,3 +54,7 @@ YouTube category Education (27), not made for kids.
 - Frames rendered at 0.6 scale and upscaled (text at full res).
 - The spoken close has no "Subscribe" (end card only); the owner kept this ending.
 
+
+## Scheduled (owner: "You can schedule all except Abraham", 2026-12-17)
+- YouTube Thu Dec 24 4 PM CT: Buffer `6b23e9b4204cd612b5e9adc4` (R2 `pillars_p008_methuselah_8b5c8dc6.mp4`).
+- TikTok Thu Dec 24 5 PM CT: Buffer `6b23e9b79e0b1ec716d5c8d8` (R2 `pillars_p008_methuselah_tt_94627be7.mp4`).

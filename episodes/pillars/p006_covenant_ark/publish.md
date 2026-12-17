@@ -1,4 +1,4 @@
-# pillars_p006_covenant: publish pack (NOT scheduled; for the owner's review)
+# pillars_p006_covenant: publish pack (scheduled 2026-12-17)
 
 Files: `deliverables/review/videos/pillars_p006_covenant.mp4` (YouTube: spoken + end card "Subscribe for the next one") and `deliverables/review/videos/pillars_p006_covenant_tt.mp4` (TikTok: "Follow for the next one"; otherwise identical, claim on screen and spoken from 0 s in both). 1080x1920, 30 fps, H.264 + AAC, **126.3 s** (long-Short length test, 90–140 s band). Cost $0 (code-drawn 3D, local TTS, original music).
 
@@ -54,3 +54,8 @@ YouTube category Education (27), not made for kids.
 - Rendered at 0.6 scale and 5 samples (shared CPU); upscaled, slightly soft on fine gold detail. Encoded at CRF 21 to stay under GitHub's 100 MB limit; after the hook rework, 11.9 s onward is a second-generation encode of the first cut.
 - Hook frame text: "THE ARK HELD 3 THINGS." is auto-shrunk to fit the width, so it reads a little smaller than "WHERE DID 2 GO?".
 - "Held" and "two were gone" are the punchy wording: Hebrews 9:4 says "in which was", Exodus/Numbers say "before the Testimony" (said at 63 s), and "gone" means gone from the ark (1 Kings 8:9). If the owner wants zero tension, "kept with" was the first cut's wording.
+
+## Scheduled (owner: "You can schedule all except Abraham", 2026-12-17)
+- YouTube Thu Dec 31 4 PM CT: Buffer `6b23e9be9e0b1ec716d5ca41` (R2 `pillars_p006_covenant_c0fdb1a2.mp4`).
+- TikTok Thu Dec 31 5 PM CT: Buffer `6b23e9c19e0b1ec716d5ca4a` (R2 `pillars_p006_covenant_tt_276edc06.mp4`).
+- p006 runs 126 s: before Dec 31, check YouTube Studio for a Content ID claim (a claimed Short over 60 s does not count toward YPP).

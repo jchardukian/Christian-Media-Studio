@@ -1,4 +1,4 @@
-# pillars_p005_noahyear: publish pack (NOT scheduled; for the owner's review)
+# pillars_p005_noahyear: publish pack (scheduled 2026-12-17)
 
 Files: `deliverables/review/videos/pillars_p005_noahyear.mp4` (YouTube: end card "Subscribe to see the next one") and `deliverables/review/videos/pillars_p005_noahyear_tt.mp4` (TikTok: end card "Follow to see the next one"; otherwise identical). 1080x1920, 30 fps, H.264 + AAC, 24.5 s. Cost $0 (code-drawn 3D, local TTS, original music).
 
@@ -50,3 +50,7 @@ YouTube category Education (27), not made for kids.
 - Frames rendered at 0.6 scale (648×1152) and Lanczos-upscaled; text is drawn at full 1080×1920. The 3D is softer than p004 (0.75).
 - The spoken close has no "Subscribe" (see above): owner to confirm.
 
+
+## Scheduled (owner: "You can schedule all except Abraham", 2026-12-17)
+- YouTube Tue Dec 22 4 PM CT: Buffer `6b23e9a7cd1a9ed4d8b7a9e8` (R2 `pillars_p005_noahyear_918ecbb7.mp4`).
+- TikTok Tue Dec 22 5 PM CT: Buffer `6b23e9af23d0df237af408cd` (R2 `pillars_p005_noahyear_tt_6a9b3773.mp4`).

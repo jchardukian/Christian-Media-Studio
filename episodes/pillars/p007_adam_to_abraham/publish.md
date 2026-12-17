@@ -54,3 +54,6 @@ YouTube category Education (27), not made for kids.
 - Spoken Subscribe/Follow is the last line; the owner kept it (2026-12-17).
 - The title has no hedge ("Adam Was Still Alive When Noah's Father Was Born"); frame 1, the narration at 9.5 s and the description carry it. A hedged title is listed above.
 - Rendered at 0.6 scale / 6 samples, upscaled.
+
+## Not scheduled (owner 2026-12-17: "That one seems low quality and too generic.")
+Dropped. Do not post.
