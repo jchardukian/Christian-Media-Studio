@@ -110,8 +110,8 @@ def months(d, t, M):
         if c > 0:
             d.rounded_rectangle([x + 4, y + 4, x + 4 + (bw - 8) * c, y + 66], 9, fill=col + (int(235 * a),))
         d.text((x + bw / 2, y + 47), lb, font=fl, fill=CREAM + (int(255 * a),), anchor="ms")
-    spaced(d, x0 + (11 * (bw + gap) - gap) / 2, y - 18, "YEAR 600 · MONTH", fy, GOLD + (int(255 * a),), 3)
-    spaced(d, x0 + 11 * (bw + gap) + (2 * bw + gap) / 2, y - 18, "601", fy, GOLD + (int(255 * a),), 3)
+    for cx, txt in ((x0 + (11 * (bw + gap) - gap) / 2, "YEAR 600 · MONTH"), (x0 + 11 * (bw + gap) + (2 * bw + gap) / 2, "601")):
+        d.text((cx, y - 18), txt, font=fy, fill=GOLD + (int(255 * a),), anchor="ms", stroke_width=5, stroke_fill=NAVY + (int(255 * a),))
 
 
 _rng = np.random.default_rng(11)
