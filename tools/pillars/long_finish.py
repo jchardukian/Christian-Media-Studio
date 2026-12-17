@@ -8,6 +8,9 @@ Frames may be rendered at every other frame (blender --step 2): a missing even f
 neighbours, or a copy of the earlier one when a camera cut (data.json shot t0) falls between them.
 
 usage: python3 tools/pillars/long_finish.py EPDIR FRAMES_DIR OUT.mp4 [--variant yt|tt] [--frames_only 1,300 --png DIR]
+       [--crf 19] [--base OLD.mp4 --upto N]
+--base/--upto (hook rework 2026-12-17): frames 1..N are drawn fresh; frames after N are copied from an earlier master
+of the same picture (decoded), so only the re-rendered opening needs Blender frames. The audio is the new mix.
 EPDIR holds data.json, overlay.json and build/ (short_words[_tt].json, mix[_tt].wav).
 """
 import argparse, json, pathlib, subprocess, sys
@@ -69,6 +72,7 @@ def tag_text(d, x, y, text, a, size=34, col=CREAM):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("ep"); ap.add_argument("frames"); ap.add_argument("out")
     ap.add_argument("--variant", default="yt"); ap.add_argument("--frames_only"); ap.add_argument("--png")
+    ap.add_argument("--crf", default="19"); ap.add_argument("--base"); ap.add_argument("--upto", type=int, default=0)
     a = ap.parse_args()
     ep = pathlib.Path(a.ep); D = json.load(open(ep / "data.json")); O = json.load(open(ep / "overlay.json"))
     AF.GAMMA = O.get("gamma", 1.0)
@@ -146,12 +150,20 @@ def main():
         for f in map(int, a.frames_only.split(",")): frame(f).convert("RGB").save(f"{a.png}/o_{f:04d}.jpg", quality=90)
         return
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-i", str(ep / f"build/mix{sfx}.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                          "-i", str(ep / f"build/mix{sfx}.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", a.crf,
                           "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{D['duration']:.3f}",
                           "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
+    base = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", a.base, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                            stdout=subprocess.PIPE) if a.base else None
     for f in range(1, NF + 1):
-        p.stdin.write(frame(f).convert("RGB").tobytes())
+        old = base.stdout.read(W * H * 3) if base else None
+        if base and f > a.upto:
+            assert len(old) == W * H * 3, f"base master ended at frame {f}"
+            p.stdin.write(old)
+        else:
+            p.stdin.write(frame(f).convert("RGB").tobytes())
         if f % 300 == 0: print("frame", f, flush=True)
+    if base: base.stdout.close(); base.wait()
     p.stdin.close(); p.wait(); print("wrote", a.out)
 
 

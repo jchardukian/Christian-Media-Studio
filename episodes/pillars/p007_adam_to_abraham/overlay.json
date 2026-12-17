@@ -7,13 +7,23 @@
     "gold"
    ],
    [
-    "WHEN NOAH'S FATHER WAS BORN",
-    76,
+    "WHEN NOAH'S FATHER",
+    112,
     "cream"
+   ],
+   [
+    "WAS BORN. HOW?",
+    112,
+    "cream"
+   ],
+   [
+    "BY GENESIS' HEBREW NUMBERS",
+    54,
+    "gold"
    ]
   ],
-  "y": 350,
-  "veil": 600
+  "y": 300,
+  "veil": 760
  },
  "header_out": 4.9,
  "tag": "ADAM TO ABRAHAM · GENESIS 5 & 11",
@@ -240,17 +250,17 @@
  "tags": [
   {
    "anchor": "Adam_e",
-   "t0": 0.3,
+   "t0": 0.0,
    "t1": 4.9,
    "text": "ADAM",
    "dx": -110,
-   "dy": -34,
+   "dy": 120,
    "gold": true,
    "size": 40
   },
   {
    "anchor": "Lamech_s",
-   "t0": 0.3,
+   "t0": 0.0,
    "t1": 4.9,
    "text": "LAMECH, NOAH'S FATHER",
    "dx": -60,
@@ -443,6 +453,23 @@
    "text": "LAMECH",
    "dy": -26,
    "size": 34,
+   "gold": true
+  },
+  {
+   "anchor": "Noah_m",
+   "t0": 13.4,
+   "t1": 17.2,
+   "text": "NOAH",
+   "dy": -28,
+   "size": 36
+  },
+  {
+   "anchor": "Abram130_m",
+   "t0": 15.0,
+   "t1": 17.2,
+   "text": "ABRAHAM",
+   "dy": -28,
+   "size": 38,
    "gold": true
   }
  ],

@@ -2,6 +2,8 @@
 
 "Methuselah died the year of the Flood." A $0 3D Short (Blender, code-drawn, no AI pictures), ~25 s length test (docs/research/virality-deep-dive-2026-12-16.md §2 P5). Structure follows docs/research/why-they-went-viral-2026-12-16.md §4 (the claim and "Do the math" at 0 s, the proof held to the end, ends on a question to the viewer).
 
+**Hook rework (2026-12-17, owner: weak hook):** now "The Bible's oldest man died the year of the Flood. Did he drown?" at 0.05 s, answered last: "Did he drown? The Bible never says how he died." Frame 1 adds "BY GENESIS' HEBREW AGES" (the Flood-year match holds only on the Masoretic numbers; the Septuagint would put his death 14 years after). "Oldest man in the Bible": 969 years (5:27) is the longest age the Bible gives. The longer hook moved everything after it 0.6 s later (`place_beats.py`; data.json, overlay and SFX cues shifted; 25.8 s) and the whole Short was re-rendered.
+
 ## Scripture (WEB, `data/bible/engwebp_vpl.txt`; `tools/scripture.py` OK on 2026-12-16; cards checked by hand)
 
 | Ref | WEB text | Used |

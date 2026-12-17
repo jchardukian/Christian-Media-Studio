@@ -2,6 +2,8 @@
 
 "Adam to Abraham: who was alive at the same time?" A $0 3D timeline Short (Blender, code-drawn), ~2 min: the **length test** from `docs/research/virality-deep-dive-2026-12-16.md` §5 rank 3, topic T1 (Genesis 5 is a proven cluster: Quiet With God 5.7M, BELIEFCLIPS). Restructured on 2026-12-16 to `docs/research/why-they-went-viral-2026-12-16.md` §4: the hook "Adam was still alive when Noah's father was born. How is that possible?" at 0 s; Adam's death year is held back; Methuselah is the second open loop; the 56-year reveal and the four-lives chain come in the last third; a line turned to the viewer.
 
+**Hook rework (2026-12-17, owner: opening and 12–18 s too dark and slow):** brighter world (data.json "sky"/"floor"/"exposure", read by `tools/pillars/timeline.py`), Adam's and Lamech's bars 3/4 grown on frame 1, and 11.9–17.9 s is a tracking shot down the whole line (rows Shem → Terah and Abram on the Terah-130 reading grow in at 12.3–14.8 s; all reset at 17.2 s); see `make_data.py`. The first word moves to 0.05 s and a2's second sentence becomes "Genesis' Hebrew numbers say so." (accuracy hedge; `rehook_audio.py`); frame 1 adds "BY GENESIS' HEBREW NUMBERS". The whole Short was re-rendered (`--step 2 --scale 0.6 --samples 6`).
+
 ## Scripture (explicit text)
 Checked against the WEB (`data/bible/engwebp_vpl.txt`) with `tools/scripture.py` on 2026-12-16 (`OK: 6 scripture quotations verified verbatim`, both scripts). Cards checked by hand: Genesis 9:28, 11:26 and 5:5 are quoted whole.
 

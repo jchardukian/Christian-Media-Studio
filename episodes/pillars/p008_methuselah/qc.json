@@ -1,128 +1,144 @@
 {
- "pillars_p008_methuselah": {
-  "duration": 25.0,
+ "p008_methuselah": {
+  "duration": 25.8,
   "streams": [
    {
     "codec_name": "h264",
     "width": 1080,
     "height": 1920,
     "r_frame_rate": "30/1",
-    "nb_frames": "750"
+    "nb_frames": "774"
    },
    {
     "codec_name": "aac",
     "r_frame_rate": "0/0",
-    "nb_frames": "1173"
+    "nb_frames": "1211"
    }
   ],
   "decode_errors": 0,
   "freezes_over_1s": [],
   "lufs": -14.0,
-  "true_peak_dbtp": -1.8,
+  "true_peak_dbtp": -1.5,
   "motion_per_second": [
-   1.06,
-   2.03,
-   1.96,
-   2.46,
-   1.51,
-   0.8,
-   0.41,
-   1.53,
-   1.17,
-   0.94,
-   2.3,
-   1.63,
-   1.61,
-   2.22,
-   1.16,
+   0.85,
+   1.27,
+   1.88,
+   1.36,
+   2.64,
+   1.24,
+   0.5,
+   1.43,
+   0.82,
+   1.11,
+   1.87,
+   1.64,
+   1.62,
+   2.6,
+   1.05,
+   1.08,
+   1.99,
+   0.65,
+   0.43,
+   0.89,
+   0.78,
+   1.55,
+   1.09,
+   0.58,
    1.71,
-   1.04,
-   0.55,
-   0.4,
-   1.12,
-   1.33,
-   1.28,
-   0.62,
-   1.7,
-   0.16
+   0.12
   ],
-  "min_motion": 0.16,
+  "min_motion": 0.12,
   "longest_still_s": 0.57,
-  "darkest_frame_luma": 43.0,
-  "brightest_frame_luma": 102.2,
+  "darkest_frame_luma": 42.0,
+  "brightest_frame_luma": 102.6,
+  "sha256": "8b5c8dc6cf38df51c17893e9ecfd31698bd243d3c9a149db7cd35ffec8b8f8ab",
+  "size_mb": 14.8,
   "asr": {
-   "pct": 96.9,
-   "matched": 62,
-   "script_words": 64,
+   "pct": 97.1,
+   "matched": 66,
+   "script_words": 68,
    "differences": [
     "lamech -> laimach",
     "lamech -> laimach"
    ],
-   "heard": "Methuselah died the year of the flood. Do the math. At 187, Methuselah had Laimach. At 182, Laimach had Noah. Noah was 600 when the flood came. Add them up, 969. All the days of Methuselah were 969 years. Then he died. It never says how he died. Had you noticed?"
+   "heard": "The Bible's oldest man died the year of the flood. Did he drown? At 187, Methuselah had Laimach. At 182, Laimach had Noah. Noah was 600 when the flood came. Add them up, 969. All the days of Methuselah were 969 years. Then he died. Did he drown? The Bible never says how he died."
   },
-  "sha256": "569e5162636a019be4a9b38b55ee5bce24751a51346c94864803e9ab5a15aff1"
+  "file": "deliverables/review/videos/pillars_p008_methuselah.mp4"
  },
- "pillars_p008_methuselah_tt": {
-  "duration": 25.0,
+ "p008_methuselah_tt": {
+  "duration": 25.8,
   "streams": [
    {
     "codec_name": "h264",
     "width": 1080,
     "height": 1920,
     "r_frame_rate": "30/1",
-    "nb_frames": "750"
+    "nb_frames": "774"
    },
    {
     "codec_name": "aac",
     "r_frame_rate": "0/0",
-    "nb_frames": "1173"
+    "nb_frames": "1211"
    }
   ],
   "decode_errors": 0,
   "freezes_over_1s": [],
   "lufs": -14.0,
-  "true_peak_dbtp": -1.8,
+  "true_peak_dbtp": -1.5,
   "motion_per_second": [
-   1.06,
-   2.03,
-   1.96,
-   2.46,
-   1.51,
-   0.8,
-   0.41,
-   1.53,
-   1.17,
-   0.94,
-   2.3,
-   1.63,
-   1.61,
-   2.22,
-   1.16,
-   1.71,
-   1.04,
-   0.55,
-   0.4,
-   1.12,
-   1.33,
-   1.28,
-   0.62,
+   0.85,
+   1.27,
+   1.88,
+   1.36,
+   2.64,
+   1.24,
+   0.5,
+   1.43,
+   0.82,
+   1.11,
+   1.87,
+   1.64,
+   1.62,
+   2.6,
+   1.05,
+   1.08,
+   1.99,
+   0.65,
+   0.43,
+   0.89,
+   0.78,
+   1.55,
+   1.09,
+   0.58,
    1.7,
-   0.16
+   0.12
   ],
-  "min_motion": 0.16,
+  "min_motion": 0.12,
   "longest_still_s": 0.57,
-  "darkest_frame_luma": 42.6,
-  "brightest_frame_luma": 102.2,
+  "darkest_frame_luma": 41.7,
+  "brightest_frame_luma": 102.6,
+  "sha256": "94627be73adf1dea67a1fa5445b937678dee4499c6a73c98514064bb9975a32d",
+  "size_mb": 14.8,
   "asr": {
-   "pct": 96.9,
-   "matched": 62,
-   "script_words": 64,
+   "pct": 97.1,
+   "matched": 66,
+   "script_words": 68,
    "differences": [
     "lamech -> laimach",
     "lamech -> laimach"
    ],
-   "heard": "Methuselah died the year of the flood. Do the math. At 187, Methuselah had Laimach. At 182, Laimach had Noah. Noah was 600 when the flood came. Add them up, 969. All the days of Methuselah were 969 years. Then he died. It never says how he died. Had you noticed?"
+   "heard": "The Bible's oldest man died the year of the flood. Did he drown? At 187, Methuselah had Laimach. At 182, Laimach had Noah. Noah was 600 when the flood came. Add them up, 969. All the days of Methuselah were 969 years. Then he died. Did he drown? The Bible never says how he died."
   },
-  "sha256": "fbe2a134d5e501bf533a3fb6394bcb8905a3dde865715fb8e5f69ee2f7944c4c"
+  "file": "deliverables/review/videos/pillars_p008_methuselah_tt.mp4"
+ },
+ "notes": {
+  "hook_rework": "2026-12-17 (owner: weak hook). Spoken at 0.05 s: \"The Bible's oldest man died the year of the Flood. Did he drown?\"; frame 1: THE BIBLE'S OLDEST MAN / DIED THE YEAR / OF THE FLOOD. / DID HE DROWN? + BY GENESIS' HEBREW AGES; payoff (21.85 s): \"Did he drown? The Bible never says how he died.\" Everything after the hook moved 0.6 s later; whole Short re-rendered (25.8 s).",
+  "chimes": "2 (15.65 s \"nine hundred sixty-nine\", 19.55 s the 969 tower meets the stack)",
+  "scripture_gate": "tools/scripture.py OK (3 quotations); cards Gen 5:25 and 5:27 verbatim WEB; 187 + 182 + 600 = 969 asserted in methuselah.py",
+  "digits": "all on-screen digits Nunito (labels, chips, end-card reference); hook text and cards have no Fraunces digits",
+  "hook_contact_sheets": [
+   "deliverables/review/pillars_p008_methuselah_hook3s.jpg",
+   "deliverables/review/pillars_p008_methuselah_tt_hook3s.jpg"
+  ]
  }
 }

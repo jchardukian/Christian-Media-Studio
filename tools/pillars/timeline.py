@@ -70,18 +70,19 @@ def emat(name, color, strength, base=None, rough=0.4, alpha=None):
     return m, b
 
 
-# world: deep navy, a little lighter near the horizon
+# world: navy, a little lighter near the horizon (data.json "sky"; brighter from 2026-12-17)
 world = bpy.data.worlds.new("w"); sc.world = world; world.use_nodes = True
 wn = world.node_tree.nodes; wl = world.node_tree.links
 tc = wn.new("ShaderNodeTexCoord"); sep = wn.new("ShaderNodeSeparateXYZ"); wl.new(tc.outputs["Generated"], sep.inputs[0])
 ramp = wn.new("ShaderNodeValToRGB"); cr = ramp.color_ramp
-cr.elements[0].position, cr.elements[0].color = 0.0, srgb("#0d1430")
-cr.elements[1].position, cr.elements[1].color = 0.55, srgb("#03050d")
+SKY = D.get("sky", ["#0d1430", "#03050d"])        # [near the horizon, overhead]
+cr.elements[0].position, cr.elements[0].color = 0.0, srgb(SKY[0])
+cr.elements[1].position, cr.elements[1].color = 0.55, srgb(SKY[1])
 wl.new(sep.outputs["Z"], ramp.inputs["Fac"]); wl.new(ramp.outputs["Color"], wn["Background"].inputs["Color"])
 
 # glossy dark floor
 mf = bpy.data.materials.new("floor"); mf.use_nodes = True; fb = mf.node_tree.nodes["Principled BSDF"]
-fb.inputs["Base Color"].default_value = srgb("#0a0d18"); fb.inputs["Roughness"].default_value = 0.22; fb.inputs["Metallic"].default_value = 0.3
+fb.inputs["Base Color"].default_value = srgb(D.get("floor", "#0a0d18")); fb.inputs["Roughness"].default_value = 0.22; fb.inputs["Metallic"].default_value = 0.3
 
 
 def add(obj, m=None):
