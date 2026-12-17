@@ -9,7 +9,7 @@ Last update: 2026-12-17 (`scan-2026-12-17.md`).
 
 | Rank | Topic cluster | Proof (views, channel, date) | Ours so far | Next idea (doc) |
 |---|---|---|---|---|
-| 1 | **Genesis 5 / 11 lifespans and genealogy lines** | Quiet With God, Adam's other children (5.8M, Nov 26); BELIEFCLIPS, Adam 930 years (3.3M); Luke 15, Adam to Jesus line (598K, Dec 4, 4.1K subs) | Lifespans p000: 2.1K views, 19 subs (our best reach) | T1 Adam/Lamech (12-16), S1 Shem/Abram (12-17), p008 Methuselah (scheduled Dec 24) |
+| 1 | **Genesis 5 / 11 lifespans and genealogy lines** | Quiet With God, Adam's other children (5.8M, Nov 26); BELIEFCLIPS, Adam 930 years (3.3M); channel "Luke 15" (@biblewithbro), Adam to Jesus line (Luke 3:23–38) (598K, Dec 4, 4.1K subs) | Lifespans p000: 2.1K views, 19 subs (our best reach) | T1 Adam/Lamech (12-16), S1 Shem/Abram (12-17), p008 Methuselah (scheduled Dec 24) |
 | 2 | **Gospel and grace stories with an emotional payoff** | TTT thief (1.84M, Dec 14) + sequels; 1260 Days "If You Were God" (1.35M, Dec 7) | Leper v008: 1.1K views, 21 subs, 22% likes (our best conversion) | S3 leper Part 2; TTT concepts (12-17) |
 | 3 | **Number patterns (3, 7, 40, 153)** | ThinkBitz, 3s (1.59M, Dec 2) and 7s (173K, Dec 10) | Debt, Worry (number hooks): 0.8–1K | S2 "40 days" (12-17), T10 153 fish (12-16) |
 | 4 | **Giants (canonical)** | Lumiverb (5.0M, still +109K/day on Dec 17) | p004 Og's bed (approved) | T7 24 fingers (12-16) |
