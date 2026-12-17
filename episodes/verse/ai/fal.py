@@ -2,11 +2,12 @@
 import base64, json, pathlib, sys, threading, time, urllib.request, urllib.error
 HERE = pathlib.Path(__file__).resolve().parent
 LEDGER = HERE / "ledger.json"; CAP = 53.97   # 2026-12-17 owner: "Test the $6 skit idea on something that could go viral" -> one AI talking skit Short, hard cap $6.00 incl. retries -> 47.97 + 6.00 = 53.97. Earlier: Lowered to the spend total 2026-12-16: the v020-v022 batch used $7.83 of its $9.00 cap (v020 $2.98, v021 $2.32, v022 $2.53); new paid calls need a new owner approval. Earlier: 2026-12-16 owner: "If you think they'll perform well and would be smart you can make them" -> 3 story Shorts (v020 Aaron's staff, v021 Nazareth cliff, v022 cry from the cross) hard cap $9 incl. retries -> 40.14 + 9.00 = 49.14. Earlier: lowered to the spend total 2026-12-15 (Jonah used $2.32, race009 $0.32): new paid calls need a new owner approval. Earlier: 2026-12-14 owner: "Yes to race008, Jonah and the prophet portraits" -> race009 prophet portraits up to $0.32 (4 x $0.08) + Jonah story Short up to $2.40 -> 37.50 + 2.72 = 40.22; use FAL_CAP per batch (race009: 37.82; Jonah: the rest). Earlier: race005 NT portraits (2026-12-14): owner approved about $0.72 = exactly 9 images x $0.08, no redos -> 36.78 + 0.72 = 37.50; all 9 made, $0.72 used, so CAP equals the spend total 37.50 (new paid calls need a new approval). Earlier: v015 (Luke 2 shepherds, Christmas Day Short): owner approved up to $3.00 ("Whichever you recommend I'm fine with and approve", 2026-12-11) -> run under 36.88; it used $2.90, so CAP is lowered to the spend total 36.78 (new paid calls need a new approval). Earlier: race002 women portraits: owner "Approved for all faces if it's under a dollar" (2026-12-11) -> at most 12 x $0.08 = $0.96 -> 33.88. Earlier: race001 portraits: owner approved "$3.50" (2026-12-11); 32 images used $2.56, so CAP is set to the spend total 32.92 (new paid calls need a new approval). Earlier: owner: v001-v003 ($3.27), batch 2 "up to $5" ($4.72); proven-topic Shorts v007-v010 approved at about $9.60 ("Yes budget is okay go ahead", 2026-12-09) -> $7.99 + $10.00; plus "Yes the extra $2.50 is okay" (2026-12-09, after $2.94 of clips were lost to a full disk) -> $20.49; plus Christmas Short + Elijah/Elisha 3 Shorts ("yes and yes", 2026-12-10, about $9.60) -> $30.59; v011-v014 used $10.02 of it, so CAP is lowered to the spend total $30.36 (2026-12-10): any new paid call needs a new owner approval; hard cap
-PRICE = {'image': 0.08, 'std': 0.21, 'std10': 0.42, 'pro': 0.35}   # std10: Kling 2.5 Turbo Standard, 10 s ($0.21 per 5 s)
+PRICE = {'image': 0.08, 'std': 0.21, 'std10': 0.42, 'pro': 0.35, 'avatar_s': 0.0562}   # avatar_s: talking-avatar Standard, per output second (fal model page, read 2026-12-17)   # std10: Kling 2.5 Turbo Standard, 10 s ($0.21 per 5 s)
 import os
 if os.environ.get('FAL_CAP'): CAP = min(CAP, float(os.environ['FAL_CAP']))   # opt-in lower cap for one batch (v007/v008: $12.99)
 EP = {'t2i': 'fal-ai/nano-banana-2', 'edit': 'fal-ai/nano-banana-2/edit',
-      'std': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'std10': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'pro': 'fal-ai/kling-video/v2.5-turbo/pro/image-to-video'}
+      'std': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'std10': 'fal-ai/kling-video/v2.5-turbo/standard/image-to-video', 'pro': 'fal-ai/kling-video/v2.5-turbo/pro/image-to-video',
+      'avatar': 'fal-ai/kling-video/ai-avatar/v2/standard'}
 H = {'Content-Type': 'application/json', 'Authorization': 'Key proxy-injected'}
 _lock = threading.Lock()
 def _ledger(): return json.loads(LEDGER.read_text()) if LEDGER.exists() else {'cap': CAP, 'total': 0.0, 'reserved': 0.0, 'items': []}
@@ -65,3 +66,21 @@ def video(out, start_img, prompt, tier='std', tag=''):
         commit(PRICE[tier], {'kind': tier, 'out': pathlib.Path(out).name, 'tag': tag, 'error': str(e)[:200], 'note': 'counted conservatively',
                              **({'request_id': rid, 'result_url': res_url} if 'res_url' in locals() else {})}); raise
     commit(PRICE[tier], {'kind': tier, 'endpoint': EP[tier], 'out': pathlib.Path(out).name, 'tag': tag, 'request_id': rid})
+def auri(p):
+    p = pathlib.Path(p); return {'.mp3': 'data:audio/mpeg;base64,', '.wav': 'data:audio/wav;base64,'}[p.suffix] + base64.b64encode(p.read_bytes()).decode()
+def avatar(out, still, audio, prompt='.', tag=''):
+    """Talking avatar (skit s001, 2026-12-17): a still + one line of audio -> a lip-synced clip as long as the audio. Billed per
+    output second: reserves ceil(audio s + 1) x rate up front, commits ceil(reported duration) x rate (rounded up to the cent)."""
+    import math, subprocess
+    a = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(audio)]))
+    est = math.ceil(math.ceil(a + 1) * PRICE['avatar_s'] * 100) / 100; reserve(est)
+    try:
+        res, rid = queue(EP['avatar'], {'image_url': uri(still), 'audio_url': auri(audio), 'prompt': prompt})
+        res_url = res['video']['url']; _fetch(res_url, out)
+        d = float(res.get('duration') or a); cost = math.ceil(math.ceil(d - 1e-6) * PRICE['avatar_s'] * 100) / 100
+    except BaseException as e:   # counted at the estimate (commit releases the reservation)
+        commit(est, {'kind': 'avatar', 'out': pathlib.Path(out).name, 'tag': tag, 'error': str(e)[:200], 'note': 'counted conservatively',
+                     **({'request_id': rid, 'result_url': res_url} if 'res_url' in locals() else {})}); raise
+    with _lock:   # release the estimate, then book the real price
+        L = _ledger(); L['reserved'] = round(L.get('reserved', 0) - est + cost, 2); LEDGER.write_text(json.dumps(L, indent=1))
+    commit(cost, {'kind': 'avatar', 'endpoint': EP['avatar'], 'out': pathlib.Path(out).name, 'tag': tag, 'request_id': rid, 'seconds': d})

@@ -1,6 +1,6 @@
 {
  "cap": 47.97,
- "total": 47.97,
+ "total": 52.58,
  "reserved": 0.0,
  "items": [
   {
@@ -3541,6 +3541,233 @@
    "request_id": "01a27cb2-16f2-74b1-89f7-9d8fecb8c009",
    "cost": 0.21,
    "time": "2026-12-16T02:33:52Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "pha.png",
+   "tag": "s001_pha",
+   "request_id": "01a28461-c23f-7f20-bc8b-7d65fe4e8a40",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-17T14:22:25Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "tc.png",
+   "tag": "s001_tc",
+   "request_id": "01a28461-c23f-70c3-9acd-8af7ffc4001d",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-17T14:22:25Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "gk.png",
+   "tag": "s001_gk",
+   "request_id": "01a28461-c22e-7180-bd48-af1acb553012",
+   "refs": [],
+   "cost": 0.08,
+   "time": "2026-12-17T14:22:25Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "gkc.png",
+   "tag": "s001_gkc",
+   "request_id": "01a28462-3c97-7533-944e-e03e7d093de0",
+   "refs": [
+    "gk_med.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-17T14:22:56Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "tcc.png",
+   "tag": "s001_tcc",
+   "request_id": "01a28462-3c6b-7aa0-bb53-0800a0354bd8",
+   "refs": [
+    "tc_full.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-17T14:22:56Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "gate.png",
+   "tag": "s001_gate",
+   "request_id": "01a28462-9d8c-7f72-8f27-126a006b30fd",
+   "refs": [
+    "tcc.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-17T14:23:21Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "hook.png",
+   "tag": "s001_hook",
+   "request_id": "01a28462-9d7a-7c83-b4fb-66f723fffeed",
+   "refs": [
+    "gkc.png",
+    "pha.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-17T14:23:21Z"
+  },
+  {
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "wide.png",
+   "tag": "s001_wide",
+   "request_id": "01a28462-9e8f-7b92-a997-06a70c83bbf0",
+   "refs": [
+    "gk_med.png",
+    "pha.png",
+    "tcc.png"
+   ],
+   "cost": 0.08,
+   "time": "2026-12-17T14:23:22Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_p1.mp4",
+   "tag": "s001_t_p1",
+   "request_id": "01a28463-14f1-7393-b36f-9abb0a85c415",
+   "seconds": 7.2,
+   "cost": 0.45,
+   "time": "2026-12-17T14:27:21Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "c_hook.mp4",
+   "tag": "s001_c_hook",
+   "request_id": "01a28466-b30c-7620-b52e-31a6f26ba71a",
+   "cost": 0.21,
+   "time": "2026-12-17T14:29:10Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_g1.mp4",
+   "tag": "s001_t_g1",
+   "request_id": "01a28466-b311-7111-9586-e8c00175ac6d",
+   "seconds": 2.4,
+   "cost": 0.17,
+   "time": "2026-12-17T14:29:18Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_t1.mp4",
+   "tag": "s001_t_t1",
+   "request_id": "01a28466-b32d-71e3-b8a3-4c522be1f73c",
+   "seconds": 3.2,
+   "cost": 0.23,
+   "time": "2026-12-17T14:29:25Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "c_tc.mp4",
+   "tag": "s001_c_tc",
+   "request_id": "01a28466-b2ef-74e3-9900-935b11694c61",
+   "cost": 0.21,
+   "time": "2026-12-17T14:29:25Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "c_wide.mp4",
+   "tag": "s001_c_wide",
+   "request_id": "01a28466-b343-7570-9c76-999d88ba38e0",
+   "cost": 0.21,
+   "time": "2026-12-17T14:29:26Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_g2.mp4",
+   "tag": "s001_t_g2",
+   "request_id": "01a28466-b365-7ea3-9cac-cc43f2c5e608",
+   "seconds": 3.2,
+   "cost": 0.23,
+   "time": "2026-12-17T14:29:34Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "c_gk.mp4",
+   "tag": "s001_c_gk",
+   "request_id": "01a28466-b30a-7d23-81fe-da9d5f9174c7",
+   "cost": 0.21,
+   "time": "2026-12-17T14:29:34Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_p2.mp4",
+   "tag": "s001_t_p2",
+   "request_id": "01a28466-b305-7ad3-9ea4-5ed1137f23db",
+   "seconds": 9.866,
+   "cost": 0.57,
+   "time": "2026-12-17T14:30:54Z"
+  },
+  {
+   "kind": "std",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "c_pha.mp4",
+   "tag": "s001_c_pha",
+   "request_id": "01a28468-6d5f-7a40-b4ad-0f0f66f7412a",
+   "cost": 0.21,
+   "time": "2026-12-17T14:31:10Z"
+  },
+  {
+   "kind": "std10",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/standard/image-to-video",
+   "out": "c_gate.mp4",
+   "tag": "s001_c_gate",
+   "request_id": "01a28468-2f6b-7252-a8a2-0ee965eb1996",
+   "cost": 0.42,
+   "time": "2026-12-17T14:31:11Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_g3.mp4",
+   "tag": "s001_t_g3",
+   "request_id": "01a28468-4ebd-7fb2-b96f-872958c75318",
+   "seconds": 2.4,
+   "cost": 0.17,
+   "time": "2026-12-17T14:31:35Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_p3.mp4",
+   "tag": "s001_t_p3",
+   "request_id": "01a28468-6d87-7ef0-a99e-c9868bfc2367",
+   "seconds": 4.0,
+   "cost": 0.23,
+   "time": "2026-12-17T14:32:23Z"
+  },
+  {
+   "kind": "avatar",
+   "endpoint": "fal-ai/kling-video/ai-avatar/v2/standard",
+   "out": "t_g4.mp4",
+   "tag": "s001_t_g4",
+   "request_id": "01a28468-8d50-7021-9c4e-ec54f44a74ed",
+   "seconds": 7.2,
+   "cost": 0.45,
+   "time": "2026-12-17T14:34:16Z"
   }
  ],
  "cap_note": "Mirrors episodes/verse/ai/fal.py CAP (the real guard), 40.22 as of 2026-12-14: last owner approval 'Yes to race008, Jonah and the prophet portraits' (+$2.72: Jonah up to $2.40, race009 portraits up to $0.32). Used $2.32 + $0.32 = $2.64; total 40.14. CAP lowered to the spend total 40.14 on 2026-12-15; any new paid call needs a new owner yes.",

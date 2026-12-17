@@ -32,10 +32,12 @@
     const kick = el('text', { x: 540, y: 246, 'text-anchor': 'middle', 'font-family': 'Nunito', 'font-weight': 900, 'font-size': 34,
       'letter-spacing': 7, fill: GOLD, 'paint-order': 'stroke', stroke: 'rgba(11,16,34,0.55)', 'stroke-width': 6, 'stroke-linejoin': 'round', text: cfg.kicker || 'VERSE IN CONTEXT' }, tag);
     // cfg.kicker (opt-in, v012 2026-12-10): a series marker (e.g. 'ELIJAH & ELISHA · 1 of 3') in place of the default kicker
-    const pf = '700 46px Fraunces', pw = S.measure(cfg.ref, pf) + 76;
+    // cfg.numFont (opt-in, skit s001 2026-12-17: every digit on screen in Nunito): the pill and the card reference in Nunito 800
+    const PF = cfg.numFont ? 'Nunito' : 'Fraunces', PW = cfg.numFont ? 800 : 700;
+    const pf = `${PW} 46px ${PF}`, pw = S.measure(cfg.ref, pf) + 76;
     const pill = g(tag);
     el('rect', { x: -pw / 2, y: -38, width: pw, height: 76, rx: 38, fill: 'rgba(11,16,34,0.74)', stroke: GOLD, 'stroke-width': 3, filter: 'url(#softShadow)' }, pill);
-    el('text', { x: 0, y: 16, 'text-anchor': 'middle', 'font-family': 'Fraunces', 'font-weight': 700, 'font-size': 46, fill: CREAM, text: cfg.ref }, pill);
+    el('text', { x: 0, y: 16, 'text-anchor': 'middle', 'font-family': PF, 'font-weight': PW, 'font-size': 46, fill: CREAM, text: cfg.ref }, pill);
     const H = cfg.hook, HS = H.shrink || 2.7;                     // hook title starts shrinking at HS, lands at HS+0.6
     S.overlays.push(t => {
       const land = H.label ? 0 : ramp(t, HS + 0.45, HS + 0.65) * (1 - ramp(t, HS + 0.65, HS + 1.0));   // small pulse as the title lands
@@ -108,7 +110,7 @@
         const ok = w => !S.wrapPx(q, font, Math.max(w + 20, 620) - 140).some(l => /[‘“]\S{0,2}$/.test(l));
         for (let w = 960; w >= 560; w -= 10) if (nl(w) === nl(960) && ok(w)) cw = w;
       }
-      const card = S.scriptureCard(cardL, { text, pretty: c.ref, x: 540, y: c.y || 900, w: Math.max(cw + 20, 620), size });
+      const card = S.scriptureCard(cardL, { text, pretty: c.ref, x: 540, y: c.y || 900, w: Math.max(cw + 20, 620), size, ...(cfg.numFont ? { refFont: 'Nunito' } : {}) });
       if (c.main) {                                              // gold "THE VERSE" label on the card's top edge
         const lab = g(card.g.firstChild, { transform: `translate(0,${-card.h / 2})` });
         const lw = S.measure('THE VERSE', '900 30px Nunito') + 9 * 7 + 56;   // + letter-spacing

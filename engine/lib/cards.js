@@ -29,7 +29,8 @@
     lines.forEach((ln, i) => tl.push(el('text', { x: 0, y: -h / 2 + 70 + o.size * 0.85 + i * lh, 'text-anchor': 'middle', 'font-family': 'EB Garamond', 'font-style': 'italic', 'font-weight': 500, 'font-size': o.size, fill: fg, text: ln }, card)));
     const refY = h / 2 - 46;
     el('rect', { x: -40, y: refY - 34, width: 80, height: 3, fill: '#c8643b' }, card);
-    const ref = el('text', { x: 0, y: refY, 'text-anchor': 'middle', 'font-family': 'Fraunces', 'font-weight': 700, 'font-size': 30, 'letter-spacing': 2, fill: o.dark ? '#f2c14e' : '#a9503a', text: o.pretty.toUpperCase() }, card);
+    const ref = el('text', { x: 0, y: refY, 'text-anchor': 'middle', 'font-family': o.refFont || 'Fraunces', 'font-weight': o.refFont ? 800 : 700,   // o.refFont: opt-in (skit s001)
+       'font-size': 30, 'letter-spacing': 2, fill: o.dark ? '#f2c14e' : '#a9503a', text: o.pretty.toUpperCase() }, card);
     el('text', { x: 0, y: refY + 30, 'text-anchor': 'middle', 'font-family': 'Nunito', 'font-weight': 600, 'font-size': 18, 'letter-spacing': 3, fill: o.dark ? 'rgba(251,243,228,0.6)' : 'rgba(42,36,56,0.5)', text: o.translation.toUpperCase() }, card);
     return {
       g: root, h,

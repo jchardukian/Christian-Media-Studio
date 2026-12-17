@@ -8,6 +8,7 @@ const W = 1080, H = 1920;
 // ENDCARD_ALPHA=1 (opt-in, v007/v008): no background, transparent PNG frames -> out/endcard_v00N_alpha.mov; finish.sh lays it
 // over the live, blurred and darkened end of the track instead of a frozen frame.
 const ALPHA = process.env.ENDCARD_ALPHA === '1';
+// ENDCARD_NUM_NUNITO=1 (opt-in, skit s001 2026-12-17): the reference pill in Nunito, so every digit on screen is Nunito.
 // Opt-in per-Short end card text (v012 2026-12-10): an "endcard" block in episodes/verse/v0NN.json, e.g.
 // {"kicker": "ELIJAH & ELISHA · 1 of 3", "lines": ["Part 2:", "a general, a river,", "and seven dips"], "follow": "Follow for more"}
 // (first line cream, the rest gold, then the follow line), so the card matches the Short's own last spoken line. Without the
@@ -27,7 +28,7 @@ const html = `<html><head><meta charset="utf-8"><style>
 body{margin:0;width:${W}px;height:${H}px;overflow:hidden;background:${ALPHA ? 'transparent' : '#0b1022'}}
 .bg{position:absolute;inset:-60px;background:url("file://${path.join(__dirname, 'out', 'end_bg_v' + N.padStart(3, '0') + '.png')}") center/cover;filter:blur(18px) brightness(.42);animation:drift ${DUR}s linear both}
 .k{position:absolute;top:216px;width:100%;text-align:center;font:900 34px N;letter-spacing:7px;color:#f2c14e;text-shadow:0 2px 6px rgba(11,16,34,.6)}
-.pill{position:absolute;top:258px;left:50%;transform:translateX(-50%);padding:0 38px;height:76px;line-height:76px;border-radius:38px;background:rgba(11,16,34,.74);border:3px solid #f2c14e;box-sizing:border-box;font:700 46px Fr;color:#fbf3e4;white-space:nowrap}
+.pill{position:absolute;top:258px;left:50%;transform:translateX(-50%);padding:0 38px;height:76px;line-height:76px;border-radius:38px;background:rgba(11,16,34,.74);border:3px solid #f2c14e;box-sizing:border-box;font:${process.env.ENDCARD_NUM_NUNITO === '1' ? '800 46px N' : '700 46px Fr'};color:#fbf3e4;white-space:nowrap}
 h1{position:absolute;top:760px;width:100%;text-align:center;margin:0;font:800 104px/1.08 Fr;color:#fbf3e4;text-shadow:0 4px 18px rgba(0,0,0,.6);animation:up .8s .2s ease both}
 h1 span{color:#f2c14e}
 ${EC ? `h1.ec{${H1CSS}} .f{position:absolute;top:1060px;width:100%;text-align:center;font:800 64px N;color:#fbf3e4;text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .6s ease both}\n` : ''}p{position:absolute;top:${FOLLOW ? 1190 : 1130}px;width:100%;text-align:center;margin:0;font:800 46px N;letter-spacing:2px;color:rgba(251,243,228,.85);text-shadow:0 3px 12px rgba(0,0,0,.7);animation:up .8s .9s ease both}
