@@ -31,3 +31,9 @@ Early read (small sample): number/scale and story hooks beat advice Shorts on vi
 ## Log
 Each review adds one line: date, subscribers, 28-day views, 90-day Shorts views (Studio), best new Short.
 - 2026-12-16: 61 subscribers.
+
+### 2026-12-17: ending test (owner decision: "keep them as they are")
+- p005 Noah's year and p008 Methuselah (~25 s): Subscribe end card only, nothing spoken.
+- p006 Ark of the Covenant and p007 Adam to Abraham (~2 min): spoken "Subscribe…" (TikTok: "Follow…") after the line turned to the viewer.
+- Record each Short's ending type with its 48 h / 72 h stayed-to-watch rate, views and subscribers gained. This is a combined test (length and ending change together).
+- Before release, confirm in Studio that p006 and p007 have no Content ID claim: they run over 60 s, and a claimed Short over 60 s doesn't count toward YPP.
