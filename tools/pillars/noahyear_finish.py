@@ -168,7 +168,7 @@ def main():
                     if t >= sw[0]: big = sw[1]; small = sw[2] if len(sw) > 2 else small
                 cy = min(max(y + L.get("dy", -24), L.get("ymin", 330)), 1420)
                 AF.pill(d, x + L.get("dx", 0), cy, big, small, al, L.get("scale", 1.0))
-                if L.get("dot", True):
+                if L.get("dot", True) and y + L.get("dy", -24) >= L.get("ymin", 330):   # no dot when the pill is pushed down onto it
                     d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=GOLD + (int(255 * al),), outline=NAVY + (int(255 * al),), width=3)
             if "counter" in O: counter(d, t, O["counter"])
             if "months" in O: months(d, t, O["months"])

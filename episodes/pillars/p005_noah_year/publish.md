@@ -1,6 +1,6 @@
 # pillars_p005_noahyear: publish pack (NOT scheduled; for the owner's review)
 
-Files: `deliverables/review/videos/pillars_p005_noahyear.mp4` (YouTube: end card "Subscribe to see the next one") and `deliverables/review/videos/pillars_p005_noahyear_tt.mp4` (TikTok: end card "Follow to see the next one"; otherwise identical). 1080x1920, 30 fps, H.264 + AAC, __DUR__ s. Cost $0 (code-drawn 3D, local TTS, original music).
+Files: `deliverables/review/videos/pillars_p005_noahyear.mp4` (YouTube: end card "Subscribe to see the next one") and `deliverables/review/videos/pillars_p005_noahyear_tt.mp4` (TikTok: end card "Follow to see the next one"; otherwise identical). 1080x1920, 30 fps, H.264 + AAC, 24.5 s. Cost $0 (code-drawn 3D, local TTS, original music).
 
 **Length test:** 24.5 s, the short end of the length barbell (docs/research/virality-deep-dive-2026-12-16.md §2 P5); our earlier Shorts are 36–59 s. Hook and structure follow docs/research/why-they-went-viral-2026-12-16.md §4: the question is the first spoken words (0.05 s), the title, the frame-1 text and the first sentence make the same promise, one card in the first 10 s, the answer ("a year and ten days") is the last claim, and the last spoken line turns to the viewer.
 
@@ -32,4 +32,21 @@ Frame-1 text: "IT RAINED 40 DAYS / But how long was Noah in the ark?" First word
 
 YouTube category Education (27), not made for kids.
 
-__QC__
+## QC (2026-12-17, `qc.json`, `qc_contact.jpg`, copy at `deliverables/review/pillars_p005_noahyear_contact.jpg`)
+- YT master sha256 `918ecbb7ed9c3c168e2dc0f169e81ce04d4e0c919981badd7d361be99fd4b718`; TikTok `_tt` sha256 `6a9b37738c73278c57a6a3df6f3063be4f51952b9dc899faab4b8b9c03502950`.
+- 24.5 s, 735 frames, 0 decode errors, no freezes > 1 s, −14.3 LUFS, true peak −1.6 dBTP (both files).
+- Chimes: 2 (6.9 s DAY 150, 17.7 s the reveal). Other cues: thunder at the two lightning flashes (0.15 s, 2.5 s), a low rain wash 0–4.7 s, a whoosh on each of the 5 cuts, a thud as the door ramp lands.
+- Motion: the 3D camera, sea and rain move throughout; first 10 s all animation; longest near-still 0.1 s; lowest per-second motion 0.26 (end card push-in). Rule: pass.
+- ASR of the final audio (faster-whisper small.en): 100% (65/65 script words).
+- First spoken word at 0.05 s; one card in the first 10 s (Gen 7:24); the answer is the last claim (17.5 s); last line turns to the viewer.
+- Scripture gate: `tools/scripture.py` OK; cards Gen 7:24, 8:14, 8:16 checked by hand as exact WEB substrings (8:16's opening quote mark dropped).
+- Digits: all on-screen digits are Nunito (counter, chips, month strip, end-card reference); card text has no digits (asserted in `noahyear_finish.py`); Fraunces only for words.
+- Fixed before the final: "GENESIS 7:11 → 8:14" chip overlapped the month strip and the arrow was a missing glyph (now "GENESIS 7:11 TO 8:14", moved below); strip labels given an outline (low contrast on the dawn sky); door glow toned down (read as a white window); ribs/rail no longer cross the door opening; hook reworded per the lead (rain 40 days vs time in the ark) with beats placed at the rendered times.
+
+## Known weak spots (not fixed)
+- The hook frames are dark and the ark reads as a long, low silhouette at first; the rain is a 2D overlay.
+- The ark rests on a broad, flat green saddle that looks more like a plain than a mountain from most angles; the far peaks are soft in the haze.
+- The eight figures are small, faceless cones and only clear in the last 2 s before the end card.
+- Frames rendered at 0.6 scale (648×1152) and Lanczos-upscaled; text is drawn at full 1080×1920. The 3D is softer than p004 (0.75).
+- The spoken close has no "Subscribe" (see above): owner to confirm.
+
