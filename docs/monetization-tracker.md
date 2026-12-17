@@ -31,6 +31,7 @@ Early read (small sample): number/scale and story hooks beat advice Shorts on vi
 ## Log
 Each review adds one line: date, subscribers, 28-day views, 90-day Shorts views (Studio), best new Short.
 - 2026-12-16: 61 subscribers.
+- 2026-12-17: 73 subscribers (+12 in about a day; owner report).
 
 ### 2026-12-17: ending test (owner decision: "keep them as they are")
 - p005 Noah's year and p008 Methuselah (~25 s): Subscribe end card only, nothing spoken.
