@@ -222,3 +222,18 @@ Channel average: stayed to watch 43.2%, swiped away 56.8%.
 | What Forgiveness Is NOT (advice) | 35.3% |
 
 The list was cut off below Forgiveness. Read: question, number and twist hooks hold best, and advice holds worst, which fits the Dec 13 reading. Lifespans has the most views but only 40.8% stayed, so its reach is not coming from the swipe rate. Its first frame (a "969 YEARS" title over a still-looking scene) is the one to improve in the 3D format. The new test Shorts (p005–p008) open on a question or number over moving 3D imagery.
+
+## 2026-12-17: subscribers, 28 days (Studio, owner screenshot `analytics-screens/yt-subscribers-28d-2026-12-17.png`)
+- +74 in 28 days. Daily: about 29 on Dec 16 (best day), about 16 on Dec 17 (partial day).
+- Subscribers gained by Short:
+
+| Short | Subscribers |
+|---|---|
+| Leper ("Why Did Jesus Touch Him Before Healing…", Verse in Context story) | 21 |
+| Lifespans ("Who Lived 969 Years?", 3D pillar p000) | 19 |
+| David's brother | 9 |
+| Debt | 8 |
+| Never Apologize | 6 |
+| Worry | 5 |
+
+- Read: story-in-context and number/3D Shorts bring nearly all the subscribers. Advice Shorts trail.
