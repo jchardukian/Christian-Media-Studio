@@ -608,3 +608,94 @@ Alternatives:
 **Spend:** $2.53 (8 pictures incl. the o3 retake $0.64; seven 5 s clips incl. the o3b extension + one 10 s clip $1.89; no retakes of failed clips).
 
 **Voice and sound (v020–v022):** Kokoro bm_george (`tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`; v022 adds TTS-only phoneme fixes `--phon "Eloi=eɪlˈəʊiː" --phon "lama=lˈɑːmɑː" --phon "sabachthani=sɑːbɑːktˈɑːniː"`, heard by speech recognition as "Eloi, Eloi, lama sabachthani"), `tools/music.py` (night → warm), `tools/sfx_mix.py --events versen2` (v022 adds `--voice_lift 9.33:9.445:12`; its main card has `chime_shift`/`chime_duck`). TikTok masters: the same script with the close beat's `tiktok_text` and no `endcard` block (default "Follow for more verses in context" card), finished on the same overlay (`KEEP_OVERLAY=1 ENDCARD_SPEC=...`). Rebuild per Short: `cd episodes/verse/ai && python3 build_track.py N && python3 audit_motion.py N && bash finish.sh N && python3 contact.py N ../../../deliverables/review/verse_v0NN_contact.png` ($0; intermediates deleted for disk space).
+
+# v023: Leper Part 2, Mark 1:43–45. APPROVAL PACK (DRAFT, 2026-12-18)
+
+**Status:** script and plan only. **$0 spent**: nothing narrated, generated, uploaded or scheduled. Script and shot plan: `episodes/verse/v023.json`. Sequel to v008 ("Why Did Jesus Touch Him Before Healing Him?", our best subscriber converter: 21 subs, ~51% stayed to watch, 22% likes).
+
+**Owner decisions needed:**
+1. Script below: yes / changes.
+2. Spend: **$2.53 planned, hard cap $3.11 incl. retakes** (lean option $2.24 / cap $2.82, not recommended).
+3. YouTube close: **(a) silent end card "Subscribe for more verses in context"** so the viewer line is the last thing said (recommended, research §4 rule 7), or (b) also say it out loud (+~1.8 s, $0), as v020–v022 did under the 2026-12-14 rule.
+
+## Title, hook, frame 1
+
+- **YouTube title:** After One Healing, Jesus Couldn't Openly Enter a Town | Part 2 #shorts
+  - Alt: Why Couldn't Jesus Openly Enter a Town After This Healing? | Part 2 #shorts
+  - Alt: The Man Jesus Healed Told Everyone. Then Jesus Was the One Outside | Part 2 #shorts
+- **Hook (first words, 0.0 s):** "After one healing, Jesus couldn't openly enter a town."
+- **Frame 1:** big hook title "After one healing, Jesus / couldn't openly enter a town" over a moving clip of Jesus on the road outside a village while villagers point at him. Top kicker for the whole video: **VERSE IN CONTEXT · PART 2**; pill "Mark 1:43–45". All digits in Nunito.
+- Title, frame-1 text and first sentence make the same promise in the same words. "Openly" stays: Mark 1:45 says "could no more openly enter into a city", and 2:1 has him back in Capernaum "after some days".
+
+## Full narration (108 words, ~36 s + ~2.5 s silent end card ≈ 38.5 s)
+
+> After one healing, Jesus couldn't openly enter a town.
+> This is the man Jesus touched before he healed him.
+> Jesus strictly warned him: "See that you say nothing to anybody."
+> "But he went out, and began to proclaim it much."
+> So "Jesus could no more openly enter into a city, but was outside in desert places."
+> Remember the law? "His dwelling shall be outside of the camp."
+> Now Jesus is the one outside.
+> Mark doesn't say it, but it's as if they traded places.
+> Yet out there, Mark says, "People came to him from everywhere."
+> If you feel like you're on the outside, that's where people found him.
+
+Voice: Kokoro bm_george, same settings as v019–v022 (`tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`). Chimes: 2 (open, THE VERSE). Quotes in WEB, checked: `python3 tools/scripture.py episodes/verse/v023.json` → OK, 9 verbatim.
+
+**Interpretation is labelled:** "Mark doesn't say it, but it's as if they traded places." The part the text states ("Now Jesus is the one outside", 1:45) is said plainly. Not claimed: that the man moved back into town (Mark doesn't say where he went), that Jesus was banned or became unclean, or that he went outside on purpose for the man.
+
+## Scripture cards (on screen)
+
+| ~Time | Card | Text (WEB) |
+|---|---|---|
+| 6.4 s | label, MAR 1:44 | "See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them." |
+| 13.3 s | **THE VERSE**, MAR 1:45 | "…so that Jesus could no more openly enter into a city, but was outside in desert places." |
+| 28.4 s | label, MAR 1:45 | "People came to him from everywhere." |
+
+MAR 1:45 "But he went out…" and LEV 13:46 (the Part 1 callback) are spoken only and shown in the word captions, so there is one card in the first 10 s and never two cards in a row before the payoff.
+
+## Shot list (8 photoreal clips, forward only; exact prompts in v023.json)
+
+| Shot | ~Time | Picture | Motion | Reference stills (v008) |
+|---|---|---|---|---|
+| n1 (5 s) | 0–3.1 and 13.3–15.3 | Jesus on the road outside an unwalled village, late sun; 4 villagers by the houses notice and point | He looks at the village as they come; then turns away toward the hills (second half used for "could no more openly enter") | m1, m5 |
+| n2 (5 s) | 3.1–6.4 | The healed man stares at his clean forearms; Jesus beside him, quiet joy | Man turns his arms over, looks up at Jesus, tearful smile | m8, m7, m1 |
+| n3 (5 s) | 6.4–9.9 | Close: Jesus, serious, speaks firmly over the man's shoulder | Slight serious head shake; man nods; slow push-in | m1, m5, m3 |
+| n4 (5 s) | 9.9–13.3 | The man hurries down a village street calling out; 3 villagers in doorways turn | Camera backs away in front of him | m7, m3 |
+| n5 (5 s) | 15.3–19.0 | Jesus walks alone into rocky wilderness, golden light | Camera follows; dust and scrub move | m1, m5 |
+| n6 (5 s) | 19.0–22.8 | The man among 4 amazed villagers, hand on chest, telling them (under "outside of the camp") | Villagers lean in; slow drift around the group | m7, m3 |
+| n7 (5 s) | 22.8–28.4 | **Payoff.** Jesus sits alone on a dusk hillside looking at the lamp-lit village, a mirror of Part 1's shot of the man alone (m4) | He lifts his head; the camera pulls back, leaving him small (as in Part 1) | m1 + m4 (composition only) |
+| n8 (10 s) | 28.4–end | Morning wilderness: 6 villagers (father with child, old woman and young woman, two fishermen) walk to Jesus from three paths | They keep coming; he steps forward to meet them; slow push-in; end card over the blurred live clip | m1, m5 |
+
+First 10 s: three moving clips, no stills; no still anywhere; longest hold ~5.6 s (n7, the payoff). Cuts are set on the real narration timings at build. No v008 clip or picture is shown on screen (library rule); v008 stills are used only as references.
+
+**Face consistency:** every picture is an edit call with v008's own stills as references (Jesus m1/m5, the man m7/m3, both m8) and the exact v008 character text. **All 8 pictures are made and checked first** ($0.64), side by side with m1 and m7. No clip money is spent until every face passes. Clips start from the approved picture, and most slots use only the first 3.5–4 s of each take.
+
+## Cost and cap (fal prices as in `episodes/verse/ai/fal.py`)
+
+| Item | Count | Price | Total |
+|---|---|---|---|
+| Picture (edit with references) | 8 | $0.08 | $0.64 |
+| 5 s clip | 7 | $0.21 | $1.47 |
+| 10 s clip | 1 | $0.42 | $0.42 |
+| **Planned** | | | **$2.53** |
+| Retake reserve: 2 pictures + 2 × 5 s clips | | | $0.58 |
+| **Hard cap (incl. retakes)** | | | **$3.11** |
+
+Narration, music, mix and build: $0. On approval, fal.py CAP 52.58 → 55.69, then lowered to the spend total afterwards.
+
+**Why $2.53, not $2.30:** it buys one more 5 s clip and picture than v021 ($2.32), the same as v012 and v022. The spare footage lets each slot use the clean start of a take instead of stretching a clip into its weaker tail. Lean option: drop n6 → $2.24 (cap $2.82). The Lev 13:46 callback would then sit on two ~1.6 s leftover tails, which would look repetitive right before the payoff.
+
+## Risks and weak spots
+
+- **Hook:** "openly" is a soft word in a hook, but we need it for accuracy. If it tests weak, the question alt title is the swap.
+- **Length:** ~38.5 s is inside the 25–45 s brief and close to Part 1 (41 s). Research §4 rule 6 prefers ≤25 s or 75–120 s, so this is untested either way. Pace ~2.9 words/s, above §4's 2.3–2.7 (house TTS settings).
+- **Hook "why" answered at ~10–13 s** (the man told everyone). The bigger payoff, the reversal, is held to ~23–28 s.
+- **AI shots:** hands in n2 (arms held out), n4 (raised arm) and n6 (hand on chest). Groups in n1, n4, n6 and n8, the riskiest; every group is counted, with no crowds. No text in pictures. No sores: the man is healed in every shot. Fix plan: trim first, then a $0.08 picture retake before any $0.21 clip retake.
+- **Illustration vs text:** n4 and n6 show him in a village street. Mark doesn't say where he went, and the narration makes no claim about it. The description says so.
+- **Context:** Jesus had already sought a deserted place by choice (1:35), and he re-entered Capernaum later (2:1). The description covers both, so "Jesus is the one outside" isn't oversold.
+- **Close:** dropping the spoken "Subscribe" departs from the 2026-12-14 YouTube rule (decision 3 above).
+
+## Publish text (draft)
+
+**YouTube description:** as `v023.json` → `publish.youtube_description` (quotes Mark 1:43–45, Lev 13:46 and 14:8; labels the "traded places" contrast as our observation; notes 1:35 and 2:1; same AI and WEB disclosures as v008). **Related video:** v008. **Pinned comment:** "Part 1: why Jesus touched him before healing him (Mark 1:40-42) - linked above." **TikTok caption:** "Part 2: after one healing, Jesus couldn't openly enter a town (Mark 1:43-45). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)" **AI label:** on (YouTube and TikTok).

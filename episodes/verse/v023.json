@@ -1,0 +1,284 @@
+{
+ "episode": "verse-v023",
+ "working_title": "After One Healing, Jesus Couldn't Openly Enter a Town (Part 2)",
+ "status": "DRAFT 1 (script and plan only, 2026-12-18): NOT approved. Nothing narrated, generated, spent, uploaded or scheduled. Needs the owner's yes on the script, the cost ($2.53 planned, hard cap $3.11 incl. retakes) and the closing choice (see publish.md, 'v023 approval pack').",
+ "format": "story Short (Verse in Context frame), sequel to v008 (Mark 1:40–42, 'Why Did Jesus Touch Him Before Healing Him?'). Built exactly as v019–v022: photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration, word captions, blurred live end card.",
+ "series": {
+  "part": 2,
+  "part_1": "verse-v008",
+  "note": "Top kicker reads 'VERSE IN CONTEXT · PART 2' for the whole video (opt-in cfg.kicker, as v012–v014, $0). YouTube: set the related video to v008 and pin the comment below; the v008 description gets a 'Part 2' line once v023 is live."
+ },
+ "kicker": "VERSE IN CONTEXT · PART 2",
+ "numFont": true,
+ "reference_pill": "Mark 1:43–45",
+ "hook_title": {
+  "lines": [
+   "After one healing, Jesus",
+   "couldn't openly enter a town"
+  ],
+  "note": "Same words as the first spoken sentence and the title. Spoken hook, not scripture, so no quotation marks. 'Openly' is kept on purpose: Mark 1:45 says 'could no more openly enter into a city' (he did go into Capernaum again 'after some days', 2:1). Digits on screen: the pill, the kicker ('2') and card references in Nunito (numFont + ENDCARD_NUM_NUNITO=1)."
+ },
+ "beats": [
+  {
+   "id": "p1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "After one healing, Jesus couldn't openly enter a town.",
+   "source_note": "Mark 1:45 'so that Jesus could no more openly enter into a city'. 'Town' for 'city' (Greek polis; Galilean 'cities' were small). The cause, given later, is the man spreading the news (1:45)."
+  },
+  {
+   "id": "p2",
+   "scene": "recap",
+   "kind": "commentary",
+   "text": "This is the man Jesus touched before he healed him.",
+   "source_note": "Part 1 link (v008's title promise). Mark 1:41 (touched him, said 'Be made clean') then 1:42 (immediately the leprosy departed). Mark's order: touch, word, cleansing."
+  },
+  {
+   "id": "p3",
+   "scene": "warning",
+   "kind": "scripture",
+   "text": "Jesus [[MAR 1:43|strictly warned him]]: [[MAR 1:44|See that you say nothing to anybody]].",
+   "cards": [
+    {
+     "ref": "MAR 1:44",
+     "style": "label",
+     "text": "See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them.",
+     "display_text": "“See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them.”"
+    }
+   ],
+   "source_note": "The only card in the first 10 s (§4 rule 9). The label shows the whole verse so the priest / Moses / 'for a testimony to them' part is on screen: Jesus sends him to keep the law (Lev 14). Mark doesn't say why Jesus wanted silence; the narration doesn't guess (the description notes it)."
+  },
+  {
+   "id": "p4",
+   "scene": "spread",
+   "kind": "scripture",
+   "text": "[[MAR 1:45|But he went out, and began to proclaim it much]].",
+   "cards": [],
+   "source_note": "Spoken only (captions show it). Mark doesn't say where he went; the pictures show a village street as illustration and the narration makes no claim about place."
+  },
+  {
+   "id": "p5",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "So [[MAR 1:45|Jesus could no more openly enter into a city, but was outside in desert places.]]",
+   "cards": [
+    {
+     "ref": "MAR 1:45",
+     "main": true,
+     "text": "so that Jesus could no more openly enter into a city, but was outside in desert places.",
+     "display_text": "…so that Jesus could no more openly enter into a city, but was outside in desert places."
+    }
+   ],
+   "source_note": "THE VERSE (main card, second chime). Answers the hook's 'why' at ~13 s; the real payoff (the reversal) is held to the last third."
+  },
+  {
+   "id": "p6",
+   "scene": "law",
+   "kind": "scripture",
+   "text": "Remember the law? [[LEV 13:46|His dwelling shall be outside of the camp.]]",
+   "cards": [],
+   "source_note": "Callback to Part 1, which showed this exact line as a card. No card here (captions show it), so there are never two cards in a row before the payoff (§4 rule 9). Lev 13:46 applies 'all the days in which the plague is in him'; once cleansed, Lev 14:8 lets him 'come into the camp'."
+  },
+  {
+   "id": "p7",
+   "scene": "reversal",
+   "kind": "commentary",
+   "text": "Now Jesus is the one outside.",
+   "source_note": "Mark 1:45 'but was outside in desert places' (Luke 5:16 'he withdrew himself into the desert and prayed'). Not 'banned' or 'exiled': no one forbade him; the crowds made open entry impossible."
+  },
+  {
+   "id": "p8",
+   "scene": "reversal",
+   "kind": "commentary",
+   "text": "Mark doesn't say it, but it's as if they traded places.",
+   "source_note": "INTERPRETATION, labelled in the narration ('Mark doesn't say it' + 'as if'). An observation from the text, not a claim about Jesus' purpose. Not said: that Jesus took the man's uncleanness, that he went outside 'for' him, or that the man moved back into town (Mark doesn't say where he went)."
+  },
+  {
+   "id": "p9",
+   "scene": "came",
+   "kind": "scripture",
+   "text": "Yet out there, Mark says, [[MAR 1:45|People came to him from everywhere.]]",
+   "cards": [
+    {
+     "ref": "MAR 1:45",
+     "style": "label",
+     "text": "People came to him from everywhere.",
+     "display_text": "“People came to him from everywhere.”"
+    }
+   ],
+   "source_note": "After the payoff, so a second card is fine. The overlay names this card 'MAR 1:45#2' (the second MAR 1:45 card; opt-in REF#k, as v012)."
+  },
+  {
+   "id": "p10",
+   "scene": "turn",
+   "kind": "commentary",
+   "text": "If you feel like you're on the outside, that's where people found him.",
+   "source_note": "The one line turned to the viewer (§4 rule 8), last spoken line, no exit CTA (§4 rule 7). Grounded in 1:45: people came to him while he was 'outside in desert places'. Application, not a claim the text makes about the viewer."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "YouTube master: silent end card (text only, no spoken CTA) so the viewer line stays the last words (§4 rule 7). Owner rule 2026-12-14 had the YouTube close SPOKEN ('Subscribe for more verses in context'); v020–v022 did that. OWNER DECISION: (a) silent card (recommended) or (b) add the spoken line (+~1.8 s, $0). TikTok master: default 'Follow for more verses in context' card, also silent."
+ },
+ "characters": {
+  "Jesus": "the Jesus of v008 (and v021): a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder. Face shown (owner approved 2026-12-09), reverent, the same face in every shot.",
+  "the man": "the man of v008, now healed: thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin now completely clean and healthy: no pale patches, no sores, no marks. Same torn cloak and loose hair as Part 1 (Lev 13:45) so he is recognisable; no leprosy is shown anywhere in Part 2.",
+  "villagers": "ordinary Galileans in plain wool tunics, mantles and head-cloths; few, named and counted in each prompt; no crowds"
+ },
+ "face_consistency": [
+  "Reference pictures are v008's own stills (episodes/verse/ai/img): Jesus = m1.png (walking, face clearly visible) + m5.png (standing, three-quarter, full costume); the man = m7.png (healed, face clear) + m3.png (full figure, cloak, hair); both together = m8.png. v021 already used m1 as its Jesus reference, so Jesus matches v008 and v021.",
+  "Every picture is an edit-with-references call (never text-only), with the exact v008 character text repeated in the prompt and a 'keep the face exactly as in the reference' line.",
+  "Gate: all 8 pictures are made first ($0.64) and checked on a contact sheet beside crops of m1 and m7 (face, beard, hair line, robe/mantle colours, cloak). No clip money is spent until every picture passes; a drifted face gets one picture retake ($0.08).",
+  "Clips are image-to-video from the approved picture, so the face comes from that frame; the negative prompt includes 'morphing face'. Most slots use only the first ~3.5–4 s of a 5 s clip, where drift is least; QC compares mid- and last-used frames to the first."
+ ],
+ "period": "First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "n1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m1.png",
+    "m5.png"
+   ],
+   "covers": "A: 0.0–~3.1 s HOOK under the big title (frame 1 of the video). B: ~13.3–~15.3 s 'So Jesus could no more openly enter into a city,' (clip 3.1–5.0 s: he turns away).",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Late afternoon, warm low sun. The dirt road leading into a small unwalled Galilean village of stone and mud-brick houses on a gentle slope, olive trees and low stone field walls. Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands on the road just before the first houses, in the foreground, three-quarter view toward the camera, his face clearly visible, calm and thoughtful, looking toward the village. Further up the road, by the first houses, four villagers in plain tunics and head-cloths have noticed him; one points toward him. Exactly five people; the villagers small, in the middle distance, fully inside the frame. Eye-level camera, slightly low. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus stands still on the road, looking toward the village, as the villagers by the houses point and start to walk toward him; after a moment he turns calmly away and walks off the road toward the open hills on the right. The camera slowly pushes in. Natural speed. No new people appear."
+  },
+  {
+   "id": "n2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m8.png",
+    "m7.png",
+    "m1.png"
+   ],
+   "covers": "~3.1–~6.4 s 'This is the man Jesus touched before he healed him.'",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Keep the man's face, hair, beard and torn cloak exactly as in the reference pictures of him. Bright late-morning sun on the dusty road at the edge of the village, stone houses and olive trees behind. the man (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin now completely clean and healthy: no pale patches, no sores, no marks) stands, just healed, holding his bare forearms out in front of him, palms up, staring at his clean skin in wonder, the start of a smile; Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands one step to the side, his face visible in three-quarter view, watching him with quiet joy, his hands resting at his sides. Medium shot, both from the knees up. Exactly two people; the man has two hands with five fingers each; no other hands in the frame. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The man slowly turns his clean forearms over, then looks up from his hands at Jesus with a broad, tearful smile; Jesus nods gently. Hands keep their shape; no new hands appear."
+  },
+  {
+   "id": "n3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m1.png",
+    "m5.png",
+    "m3.png"
+   ],
+   "covers": "~6.4–~9.9 s 'Jesus strictly warned him: See that you say nothing to anybody.' (MAR 1:44 label)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Close two-shot on the same dusty road: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) faces the camera in three-quarter view, earnest and serious, looking the man straight in the eye and speaking firmly; the man (loose uncombed dark hair, torn grey-brown wool cloak) is in the left foreground, seen from behind over his shoulder, listening. Jesus' hands are out of frame. Shallow depth of field, the village soft behind. Exactly two people. Leave the lower third calm for the label. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks to him quietly and firmly, with a slight, serious shake of his head; the man nods slowly. Small, natural movements; the camera holds steady with a very slow push-in."
+  },
+  {
+   "id": "n4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m7.png",
+    "m3.png"
+   ],
+   "covers": "~9.9–~13.3 s 'But he went out, and began to proclaim it much.'",
+   "picture_prompt": "Keep the man's face, hair, beard and torn cloak exactly as in the reference pictures of him. A narrow village street of stone houses in bright afternoon light: the man (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin now completely clean and healthy: no pale patches, no sores, no marks) hurries along the street toward the camera, his face joyful and excited, mouth open as he calls out, one arm raised in greeting; on both sides villagers in doorways turn to look at him: an older woman holding a clay jar, a bearded man, a boy. Exactly four people, all fully inside the frame. Eye-level camera. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The man hurries forward along the street calling out joyfully; the villagers step out of their doorways and turn to watch him pass; the camera moves backward in front of him. Natural walking speed. No new people appear."
+  },
+  {
+   "id": "n5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m1.png",
+    "m5.png"
+   ],
+   "covers": "~15.3–~19.0 s '…but was outside in desert places.' (main card MAR 1:45)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Golden late light in a wide, rocky, barren stretch of the Galilean hills, dry scrub and pale limestone, no buildings: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) walks alone along a faint footpath, seen from the side and a little behind at a three-quarter angle, his face partly visible, calm, the terracotta mantle over one shoulder; long shadows. Exactly one person, medium-wide, fully inside the frame. Upper half of the frame calm for the main card. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus walks steadily along the path into the wilderness; the camera follows slowly behind and to the side; dust lifts at his feet; the scrub stirs in the breeze."
+  },
+  {
+   "id": "n6",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m7.png",
+    "m3.png"
+   ],
+   "covers": "~19.0–~22.8 s 'Remember the law? His dwelling shall be outside of the camp.' (spoken only; the irony is visual: the man the law kept outside is now among people)",
+   "picture_prompt": "Keep the man's face, hair, beard and torn cloak exactly as in the reference pictures of him. In the village street in the afternoon: the man (thin, in his thirties, dark beard, loose uncombed dark hair, torn grey-brown wool cloak; his skin now completely clean and healthy: no pale patches, no sores, no marks) stands among a small group of villagers (an older woman in a head-covering, a bearded man, a young woman and a boy), talking excitedly, his face full of joy and clearly visible, one hand pressed to his chest; the villagers listen wide-eyed and amazed. Medium shot. Exactly five people, all fully inside the frame, every face natural. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The man keeps talking excitedly; the villagers lean in to listen, the older woman shakes her head in amazement, the boy looks up at him; the camera drifts slowly around the group. No new people enter."
+  },
+  {
+   "id": "n7",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m1.png",
+    "m4.png"
+   ],
+   "covers": "~22.8–~28.4 s 'Now Jesus is the one outside. Mark doesn't say it, but it's as if they traded places.' (THE PAYOFF; played at ~0.92x, frame-blended, as v008)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Use the second reference picture only for its setting, light, colours and camera angle, and put Jesus where the seated man is; nobody else. Dusk on a rocky hillside outside a village under a soft violet sky: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) sits alone on a low rock beside rough stones and scrub, seen from the side in three-quarter view, his face visible, calm and quiet, looking toward the warm lamp-lit village far below in the distance. Exactly one person. Peaceful, not sad or frightening. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus sits still, then slowly lifts his head and gazes toward the distant village; his mantle stirs in the evening breeze; the village lamps flicker; the camera slowly pulls back, leaving him small on the hillside.",
+   "note": "Deliberate mirror of Part 1's m4 (the man alone on the hillside looking at the lit village, camera pulling back). m4 is used only as a composition reference, never on screen (library rule: story shots are not reused)."
+  },
+  {
+   "id": "n8",
+   "kind": "clip10",
+   "seconds": 10,
+   "refs": [
+    "m1.png",
+    "m5.png"
+   ],
+   "covers": "~28.4 s to the end (~38.4 s): 'Yet out there, Mark says, People came to him from everywhere.' (label), 'If you feel like you're on the outside, that's where people found him.', then the silent end card from ~35.9 s over the live, blurred clip",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Early-morning light over a wide rocky wilderness valley: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands on a low rise in the middle ground, his face visible, warm and welcoming; along three footpaths from different directions ordinary villagers walk toward him: a father carrying a small child on his shoulders, an old woman with a walking stick and a young woman beside her, two fishermen in rough tunics. Exactly seven people, all fully inside the frame and on the ground; no crowd in the distance. Camera slightly high. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The villagers keep walking toward Jesus along the paths from different directions; Jesus steps forward to meet them with a warm smile; the camera slowly pushes in toward him. Faces stay steady; no new people appear."
+  }
+ ],
+ "clip_negative_prompt": "Clip negative prompt (fal.py default): blur, distortion, morphing face, extra fingers, text, subtitles, fast motion, camera shake.",
+ "shot_timing_note": "PLAN (estimated at v021's measured pace, ~2.9 words/s with tools/narrate.py --tight --speed 1.13; real cuts are set on build/v023_words.json in shots.py EDIT['23'] at build). 108 spoken words, ~36 s of speech + ~2.5 s silent end card = ~38.5 s. Cuts (s, estimated): n1 0–3.1 | n2 3.1–6.4 | n3 6.4–9.9 | n4 9.9–13.3 | n1(rest) 13.3–15.3 | n5 15.3–19.0 | n6 19.0–22.8 | n7 22.8–28.4 | n8 28.4–38.4. Every clip plays FORWARD ONLY (never reversed, looped or held); n1 is split across two non-adjacent cuts with no overlap. First 10 s: three moving clips, no stills. No still anywhere. Longest hold ~5.6 s (n7, the payoff, as v008's longest). Chimes: 2 (0.30 s open; THE VERSE card ~13.3 s). Cards: MAR 1:44 label (~6.4 s), MAR 1:45 main (~13.3 s), MAR 1:45 label (~28.4 s).",
+ "cost": {
+  "prices": "fal prices as in episodes/verse/ai/fal.py (PRICE): picture edit with references $0.08; 5 s clip $0.21; 10 s clip $0.42. Narration (Kokoro, local), music and sound mix: $0.",
+  "planned": {
+   "pictures": "8 x $0.08 = $0.64",
+   "clips_5s": "7 x $0.21 = $1.47",
+   "clips_10s": "1 x $0.42 = $0.42",
+   "total": 2.53
+  },
+  "retake_reserve": {
+   "pictures": "2 x $0.08 = $0.16",
+   "clips_5s": "2 x $0.21 = $0.42",
+   "total": 0.58
+  },
+  "hard_cap": 3.11,
+  "fal_py_cap_on_approval": "CAP 52.58 (current spend total) + 3.11 = 55.69, or FAL_CAP=55.69 for this batch; lowered to the spend total afterwards.",
+  "why_above_2_30": "$2.53 is one 5 s clip and one picture more than v021 ($2.32), the same as v012 and v022. The extra clip buys spare footage so every slot can use the clean first 3.5–4 s of a take instead of stretching a clip into its weaker tail, and the 10 s closing clip carries the viewer line and end card in one unbroken move. Lean option (not recommended): drop n6 and cover the Lev 13:46 callback with the unused tails of n2 and n4 (~1.6 s each) -> $2.24, cap $2.82, at the cost of two short, repeated-looking cuts right before the payoff."
+ },
+ "self_review": [
+  "HOOK: 'After one healing, Jesus couldn't openly enter a town.' A broken assumption (healing should open doors, not close them), 9 words, concrete nouns in the first 5, stakes in the first 3 s. Title, frame-1 title and first sentence use the same words. Weak spot: 'openly' is a soft word in a hook, but dropping it would overstate Mark 1:45 (2:1 has him back in Capernaum). Kept for accuracy.",
+  "TRADE ANGLE: kept, but softened from 'they traded places' to 'Mark doesn't say it, but it's as if they traded places', and split so the text-backed half ('Now Jesus is the one outside', 1:45) is said plainly and only the figure of speech is labelled. Not said: that the man went back into town (Mark doesn't say where he went), that Jesus was banned, exiled or became unclean, or that he went outside on purpose for the man. Mark 1:35 shows Jesus already chose deserted places to pray; the description says so.",
+  "ACCURACY: all 6 quotations verbatim WEB (tools/scripture.py). 'Town' for 'city' is noted. The priest / Moses half of 1:44 is on the label card so the law is honoured, as in Part 1.",
+  "STRUCTURE (§4): first words at 0.0 s are the hook; one card in the first 10 s; no two cards in a row before the payoff (the Lev callback is spoken only); payoff at ~23–28 s of ~38 s (last third starts ~25.6 s; the labelled reveal lands at ~25–28 s); last spoken line turned to the viewer; no exit CTA spoken. Tension: §4 rule 6 suggests ≤25 s or 75–120 s; this is ~38 s because the owner asked for 25–45 s and Part 1 held 50.6% at 41 s. Pace ~2.9 words/s is above §4's 2.3–2.7 (house TTS settings, as v019–v022).",
+  "CHEAP / AI-WEIRD RISKS: hands (n2 forearms out, n4 raised arm, n6 hand on chest): every prompt counts hands and bans new ones; QC frame by frame, trim before retaking. Crowds: no crowds anywhere, every group counted (4, 3, 4, 6 extras), all mid-distance or closer. Text: none in pictures (cards are overlays). Sores: none; the man is healed in every shot. Faces: refs + picture gate (see face_consistency). n8 (seven people walking to Jesus) is the riskiest shot: if a picture shows melted or duplicated figures, retake the picture ($0.08) before the clip.",
+  "PART-1 QUALITY: same narrator, same Jesus, same man, same village road and light as v008; same format and polish as v020–v022 (big hook title, word captions, blurred live end card). n7 mirrors Part 1's loneliest shot, which is the strongest visual idea in the plan."
+ ],
+ "publish": {
+  "youtube_title": "After One Healing, Jesus Couldn't Openly Enter a Town | Part 2 #shorts",
+  "alt_titles": [
+   "Why Couldn't Jesus Openly Enter a Town After This Healing? | Part 2 #shorts",
+   "The Man Jesus Healed Told Everyone. Then Jesus Was the One Outside | Part 2 #shorts"
+  ],
+  "youtube_description": "Part 2 of the man with leprosy in Mark 1. In Part 1, Jesus touched him and he was made clean (Mark 1:40-42).\n\nRight after, Jesus \"strictly warned him\": \"See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them\" (Mark 1:43-44). \"But he went out, and began to proclaim it much, and to spread about the matter, so that Jesus could no more openly enter into a city, but was outside in desert places. People came to him from everywhere\" (1:45).\n\nThe law had said of a man with leprosy, \"His dwelling shall be outside of the camp\" (Leviticus 13:46); once cleansed, he could \"come into the camp\" (Leviticus 14:8). Now Jesus is the one outside. Mark doesn't draw that contrast himself; it's our observation from the text. Mark doesn't say where the man went, or why Jesus asked for silence (readers have long discussed it). Jesus had already gone to \"a deserted place\" to pray (1:35), and \"after some days\" he entered Capernaum again (2:1), so \"could no more openly enter\" describes that season, not a ban.\n\nRead the context: Mark 1:35-2:2 (also Matthew 8:1-4 and Luke 5:12-16) and Leviticus 13:45-46; 14:1-8. Biblical \"leprosy\" covered a range of skin conditions and is not the same as modern Hansen's disease.\n\nVerse in Context explains one well-known Bible passage at a time. Subscribe for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark1 #VerseInContext #Christian",
+  "pinned_comment": "Part 1: why Jesus touched him before healing him (Mark 1:40-42) - linked above.",
+  "related_video": "v008 (YouTube 'related video' field)",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#Mark1",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "Part 2: after one healing, Jesus couldn't openly enter a town (Mark 1:43-45). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ }
+}
