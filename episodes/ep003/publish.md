@@ -137,3 +137,10 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration se
 - **Short 4:** 54.80 s (49.0 s story + end card), −14.1 LUFS, 1080×1920; master `build/v1/short4_poll.mp4` SHA256 `ac9d8fabba7d…`; review copy `deliverables/review/videos/ep003_short4_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `0788b0161479…`; animated 78% of the story; ASR 124/126 words (98.4%; "Elena" heard as "Alina" twice, the voice says it correctly). Shot r3 (Elena's face, Psalm 13:5 card) starts at 1.8 s to skip an indoor breath puff. Uses x8 and r5, which Short 3 also re-framed (different crops and lines). Over the 50 s target by about 5 s with the end card.
 
 **Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Approved and scheduled (see the table above).
+
+## Publish check (2026-12-18, scheduled routine)
+
+- **YouTube long-form PUBLISHED:** Buffer 6b16d106d4e0b52ed9974833 sent 2026-12-18 22:03:56 UTC → https://www.youtube.com/watch?v=iAZN4azCpwk ("3 Things to Do When God Doesn't Answer Your Prayer"). No error.
+- **Flag:** this post went out with `isAiGenerated: false` (and notifySubscribers false). The description discloses AI illustrations, but the owner should set Studio → Content → video → "Altered or synthetic content" = Yes (same fix as ep002).
+- Still scheduled (verified): TikTok long-form 6b1711d7ba6b7cd97f678692 (Dec 19 01:00 UTC = Dec 18 7 PM CT); YT Shorts 6b16d11347b9bc0d1dd322ed (Dec 20), 6b16d13b61e966098b09f8b8 (Dec 22), 6b16d13fd4e0b52ed9977b98 (Dec 24); TikTok 6b16d145d4e0b52ed9977f30 (Dec 20 7 PM CT), 6b16d14b35ee36147d1af448 (Dec 22), 6b16d14f1aabade460dad89c (Dec 24).
+- Owner Studio steps pending: AI label → Yes; pick best auto thumbnail; pin the poll comment; upload publish/ep003_longform.en.srt; add tags; later set each ep003 Short's Related video to iAZN4azCpwk.
