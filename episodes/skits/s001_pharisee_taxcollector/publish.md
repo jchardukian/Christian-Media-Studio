@@ -60,3 +60,6 @@ Ledger total now $52.58 (cap 53.97; $1.39 of the approval unused). New paid call
 
 ## Rebuild ($0)
 `cd episodes/skits/s001_pharisee_taxcollector/ai && python3 voices.py prep && python3 voices.py narrator && python3 build.py all` (paid assets in `ai/img` and `ai/clip`; `shots.py` would skip them). Contact sheets: `python3 contact.py VIDEO OUT.png [STEP] [times]`.
+
+## Owner feedback (2026-12-18)
+"The guy with the blue shirt sounds like AI. The audio for the others sounds good." The Pharisee's voice was the ElevenLabs premade "Adam". Owner on a paid re-voice: "Let's stop throwing money down the drain." **No further spend on s001.** It is not scheduled. From now on, every character voice is approved by ear (free samples) before any paid render.
