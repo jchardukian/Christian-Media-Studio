@@ -509,5 +509,68 @@ V20 = [s if s[0] not in ('q1', 'q5') else s[:5] + (_LOCK + {'q1': "The largest s
 V22 = V22 + [('o3b', 0.0, 'clip', [], '', "Locked-off camera, no camera movement. Jesus, after the cry, slowly lowers his head a "
               "little, his eyes half closing, breathing heavily; his arms stay stretched along the crossbeam; the dark clouds move "
               "slowly behind him. No new people appear." + LIVE)]
+# ---- v023 (2026-12-18): Leper Part 2 (Mark 1:43-45), sequel to v008. Owner approved 2026-12-18, hard cap $3.11 incl. retakes
+# (fal.py CAP 52.58 -> 55.69). Built exactly as v021/v022 (PHOTO, _FULL, LIVE, forward-only EDIT). Shot ids k1-k8 (the script's
+# n1-n8 collide with v015's img/clip files). Every picture is an edit with v008's own stills as references: Jesus = m1 (+ m5),
+# the man = m7 (healed, face clear) + m3 (full figure); m8 = both; m4 = composition only for k7 (Part 1's lonely hillside).
+_V23NOTE = {'m1': "Jesus looks exactly like the man in the cream robe and terracotta-red mantle walking in front in the {w} reference picture (same face, hair, beard, cream robe, terracotta mantle). ",
+            'm5': "Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the {w} reference picture (same face, hair, beard, clothes). ",
+            'm7': "The man looks exactly like the kneeling man in the torn grey-brown wool cloak in the {w} reference picture (same face, dark beard, loose dark hair, torn cloak). ",
+            'm3': "The man also matches the man in the torn grey-brown cloak walking in front in the {w} reference picture (same face, hair, beard, torn cloak), but healed: clean skin, no hand over his mouth; take only him, none of the other people in it. ",
+            'm8': "Jesus and the man look exactly like the two men in front in the {w} reference picture (the standing man in the cream robe and terracotta mantle is Jesus; the kneeling man in the torn grey-brown cloak is the man); take only those two, none of the other people. ",
+            'm4': ''}
+def _v23():
+    d = _json.loads((ROOT / 'episodes/verse/v023.json').read_text()); out = []
+    for s in d['shots']:
+        r = s['refs']; w = lambda i: ('first', 'second', 'third')[i]
+        pre = ''.join(_V23NOTE[x.split('.')[0]].format(w=w(i)) for i, x in enumerate(r)) + 'Same photographic style as the reference pictures. '
+        out.append((s['id'], 0.0, s['kind'], r, PHOTO + ' ' + _FULL + pre + s['picture_prompt'], s['clip_prompt'] + LIVE))
+    return out
+V23 = _v23()
+# Picture QC 2026-12-18 (v023): k8 take 1 (img/raw/k8_take1.png) had the villagers walking toward the camera, away from a small
+# Jesus behind them, with a village close behind: it read as people leaving him, the opposite of 1:45 'People came to him'.
+# Take 2 ($0.08) turns the picture round: Jesus in the middle ground facing the camera, the villagers in the foreground seen
+# from behind walking up the paths toward him, open wilderness with no houses.
+_K8 = ("Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Early-morning light over a wide, "
+       "empty rocky wilderness valley with dry scrub and pale limestone; no houses, no village anywhere. Jesus (a Middle-Eastern man "
+       "of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream "
+       "linen robe, terracotta-red mantle over one shoulder) stands on a low rise in the middle of the frame, facing the camera, his "
+       "face clearly visible, warm and welcoming, one hand slightly open at his side. In the foreground and lower half of the frame, "
+       "seen from behind and from the side, six ordinary villagers walk up three footpaths away from the camera toward him: on the "
+       "left a father carrying a small child on his shoulders; in the middle an old woman with a walking stick and a young woman "
+       "beside her; on the right two fishermen in rough tunics. Their backs are to the camera; they are clearly coming to him. "
+       "Exactly seven people, all fully inside the frame and on the ground; no crowd in the distance. Camera slightly high, behind "
+       "the villagers. 9:16 vertical. First-century Galilee: period-accurate linen and wool clothing; no modern objects. No text, "
+       "letters or signs anywhere in the picture.")
+V23 = [s if s[0] != 'k8' else s[:4] + (s[4].split('Same photographic style as the reference pictures. ', 1)[0] + 'Same photographic style as the reference pictures. ' + _K8,
+       "The villagers keep walking up the paths toward Jesus, their backs to the camera; Jesus steps forward to meet them with a warm "
+       "smile and opens his hands in welcome; the camera slowly pushes in toward him. Faces stay steady; no new people appear." + LIVE) for s in V23]
+# Clip QC 2026-12-18 (v023): k1 take 1 (clip/raw/k1_take1_into_village.mp4) had Jesus turn round at ~1.2 s and walk up the road
+# INTO the village toward the villagers (the opposite of 1:45), with extra villagers appearing from ~3 s. Retaken ($0.21):
+# he turns away from the village and walks off toward the open hills.
+V23 = [s if s[0] != 'k1' else s[:5] + ("Very slow push-in, otherwise steady camera. Jesus stands still in the foreground for a moment, looking "
+       "toward the village, as the four villagers by the houses point at him and take a few steps toward him; then Jesus calmly turns "
+       "to his left, away from the village, and walks off the road toward the right edge of the frame, toward the open hills, his face "
+       "in profile. He never walks toward the village or the villagers. Only the same four villagers; no new people appear." + LIVE,) for s in V23]
+# k1 take 2 (clip/raw/k1_take2.mp4): he still walks a few steps up the road toward the village (~1.2-3.2 s) before leaving the
+# road at the right; in the hook that read as him going INTO town. Take 3 ($0.21, the last clip of the reserve): locked-off
+# camera, he turns and leaves straight out of the right edge across the wall. Take 3 is the hook (he turns his back on the
+# village and walks off to the right); take 2's tail (him stepping off the road over the wall at the right while the villagers come
+# down the road) is kept as k1b (clip/k1b.mp4 = take 2, img/k1b.png a symlink to k1.png) under 'So Jesus could no more openly enter'.
+V23 = [s if s[0] != 'k1' else s[:5] + ("Locked-off camera, no camera movement. For the first moment Jesus stands still in the foreground, looking "
+       "toward the village, as the four villagers by the houses point at him and start walking toward him down the road. Then Jesus "
+       "turns to his left, toward the right edge of the frame, and walks straight out of the frame on the right, over the low stone "
+       "wall into the olive trees, away from the village; we see him in profile. He does not walk up the road and does not go toward "
+       "the village. Only the same four villagers; no new people appear." + LIVE,) for s in V23]
+# v023 edit (2026-12-18), cut on build/v023_words.json: k1 split (the hook: Jesus sees the villagers coming and turns; its
+# tail, him leaving the road for the hills, under 'So Jesus could no more openly enter into a city'); k5 carries the wilderness
+# into 'Remember the law?'; k6 cut in on the Lev 13:46 line; k7 (the payoff) one unbroken shot at 0.85x; k8 runs under the
+# viewer line and the silent end card.
+EDIT['23'] = [(0.00, 'k1', 0.00, 0.86), (3.92, 'k2', 0.00, 0.90), (7.42, 'k3', 0.00, 0.90), (11.45, 'k4', 0.00, 0.87),
+              (14.55, 'k1b', 3.40, 0.93), (16.25, 'k5', 0.00, 0.87), (22.00, 'k6', 0.00, 0.95), (24.75, 'k7', 0.00, 0.85),
+              (30.65, 'k8', 0.00, 0.91)]
+USABLE.update({'k4': 2.72,   # QC 2026-12-18: from ~2.75 s a woman with a baby steps out of the left doorway (new person); used to 2.70 s
+               'k6': 2.70})  # QC 2026-12-18: from ~2.9 s two extra men walk in at the left and right; used to 2.61 s
+V23 = V23 + [('k1b', 0.0, 'clip', [], '', 'k1 take 2 (see above); no new generation')]
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19, '20': V20, '21': V21, '22': V22}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19, '20': V20, '21': V21, '22': V22, '23': V23}

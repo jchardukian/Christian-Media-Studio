@@ -9,7 +9,7 @@
   const { el, g, ramp, inv, ease, clamp } = S;
   const T = window.TIMINGS, beats = T.beats, WORDS = (window.EXTRA && window.EXTRA.words) || [];
   window.EPISODE_DURATION = T.duration;
-  const SEND = beats[beats.length - 1].start - 0.35;          // the end card dissolves in here (finish.sh)
+  let SEND = beats[beats.length - 1].start - 0.35;            // the end card dissolves in here (finish.sh)
   const GOLD = '#f2c14e', CREAM = '#fbf3e4', NAVY = '#0b1022';
   // first caption word at or after `after` whose text matches re
   const wordAt = (re, after = 0) => { const w = WORDS.find(x => x.s >= after - 0.01 && re.test(x.w)); if (!w) throw new Error('no word ' + re); return w.s; };
@@ -23,6 +23,9 @@
 
   window.VERSE_SHORT = function (cfg) {
     const svg = document.getElementById('stage');
+    // cfg.silentEnd (opt-in, v023 2026-12-18): the end card is silent and comes AFTER the last spoken line (finish.sh SILENT_END),
+    // so the tag and the captions stay up through that line
+    if (cfg.silentEnd) SEND = beats[beats.length - 1].end + 0.25;
     const st = { card: 0 };                                      // 0..1: how much a scripture card is up
     const dimL = g(svg), hookL = g(svg), capL = g(svg), cardL = g(svg), tagL = g(svg);
 

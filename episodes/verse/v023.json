@@ -1,7 +1,7 @@
 {
  "episode": "verse-v023",
  "working_title": "After One Healing, Jesus Couldn't Openly Enter a Town (Part 2)",
- "status": "DRAFT 1 (script and plan only, 2026-12-18): NOT approved. Nothing narrated, generated, spent, uploaded or scheduled. Needs the owner's yes on the script, the cost ($2.53 planned, hard cap $3.11 incl. retakes) and the closing choice (see publish.md, 'v023 approval pack').",
+ "status": "v1 built and QC'd (2026-12-18) under the owner's approval of 2026-12-18 (hard cap $3.11; spent $3.03). Masters: deliverables/review/videos/verse_v023_v1.mp4 (YouTube, silent 'Subscribe for more verses in context' card) and deliverables/review/videos/verse_v023_v1_tt.mp4 (TikTok, silent 'Follow' card); QC qc_v023.json. NOT uploaded, NOT scheduled: owner reviews first.",
  "format": "story Short (Verse in Context frame), sequel to v008 (Mark 1:40–42, 'Why Did Jesus Touch Him Before Healing Him?'). Built exactly as v019–v022: photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration, word captions, blurred live end card.",
  "series": {
   "part": 2,
@@ -43,7 +43,7 @@
      "ref": "MAR 1:44",
      "style": "label",
      "text": "See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them.",
-     "display_text": "“See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them.”"
+     "display_text": "See that you say nothing to anybody, but go show yourself to the priest and offer for your cleansing the things which Moses commanded, for a testimony to them."
     }
    ],
    "source_note": "The only card in the first 10 s (§4 rule 9). The label shows the whole verse so the priest / Moses / 'for a testimony to them' part is on screen: Jesus sends him to keep the law (Lev 14). Mark doesn't say why Jesus wanted silence; the narration doesn't guess (the description notes it)."
@@ -66,7 +66,9 @@
      "ref": "MAR 1:45",
      "main": true,
      "text": "so that Jesus could no more openly enter into a city, but was outside in desert places.",
-     "display_text": "…so that Jesus could no more openly enter into a city, but was outside in desert places."
+     "display_text": "…so that Jesus could no more openly enter into a city, but was outside in desert places.",
+     "chime_shift": -0.25,
+     "chime_duck": 0.4
     }
    ],
    "source_note": "THE VERSE (main card, second chime). Answers the hook's 'why' at ~13 s; the real payoff (the reversal) is held to the last third."
@@ -95,7 +97,7 @@
   },
   {
    "id": "p9",
-   "scene": "came",
+   "scene": "pcame",
    "kind": "scripture",
    "text": "Yet out there, Mark says, [[MAR 1:45|People came to him from everywhere.]]",
    "cards": [
@@ -103,7 +105,7 @@
      "ref": "MAR 1:45",
      "style": "label",
      "text": "People came to him from everywhere.",
-     "display_text": "“People came to him from everywhere.”"
+     "display_text": "People came to him from everywhere."
     }
    ],
    "source_note": "After the payoff, so a second card is fine. The overlay names this card 'MAR 1:45#2' (the second MAR 1:45 card; opt-in REF#k, as v012)."
@@ -121,7 +123,8 @@
    "Subscribe for more",
    "verses in context"
   ],
-  "note": "YouTube master: silent end card (text only, no spoken CTA) so the viewer line stays the last words (§4 rule 7). Owner rule 2026-12-14 had the YouTube close SPOKEN ('Subscribe for more verses in context'); v020–v022 did that. OWNER DECISION: (a) silent card (recommended) or (b) add the spoken line (+~1.8 s, $0). TikTok master: default 'Follow for more verses in context' card, also silent."
+  "note": "YouTube master: SILENT end card (owner decision 2026-12-18: option a), shown after the last spoken line (finish.sh SILENT_END). TikTok master (verse_v023_v1_tt.mp4): the same card reading 'Follow for more / verses in context' (build/v023_tt.json), also silent.",
+  "kicker": "VERSE IN CONTEXT · PART 2"
  },
  "characters": {
   "Jesus": "the Jesus of v008 (and v021): a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder. Face shown (owner approved 2026-12-09), reverent, the same face in every shot.",
@@ -137,7 +140,7 @@
  "period": "First-century Galilee: period-accurate linen and wool clothing, small unwalled villages of stone and mud-brick houses (no town walls, no gates); no modern objects. No text, letters or signs anywhere in the picture.",
  "shots": [
   {
-   "id": "n1",
+   "id": "k1",
    "kind": "clip",
    "seconds": 5,
    "refs": [
@@ -149,7 +152,7 @@
    "clip_prompt": "Jesus stands still on the road, looking toward the village, as the villagers by the houses point and start to walk toward him; after a moment he turns calmly away and walks off the road toward the open hills on the right. The camera slowly pushes in. Natural speed. No new people appear."
   },
   {
-   "id": "n2",
+   "id": "k2",
    "kind": "clip",
    "seconds": 5,
    "refs": [
@@ -162,7 +165,7 @@
    "clip_prompt": "The man slowly turns his clean forearms over, then looks up from his hands at Jesus with a broad, tearful smile; Jesus nods gently. Hands keep their shape; no new hands appear."
   },
   {
-   "id": "n3",
+   "id": "k3",
    "kind": "clip",
    "seconds": 5,
    "refs": [
@@ -175,7 +178,7 @@
    "clip_prompt": "Jesus speaks to him quietly and firmly, with a slight, serious shake of his head; the man nods slowly. Small, natural movements; the camera holds steady with a very slow push-in."
   },
   {
-   "id": "n4",
+   "id": "k4",
    "kind": "clip",
    "seconds": 5,
    "refs": [
@@ -187,7 +190,7 @@
    "clip_prompt": "The man hurries forward along the street calling out joyfully; the villagers step out of their doorways and turn to watch him pass; the camera moves backward in front of him. Natural walking speed. No new people appear."
   },
   {
-   "id": "n5",
+   "id": "k5",
    "kind": "clip",
    "seconds": 5,
    "refs": [
@@ -199,7 +202,7 @@
    "clip_prompt": "Jesus walks steadily along the path into the wilderness; the camera follows slowly behind and to the side; dust lifts at his feet; the scrub stirs in the breeze."
   },
   {
-   "id": "n6",
+   "id": "k6",
    "kind": "clip",
    "seconds": 5,
    "refs": [
@@ -211,7 +214,7 @@
    "clip_prompt": "The man keeps talking excitedly; the villagers lean in to listen, the older woman shakes her head in amazement, the boy looks up at him; the camera drifts slowly around the group. No new people enter."
   },
   {
-   "id": "n7",
+   "id": "k7",
    "kind": "clip",
    "seconds": 5,
    "refs": [
@@ -224,7 +227,7 @@
    "note": "Deliberate mirror of Part 1's m4 (the man alone on the hillside looking at the lit village, camera pulling back). m4 is used only as a composition reference, never on screen (library rule: story shots are not reused)."
   },
   {
-   "id": "n8",
+   "id": "k8",
    "kind": "clip10",
    "seconds": 10,
    "refs": [
@@ -237,7 +240,7 @@
   }
  ],
  "clip_negative_prompt": "Clip negative prompt (fal.py default): blur, distortion, morphing face, extra fingers, text, subtitles, fast motion, camera shake.",
- "shot_timing_note": "PLAN (estimated at v021's measured pace, ~2.9 words/s with tools/narrate.py --tight --speed 1.13; real cuts are set on build/v023_words.json in shots.py EDIT['23'] at build). 108 spoken words, ~36 s of speech + ~2.5 s silent end card = ~38.5 s. Cuts (s, estimated): n1 0–3.1 | n2 3.1–6.4 | n3 6.4–9.9 | n4 9.9–13.3 | n1(rest) 13.3–15.3 | n5 15.3–19.0 | n6 19.0–22.8 | n7 22.8–28.4 | n8 28.4–38.4. Every clip plays FORWARD ONLY (never reversed, looped or held); n1 is split across two non-adjacent cuts with no overlap. First 10 s: three moving clips, no stills. No still anywhere. Longest hold ~5.6 s (n7, the payoff, as v008's longest). Chimes: 2 (0.30 s open; THE VERSE card ~13.3 s). Cards: MAR 1:44 label (~6.4 s), MAR 1:45 main (~13.3 s), MAR 1:45 label (~28.4 s).",
+ "shot_timing_note": "BUILT (2026-12-18), cuts on build/v023_words.json (shots.EDIT['23']): k1 0-3.92 | k2 3.92-7.42 | k3 7.42-11.45 | k4 11.45-14.55 | k1b 14.55-16.25 | k5 16.25-22.00 | k6 22.00-24.75 | k7 24.75-30.65 | k8 30.65-41.61 (end card from 39.06). Every clip forward only, 0.85-0.95x. k1 = clip take 3, k1b = take 2's tail. Chimes 2 (0.30, 14.24). Cards: MAR 1:44 label ~9.1 s, MAR 1:45 main ~14.3 s, MAR 1:45 label ~32.7 s.",
  "cost": {
   "prices": "fal prices as in episodes/verse/ai/fal.py (PRICE): picture edit with references $0.08; 5 s clip $0.21; 10 s clip $0.42. Narration (Kokoro, local), music and sound mix: $0.",
   "planned": {
@@ -253,15 +256,15 @@
   },
   "hard_cap": 3.11,
   "fal_py_cap_on_approval": "CAP 52.58 (current spend total) + 3.11 = 55.69, or FAL_CAP=55.69 for this batch; lowered to the spend total afterwards.",
-  "why_above_2_30": "$2.53 is one 5 s clip and one picture more than v021 ($2.32), the same as v012 and v022. The extra clip buys spare footage so every slot can use the clean first 3.5–4 s of a take instead of stretching a clip into its weaker tail, and the 10 s closing clip carries the viewer line and end card in one unbroken move. Lean option (not recommended): drop n6 and cover the Lev 13:46 callback with the unused tails of n2 and n4 (~1.6 s each) -> $2.24, cap $2.82, at the cost of two short, repeated-looking cuts right before the payoff."
+  "why_above_2_30": "$2.53 is one 5 s clip and one picture more than v021 ($2.32), the same as v012 and v022. The extra clip buys spare footage so every slot can use the clean first 3.5–4 s of a take instead of stretching a clip into its weaker tail, and the 10 s closing clip carries the viewer line and end card in one unbroken move. Lean option (not recommended): drop k6 and cover the Lev 13:46 callback with the unused tails of k2 and k4 (~1.6 s each) -> $2.24, cap $2.82, at the cost of two short, repeated-looking cuts right before the payoff."
  },
  "self_review": [
   "HOOK: 'After one healing, Jesus couldn't openly enter a town.' A broken assumption (healing should open doors, not close them), 9 words, concrete nouns in the first 5, stakes in the first 3 s. Title, frame-1 title and first sentence use the same words. Weak spot: 'openly' is a soft word in a hook, but dropping it would overstate Mark 1:45 (2:1 has him back in Capernaum). Kept for accuracy.",
   "TRADE ANGLE: kept, but softened from 'they traded places' to 'Mark doesn't say it, but it's as if they traded places', and split so the text-backed half ('Now Jesus is the one outside', 1:45) is said plainly and only the figure of speech is labelled. Not said: that the man went back into town (Mark doesn't say where he went), that Jesus was banned, exiled or became unclean, or that he went outside on purpose for the man. Mark 1:35 shows Jesus already chose deserted places to pray; the description says so.",
   "ACCURACY: all 6 quotations verbatim WEB (tools/scripture.py). 'Town' for 'city' is noted. The priest / Moses half of 1:44 is on the label card so the law is honoured, as in Part 1.",
   "STRUCTURE (§4): first words at 0.0 s are the hook; one card in the first 10 s; no two cards in a row before the payoff (the Lev callback is spoken only); payoff at ~23–28 s of ~38 s (last third starts ~25.6 s; the labelled reveal lands at ~25–28 s); last spoken line turned to the viewer; no exit CTA spoken. Tension: §4 rule 6 suggests ≤25 s or 75–120 s; this is ~38 s because the owner asked for 25–45 s and Part 1 held 50.6% at 41 s. Pace ~2.9 words/s is above §4's 2.3–2.7 (house TTS settings, as v019–v022).",
-  "CHEAP / AI-WEIRD RISKS: hands (n2 forearms out, n4 raised arm, n6 hand on chest): every prompt counts hands and bans new ones; QC frame by frame, trim before retaking. Crowds: no crowds anywhere, every group counted (4, 3, 4, 6 extras), all mid-distance or closer. Text: none in pictures (cards are overlays). Sores: none; the man is healed in every shot. Faces: refs + picture gate (see face_consistency). n8 (seven people walking to Jesus) is the riskiest shot: if a picture shows melted or duplicated figures, retake the picture ($0.08) before the clip.",
-  "PART-1 QUALITY: same narrator, same Jesus, same man, same village road and light as v008; same format and polish as v020–v022 (big hook title, word captions, blurred live end card). n7 mirrors Part 1's loneliest shot, which is the strongest visual idea in the plan."
+  "CHEAP / AI-WEIRD RISKS: hands (k2 forearms out, k4 raised arm, k6 hand on chest): every prompt counts hands and bans new ones; QC frame by frame, trim before retaking. Crowds: no crowds anywhere, every group counted (4, 3, 4, 6 extras), all mid-distance or closer. Text: none in pictures (cards are overlays). Sores: none; the man is healed in every shot. Faces: refs + picture gate (see face_consistency). k8 (seven people walking to Jesus) is the riskiest shot: if a picture shows melted or duplicated figures, retake the picture ($0.08) before the clip.",
+  "PART-1 QUALITY: same narrator, same Jesus, same man, same village road and light as v008; same format and polish as v020–v022 (big hook title, word captions, blurred live end card). k7 mirrors Part 1's loneliest shot, which is the strongest visual idea in the plan."
  ],
  "publish": {
   "youtube_title": "After One Healing, Jesus Couldn't Openly Enter a Town | Part 2 #shorts",
@@ -280,5 +283,6 @@
    "#Christian"
   ],
   "tiktok_caption": "Part 2: after one healing, Jesus couldn't openly enter a town (Mark 1:43-45). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
- }
+ },
+ "shot_id_note": "Shot ids renamed n1-n8 -> k1-k8 at build (2026-12-18): img/n*.png and clip/n*.mp4 already belong to v015."
 }

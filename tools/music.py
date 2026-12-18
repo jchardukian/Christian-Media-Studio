@@ -32,6 +32,8 @@ CUES = [  # scene where cue begins -> mood
     ("nhook", "night"), ("ngen5", "reflect"), ("nenoch", "warm"), ("nelijah", "story"), ("nwhirl", "tense"), ("nsearch", "reflect"),
     ("nthird", "story"), ("nmelchi", "reflect"), ("nmoses", "story"), ("nscore", "warm"), ("npuzzle", "reflect"), ("nend", "warm"),
     # Short
+    # verse v023 (2026-12-18): warm turn on "People came to him from everywhere" (scene name unique to v023)
+    ("pcame", "warm"),
     ("hook", "night"), ("smath", "story"), ("sfree", "warm"), ("sgrab", "tense"), ("scontrast", "reflect"), ("send", "warm"),
 ]
 

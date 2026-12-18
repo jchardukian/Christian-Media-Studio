@@ -611,7 +611,7 @@ Alternatives:
 
 # v023: Leper Part 2, Mark 1:43–45. APPROVAL PACK (DRAFT, 2026-12-18)
 
-**Status:** script and plan only. **$0 spent**: nothing narrated, generated, uploaded or scheduled. Script and shot plan: `episodes/verse/v023.json`. Sequel to v008 ("Why Did Jesus Touch Him Before Healing Him?", our best subscriber converter: 21 subs, ~51% stayed to watch, 22% likes).
+**Status (2026-12-18): APPROVED and BUILT.** Owner approved the script, the spend (hard cap $3.11) and the silent YouTube close (option a). Masters made and QC'd; **$3.03 spent**. NOT uploaded, NOT scheduled: the owner reviews the video first. Build details: "v023 build" at the end of this section. (The draft text below is kept as approved.) Script and shot plan: `episodes/verse/v023.json`. Sequel to v008 ("Why Did Jesus Touch Him Before Healing Him?", our best subscriber converter: 21 subs, ~51% stayed to watch, 22% likes).
 
 **Owner decisions needed:**
 1. Script below: yes / changes.
@@ -699,3 +699,21 @@ Narration, music, mix and build: $0. On approval, fal.py CAP 52.58 → 55.69, th
 ## Publish text (draft)
 
 **YouTube description:** as `v023.json` → `publish.youtube_description` (quotes Mark 1:43–45, Lev 13:46 and 14:8; labels the "traded places" contrast as our observation; notes 1:35 and 2:1; same AI and WEB disclosures as v008). **Related video:** v008. **Pinned comment:** "Part 1: why Jesus touched him before healing him (Mark 1:40-42) - linked above." **TikTok caption:** "Part 2: after one healing, Jesus couldn't openly enter a town (Mark 1:43-45). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)" **AI label:** on (YouTube and TikTok).
+
+## v023 build (2026-12-18)
+
+**Files:** YouTube `deliverables/review/videos/verse_v023_v1.mp4` (41.6 s, SHA256 `daa0ba65c5afb41583ac4c492fbc1ff9a6993fdf122279a3b99247da1786b88a`) · TikTok `deliverables/review/videos/verse_v023_v1_tt.mp4` (41.6 s, SHA256 `1731e18f080ef60841e1ebce7c68ac301d3c86ba740fef1bb20928b2ebe21aba`) · contact sheet `deliverables/review/verse_v023_contact.png` · script `episodes/verse/v023.json` · QC `episodes/verse/qc_v023.json`
+
+**What was made:** 8 photoreal shots built exactly as v021/v022 (big hook title from frame 0, kicker "VERSE IN CONTEXT · PART 2", word captions, 3 cards, Kokoro bm_george with the pack settings, forward-only edit). Shot ids are **k1–k8** (the plan's n1–n8 belong to v015's files). Every picture is an edit with v008's own stills as references (Jesus m1/m5, the man m7/m3/m8, m4 for k7's composition only); all 8 were checked side by side with m1 and m7 before any clip was made. The close is a **silent** card after the last spoken line ("If you feel like you're on the outside, that's where people found him."): YouTube "Subscribe for more / verses in context", TikTok "Follow for more / verses in context", both over the blurred live closing clip, ~2.5 s.
+
+**Edit (s):** k1 hook 0–3.9 · k2 3.9–7.4 · k3 7.4–11.5 (1:44 label) · k4 11.5–14.6 · k1b 14.6–16.3 (THE VERSE card from 14.3) · k5 16.3–22.0 · k6 22.0–24.8 · k7 payoff 24.8–30.7 · k8 30.7–41.6 (1:45 label ~32.7, end card from 39.1).
+
+**QC (on the final files):** decode errors 0 (both) · freezedetect (1 s) none · −14.2 LUFS, peak −1.8 dBFS, LRA 1.3 LU (both) · chimes 2 (0.30 s open, 14.24 s THE VERSE, moved into the pause before "So") · audit_motion.py 0 violations (forward only, 0.85–0.95x, no stills anywhere) · ASR 108/108 on the final mp4 · scripture.py OK, 9 verbatim WEB · every digit on screen in Nunito · frames checked at 2 fps (84 per master): faces match v008, hands and group counts clean, text inside the safe areas, captions in time with the voice. The first word's caption is on frame 1; the voice starts at 0.25 s (the house --tight lead-in, as v019–v022).
+
+**Fixes:** k8 picture read as people walking away from Jesus → picture retake ($0.08). k1 clip take 1 had Jesus walk INTO the village (the opposite of the hook) and extra villagers → retake; take 2 still stepped toward the village first → take 3 ($0.21 each). Take 3 is the hook (he turns his back and leaves); take 2's tail (him stepping off the road while the villagers come) is k1b. k4 used only to 2.70 s and k6 to 2.61 s (new people walk in after that). Label cards showed doubled quotation marks → fixed, re-rendered ($0). Main-verse chime moved off "So" ($0). Music turns warm on "People came to him" ($0).
+
+**Weak spots:** in the hook the villagers walk back into the village rather than crowding toward him; k3 has a soft foreground band at the bottom (mostly under the 1:44 label); the 1:44 label (whole verse) is up only ~2.4 s; Jesus' face is small in the wide closing shot k8; a second small head shows behind the father in k8 only under the blurred end card.
+
+**Spend:** **$3.03** of the $3.11 cap (planned $2.53): 9 pictures $0.72 (incl. the k8 retake), seven 5 s clips $1.47, one 10 s clip $0.42, two k1 clip retakes $0.42. fal.py CAP 52.58 → 55.69 for the build, then lowered to the spend total **55.61**. No ElevenLabs, vidIQ or other paid service used.
+
+**Rebuild ($0):** `python3 tools/narrate.py episodes/verse --script v023.json --out v023_narration --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`, then pad +2.1 s of silence for the card (narration wav and timings `duration`, see `end_card_silence`), `align_words.py`, `episodes/verse/ai/words.py 23`, `tools/music.py`, `tools/sfx_mix.py … --events versen2`; `cd episodes/verse/ai && python3 build_track.py 23 && python3 audit_motion.py 23 && ENDCARD_NUM_NUNITO=1 bash finish.sh 23` (YouTube) and `KEEP_OVERLAY=1 ENDCARD_NUM_NUNITO=1 ENDCARD_SPEC=$PWD/../build/v023_tt.json bash finish.sh 23` (TikTok; `build/v023_tt.json` is v023.json with the Follow card).
