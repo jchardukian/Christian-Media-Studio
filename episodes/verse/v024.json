@@ -78,7 +78,7 @@
    "id": "c7",
    "scene": "verse",
    "kind": "scripture",
-   "text": "Then one verse most readers skim says Adam [[GEN 5:4|became the father of other sons and daughters.]]",
+   "text": "Then one verse most readers skim says that over his long life, Adam [[GEN 5:4|became the father of other sons and daughters.]]",
    "cards": [
     {
      "ref": "GEN 5:4",
@@ -100,7 +100,7 @@
    "id": "c9",
    "scene": "close",
    "kind": "commentary",
-   "text": "So who else was there? Family. The brothers and sisters Genesis never names.",
+   "text": "So who else was there? Most likely family. The brothers and sisters Genesis never names.",
    "source_note": "Last spoken line loops to the hook's question and answers it in one word. No exit CTA spoken (§4 rule 7)."
   }
  ],
@@ -193,7 +193,7 @@
    "id": "ca9",
    "kind": "clip",
    "seconds": 10,
-   "covers": "~35.5-end 'So who else was there? Family. The brothers and sisters Genesis never names.' + silent end card over the blurred live clip.",
+   "covers": "~35.5-end 'So who else was there? Most likely family. The brothers and sisters Genesis never names.' + silent end card over the blurred live clip.",
    "picture_prompt": "Wide shot at dusk, the same orange and violet sky as the opening: on the empty plain, a family of nine people (men, women, two children) walk together toward a low hill, seen from behind, small in the frame, long shadows. Exactly nine people. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
    "clip_prompt": "The family keeps walking away toward the hill; one child runs ahead; the camera rises slowly. Natural speed. No new people appear."
   }
