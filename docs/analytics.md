@@ -289,3 +289,29 @@ TikTok is unchanged: every post except Debt sits at 50–90 views (Worry month a
 - **Subscribers:** Leper 21 and Lifespans 19 brought 40 of the 68 subscribers attributed to Shorts. Leper converts at 19 per 1K views, twice anything with comparable reach.
 - **race002 is the week's miss:** 228 views at 23 h against race001's 1,351 at 25 h, 3.1% likes. Same format, same slot, weaker topic.
 - **Long-forms:** still near zero (ep001 10 views in 10.7 d; ep002 1 view in 3.8 d).
+
+## 2026-12-18 morning (Studio, owner screenshots `analytics-screens/yt-realtime-48h-2026-12-18.png`, `yt-dashboard-2026-12-18.png`)
+- 76 subscribers (+3 since Dec 17). Last 28 days: 8.4K views, 37.5 watch hours.
+- Views in the last 48 h: 1,982 in total.
+
+| Short | Views in last 48 h |
+|---|---|
+| Lifespans (posted a few days earlier) | 776 |
+| Leper | 639 |
+| Most-named woman (race002) | 243 |
+| Philippians 4:13 | 154 |
+| 3 a.m. worry | 103 |
+
+- **Philippians 4:13** (first 14 h): 154 views, **85.6% average viewed** (our best), 12–13 likes (about 8%), 0 comments. Strong retention, but YouTube hasn't pushed it yet.
+- **3 a.m. worry** (first 1 day 4 h): 103 views, 9 likes, 2 comments.
+- **Lifetime top:**
+
+| Short | Lifetime views |
+|---|---|
+| Lifespans | 2.0K |
+| race001 | 1.5K |
+| Leper | 1.0K |
+| Worry | 987 |
+| David | 953 |
+
+- **Read:** the older winners (lifespans, leper) still bring most new views; newer posts start slow. Subscriber growth slowed to +3 overnight, against the ~21/day needed.
