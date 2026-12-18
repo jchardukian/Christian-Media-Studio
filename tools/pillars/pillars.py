@@ -20,6 +20,16 @@ display is the final text of the number (e.g. "9¾"). tint is one of the TINTS k
 portrait_size (m, default 1.2) and cam_lift (m, raises the glide camera to fit the picture under the header). emblem is one of
 tablets, globe, star, beam, tent, scroll, tree, ark, hourglass, crown, harp, temple, sword, wings, statue, bed, cube
 (anything else -> a gold medallion).
+
+Opt-in timeline mode (v026 / p009, 2026-12-18; every key below is optional and the default render is unchanged):
+  keep_order (true: pillars stand in the JSON order, e.g. chronological, instead of sorted by value);
+  item keys: flood (a slot with no pillar: a band of code-drawn water across the row that rises at flood_t [t0, t1]),
+  compact (only the big number on the face: for pillars too short for the full label), emit (glow strength of the shaft);
+  hero (index of the pillar that gets the crown light; default the tallest), crown_t [t0, t1] (the crown light swells),
+  shots [{t0, keys: [[t, pos, target, lens], ...]}] (the camera follows these keys instead of the glide + finale; numbers show
+  from frame 1, no "???" tease), level_line {value, from, to, t0, t1, fade: [t0, t1]} (a thin gold line at the height of
+  value, drawn from pillar index "from" to "to" over [t0, t1]), anchors {name: [x, y, z] | item index} exported per frame
+  to OUTDIR/anchors.json for 2D labels (tools/pillars/noahyear_finish.py).
 """
 import bpy, bmesh, json, math, os, random, sys, time
 from mathutils import Vector, noise
@@ -33,21 +43,24 @@ opt = {"--frames": None, "--from": None, "--to": None, "--step": "1", "--scale":
 for i, a in enumerate(argv):
     if a in opt: opt[a] = argv[i + 1]
 D = json.load(open(DATA))
-ITEMS = sorted(D["items"], key=lambda e: e["value"])
+ITEMS = list(D["items"]) if D.get("keep_order") else sorted(D["items"], key=lambda e: e["value"])
+VAL = lambda e: e.get("value") or 0
 W, H, FPS = D.get("w", 1080), D.get("h", 1920), D.get("fps", 30)
 UNIT = D.get("unit", "YEARS")
 
 # ---- layout -----------------------------------------------------------------------------------------------------
 SPACING, PW = 3.3, 1.7                     # pillar spacing and width (m)
 FACE_Y = -PW / 2                           # front face plane
-VMAX = ITEMS[-1]["value"]
+VMAX = max(VAL(e) for e in ITEMS)
 HMAX = D.get("hmax", 19.5)
 K = HMAX / VMAX                             # tallest pillar HMAX m; heights strictly proportional
 SC = HMAX / 19.5                            # finale framing was tuned for a 19.5 m hero
 HMIN_LABEL = 2.35
 PX = [i * SPACING for i in range(len(ITEMS))]
-PH = [max(e["value"] * K, 0.2) for e in ITEMS]
+PH = [max(VAL(e) * K, 0.2) for e in ITEMS]
 N = len(ITEMS)
+HERO = D.get("hero", max(range(N), key=lambda i: VAL(ITEMS[i])) if D.get("keep_order") else N - 1)
+TIMELINE = "shots" in D
 
 NAVY, GOLD, CREAM = (0.0035, 0.0056, 0.016), (0.89, 0.53, 0.075), (0.96, 0.90, 0.78)
 
@@ -198,6 +211,20 @@ _tr = _nt.nodes.new("ShaderNodeBsdfTransparent"); _mx = _nt.nodes.new("ShaderNod
 _nt.links.new(_tr.outputs[0], _mx.inputs[1]); _nt.links.new(_em.outputs[0], _mx.inputs[2])
 _nt.links.new(_mx.outputs[0], _nt.nodes["Material Output"].inputs["Surface"])
 M_BEAM.blend_method = "BLEND"; M_BEAM.shadow_method = "NONE"
+# code-drawn water (the p005/p008 sea shader) for "flood" slots
+M_SEA = bpy.data.materials.new("sea"); M_SEA.use_nodes = True
+_nt = M_SEA.node_tree; _b = _nt.nodes["Principled BSDF"]
+_b.inputs["Roughness"].default_value = 0.2; _b.inputs["Specular IOR Level"].default_value = 0.6
+_tc = _nt.nodes.new("ShaderNodeTexCoord"); _nz = _nt.nodes.new("ShaderNodeTexNoise"); _nz.noise_dimensions = "4D"
+_nz.inputs["Scale"].default_value = 0.5; _nz.inputs["Detail"].default_value = 6; _nt.links.new(_tc.outputs["Object"], _nz.inputs["Vector"])
+SEA_W = _nz.inputs["W"]
+_bp = _nt.nodes.new("ShaderNodeBump"); _bp.inputs["Strength"].default_value = 0.4; _bp.inputs["Distance"].default_value = 0.25
+_nt.links.new(_nz.outputs["Fac"], _bp.inputs["Height"]); _nt.links.new(_bp.outputs["Normal"], _b.inputs["Normal"])
+_fr = _nt.nodes.new("ShaderNodeLayerWeight"); _fr.inputs["Blend"].default_value = 0.35
+_cr = _nt.nodes.new("ShaderNodeValToRGB"); _cr.color_ramp.elements[0].color = srgb("#0c4566"); _cr.color_ramp.elements[1].color = srgb("#5fb2d6")
+_b.inputs["Emission Color"].default_value = srgb("#1f6f9a"); _b.inputs["Emission Strength"].default_value = 0.35
+_nt.links.new(_fr.outputs["Facing"], _cr.inputs["Fac"]); _nt.links.new(_cr.outputs["Color"], _b.inputs["Base Color"])
+add_fog(M_SEA)
 
 # ---- world: dusk gradient + sun glow + fog ---------------------------------------------------------------------
 SUN_DIR = Vector((-0.55, -0.62, 0.20)).normalized()   # direction TO the sun (front-left, low): warm light on the faces
@@ -438,14 +465,38 @@ def emblem(kind, x, top):
 
 # ---- pillars ----------------------------------------------------------------------------------------------------
 NUMS, ROOTS, PTOP = [], [], []   # PTOP: top of whatever stands on each cap
+FLOOD = []        # (water object, rest z) per flood slot
 for i, e in enumerate(ITEMS):
     x, h = PX[i], PH[i]
+    if e.get("flood"):   # no pillar: a band of water across the row (rises at flood_t)
+        PTOP.append(0.0); ROOTS.append(emblem("none", x, 0.0))
+        bm = bmesh.new(); nx_, ny_ = 24, 120; x0_, x1_, y0_, y1_ = x - SPACING / 2 + 0.2, x + SPACING / 2 - 0.2, -60.0, 90.0
+        g_ = [[bm.verts.new((x0_ + (x1_ - x0_) * a_ / nx_, y0_ + (y1_ - y0_) * b_ / ny_, 0.0)) for a_ in range(nx_ + 1)] for b_ in range(ny_ + 1)]
+        for b_ in range(ny_):
+            for a_ in range(nx_): bm.faces.new((g_[b_][a_], g_[b_][a_ + 1], g_[b_ + 1][a_ + 1], g_[b_ + 1][a_]))
+        me_ = bpy.data.meshes.new("flood"); bm.to_mesh(me_); bm.free()
+        for p_ in me_.polygons: p_.use_smooth = True
+        wo = add(bpy.data.objects.new("flood", me_), M_SEA)
+        FLOOD.append((wo, [(v.co.x, v.co.y) for v in me_.vertices]))
+        continue
     mp, mt, mtx, mtx2 = tint_mats(e.get("tint", "gold"))
+    if e.get("emit"):
+        mp = mp.copy(); mp.name = "pillar_glow_%d" % i; bb = mp.node_tree.nodes["Principled BSDF"]
+        bb.inputs["Emission Color"].default_value = srgb(e.get("emit_col", "#fff1c8")); bb.inputs["Emission Strength"].default_value = e["emit"]
+
     box("plinth", PW + 0.5, PW + 0.5, 0.26, (x, 0, 0.13), M_PLINTH, bevel=0.05)
     box("pillar", PW, PW, h, (x, 0, h / 2), mp, bevel=0.07, segs=4)
     box("cap", PW + 0.18, PW + 0.18, 0.16, (x, 0, h + 0.08), mt, bevel=0.04)
     box("band", PW + 0.06, PW + 0.06, 0.08, (x, 0, h - 0.18), mt, bevel=0.02)
     top = max(h, HMIN_LABEL)
+    if e.get("compact"):   # a short pillar: only its number on the face
+        t = text(e.get("display", str(e["value"])), e.get("num_size", 0.62), (x, FACE_Y - 0.02, h * 0.55 + 0.1), mtx, extrude=0.012, maxw=PW - 0.25)
+        NUMS.append((t, e["value"], e.get("display", str(e["value"]))))
+        if e.get("portrait"):
+            PTOP.append(picture(e["portrait"], x, h + 0.16, mt)); ROOTS.append(emblem("none", x, h + 0.16))
+        else:
+            PTOP.append(h + 0.16); ROOTS.append(emblem(e.get("emblem", ""), x, h + 0.16))
+        continue
     # name plate (navy) with gold name
     pz = top - 0.56
     box("plate", PW - 0.14, 0.05, 0.42, (x, FACE_Y - 0.03, pz), M_PLATE, bevel=0.02)
@@ -467,7 +518,7 @@ for i, e in enumerate(ITEMS):
 
 # ruler ticks up the hero's face (something to read while the camera climbs it)
 if D.get("ruler"):
-    xr, hr, step = PX[-1], PH[-1], D["ruler"]
+    xr, hr, step = PX[HERO], PH[HERO], D["ruler"]
     k = 1
     while step * k * K < hr - 2.7:
         z = step * k * K
@@ -477,16 +528,23 @@ if D.get("ruler"):
         k += 1
 
 # crown light on the last pillar
-XL, HL = PX[-1], PH[-1]
+XL, HL = PX[HERO], PH[HERO]
 crown = bpy.data.objects.new("crown", bpy.data.lights.new("crown", "POINT")); sc.collection.objects.link(crown)
-HERO_PIC = bool(ITEMS[-1].get("portrait"))
+HERO_PIC = bool(ITEMS[HERO].get("portrait"))
 if HERO_PIC:   # light just behind the picture: the bloom rims its frame and the cap, and never washes out the face
-    crown.location = (XL, 0.45, PTOP[-1] + 0.2 + D.get("crown_dz", 0))
+    crown.location = (XL, 0.45, PTOP[HERO] + 0.2 + D.get("crown_dz", 0))
 else:
     crown.location = (XL, -0.4 - D.get("crown_dz", 0) * 0.5, HL + 1.6 + D.get("crown_dz", 0))
 crown.data.color = (1.0, 0.82, 0.5); crown.data.shadow_soft_size = 0.6
-halo = prim(bpy.ops.mesh.primitive_torus_add, "crown_halo", M_LIGHT, (XL, 0, (PTOP[-1] + 0.45) if HERO_PIC else HL + 1.55), (1, 1, 1), (0, 0, 0), major_radius=0.62, minor_radius=0.025)
+halo = prim(bpy.ops.mesh.primitive_torus_add, "crown_halo", M_LIGHT, (XL, 0, (PTOP[HERO] + 0.45) if HERO_PIC else HL + 1.55), (1, 1, 1), (0, 0, 0), major_radius=0.62, minor_radius=0.025)
 if not D.get("hero_halo", True): halo.hide_render = True   # e.g. no halo over an idol (p001)
+LL = D.get("level_line")
+if LL:   # thin glowing gold line at the height of a value, drawn from pillar "from" toward pillar "to"
+    M_LINE = mat("line", srgb("#ffd36b"), 0.3, 0.0, emit=srgb("#ffd36b"), estr=6.0, fog=False); M_LINE.shadow_method = "NONE"
+    xa, xb = PX[LL["from"]], PX[LL["to"]]; LZ = LL["value"] * K
+    LLINE = box("level_line", 1.0, 0.08, 0.08, (xa, 0.0, LZ), M_LINE)   # through the shafts: never drawn over a label
+    LLINE.visible_shadow = False
+    LDOT = prim(bpy.ops.mesh.primitive_uv_sphere_add, "level_dot", M_LINE, (xa, 0.0, LZ), (0.11,) * 3, segments=24, ring_count=12)
 
 # ---- ground, dunes, mountains -----------------------------------------------------------------------------------
 def terrain(name, x0, x1, y0, y1, nx, ny, fz, m):
@@ -510,6 +568,7 @@ def smoothstep(a, b, x):
 
 
 XMID = PX[-1] / 2
+PHMAX = max(PH)
 
 
 def dunes(x, y):
@@ -539,7 +598,7 @@ for k in range(70):
     o = prim(bpy.ops.mesh.primitive_uv_sphere_add, "mote", M_MOTE, (0, 0, 0), (1, 1, 1), segments=16, ring_count=8, radius=rng.uniform(0.01, 0.022))
     for pg in o.data.polygons: pg.use_smooth = True
     o.visible_shadow = False
-    MOTES.append((o, Vector((rng.uniform(-4, PX[-1] + 4), rng.uniform(-4.2, -1.4), rng.uniform(0.3, PH[-1] + 2))),
+    MOTES.append((o, Vector((rng.uniform(-4, PX[-1] + 4), rng.uniform(-4.2, -1.4), rng.uniform(0.3, PHMAX + 2))),
                   Vector((rng.uniform(0.05, 0.25), rng.uniform(-0.02, 0.02), rng.uniform(-0.03, 0.08))), rng.uniform(0, 6.28)))
 
 # ---- camera path ------------------------------------------------------------------------------------------------
@@ -560,6 +619,24 @@ def pose_track(i, dist=D.get("cam_dist", 5.4), yaw=22.0):
     return pos, tgt
 
 
+SHOTS = [(s_["t0"], [(k_[0], Vector(k_[1]), Vector(k_[2]), k_[3] if len(k_) > 3 else 24) for k_ in s_["keys"]]) for s_ in D.get("shots", [])]
+
+
+def hermite_c(keys, t, idx):
+    """Clamped Hermite through timeline keys (as tools/pillars/methuselah.py)."""
+    ts = [k[0] for k in keys]
+    if len(keys) == 1 or t <= ts[0]: return keys[0][idx]
+    if t >= ts[-1]: return keys[-1][idx]
+    j = max(i for i in range(len(ts) - 1) if ts[i] <= t)
+    def sl(i):
+        if i == 0: return (keys[1][idx] - keys[0][idx]) / (ts[1] - ts[0])
+        if i == len(ts) - 1: return (keys[i][idx] - keys[i - 1][idx]) / (ts[i] - ts[i - 1])
+        return (keys[i + 1][idx] - keys[i - 1][idx]) / (ts[i + 1] - ts[i - 1])
+    h = ts[j + 1] - ts[j]; u = (t - ts[j]) / h
+    h00, h10, h01, h11 = 2 * u ** 3 - 3 * u ** 2 + 1, u ** 3 - 2 * u ** 2 + u, -2 * u ** 3 + 3 * u ** 2, u ** 3 - u ** 2
+    return keys[j][idx] * h00 + sl(j) * h * h10 + keys[j + 1][idx] * h01 + sl(j + 1) * h * h11
+
+
 DT = D.get("dt", 1.0)        # spacing between pillar focus times
 T0 = 0.6 * DT                 # focus time of pillar 0
 DWELL = D.get("dwell", 0.0)   # 0..0.8: the glide slows to (1-DWELL) of its mean speed at each label
@@ -571,6 +648,7 @@ tn = T0 + DT * (N - 2)          # focus on the second-tallest
 xl = PX[-1]
 # finale: pull back to see the row, swoop to the hero's lower shaft, climb its ruler, find the top, face the label
 F_WIDE, F_CLIMB, F_TOP, F_LABEL = tn + 1.8, tn + 3.2, tn + 4.9, tn + 6.2
+if TIMELINE: F_WIDE = F_CLIMB = F_LABEL = 0.0; F_TOP = -1.0   # no finale, no tease
 DUR = D["duration"] if isinstance(D.get("duration"), (int, float)) else round(F_LABEL + D.get("end_hold", 3.3), 2)
 NF = int(round(DUR * FPS)); sc.frame_start, sc.frame_end = 1, NF
 zc = max(0.3 * HL, 3.0)
@@ -605,6 +683,10 @@ def hermite(keys, t, idx):
 
 
 def cam_at(t):
+    if TIMELINE:
+        s0, ks = [s_ for s_ in SHOTS if s_[0] <= t + 1e-6][-1]
+        cam.data.lens = hermite_c(ks, t - s0, 3)
+        return hermite_c(ks, t - s0, 1), hermite_c(ks, t - s0, 2)
     tw = warp(t)
     pos, tgt = hermite(keys, tw, 1), hermite(keys, tw, 2)
     return pos, tgt
@@ -619,6 +701,7 @@ for f in range(1, NF + 2):
     q = d.to_track_quat("-Z", "Y")
     cam.rotation_euler = q.to_euler("XYZ", cam.rotation_euler) if f > 1 else q.to_euler()
     cam.keyframe_insert("location", frame=f); cam.keyframe_insert("rotation_euler", frame=f)
+    if TIMELINE: cam.data.keyframe_insert("lens", frame=f)
     for o, p0, v, ph in MOTES:
         o.location = p0 + v * t + Vector((0, 0, 0.06 * math.sin(t * 0.9 + ph)))
         o.keyframe_insert("location", frame=f)
@@ -626,11 +709,14 @@ for f in range(1, NF + 2):
         r.rotation_euler = (0, 0, 0.35 * math.sin(t * 0.55 + k) + (t * 0.25 if ITEMS[k].get("emblem") in ("globe", "star", "hourglass") else 0))
         r.keyframe_insert("rotation_euler", frame=f)
     kf = max(0.0, min(1.0, (t - (F_TOP - 1.0)) / 2.2))
+    if TIMELINE:
+        ct = D.get("crown_t"); kf = max(0.0, min(1.0, (t - ct[0]) / (ct[1] - ct[0]))) if ct else 0.0
     crown.data.energy = 30 + D.get("crown_energy", 2400) * kf * kf * (3 - 2 * kf)
     crown.data.keyframe_insert("energy", frame=f)
     halo.scale = (1 + 0.6 * kf,) * 3; halo.keyframe_insert("scale", frame=f)
     halo.rotation_euler = (0.25 * math.sin(t), 0.2 * math.cos(t * 0.7), t * 0.4); halo.keyframe_insert("rotation_euler", frame=f)
-for act in [o.animation_data.action for o in bpy.data.objects if o.animation_data] + [crown.data.animation_data.action]:
+for act in [o.animation_data.action for o in bpy.data.objects if o.animation_data] + [crown.data.animation_data.action] + \
+        ([cam.data.animation_data.action] if TIMELINE else []):
     for fc in act.fcurves:
         for kp in fc.keyframe_points: kp.interpolation = "LINEAR"
 
@@ -642,12 +728,51 @@ def set_numbers(t):
         o.data.body = "???" if (i == N - 1 and t < F_TOP) else disp
 
 
+def sm(a, b, t):
+    x = min(1.0, max(0.0, (t - a) / max(1e-6, b - a))); return x * x * (3 - 2 * x)
+
+
+def animate(t, full=True):
+    """Timeline-mode extras, set directly before each render: the flood water and the level line."""
+    if FLOOD:
+        ft = D.get("flood_t", [0, 0.01]); z = -0.6 + 0.9 * sm(ft[0], ft[1], t)
+        SEA_W.default_value = t * 0.3
+        for wo, xy in FLOOD:
+            wo.hide_render = z < -0.4
+            if full:
+                co = []
+                for x_, y_ in xy: co += (x_, y_, z + 0.07 * (math.sin(1.6 * x_ + 0.9 * y_ - 3.0 * t) + 0.6 * math.sin(0.9 * x_ - 1.7 * y_ - 2.3 * t)))
+                wo.data.vertices.foreach_set("co", co); wo.data.update()
+    if LL:
+        g = sm(LL["t0"], LL["t1"], t); fd = LL.get("fade"); g *= (1 - sm(fd[0], fd[1], t)) if fd else 1
+        ln = abs(xb - xa) * sm(LL["t0"], LL["t1"], t); sgn = 1 if xb >= xa else -1
+        LLINE.scale = (max(ln, 1e-3), 1, 1); LLINE.location.x = xa + sgn * ln / 2
+        LDOT.location.x = xa + sgn * ln
+        th = max(g, 1e-3); LLINE.scale = (max(ln, 1e-3), th, th); LDOT.scale = (0.11 * th,) * 3
+        LLINE.hide_render = LDOT.hide_render = g <= 0.01
+
+
+ANCH = {}
+for k_, v_ in D.get("anchors", {}).items():
+    if isinstance(v_, int): ANCH[k_] = (PX[v_], FACE_Y, PTOP[v_] if PTOP[v_] > 0 else 0.4)
+    else: ANCH[k_] = tuple(v_)
+
+
 # ---- render -----------------------------------------------------------------------------------------------------
 os.makedirs(OUT, exist_ok=True)
 f0 = int(opt["--from"] or 1); f1 = int(opt["--to"] or NF); st = int(opt["--step"])
+if ANCH:   # screen points of 3D anchors on every frame, for the 2D labels
+    from bpy_extras.object_utils import world_to_camera_view
+    apath = os.path.join(OUT, "anchors.json"); anchors = {}
+    for f in range(1, NF + 1):
+        sc.frame_set(f)
+        anchors[str(f)] = {k_: [round(v.x * W, 1), round((1 - v.y) * H, 1), round(v.z, 2)]
+                           for k_, v in ((k_, world_to_camera_view(sc, cam, Vector(p_))) for k_, p_ in ANCH.items())}
+    json.dump(anchors, open(apath, "w"))
 t_start = time.time()
 for f in ([int(x) for x in opt["--frames"].split(",")] if opt["--frames"] else range(f0, f1 + 1, st)):
     sc.frame_set(f); set_numbers((f - 1) / FPS)
+    if TIMELINE: animate((f - 1) / FPS)
     sc.render.filepath = os.path.join(OUT, f"f_{f:04d}.jpg")
     bpy.ops.render.render(write_still=True)
     print(f"PILLARS frame {f}/{f1} {time.time() - t_start:.1f}s", flush=True)

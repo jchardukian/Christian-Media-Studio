@@ -1,0 +1,63 @@
+{
+ "episode": "pillars_p009_adam_to_80 (verse v026)",
+ "note": "Narration for v026 'If Adam Lived 930 Years, Why Do We Only Live to 80?' Words exactly as episodes/verse/v026.json; scenes renamed to music.py's pillar cues (rhook story, rquiet reflect, rkings warm).",
+ "beats": [
+  {
+   "id": "a1",
+   "kind": "commentary",
+   "text": "If Adam lived nine hundred thirty years, why do we only live to eighty?",
+   "scene": "rhook"
+  },
+  {
+   "id": "a2",
+   "kind": "commentary",
+   "text": "Noah, nine hundred fifty. Then the Flood. His son Shem, six hundred.",
+   "scene": "rhook"
+  },
+  {
+   "id": "a3",
+   "kind": "commentary",
+   "text": "Abraham, a hundred seventy-five. Moses, a hundred twenty.",
+   "scene": "rhook"
+  },
+  {
+   "id": "a4",
+   "kind": "scripture",
+   "text": "Before the Flood, God had said, [[GEN 6:3|his days will be one hundred twenty years.]]",
+   "scene": "rquiet",
+   "cards": [
+    {
+     "ref": "GEN 6:3",
+     "style": "label",
+     "text": "so his days will be one hundred twenty years."
+    }
+   ]
+  },
+  {
+   "id": "a5",
+   "kind": "commentary",
+   "text": "Readers still debate whether that meant a lifespan.",
+   "scene": "rquiet"
+  },
+  {
+   "id": "a6",
+   "kind": "scripture",
+   "text": "Later, Psalm ninety says, [[PSA 90:10|The days of our years are seventy, or even by reason of strength eighty years]].",
+   "scene": "rkings",
+   "cards": [
+    {
+     "ref": "PSA 90:10",
+     "main": true,
+     "text": "The days of our years are seventy, or even by reason of strength eighty years",
+     "display_text": "“The days of our years are seventy, or even by reason of strength eighty years…”"
+    }
+   ]
+  },
+  {
+   "id": "a7",
+   "kind": "commentary",
+   "text": "Its heading names who wrote it. Moses. The man who lived to a hundred twenty.",
+   "scene": "rkings"
+  }
+ ]
+}

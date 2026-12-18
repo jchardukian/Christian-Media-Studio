@@ -50,12 +50,14 @@ def hook_layer(O):
 
     def draw(d, fill, off):
         y = O.get("hook_y", 300); nxt = O.get("hook_spacing") == "next"   # "next": space by the fitted size of the line below
-        for i, (text, size, col) in enumerate(lines):
+        for i, ln in enumerate(lines):
+            text, size, col = ln[:3]
+            if len(ln) > 3: y = ln[3]   # optional explicit baseline (p009, mixed line sizes)
             assert col != "serif" or not any(ch.isdigit() for ch in text), "digits must be in Nunito"
             fnt = font("NunitoBlack-static.ttf", size) if col != "serif" else font("Fraunces[SOFT,WONK,opsz,wght].ttf", size, 800)
             while d.textlength(text, font=fnt) > W - 90 and size > 40:
                 size -= 4; fnt = font("NunitoBlack-static.ttf", size) if col != "serif" else font("Fraunces[SOFT,WONK,opsz,wght].ttf", size, 800)
-            if nxt and i: y += int(size * 1.08)
+            if nxt and i and len(ln) <= 3: y += int(size * 1.08)
             c = GOLD if col == "gold" else CREAM
             d.text((W / 2 + off, y + off), text, font=fnt, fill=fill or c + (255,), anchor="ms",
                    stroke_width=0 if fill else 6, stroke_fill=NAVY + (255,))
