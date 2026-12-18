@@ -1,0 +1,234 @@
+{
+ "episode": "verse-v027",
+ "working_title": "The Bible Records How Only 2 of the 12 Apostles Died",
+ "status": "DRAFT 1 (viral slate, 2026-12-18): script, shot plan and cost only. NOT approved. Nothing generated, spent, uploaded or scheduled. Pack: docs/viral-slate-2026-12-18.md. Ranked 4th of 4: build only if the owner wants a fourth paid Short.",
+ "format": "story Short (Verse in Context frame), photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration, word captions, blurred live end card.",
+ "proven_source": "Topic from Quiet With God '12 Apostles. Only 1 Died of Old Age.' 1.7M [V, case_studies.md #5]. Our angle is the opposite, accuracy-first twist: most of those famous deaths are church tradition; Scripture records two, foretells one, and corrects a rumour about another.",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Acts 12:2 · John 21:23",
+ "hook_title": {
+  "lines": [
+   "The Bible records how only 2",
+   "of the 12 apostles died"
+  ],
+  "note": "Digits 2 and 12 in Nunito. Same promise as the spoken hook and title."
+ },
+ "frame_1": "0.0 s: narration starts on 'The Bible records'. Big hook title over a moving clip: twelve men walking with Jesus along the Sea of Galilee shore at golden hour, seen from behind at a distance, the camera tracking. Chime 0.30 s.",
+ "beats": [
+  {
+   "id": "q1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "The Bible records how only two of the twelve apostles died. Which two?",
+   "source_note": "Broken assumption. 'Records' = narrates the death. Judas (Matt 27:5; Acts 1:18) and James son of Zebedee (Acts 12:2). Checked twice: no other of the Twelve (Matt 10:2-4) has a death narrated in the NT. Same words as the title and frame-1 text (§4 rule 3); 13 words, ~3.8 s."
+  },
+  {
+   "id": "q2",
+   "scene": "judas",
+   "kind": "commentary",
+   "text": "One is Judas, who betrayed Jesus.",
+   "source_note": "Matt 27:3-5 and Acts 1:18 (the two accounts differ in detail; the description cites both). No method shown or spoken."
+  },
+  {
+   "id": "q3",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "The other is James. [[ACT 12:1|King Herod]], Acts says, [[ACT 12:2|killed James, the brother of John, with the sword.]]",
+   "cards": [
+    {
+     "ref": "ACT 12:2",
+     "main": true,
+     "text": "He killed James, the brother of John, with the sword."
+    }
+   ],
+   "source_note": "THE VERSE (main card, second chime). Says 'Acts says', not 'Luke writes': Luke's authorship of Acts is traditional (both books address Theophilus, Acts 1:1, Luke 1:3), not stated."
+  },
+  {
+   "id": "q4",
+   "scene": "peter",
+   "kind": "scripture",
+   "text": "Peter's death is only foretold. Jesus told him how he would die, [[JOH 21:19|signifying by what kind of death he would glorify God.]]",
+   "cards": [],
+   "source_note": "John 21:18-19. Not narrated anywhere in the NT."
+  },
+  {
+   "id": "q5",
+   "scene": "rumor",
+   "kind": "scripture",
+   "text": "And about the disciple Jesus loved, John corrects a rumor: [[JOH 21:23|Jesus didn't say to him that he wouldn't die]].",
+   "cards": [
+    {
+     "ref": "JOH 21:23",
+     "style": "label",
+     "text": "This saying therefore went out among the brothers that this disciple wouldn’t die. Yet Jesus didn’t say to him that he wouldn’t die",
+     "display_text": "“This saying therefore went out among the brothers that this disciple wouldn’t die. Yet Jesus didn’t say to him that he wouldn’t die…”"
+    }
+   ],
+   "source_note": "Second open loop at the midpoint. 'The disciple Jesus loved' (21:20) is traditionally identified as John, and the Gospel is traditionally John's; the line says 'John' only as the Gospel's name. Card shows the rumour and the correction."
+  },
+  {
+   "id": "q6",
+   "scene": "tradition",
+   "kind": "commentary",
+   "text": "Peter upside down. Thomas in India. Those come from later church tradition, not the Bible.",
+   "source_note": "INTERPRETATION/HISTORY label. Peter crucified head-down: Acts of Peter (apocryphal, 2nd c.) and Eusebius citing Origen; Thomas in India: Acts of Thomas (3rd c.) and later tradition. We say only that they are tradition, not that they are false."
+  },
+  {
+   "id": "q7",
+   "scene": "close",
+   "kind": "commentary",
+   "text": "The Bible barely tells us how they died. It tells us how they followed.",
+   "source_note": "Viewer-facing close without 'you'; fair summary (the Gospels and Acts narrate their following, not their deaths)."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "Silent card."
+ },
+ "characters": {
+  "Jesus": "Jesus (the Jesus of v008/v021: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder)",
+  "Peter": "Peter: a broad-shouldered Galilean fisherman of about forty, weathered face, short curly grey-black hair and beard, rough brown wool tunic",
+  "James": "James son of Zebedee: a strong man of about thirty-five, dark wavy hair, full dark beard, plain blue-grey wool tunic and mantle",
+  "Judas": "Judas: a lean man of about thirty, short black beard, dark hooded wool mantle; never shown dying"
+ },
+ "face_consistency": [
+  "Jesus refs = v008 m1.png + m5.png ($0).",
+  "Peter and James: one text-only reference picture each ($0.16), never on screen.",
+  "Picture gate as v023."
+ ],
+ "period": "First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "ap1",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "0.0-~4.4 s HOOK under the big title.",
+   "picture_prompt": "Golden hour on the shore of the Sea of Galilee: Jesus (the Jesus of v008/v021: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) walks along the waterline with exactly twelve men in plain wool tunics and mantles, seen from behind at a distance, small in the frame, long shadows on wet sand, fishing boats on the water. Exactly thirteen people. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The group walks away along the shore; the camera tracks slowly behind them; small waves wash in. Natural speed. No new people appear."
+  },
+  {
+   "id": "ap2",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~4.4-~6.4 s 'One is Judas, who betrayed him.'",
+   "picture_prompt": "Inside the Jerusalem temple court at dusk, stone floor: a lean man of about thirty with a short black beard and dark hooded wool mantle (Judas) flings a handful of silver coins across the stone floor and turns away. Two temple priests in white linen in the background. Exactly three people. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Silver coins scatter and roll across the stone floor; Judas walks away into shadow; slow push-in on the coins. Natural speed."
+  },
+  {
+   "id": "ap3",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~6.4-~11.5 s THE VERSE 'The other is James. King Herod ... with the sword.' (main card)",
+   "picture_prompt": "A stone courtyard of a Herodian palace in Jerusalem, harsh afternoon light: James son of Zebedee: a strong man of about thirty-five, dark wavy hair, full dark beard, plain blue-grey wool tunic and mantle stands calm and upright between two Roman-style soldiers, his hands bound in front, facing a raised seat where a king in a purple robe and gold circlet (Herod Agrippa) sits in shadow. A sheathed sword at one soldier's side. No violence, no blood. Exactly four people. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "James lifts his head calmly; the king gestures; the soldier's hand rests on his sword hilt; slow push-in on James' face. Natural speed. No violence."
+  },
+  {
+   "id": "ap4",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~11.5-~16.6 s 'Peter's death is only foretold...'",
+   "picture_prompt": "Dawn on the Galilee shore beside a small charcoal fire: Jesus (the Jesus of v008/v021: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) and Peter: a broad-shouldered Galilean fisherman of about forty, weathered face, short curly grey-black hair and beard, rough brown wool tunic stand facing each other, close, Jesus speaking gently, Peter listening with a heavy face. Exactly two people. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks quietly; Peter lowers his eyes, then looks up at him; smoke drifts from the fire; slow arc around them. Natural speed."
+  },
+  {
+   "id": "ap5",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~16.6-~22.0 s 'And about the disciple Jesus loved...' (card JOH 21:23)",
+   "picture_prompt": "The same dawn shore: Peter: a broad-shouldered Galilean fisherman of about forty, weathered face, short curly grey-black hair and beard, rough brown wool tunic turns and looks back over his shoulder at a younger disciple (about twenty-five, short brown beard, light wool tunic) walking behind them along the water; Jesus (the Jesus of v008/v021: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) beside Peter. Exactly three people. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Peter glances back at the younger disciple following, then back to Jesus; gentle waves; slow drift. Natural speed."
+  },
+  {
+   "id": "ap6",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~22.0-~27.0 s 'Peter upside down. Thomas in India. Those come from later church tradition, not the Bible.'",
+   "picture_prompt": "Candle-lit scriptorium in a later century: an old monk in a dark habit writes on a long parchment scroll at a wooden desk, a stack of scrolls beside him; the writing is too small to read. Exactly one person. Late-antique setting; no modern objects; no readable text.",
+   "clip_prompt": "The monk writes slowly; the candle flame flickers; slow push-in over his shoulder (writing stays unreadable). Natural speed."
+  },
+  {
+   "id": "ap7",
+   "kind": "clip",
+   "seconds": 10,
+   "covers": "~27.0-end 'The Bible barely tells us how they died. It tells us how they followed.' + silent end card.",
+   "picture_prompt": "Back on the golden-hour Galilee shore of the opening: Jesus (the Jesus of v008/v021: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) walks ahead and the twelve men follow him, now seen from the front at a distance, faces small but visible, warm light. Exactly thirteen people. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The group walks toward the camera along the shore; the camera slowly rises. Natural speed. No new people appear."
+  }
+ ],
+ "clip_negative_prompt": "Clip negative prompt (fal.py default): blur, distortion, morphing face, extra fingers, text, subtitles, fast motion, camera shake. Add for this Short: blood, gore, execution, hanging.",
+ "shot_timing_note": "PLAN ~83 words at ~2.9 words/s = ~29 s + ~2.5 s end card. 7 clips, forward only; first 10 s = ap1-ap3. Chimes: 2. Cards: ACT 12:2 main (~7 s, before the midpoint because 'which two?' resolves there), JOH 21:23 label.",
+ "cost": {
+  "prices": "fal prices as in episodes/verse/ai/fal.py (PRICE): picture (edit with references or text) $0.08; 5 s clip $0.21; 10 s clip $0.42. Narration (Kokoro bm_george, local), music, sound mix, build: $0.",
+  "planned": {
+   "pictures": "9 x $0.08 = $0.72",
+   "clips_5s": "6 x $0.21 = $1.26",
+   "clips_10s": "1 x $0.42 = $0.42",
+   "total": 2.4
+  },
+  "retake_reserve": {
+   "pictures": "2 x $0.08 = $0.16",
+   "clips_5s": "2 x $0.21 = $0.42",
+   "total": 0.58
+  },
+  "hard_cap": 2.98,
+  "rule": "All pictures are made and checked on a contact sheet first; no clip money until every face/hand/group passes. Trim before any retake; a picture retake ($0.08) before a clip retake ($0.21). Nothing is spent without the owner's yes on this pack."
+ },
+ "cost_note": "9 pictures = 2 references (Peter, James) + 7 shot pictures.",
+ "self_review": [
+  "HOOK (7/10): a broken assumption with numbers (2 of 12) and an open 'Which two?'. Weaker than the others: 'records' is a dry word, and the main answer (James) lands at ~7-11 s, so the back half rides on the John rumour and the tradition line. That is why it ranks 4th.",
+  "PROOF: 1.7M on the topic, but our twist flips their claim; it could underperform with viewers who want the dramatic martyr list. Upside: high comment potential (people will cite tradition).",
+  "ACCURACY: two narrated deaths checked twice (Matt 27:5/Acts 1:18; Acts 12:2); Peter's only foretold (John 21:18-19); 'the disciple Jesus loved' named as traditionally John. Tradition sources named in the description, not called false.",
+  "RISK: 13-person groups in ap1 and ap7 are the hardest AI shots of the slate; both are distant, so a miscount is less visible, but QC must count. Suicide is never depicted or described on screen."
+ ],
+ "publish": {
+  "youtube_title": "The Bible Records How Only 2 of the 12 Apostles Died #shorts",
+  "alt_titles": [
+   "Everyone Knows How the Apostles Died. The Bible Records Two #shorts"
+  ],
+  "youtube_description": "The New Testament narrates the deaths of only two of the Twelve: Judas (Matthew 27:3-5; Acts 1:18, two accounts with different details) and James, the brother of John, \"killed ... with the sword\" by King Herod (Acts 12:1-2). Peter's death is foretold (John 21:18-19) but not narrated. John 21:23 corrects a rumour that \"the disciple whom Jesus loved\" (traditionally John) would not die.\n\nThe well-known accounts of the other apostles' deaths (for example Peter crucified upside down, Thomas in India) come from later church tradition and writings outside the Bible (such as the Acts of Peter and the Acts of Thomas, and historians like Eusebius). This video doesn't say those traditions are false, only that Scripture doesn't record them.\n\nRead the context: Matthew 10:2-4; Acts 12:1-3; John 21:15-25.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Apostles #Acts #VerseInContext #Christian",
+  "tiktok_caption": "The Bible records how only 2 of the 12 apostles died. (Acts 12:2; John 21:23) #Bible #Apostles #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "measured_narration": {
+  "note": "Rendered 2026-12-18 at $0 for timing only (local Kokoro bm_george, house settings), to episodes/verse/build/slate_v027_narration.wav (git-ignored). Re-render as v027_narration at build; shot 'covers' times above are plan estimates and get cut on build/v027_words.json.",
+  "words": 106,
+  "speech_plus_tail_s": 40.4,
+  "est_total_with_endcard_s": 42.9,
+  "hook_sentence_ends_s": 3.849,
+  "beats": {
+   "q1": [
+    0.25,
+    4.822
+   ],
+   "q2": [
+    5.272,
+    7.383
+   ],
+   "q3": [
+    7.833,
+    13.304
+   ],
+   "q4": [
+    13.754,
+    21.365
+   ],
+   "q5": [
+    21.815,
+    27.855
+   ],
+   "q6": [
+    28.305,
+    34.639
+   ],
+   "q7": [
+    35.089,
+    39.7
+   ]
+  }
+ },
+ "shot_id_note": "Shot ids use the unique prefix 'ap' because episodes/verse/ai/img and clip already hold files named a-g, j, k, m-o, q, r, t-z + digit (shots.py looks clips up by id)."
+}

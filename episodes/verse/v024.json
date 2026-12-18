@@ -1,0 +1,283 @@
+{
+ "episode": "verse-v024",
+ "working_title": "Cain Was Afraid Someone Would Kill Him. Who Else Was There?",
+ "status": "DRAFT 1 (viral slate, 2026-12-18): script, shot plan and cost only. NOT approved. Nothing generated, spent, uploaded or scheduled. Pack: docs/viral-slate-2026-12-18.md.",
+ "format": "story Short (Verse in Context frame), photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration, word captions, blurred live end card. Built exactly as v019-v022.",
+ "proven_source": "Topic and angle from Quiet With God 'Adam and Eve's Other Children (the part everybody skims)' 6.3M [V, case_studies.md #5] and BELIEFCLIPS 'if Adam and Eve were the first people...' 2.4M [V, #6]. Top-topics rank 1 cluster (Genesis 4-5). Our own script, title, visuals and structure; nothing copied (they use classical paintings / a 170-180 s explainer).",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Genesis 4:14–17; 5:4",
+ "hook_title": {
+  "lines": [
+   "Cain was afraid someone would kill him.",
+   "Who else was there?"
+  ],
+  "note": "Same words as the first spoken sentence and the YouTube title. Spoken hook, not scripture, so no quotation marks."
+ },
+ "frame_1": "0.0 s: narration starts on 'Cain'. Big white hook title (2 lines) over a moving clip: Cain, alone at dusk on an empty plain, glances back over his shoulder in fear and quickens his pace; wind moves the grass and his cloak. Kicker VERSE IN CONTEXT, pill 'Genesis 4:14–17; 5:4' (digits in Nunito). One chime at 0.30 s.",
+ "beats": [
+  {
+   "id": "c1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Cain was afraid someone would kill him. But who else was there?",
+   "source_note": "Gen 4:14 ('Whoever finds me will kill me'). The question is the classic 'Cain's wife / other people' puzzle; answer held to the last third."
+  },
+  {
+   "id": "c2",
+   "scene": "four",
+   "kind": "commentary",
+   "text": "So far, Genesis has named only four people: Adam, Eve, Cain and Abel.",
+   "source_note": "Gen 1:1-4:16: the only humans named are Adam (first named 'Adam' at 3:17 in the WEB; 'the man' before), Eve (3:20), Cain (4:1), Abel (4:2). Seth is first named at 4:25, after this. Checked twice: no other personal name occurs before 4:17 (Enoch)."
+  },
+  {
+   "id": "c3",
+   "scene": "field",
+   "kind": "scripture",
+   "text": "In a field, [[GEN 4:8|Cain rose up against Abel, his brother, and killed him.]]",
+   "cards": [],
+   "source_note": "Spoken only (captions show it); no card, so the first 10 s carry no card. Shown without violence: see shot ca3."
+  },
+  {
+   "id": "c4",
+   "scene": "fear",
+   "kind": "scripture",
+   "text": "Driven out, he told the LORD, [[GEN 4:14|Whoever finds me will kill me.]]",
+   "cards": [
+    {
+     "ref": "GEN 4:14",
+     "style": "label",
+     "text": "Whoever finds me will kill me."
+    }
+   ],
+   "source_note": "First card (~11 s). 'Driven out' paraphrases 4:14 'you have driven me out today'. God is not depicted."
+  },
+  {
+   "id": "c5",
+   "scene": "wife",
+   "kind": "scripture",
+   "text": "Three verses later: [[GEN 4:17|Cain knew his wife.]] His wife? Where did she come from?",
+   "cards": [
+    {
+     "ref": "GEN 4:17",
+     "style": "label",
+     "text": "Cain knew his wife."
+    }
+   ],
+   "source_note": "Second open loop said out loud at the midpoint (§4 rule 10). 4:14 -> 4:17 = three verses later. Genesis gives no time gap; the narration claims none."
+  },
+  {
+   "id": "c6",
+   "scene": "mother",
+   "kind": "scripture",
+   "text": "Genesis already told us. Eve [[GEN 3:20|would be the mother of all the living.]]",
+   "cards": [],
+   "source_note": "Spoken only. Sets up the answer: everyone descends from Eve."
+  },
+  {
+   "id": "c7",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "Then one verse most readers skim says Adam [[GEN 5:4|became the father of other sons and daughters.]]",
+   "cards": [
+    {
+     "ref": "GEN 5:4",
+     "main": true,
+     "text": "The days of Adam after he became the father of Seth were eight hundred years, and he became the father of other sons and daughters.",
+     "display_text": "“The days of Adam after he became the father of Seth were eight hundred years, and he became the father of other sons and daughters.”"
+    }
+   ],
+   "source_note": "THE VERSE (main card, second chime), ~last third. Full verse on the card so 'after he became the father of Seth' is visible: the narration never says when each child was born (5:4 lists them after Seth; Cain's marriage has no date)."
+  },
+  {
+   "id": "c8",
+   "scene": "answer",
+   "kind": "commentary",
+   "text": "Genesis never names those daughters, or Cain's wife. Most readers conclude she was a sister, or a niece. Moses' law against that came much later.",
+   "source_note": "INTERPRETATION, labelled ('Most readers conclude'). Lev 18:9 forbids marrying a sister; it is given through Moses (Lev 18:1-2), long after Genesis 4. Not said: her name (Jubilees' 'Awan' is extra-biblical; description only), that she was born before Seth, or that God approved."
+  },
+  {
+   "id": "c9",
+   "scene": "close",
+   "kind": "commentary",
+   "text": "So who else was there? Family. The brothers and sisters Genesis never names.",
+   "source_note": "Last spoken line loops to the hook's question and answers it in one word. No exit CTA spoken (§4 rule 7)."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "Silent card (no spoken CTA), as recommended for v023; TikTok: default 'Follow for more verses in context' card."
+ },
+ "characters": {
+  "Cain": "Cain: a strong, sun-darkened farmer of about thirty, thick black hair and full black beard, deep-set dark eyes, rough undyed wool tunic with an animal-skin wrap over one shoulder, a leather cord belt",
+  "Abel": "Abel: his younger brother, slim, about twenty-five, short brown beard, sheepskin cloak, carrying a wooden shepherd's staff",
+  "Adam": "Adam: a weathered man of about sixty, long grey-streaked beard, animal-skin garment over a wool tunic (Gen 3:21)",
+  "Eve": "Eve: a dignified woman of about fifty-five, long dark hair streaked with grey, covered in a full-length plain wool dress and animal-skin mantle (Gen 3:21); modestly dressed in every shot",
+  "the family": "Adam and Eve's other children: young men and women in plain wool and skins, counted in every prompt; no named characters"
+ },
+ "face_consistency": [
+  "Step 1: one text-only reference picture each for Cain (c-ref) and Adam/Eve together (ae-ref), $0.16, never shown on screen, kept in the library as class 'character'.",
+  "Every on-screen picture is an edit-with-references call using those, with the exact character text repeated.",
+  "Picture gate as v023: all pictures made and checked first on a contact sheet beside the refs; no clip money until each passes."
+ ],
+ "period": "Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "ca1",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "0.0-~3.3 s HOOK under the big title (frame 1).",
+   "picture_prompt": "Dusk on a wide empty grassy plain under a huge orange and violet sky, low hills far behind. Cain: a strong, sun-darkened farmer of about thirty, thick black hair and full black beard, deep-set dark eyes, rough undyed wool tunic with an animal-skin wrap over one shoulder, a leather cord belt walks toward the camera alone, mid-shot, glancing back over his shoulder with fear in his eyes. Wind in the grass. No other people anywhere. 9:16 vertical, eye-level. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Cain walks quickly toward the camera, looks back over his shoulder in fear, then faces forward and walks faster; the camera backs away in front of him; wind moves the grass and his cloak. Natural speed. No new people appear."
+  },
+  {
+   "id": "ca2",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~3.3-~7.6 s 'So far, Genesis has named only four people...'",
+   "picture_prompt": "Late afternoon outside a single small stone-and-mud-brick dwelling in open country. Exactly four people stand apart, all fully visible: Adam (weathered man about sixty, long grey-streaked beard, animal-skin garment over a wool tunic) and Eve (dignified woman about fifty-five, long dark hair streaked with grey, full-length wool dress and skin mantle) by the doorway; Cain: a strong, sun-darkened farmer of about thirty, thick black hair and full black beard, deep-set dark eyes, rough undyed wool tunic with an animal-skin wrap over one shoulder, a leather cord belt by a small field of grain on the left; Abel: his younger brother, slim, about twenty-five, short brown beard, sheepskin cloak, carrying a wooden shepherd's staff with a few sheep on the right. Wide shot, nobody else, empty land to the horizon. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Slow sideways drift across the four figures; Abel's sheep graze, grain moves in the wind, Eve turns her head toward Abel. Natural speed. Exactly four people; no new people appear."
+  },
+  {
+   "id": "ca3",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~7.6-~10.4 s 'In a field, Cain rose up against Abel, his brother, and killed him.'",
+   "picture_prompt": "A golden field at dusk. Cain: a strong, sun-darkened farmer of about thirty, thick black hair and full black beard, deep-set dark eyes, rough undyed wool tunic with an animal-skin wrap over one shoulder, a leather cord belt stands alone, seen from behind, shoulders heaving, looking down at the grass. In the foreground, Abel's wooden shepherd's staff lies dropped in the grass. No body, no blood, no weapon, no wound visible. Exactly one person. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Cain stands motionless, then slowly turns his head, looking around the empty field; the camera pushes in slowly toward the fallen staff. Natural speed. No violence shown."
+  },
+  {
+   "id": "ca4",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~10.4-~14.0 s 'Driven out, he told the LORD, Whoever finds me will kill me.' (card GEN 4:14)",
+   "picture_prompt": "Close-up, dusk, rocky wilderness: Cain: a strong, sun-darkened farmer of about thirty, thick black hair and full black beard, deep-set dark eyes, rough undyed wool tunic with an animal-skin wrap over one shoulder, a leather cord belt, face lit by the last light, eyes wide and fearful, looking up at the sky. Wind in his hair. Exactly one person. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Cain looks up at the sky, swallows, his breath unsteady; slow push-in on his face. Natural speed."
+  },
+  {
+   "id": "ca5",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~14.0-~19.0 s 'Three verses later: Cain knew his wife. His wife? Where did she come from?' (card GEN 4:17)",
+   "picture_prompt": "Evening, a simple stone dwelling in the land east of Eden, lamp light in the doorway. Cain: a strong, sun-darkened farmer of about thirty, thick black hair and full black beard, deep-set dark eyes, rough undyed wool tunic with an animal-skin wrap over one shoulder, a leather cord belt, a few years older, stands in the doorway beside a young woman in a plain wool dress and head-covering, her face in soft shadow, modestly dressed. Exactly two people. Medium shot. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The woman steps into the lamplight beside Cain; he looks at her; the camera slowly pushes in. Natural speed. Exactly two people."
+  },
+  {
+   "id": "ca6",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~19.0-~22.6 s 'Genesis already told us. Eve would be the mother of all the living.'",
+   "picture_prompt": "Morning sunlight at the doorway of a small stone dwelling: Eve (dignified woman about fifty-five, long dark hair streaked with grey, full-length plain wool dress and animal-skin mantle) holds a newborn wrapped in wool, looking down at it tenderly. Exactly one adult and one baby. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Eve rocks the baby gently and smiles; morning light flickers through leaves; slow push-in. Natural speed."
+  },
+  {
+   "id": "ca7",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~22.6-~29.0 s THE VERSE 'And one verse most readers skim... other sons and daughters.' (main card GEN 5:4)",
+   "picture_prompt": "Golden late afternoon on open land: a family settlement of three stone dwellings. Adam (weathered, long grey-streaked beard, skins over wool) and Eve (grey-streaked hair, plain wool dress, skin mantle) stand together in the foreground, three-quarter view, looking out at their grown children: exactly six young men and women in plain wool and skins at work in the middle distance (two carrying water jars, two at a grain field, two with sheep). Exactly eight people. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Slow pull-back revealing more of the settlement; the children go about their work; Eve rests her hand on Adam's arm. Natural speed. No new people appear."
+  },
+  {
+   "id": "ca8",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~29.0-~35.5 s 'Genesis never names those daughters, or Cain's wife. Most readers conclude... much later.'",
+   "picture_prompt": "Close, warm firelight inside a stone dwelling at night: three young women in plain wool dresses and head-coverings sit by a small fire grinding grain, faces softly lit, one laughing. Exactly three people. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The women grind grain and talk quietly; firelight flickers; slow drift. Natural speed. Exactly three people."
+  },
+  {
+   "id": "ca9",
+   "kind": "clip",
+   "seconds": 10,
+   "covers": "~35.5-end 'So who else was there? Family. The brothers and sisters Genesis never names.' + silent end card over the blurred live clip.",
+   "picture_prompt": "Wide shot at dusk, the same orange and violet sky as the opening: on the empty plain, a family of nine people (men, women, two children) walk together toward a low hill, seen from behind, small in the frame, long shadows. Exactly nine people. Primeval Genesis setting, imagined: open land east of Eden, rough wool and animal-skin garments (Gen 3:21), simple stone and mud-brick dwellings, no metal armour, no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The family keeps walking away toward the hill; one child runs ahead; the camera rises slowly. Natural speed. No new people appear."
+  }
+ ],
+ "clip_negative_prompt": "Clip negative prompt (fal.py default): blur, distortion, morphing face, extra fingers, text, subtitles, fast motion, camera shake.",
+ "shot_timing_note": "PLAN at v021's measured pace (~2.9 words/s). Cuts set on build/v024_words.json at build. 9 clips, forward only, no stills; first 10 s = 3 moving clips (ca1-ca3); longest hold ~6.5 s (ca7 under the main card). Chimes: 2 (0.30 s open; THE VERSE). Cards: GEN 4:14 label, GEN 4:17 label, GEN 5:4 main; never two cards before the payoff without a spoken-only beat between (c6 has none).",
+ "cost": {
+  "prices": "fal prices as in episodes/verse/ai/fal.py (PRICE): picture (edit with references or text) $0.08; 5 s clip $0.21; 10 s clip $0.42. Narration (Kokoro bm_george, local), music, sound mix, build: $0.",
+  "planned": {
+   "pictures": "11 x $0.08 = $0.88",
+   "clips_5s": "8 x $0.21 = $1.68",
+   "clips_10s": "1 x $0.42 = $0.42",
+   "total": 2.98
+  },
+  "retake_reserve": {
+   "pictures": "2 x $0.08 = $0.16",
+   "clips_5s": "2 x $0.21 = $0.42",
+   "total": 0.58
+  },
+  "hard_cap": 3.56,
+  "rule": "All pictures are made and checked on a contact sheet first; no clip money until every face/hand/group passes. Trim before any retake; a picture retake ($0.08) before a clip retake ($0.21). Nothing is spent without the owner's yes on this pack."
+ },
+ "cost_note": "11 pictures = 2 reference pictures (Cain; Adam+Eve) + 9 shot pictures.",
+ "self_review": [
+  "HOOK (9.0/10 on our own scale): a famous 'plot hole' question (12/14 hits open this way), a death threat in the first sentence, concrete name in word 1, 12 words, said in ~3.3 s. Weak spot: viewers who already know the answer may swipe; the frame shows fear, which still reads as story.",
+  "PROOF: the strongest of the four: 6.3M + 2.4M on the same question, plus Quiet With God's long-form sequel shows the topic still pulls (1.9K for a long-form).",
+  "ACCURACY: 4 named people before 4:17 checked twice (Adam, Eve, Cain, Abel; Seth only at 4:25). 'Three verses later' 4:14->4:17. 5:4 children are born after Seth, so the script never says Cain married one of THOSE children or gives any date; the main card shows the full verse. Interpretation labelled 'Most readers conclude'. 'Moses' law ... much later' = Lev 18:9 given through Moses (Lev 18:1-2).",
+  "SENSITIVITY: sibling marriage is handled in one plain labelled sentence, no images implying it; no violence on screen (ca3 shows only a dropped staff); Eve modestly dressed in skins (Gen 3:21) in every shot; God not depicted.",
+  "RISK: AI groups (ca2 4 people, ca7 8, ca9 9): counted in every prompt; ca9 is the riskiest, retake the picture first. Comment risk: some viewers will argue the 'other people' theory; the description notes it and keeps to the text."
+ ],
+ "publish": {
+  "youtube_title": "Cain Was Afraid Someone Would Kill Him. Who Else Was There? #shorts",
+  "alt_titles": [
+   "Who Did Cain Marry? Genesis Answers in One Verse #shorts",
+   "If Adam and Eve Were the First People, Who Was Cain Afraid Of? #shorts"
+  ],
+  "youtube_description": "After Cain killed Abel, he told the LORD, \"Whoever finds me will kill me\" (Genesis 4:14). Three verses later, \"Cain knew his wife\" (4:17). Where did she come from?\n\nGenesis 3:20 says Eve \"would be the mother of all the living.\" Genesis 5:4 says Adam \"became the father of other sons and daughters\" (after Seth). Genesis never names those daughters or Cain's wife, and it gives no dates for when each child was born or when Cain married. Most readers conclude she was a sister or a niece; the law forbidding that (Leviticus 18:9) was given through Moses much later. That is a conclusion from the text, not something Genesis states. (Later writings outside the Bible, such as the Book of Jubilees, give her a name; Scripture does not.)\n\nRead the context: Genesis 4:1-26; 5:1-5.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Genesis #Cain #VerseInContext #Christian",
+  "tiktok_caption": "Cain was afraid someone would kill him. Who else was there? (Genesis 4:14-17; 5:4) #Bible #Genesis #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "measured_narration": {
+  "note": "Rendered 2026-12-18 at $0 for timing only (local Kokoro bm_george, house settings), to episodes/verse/build/slate_v024_narration.wav (git-ignored). Re-render as v024_narration at build; shot 'covers' times above are plan estimates and get cut on build/v024_words.json.",
+  "words": 131,
+  "speech_plus_tail_s": 50.374,
+  "est_total_with_endcard_s": 52.9,
+  "hook_sentence_ends_s": 2.781,
+  "beats": {
+   "c1": [
+    0.25,
+    4.181
+   ],
+   "c2": [
+    4.631,
+    9.626
+   ],
+   "c3": [
+    10.076,
+    14.087
+   ],
+   "c4": [
+    14.537,
+    17.89
+   ],
+   "c5": [
+    18.34,
+    23.271
+   ],
+   "c6": [
+    23.721,
+    28.027
+   ],
+   "c7": [
+    28.477,
+    33.946
+   ],
+   "c8": [
+    34.396,
+    43.86
+   ],
+   "c9": [
+    44.31,
+    49.674
+   ]
+  }
+ },
+ "shot_id_note": "Shot ids use the unique prefix 'ca' because episodes/verse/ai/img and clip already hold files named a-g, j, k, m-o, q, r, t-z + digit (shots.py looks clips up by id)."
+}
