@@ -894,3 +894,17 @@ Narration, music, mix and build cost $0. On approval, the fal.py CAP goes from 5
 **Not uploaded, not scheduled** (no R2, no Buffer). Publish text: `v028.json` → `publish`. The v017 backlink still needs the owner's OK after v028 is live.
 
 **Rebuild ($0):** `python3 tools/narrate.py episodes/verse --script v028.json --out v028_narration --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`, pad +2.1 s of silence (wav and timings `duration`), `python3 tools/align_words.py episodes/verse/build/v028_narration.wav episodes/verse/build/v028_narration_timings.json episodes/verse/build/v028_words.json`, `python3 episodes/verse/ai/words.py 28`, `python3 tools/music.py episodes/verse --timings v028_narration_timings.json --out v028_music.wav`, duck the music (`volume='1-0.9*(clip((t-16.6)/0.8,0,1))*(1-clip((t-23.75)/1.0,0,1))'`), `python3 tools/sfx_mix.py episodes/verse --timings v028_narration_timings.json --narration v028_narration.wav --music v028_music.wav --out v028_mix.wav --events versen2 --max_chimes 2`; `cd episodes/verse/ai && python3 build_track.py 28 && python3 audit_motion.py 28 && ENDCARD_NUM_NUNITO=1 bash finish.sh 28` (YouTube) and `KEEP_OVERLAY=1 ENDCARD_NUM_NUNITO=1 ENDCARD_SPEC=$PWD/../build/v028_tt.json bash finish.sh 28` (TikTok).
+
+# Scheduled 2026-12-19 (owner: "Schedule all three Shorts")
+
+All R2 uploads were sha256-verified. Titles drop "#shorts" and use 3 hashtags, per the metadata audit. AI label is on for all.
+
+| Short | YouTube (CT) | Buffer YT | TikTok (CT) | Buffer TT | R2 keys |
+|---|---|---|---|---|---|
+| v028 Elijah Part 2 | Sun Dec 20 6:30 PM | 6b26d468c7a6e541bde248e1 | Sun Dec 20 7:30 PM | 6b26d475c7a6e541bde24ad6 | verse_v028_v1_3685e12d.mp4, verse_v028_v1_tt_a90ba638.mp4 |
+| v026 Adam 930 vs 80 | Mon Dec 21 12:00 PM | 6b26d47e8853afb10bdee7d4 | Mon Dec 21 1:00 PM | 6b26d49bc7a6e541bde25f77 | verse_v026_v1_12d044f4.mp4, verse_v026_v1_tt_71982191.mp4 |
+| v023 Leper Part 2 | Tue Dec 22 6:30 PM | 6b26d4a6c7a6e541bde26192 | Tue Dec 22 7:30 PM | 6b26d4b0425e7504c452999b | verse_v023_v1_daa0ba65.mp4, verse_v023_v1_tt_1731e18f.mp4 |
+
+Owner steps once each one is live:
+- Set Related video: v028 → Elijah Part 1 (v017), v023 → leper Part 1 (v008).
+- Pin the comment for each from its publish block.
