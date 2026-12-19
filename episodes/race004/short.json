@@ -1,0 +1,169 @@
+{
+ "episode": "race004-short",
+ "working_title": "Which Continent Has the Most Christians? (1900 to 2050)",
+ "race_start": "1900",
+ "opening_note": "Chart and Europe's spotlight on screen from frame 0 (1900); the bars race to 1970 while the opening question is spoken, so Latin America passes Northern America and Africa passes Asia within about 2 s. Rows are only the source's years (1900, 1970, 2000, 2020, 2025 estimate, 2050 projection); movement between rows is animation.",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Which continent has the most Christians? It isn't Europe anymore.",
+   "sync": [
+    [
+     "continent",
+     "1900"
+    ],
+    [
+     "Christians?",
+     "1970"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "By 1970, Latin America is second, and Africa has passed Asia.",
+   "highlight": [
+    [
+     "Latin",
+     "Latin America"
+    ],
+    [
+     "Africa",
+     "Africa"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "In 2000, Europe still leads, with about 560 million. But Latin America and Africa are closing in.",
+   "sync": [
+    [
+     "In",
+     "1970"
+    ],
+    [
+     "Europe",
+     "2000"
+    ]
+   ],
+   "highlight": [
+    [
+     "Latin",
+     "Latin America"
+    ],
+    [
+     "Africa",
+     "Africa"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Then, in just twenty years, everything changes.",
+   "sync": [
+    [
+     "just",
+     "2000"
+    ],
+    [
+     "changes.",
+     "2020"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Latin America passed Europe in 2014. Then, in 2018, Africa passed Latin America.",
+   "highlight": [
+    [
+     "America",
+     "Latin America"
+    ],
+    [
+     "Africa",
+     "Africa"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Today, Africa has about 754 million Christians. Europe has 552 million, and it's shrinking.",
+   "sync": [
+    [
+     "Today,",
+     "2020"
+    ],
+    [
+     "Christians.",
+     "2025"
+    ]
+   ],
+   "highlight": [
+    [
+     "Europe",
+     "Europe"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "By 2050, Africa is projected to have almost 1.3 billion, and Asia to pass Europe.",
+   "sync": [
+    [
+     "By",
+     "2025"
+    ],
+    [
+     "billion,",
+     "2050"
+    ]
+   ],
+   "highlight": [
+    [
+     "Asia",
+     "Asia"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "In 1900, Africa had fewer than 10 million.",
+   "highlight": [
+    [
+     "Africa",
+     "Africa"
+    ]
+   ],
+   "cards": [
+    {
+     "word": "In",
+     "text": "Africa, 1900: 9.6 million Christians. Africa, 2025: about 754 million.",
+     "ref": "WORLD CHRISTIAN DATABASE · ESTIMATES"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "A new race every Sunday and Wednesday. Follow so you don't miss the next one.",
+   "endcard": true,
+   "note": "Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md)."
+  }
+ ]
+}

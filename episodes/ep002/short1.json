@@ -1,0 +1,42 @@
+{
+ "episode": "ep002-short1",
+ "working_title": "You Lose a Month a Year to Worry",
+ "beats": [
+  {
+   "id": "w1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "If you lose two hours a night to worry, that's more than seven hundred hours a year."
+  },
+  {
+   "id": "w2",
+   "scene": "month",
+   "kind": "commentary",
+   "text": "About a whole month, around the clock. Lying awake, running the same list."
+  },
+  {
+   "id": "w3",
+   "scene": "question",
+   "kind": "scripture",
+   "text": "Jesus asked a question that is almost funny. [[MAT 6:27|Which of you by being anxious, can add one moment to his lifespan?]]",
+   "cards": [
+    {
+     "ref": "MAT 6:27",
+     "text": "Which of you by being anxious, can add one moment to his lifespan?"
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "Not one of those hours added a single moment. His point isn't that your problems are small. It's that your Father knows what you need."
+  },
+  {
+   "id": "w5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "What Jesus said next is in our full video."
+  }
+ ]
+}

@@ -1,0 +1,4629 @@
+{
+ "source": "World English Bible (public domain), eng-web_vpl.txt, New Testament (27 books)",
+ "verses_counted": 7958,
+ "chapters": 260,
+ "candidates": 149,
+ "jesus_not_raced": 979,
+ "final": {
+  "Peter": 162,
+  "Paul": 161,
+  "John": 133,
+  "Moses": 80,
+  "Simon": 77,
+  "Abraham": 75,
+  "David": 59,
+  "Pilate": 56,
+  "Mary": 54,
+  "Herod": 44,
+  "James": 42,
+  "Joseph": 35,
+  "Philip": 34,
+  "Judas": 30,
+  "Elijah": 30,
+  "Barnabas": 29,
+  "Jacob": 27,
+  "Saul": 26,
+  "Timothy": 24,
+  "Isaiah": 21,
+  "Isaac": 20,
+  "Lazarus": 15,
+  "Jonah": 14,
+  "Andrew": 13,
+  "Martha": 13,
+  "Festus": 13,
+  "Titus": 13,
+  "Solomon": 12,
+  "Zebedee": 12,
+  "Silas": 12,
+  "Agrippa": 12,
+  "Thomas": 11,
+  "Barabbas": 11,
+  "Ananias": 11,
+  "Apollos": 10,
+  "Caiaphas": 9,
+  "Elizabeth": 9,
+  "Zacharias": 9,
+  "Adam": 9,
+  "Cornelius": 9,
+  "Felix": 9,
+  "Melchizedek": 9,
+  "Noah": 8,
+  "Stephen": 7,
+  "Joses": 6,
+  "Herodias": 6,
+  "Alexander": 6,
+  "Cephas": 6,
+  "Nathanael": 6,
+  "Aquila": 6,
+  "Jesse": 5,
+  "Matthew": 5,
+  "Alphaeus": 5,
+  "Aaron": 5,
+  "Nicodemus": 5,
+  "Jason": 5,
+  "Gaius": 5,
+  "Aristarchus": 5,
+  "Tychicus": 5,
+  "Bartholomew": 4,
+  "Abel": 4,
+  "Annas": 4,
+  "Priscilla": 4,
+  "Sarah": 4,
+  "Silvanus": 4,
+  "Perez": 3,
+  "Hezron": 3,
+  "Amminadab": 3,
+  "Nahshon": 3,
+  "Salmon": 3,
+  "Rahab": 3,
+  "Boaz": 3,
+  "Obed": 3,
+  "Abijah": 3,
+  "Shealtiel": 3,
+  "Zerubbabel": 3,
+  "Eliakim": 3,
+  "Jeremiah": 3,
+  "Enoch": 3,
+  "Zacchaeus": 3,
+  "Justus": 3,
+  "Samuel": 3,
+  "Claudius": 3,
+  "Gallio": 3,
+  "Erastus": 3,
+  "Demetrius": 3,
+  "Trophimus": 3,
+  "Bernice": 3,
+  "Esau": 3,
+  "Stephanas": 3,
+  "Epaphras": 3,
+  "Luke": 3,
+  "Demas": 3,
+  "Cain": 3,
+  "Balaam": 3,
+  "Rehoboam": 2,
+  "Asa": 2,
+  "Jehoshaphat": 2,
+  "Joram": 2,
+  "Uzziah": 2,
+  "Jotham": 2,
+  "Ahaz": 2,
+  "Hezekiah": 2,
+  "Amon": 2,
+  "Josiah": 2,
+  "Jechoniah": 2,
+  "Abiud": 2,
+  "Azor": 2,
+  "Zadok": 2,
+  "Achim": 2,
+  "Eliud": 2,
+  "Eleazar": 2,
+  "Matthan": 2,
+  "Thaddaeus": 2,
+  "Zachariah": 2,
+  "Daniel": 2,
+  "Jairus": 2,
+  "Rufus": 2,
+  "Salome": 2,
+  "Theophilus": 2,
+  "Matthat": 2,
+  "Melchi": 2,
+  "Mattathias": 2,
+  "Cainan": 2,
+  "Joanna": 2,
+  "Matthias": 2,
+  "Barsabbas": 2,
+  "Gamaliel": 2,
+  "Joshua": 2,
+  "Aeneas": 2,
+  "Tabitha": 2,
+  "Dorcas": 2,
+  "Agabus": 2,
+  "Lucius": 2,
+  "Lydia": 2,
+  "Crispus": 2,
+  "Sosthenes": 2,
+  "Lysias": 2,
+  "Tertullus": 2,
+  "Julius": 2,
+  "Publius": 2,
+  "Prisca": 2,
+  "Eve": 2,
+  "Hagar": 2,
+  "Epaphroditus": 2,
+  "Onesimus": 2,
+  "Archippus": 2,
+  "Hymenaeus": 2,
+  "Onesiphorus": 2
+ },
+ "not_counted": {
+  "Jesus": "left out of the race on purpose (979: he would win by far); the video and description say so",
+  "titles and divine names": "God, Lord, Christ, Father, Son, Spirit, Caesar, Pharaoh, Rabbi, Teacher, Messiah, Almighty",
+  "angels and spirits": "Satan (37), Gabriel, Michael, Beelzebul",
+  "tribal names (as race001)": "Judah, Levi, Simeon, Benjamin, Manasseh, Asher, Zebulun, Naphtali, Gad, Reuben, Issachar, Ephraim",
+  "nations, peoples and places": "Israel, Jews, Gentiles, Pharisees, Jerusalem, Galilee, Judea, Egypt, Haran (a place in Acts 7) ..."
+ },
+ "lead_changes_verse_level": [
+  {
+   "ref": "MAT 1:1",
+   "leader": "Abraham",
+   "count": 1
+  },
+  {
+   "ref": "MAT 1:6",
+   "leader": "David",
+   "count": 3
+  },
+  {
+   "ref": "MAT 1:16",
+   "leader": "Jacob",
+   "count": 4
+  },
+  {
+   "ref": "MAT 1:17",
+   "leader": "David",
+   "count": 5
+  },
+  {
+   "ref": "MAT 2:16",
+   "leader": "Herod",
+   "count": 7
+  },
+  {
+   "ref": "MAT 11:4",
+   "leader": "John",
+   "count": 10
+  },
+  {
+   "ref": "ACT 5:15",
+   "leader": "Peter",
+   "count": 115
+  }
+ ],
+ "race_columns": [
+  "Peter",
+  "Paul",
+  "John",
+  "Moses",
+  "Simon",
+  "Abraham",
+  "David",
+  "Pilate",
+  "Mary",
+  "Herod",
+  "James",
+  "Joseph",
+  "Philip",
+  "Elijah",
+  "Jacob",
+  "Isaiah",
+  "Isaac",
+  "Jonah",
+  "Solomon",
+  "Zebedee",
+  "Perez",
+  "Hezron",
+  "Amminadab",
+  "Nahshon",
+  "Salmon"
+ ],
+ "tie_order": [
+  "Abraham",
+  "David",
+  "Isaac",
+  "Jacob",
+  "Perez",
+  "Hezron",
+  "Amminadab",
+  "Nahshon",
+  "Salmon",
+  "Solomon",
+  "Mary",
+  "Joseph",
+  "Herod",
+  "John",
+  "Isaiah",
+  "Peter",
+  "Simon",
+  "James",
+  "Zebedee",
+  "Moses",
+  "Philip",
+  "Elijah",
+  "Jonah",
+  "Pilate",
+  "Paul"
+ ],
+ "verse_rows": 1441,
+ "start_row_end_of_matthew_1": 22,
+ "peter_paul_close": [
+  [
+   "PHM 1:1",
+   160,
+   158
+  ],
+  [
+   "PHM 1:9",
+   160,
+   159
+  ],
+  [
+   "PHM 1:19",
+   160,
+   160
+  ],
+  [
+   "1PE 1:1",
+   161,
+   160
+  ],
+  [
+   "2PE 1:1",
+   162,
+   160
+  ],
+  [
+   "2PE 3:15",
+   162,
+   161
+  ]
+ ],
+ "per_book": {
+  "MAT": {
+   "Peter": 24,
+   "Simon": 9,
+   "John": 26,
+   "James": 6,
+   "Andrew": 2,
+   "Philip": 2,
+   "Thomas": 1,
+   "Matthew": 2,
+   "Bartholomew": 1,
+   "Thaddaeus": 1,
+   "Judas": 6,
+   "Mary": 11,
+   "Joseph": 9,
+   "Zachariah": 1,
+   "Herod": 13,
+   "Herodias": 2,
+   "Pilate": 9,
+   "Caiaphas": 2,
+   "Barabbas": 5,
+   "Zebedee": 6,
+   "Alphaeus": 1,
+   "Joses": 2,
+   "Abel": 1,
+   "Noah": 2,
+   "Abraham": 7,
+   "Isaac": 4,
+   "Jacob": 6,
+   "Moses": 7,
+   "Rahab": 1,
+   "David": 17,
+   "Solomon": 5,
+   "Elijah": 9,
+   "Isaiah": 6,
+   "Jeremiah": 3,
+   "Daniel": 1,
+   "Jonah": 6,
+   "Perez": 2,
+   "Hezron": 2,
+   "Amminadab": 2,
+   "Nahshon": 2,
+   "Salmon": 2,
+   "Boaz": 2,
+   "Obed": 2,
+   "Jesse": 2,
+   "Rehoboam": 2,
+   "Abijah": 2,
+   "Asa": 2,
+   "Jehoshaphat": 2,
+   "Joram": 2,
+   "Uzziah": 2,
+   "Jotham": 2,
+   "Ahaz": 2,
+   "Hezekiah": 2,
+   "Amon": 2,
+   "Josiah": 2,
+   "Jechoniah": 2,
+   "Shealtiel": 2,
+   "Zerubbabel": 2,
+   "Abiud": 2,
+   "Eliakim": 2,
+   "Azor": 2,
+   "Zadok": 2,
+   "Achim": 2,
+   "Eliud": 2,
+   "Eleazar": 2,
+   "Matthan": 2
+  },
+  "MAR": {
+   "Peter": 19,
+   "Simon": 11,
+   "John": 27,
+   "James": 15,
+   "Andrew": 4,
+   "Philip": 2,
+   "Thomas": 1,
+   "Matthew": 1,
+   "Bartholomew": 1,
+   "Thaddaeus": 1,
+   "Judas": 3,
+   "Mary": 8,
+   "Joseph": 2,
+   "Herod": 8,
+   "Herodias": 3,
+   "Pilate": 10,
+   "Barabbas": 3,
+   "Jairus": 1,
+   "Zebedee": 4,
+   "Alphaeus": 2,
+   "Joses": 3,
+   "Salome": 2,
+   "Rufus": 1,
+   "Alexander": 1,
+   "Abraham": 1,
+   "Isaac": 1,
+   "Jacob": 1,
+   "Moses": 8,
+   "David": 7,
+   "Elijah": 9,
+   "Isaiah": 1,
+   "Daniel": 1
+  },
+  "LUK": {
+   "Peter": 19,
+   "Simon": 17,
+   "John": 31,
+   "James": 8,
+   "Andrew": 1,
+   "Philip": 2,
+   "Thomas": 1,
+   "Matthew": 1,
+   "Bartholomew": 1,
+   "Judas": 5,
+   "Mary": 17,
+   "Joseph": 11,
+   "Elizabeth": 9,
+   "Zacharias": 9,
+   "Zachariah": 1,
+   "Herod": 14,
+   "Herodias": 1,
+   "Pilate": 12,
+   "Caiaphas": 1,
+   "Annas": 1,
+   "Barabbas": 1,
+   "Lazarus": 4,
+   "Martha": 4,
+   "Zacchaeus": 3,
+   "Jairus": 1,
+   "Zebedee": 1,
+   "Alphaeus": 1,
+   "Joanna": 2,
+   "Theophilus": 1,
+   "Adam": 1,
+   "Abel": 1,
+   "Enoch": 1,
+   "Noah": 3,
+   "Abraham": 15,
+   "Isaac": 3,
+   "Jacob": 4,
+   "Moses": 10,
+   "Aaron": 1,
+   "David": 13,
+   "Solomon": 3,
+   "Elijah": 8,
+   "Isaiah": 2,
+   "Jonah": 4,
+   "Perez": 1,
+   "Hezron": 1,
+   "Amminadab": 1,
+   "Nahshon": 1,
+   "Salmon": 1,
+   "Boaz": 1,
+   "Obed": 1,
+   "Jesse": 1,
+   "Abijah": 1,
+   "Shealtiel": 1,
+   "Zerubbabel": 1,
+   "Eliakim": 1,
+   "Matthat": 2,
+   "Melchi": 2,
+   "Mattathias": 2,
+   "Cainan": 2
+  },
+  "JOH": {
+   "Peter": 34,
+   "Simon": 26,
+   "Cephas": 1,
+   "John": 19,
+   "Andrew": 5,
+   "Philip": 12,
+   "Thomas": 7,
+   "Nathanael": 6,
+   "Judas": 9,
+   "Mary": 15,
+   "Joseph": 4,
+   "Pilate": 21,
+   "Caiaphas": 5,
+   "Annas": 2,
+   "Barabbas": 2,
+   "Lazarus": 11,
+   "Martha": 9,
+   "Nicodemus": 5,
+   "Zebedee": 1,
+   "Abraham": 11,
+   "Jacob": 3,
+   "Moses": 13,
+   "David": 2,
+   "Solomon": 1,
+   "Elijah": 2,
+   "Isaiah": 4,
+   "Jonah": 4
+  },
+  "ACT": {
+   "Peter": 59,
+   "Simon": 13,
+   "John": 25,
+   "James": 7,
+   "Andrew": 1,
+   "Philip": 16,
+   "Thomas": 1,
+   "Matthew": 1,
+   "Bartholomew": 1,
+   "Judas": 7,
+   "Matthias": 2,
+   "Mary": 2,
+   "Joseph": 6,
+   "Herod": 9,
+   "Pilate": 3,
+   "Caiaphas": 1,
+   "Annas": 1,
+   "Alphaeus": 1,
+   "Joses": 1,
+   "Alexander": 3,
+   "Theophilus": 1,
+   "Paul": 131,
+   "Saul": 26,
+   "Barnabas": 24,
+   "Silas": 12,
+   "Timothy": 6,
+   "Stephen": 7,
+   "Apollos": 2,
+   "Aquila": 3,
+   "Priscilla": 3,
+   "Cornelius": 9,
+   "Ananias": 11,
+   "Agrippa": 12,
+   "Festus": 13,
+   "Felix": 9,
+   "Bernice": 3,
+   "Gamaliel": 2,
+   "Agabus": 2,
+   "Aeneas": 2,
+   "Tabitha": 2,
+   "Dorcas": 2,
+   "Lydia": 2,
+   "Lucius": 1,
+   "Jason": 4,
+   "Crispus": 1,
+   "Sosthenes": 1,
+   "Gallio": 3,
+   "Claudius": 3,
+   "Erastus": 1,
+   "Demetrius": 2,
+   "Gaius": 2,
+   "Aristarchus": 3,
+   "Tychicus": 1,
+   "Trophimus": 2,
+   "Lysias": 2,
+   "Tertullus": 2,
+   "Julius": 2,
+   "Publius": 2,
+   "Barsabbas": 2,
+   "Justus": 2,
+   "Abraham": 8,
+   "Isaac": 4,
+   "Jacob": 8,
+   "Moses": 19,
+   "Aaron": 1,
+   "Joshua": 1,
+   "Samuel": 2,
+   "David": 11,
+   "Solomon": 3,
+   "Isaiah": 3,
+   "Jesse": 1
+  },
+  "ROM": {
+   "Mary": 1,
+   "Rufus": 1,
+   "Paul": 1,
+   "Timothy": 1,
+   "Aquila": 1,
+   "Prisca": 1,
+   "Lucius": 1,
+   "Jason": 1,
+   "Erastus": 1,
+   "Gaius": 1,
+   "Adam": 2,
+   "Abraham": 10,
+   "Sarah": 2,
+   "Isaac": 2,
+   "Esau": 1,
+   "Jacob": 2,
+   "Moses": 4,
+   "David": 3,
+   "Elijah": 1,
+   "Isaiah": 5,
+   "Jesse": 1
+  },
+  "1CO": {
+   "Cephas": 4,
+   "James": 1,
+   "Paul": 8,
+   "Barnabas": 1,
+   "Timothy": 2,
+   "Apollos": 7,
+   "Aquila": 1,
+   "Priscilla": 1,
+   "Crispus": 1,
+   "Sosthenes": 1,
+   "Gaius": 1,
+   "Stephanas": 3,
+   "Adam": 3,
+   "Moses": 2
+  },
+  "2CO": {
+   "Paul": 2,
+   "Silvanus": 1,
+   "Timothy": 2,
+   "Titus": 9,
+   "Eve": 1,
+   "Abraham": 1,
+   "Moses": 3
+  },
+  "GAL": {
+   "Peter": 5,
+   "Cephas": 1,
+   "John": 1,
+   "James": 3,
+   "Paul": 2,
+   "Barnabas": 3,
+   "Titus": 2,
+   "Abraham": 9,
+   "Hagar": 2,
+   "Isaac": 1
+  },
+  "EPH": {
+   "Paul": 2,
+   "Tychicus": 1
+  },
+  "PHI": {
+   "Paul": 1,
+   "Timothy": 2,
+   "Epaphroditus": 2
+  },
+  "COL": {
+   "Paul": 3,
+   "Barnabas": 1,
+   "Timothy": 1,
+   "Aristarchus": 1,
+   "Tychicus": 1,
+   "Justus": 1,
+   "Epaphras": 2,
+   "Onesimus": 1,
+   "Archippus": 1,
+   "Luke": 1,
+   "Demas": 1
+  },
+  "1TH": {
+   "Paul": 2,
+   "Silvanus": 1,
+   "Timothy": 3
+  },
+  "2TH": {
+   "Paul": 2,
+   "Silvanus": 1,
+   "Timothy": 1
+  },
+  "1TI": {
+   "Pilate": 1,
+   "Alexander": 1,
+   "Paul": 1,
+   "Timothy": 3,
+   "Hymenaeus": 1,
+   "Adam": 2,
+   "Eve": 1
+  },
+  "2TI": {
+   "Alexander": 1,
+   "Paul": 1,
+   "Timothy": 1,
+   "Titus": 1,
+   "Aquila": 1,
+   "Prisca": 1,
+   "Erastus": 1,
+   "Tychicus": 1,
+   "Trophimus": 1,
+   "Onesiphorus": 2,
+   "Hymenaeus": 1,
+   "Luke": 1,
+   "Demas": 1,
+   "Moses": 1,
+   "David": 1
+  },
+  "TIT": {
+   "Paul": 1,
+   "Titus": 1,
+   "Apollos": 1,
+   "Tychicus": 1
+  },
+  "PHM": {
+   "Paul": 3,
+   "Timothy": 1,
+   "Aristarchus": 1,
+   "Epaphras": 1,
+   "Onesimus": 1,
+   "Archippus": 1,
+   "Luke": 1,
+   "Demas": 1
+  },
+  "HEB": {
+   "Joseph": 2,
+   "Timothy": 1,
+   "Abel": 2,
+   "Cain": 1,
+   "Enoch": 1,
+   "Noah": 1,
+   "Abraham": 10,
+   "Sarah": 1,
+   "Isaac": 4,
+   "Esau": 2,
+   "Jacob": 3,
+   "Moses": 11,
+   "Aaron": 3,
+   "Joshua": 1,
+   "Rahab": 1,
+   "Melchizedek": 9,
+   "Samuel": 1,
+   "David": 2
+  },
+  "JAM": {
+   "James": 1,
+   "Abraham": 2,
+   "Isaac": 1,
+   "Rahab": 1,
+   "Elijah": 1
+  },
+  "1PE": {
+   "Peter": 1,
+   "Silvanus": 1,
+   "Noah": 1,
+   "Abraham": 1,
+   "Sarah": 1
+  },
+  "2PE": {
+   "Peter": 1,
+   "Simon": 1,
+   "Paul": 1,
+   "Noah": 1,
+   "Balaam": 1
+  },
+  "1JO": {
+   "Cain": 1
+  },
+  "2JO": {},
+  "3JO": {
+   "Demetrius": 1,
+   "Gaius": 1
+  },
+  "JUD": {
+   "James": 1,
+   "Adam": 1,
+   "Cain": 1,
+   "Enoch": 1,
+   "Moses": 1,
+   "Balaam": 1
+  },
+  "REV": {
+   "John": 4,
+   "Joseph": 1,
+   "Moses": 1,
+   "Balaam": 1,
+   "David": 3
+  }
+ },
+ "refs": {
+  "Peter": [
+   [
+    "MAT 4:18",
+    1
+   ],
+   [
+    "MAT 8:14",
+    1
+   ],
+   [
+    "MAT 10:2",
+    1
+   ],
+   [
+    "MAT 14:28",
+    1
+   ],
+   [
+    "MAT 14:29",
+    1
+   ],
+   [
+    "MAT 15:15",
+    1
+   ],
+   [
+    "MAT 16:16",
+    1
+   ],
+   [
+    "MAT 16:18",
+    1
+   ],
+   [
+    "MAT 16:22",
+    1
+   ],
+   [
+    "MAT 16:23",
+    1
+   ],
+   [
+    "MAT 17:1",
+    1
+   ],
+   [
+    "MAT 17:4",
+    1
+   ],
+   [
+    "MAT 17:24",
+    1
+   ],
+   [
+    "MAT 17:26",
+    1
+   ],
+   [
+    "MAT 18:21",
+    1
+   ],
+   [
+    "MAT 19:27",
+    1
+   ],
+   [
+    "MAT 26:33",
+    1
+   ],
+   [
+    "MAT 26:35",
+    1
+   ],
+   [
+    "MAT 26:37",
+    1
+   ],
+   [
+    "MAT 26:40",
+    1
+   ],
+   [
+    "MAT 26:58",
+    1
+   ],
+   [
+    "MAT 26:69",
+    1
+   ],
+   [
+    "MAT 26:73",
+    1
+   ],
+   [
+    "MAT 26:75",
+    1
+   ],
+   [
+    "MAR 3:16",
+    1
+   ],
+   [
+    "MAR 5:37",
+    1
+   ],
+   [
+    "MAR 8:29",
+    1
+   ],
+   [
+    "MAR 8:32",
+    1
+   ],
+   [
+    "MAR 8:33",
+    1
+   ],
+   [
+    "MAR 9:2",
+    1
+   ],
+   [
+    "MAR 9:5",
+    1
+   ],
+   [
+    "MAR 10:28",
+    1
+   ],
+   [
+    "MAR 11:21",
+    1
+   ],
+   [
+    "MAR 13:3",
+    1
+   ],
+   [
+    "MAR 14:29",
+    1
+   ],
+   [
+    "MAR 14:33",
+    1
+   ],
+   [
+    "MAR 14:37",
+    1
+   ],
+   [
+    "MAR 14:54",
+    1
+   ],
+   [
+    "MAR 14:66",
+    1
+   ],
+   [
+    "MAR 14:67",
+    1
+   ],
+   [
+    "MAR 14:70",
+    1
+   ],
+   [
+    "MAR 14:72",
+    1
+   ],
+   [
+    "MAR 16:7",
+    1
+   ],
+   [
+    "LUK 5:8",
+    1
+   ],
+   [
+    "LUK 6:14",
+    1
+   ],
+   [
+    "LUK 8:45",
+    1
+   ],
+   [
+    "LUK 8:51",
+    1
+   ],
+   [
+    "LUK 9:20",
+    1
+   ],
+   [
+    "LUK 9:28",
+    1
+   ],
+   [
+    "LUK 9:32",
+    1
+   ],
+   [
+    "LUK 9:33",
+    1
+   ],
+   [
+    "LUK 12:41",
+    1
+   ],
+   [
+    "LUK 18:28",
+    1
+   ],
+   [
+    "LUK 22:8",
+    1
+   ],
+   [
+    "LUK 22:34",
+    1
+   ],
+   [
+    "LUK 22:54",
+    1
+   ],
+   [
+    "LUK 22:55",
+    1
+   ],
+   [
+    "LUK 22:58",
+    1
+   ],
+   [
+    "LUK 22:60",
+    1
+   ],
+   [
+    "LUK 22:61",
+    2
+   ],
+   [
+    "LUK 24:12",
+    1
+   ],
+   [
+    "JOH 1:40",
+    1
+   ],
+   [
+    "JOH 1:42",
+    1
+   ],
+   [
+    "JOH 1:44",
+    1
+   ],
+   [
+    "JOH 6:8",
+    1
+   ],
+   [
+    "JOH 6:68",
+    1
+   ],
+   [
+    "JOH 13:6",
+    1
+   ],
+   [
+    "JOH 13:8",
+    1
+   ],
+   [
+    "JOH 13:9",
+    1
+   ],
+   [
+    "JOH 13:24",
+    1
+   ],
+   [
+    "JOH 13:36",
+    1
+   ],
+   [
+    "JOH 13:37",
+    1
+   ],
+   [
+    "JOH 18:10",
+    1
+   ],
+   [
+    "JOH 18:11",
+    1
+   ],
+   [
+    "JOH 18:15",
+    1
+   ],
+   [
+    "JOH 18:16",
+    2
+   ],
+   [
+    "JOH 18:17",
+    1
+   ],
+   [
+    "JOH 18:18",
+    1
+   ],
+   [
+    "JOH 18:25",
+    1
+   ],
+   [
+    "JOH 18:26",
+    1
+   ],
+   [
+    "JOH 18:27",
+    1
+   ],
+   [
+    "JOH 20:2",
+    1
+   ],
+   [
+    "JOH 20:3",
+    1
+   ],
+   [
+    "JOH 20:4",
+    1
+   ],
+   [
+    "JOH 20:6",
+    1
+   ],
+   [
+    "JOH 21:2",
+    1
+   ],
+   [
+    "JOH 21:3",
+    1
+   ],
+   [
+    "JOH 21:7",
+    2
+   ],
+   [
+    "JOH 21:11",
+    1
+   ],
+   [
+    "JOH 21:15",
+    1
+   ],
+   [
+    "JOH 21:17",
+    1
+   ],
+   [
+    "JOH 21:20",
+    1
+   ],
+   [
+    "JOH 21:21",
+    1
+   ],
+   [
+    "ACT 1:13",
+    1
+   ],
+   [
+    "ACT 1:15",
+    1
+   ],
+   [
+    "ACT 2:14",
+    1
+   ],
+   [
+    "ACT 2:37",
+    1
+   ],
+   [
+    "ACT 2:38",
+    1
+   ],
+   [
+    "ACT 3:1",
+    1
+   ],
+   [
+    "ACT 3:3",
+    1
+   ],
+   [
+    "ACT 3:4",
+    1
+   ],
+   [
+    "ACT 3:6",
+    1
+   ],
+   [
+    "ACT 3:11",
+    1
+   ],
+   [
+    "ACT 3:12",
+    1
+   ],
+   [
+    "ACT 4:7",
+    1
+   ],
+   [
+    "ACT 4:8",
+    1
+   ],
+   [
+    "ACT 4:13",
+    1
+   ],
+   [
+    "ACT 4:19",
+    1
+   ],
+   [
+    "ACT 5:3",
+    1
+   ],
+   [
+    "ACT 5:8",
+    1
+   ],
+   [
+    "ACT 5:9",
+    1
+   ],
+   [
+    "ACT 5:15",
+    1
+   ],
+   [
+    "ACT 5:29",
+    1
+   ],
+   [
+    "ACT 8:14",
+    1
+   ],
+   [
+    "ACT 8:20",
+    1
+   ],
+   [
+    "ACT 9:32",
+    1
+   ],
+   [
+    "ACT 9:34",
+    1
+   ],
+   [
+    "ACT 9:38",
+    1
+   ],
+   [
+    "ACT 9:39",
+    1
+   ],
+   [
+    "ACT 9:40",
+    2
+   ],
+   [
+    "ACT 10:5",
+    1
+   ],
+   [
+    "ACT 10:9",
+    1
+   ],
+   [
+    "ACT 10:13",
+    1
+   ],
+   [
+    "ACT 10:14",
+    1
+   ],
+   [
+    "ACT 10:17",
+    1
+   ],
+   [
+    "ACT 10:18",
+    1
+   ],
+   [
+    "ACT 10:19",
+    1
+   ],
+   [
+    "ACT 10:21",
+    1
+   ],
+   [
+    "ACT 10:23",
+    1
+   ],
+   [
+    "ACT 10:25",
+    1
+   ],
+   [
+    "ACT 10:26",
+    1
+   ],
+   [
+    "ACT 10:32",
+    1
+   ],
+   [
+    "ACT 10:34",
+    1
+   ],
+   [
+    "ACT 10:44",
+    1
+   ],
+   [
+    "ACT 10:45",
+    1
+   ],
+   [
+    "ACT 10:46",
+    1
+   ],
+   [
+    "ACT 11:2",
+    1
+   ],
+   [
+    "ACT 11:4",
+    1
+   ],
+   [
+    "ACT 11:7",
+    1
+   ],
+   [
+    "ACT 11:13",
+    1
+   ],
+   [
+    "ACT 12:3",
+    1
+   ],
+   [
+    "ACT 12:5",
+    1
+   ],
+   [
+    "ACT 12:6",
+    1
+   ],
+   [
+    "ACT 12:7",
+    1
+   ],
+   [
+    "ACT 12:11",
+    1
+   ],
+   [
+    "ACT 12:13",
+    1
+   ],
+   [
+    "ACT 12:14",
+    2
+   ],
+   [
+    "ACT 12:16",
+    1
+   ],
+   [
+    "ACT 12:18",
+    1
+   ],
+   [
+    "ACT 15:7",
+    1
+   ],
+   [
+    "GAL 1:18",
+    1
+   ],
+   [
+    "GAL 2:7",
+    1
+   ],
+   [
+    "GAL 2:8",
+    1
+   ],
+   [
+    "GAL 2:11",
+    1
+   ],
+   [
+    "GAL 2:14",
+    1
+   ],
+   [
+    "1PE 1:1",
+    1
+   ],
+   [
+    "2PE 1:1",
+    1
+   ]
+  ],
+  "Paul": [
+   [
+    "ACT 13:9",
+    1
+   ],
+   [
+    "ACT 13:13",
+    1
+   ],
+   [
+    "ACT 13:16",
+    1
+   ],
+   [
+    "ACT 13:43",
+    1
+   ],
+   [
+    "ACT 13:45",
+    1
+   ],
+   [
+    "ACT 13:46",
+    1
+   ],
+   [
+    "ACT 13:50",
+    1
+   ],
+   [
+    "ACT 14:9",
+    1
+   ],
+   [
+    "ACT 14:11",
+    1
+   ],
+   [
+    "ACT 14:12",
+    1
+   ],
+   [
+    "ACT 14:14",
+    1
+   ],
+   [
+    "ACT 14:19",
+    1
+   ],
+   [
+    "ACT 15:2",
+    2
+   ],
+   [
+    "ACT 15:12",
+    1
+   ],
+   [
+    "ACT 15:22",
+    1
+   ],
+   [
+    "ACT 15:25",
+    1
+   ],
+   [
+    "ACT 15:35",
+    1
+   ],
+   [
+    "ACT 15:36",
+    1
+   ],
+   [
+    "ACT 15:38",
+    1
+   ],
+   [
+    "ACT 15:40",
+    1
+   ],
+   [
+    "ACT 16:3",
+    1
+   ],
+   [
+    "ACT 16:9",
+    1
+   ],
+   [
+    "ACT 16:14",
+    1
+   ],
+   [
+    "ACT 16:17",
+    1
+   ],
+   [
+    "ACT 16:18",
+    1
+   ],
+   [
+    "ACT 16:19",
+    1
+   ],
+   [
+    "ACT 16:25",
+    1
+   ],
+   [
+    "ACT 16:28",
+    1
+   ],
+   [
+    "ACT 16:29",
+    1
+   ],
+   [
+    "ACT 16:36",
+    1
+   ],
+   [
+    "ACT 16:37",
+    1
+   ],
+   [
+    "ACT 17:2",
+    1
+   ],
+   [
+    "ACT 17:4",
+    1
+   ],
+   [
+    "ACT 17:10",
+    1
+   ],
+   [
+    "ACT 17:13",
+    1
+   ],
+   [
+    "ACT 17:14",
+    1
+   ],
+   [
+    "ACT 17:15",
+    1
+   ],
+   [
+    "ACT 17:16",
+    1
+   ],
+   [
+    "ACT 17:22",
+    1
+   ],
+   [
+    "ACT 17:33",
+    1
+   ],
+   [
+    "ACT 18:1",
+    1
+   ],
+   [
+    "ACT 18:5",
+    1
+   ],
+   [
+    "ACT 18:9",
+    1
+   ],
+   [
+    "ACT 18:12",
+    1
+   ],
+   [
+    "ACT 18:14",
+    1
+   ],
+   [
+    "ACT 18:18",
+    1
+   ],
+   [
+    "ACT 19:1",
+    1
+   ],
+   [
+    "ACT 19:4",
+    1
+   ],
+   [
+    "ACT 19:6",
+    1
+   ],
+   [
+    "ACT 19:11",
+    1
+   ],
+   [
+    "ACT 19:13",
+    1
+   ],
+   [
+    "ACT 19:15",
+    1
+   ],
+   [
+    "ACT 19:21",
+    1
+   ],
+   [
+    "ACT 19:26",
+    1
+   ],
+   [
+    "ACT 19:29",
+    1
+   ],
+   [
+    "ACT 19:30",
+    1
+   ],
+   [
+    "ACT 20:1",
+    1
+   ],
+   [
+    "ACT 20:7",
+    1
+   ],
+   [
+    "ACT 20:9",
+    1
+   ],
+   [
+    "ACT 20:10",
+    1
+   ],
+   [
+    "ACT 20:13",
+    1
+   ],
+   [
+    "ACT 20:16",
+    1
+   ],
+   [
+    "ACT 20:37",
+    1
+   ],
+   [
+    "ACT 21:4",
+    1
+   ],
+   [
+    "ACT 21:8",
+    1
+   ],
+   [
+    "ACT 21:11",
+    1
+   ],
+   [
+    "ACT 21:13",
+    1
+   ],
+   [
+    "ACT 21:18",
+    1
+   ],
+   [
+    "ACT 21:26",
+    1
+   ],
+   [
+    "ACT 21:29",
+    1
+   ],
+   [
+    "ACT 21:30",
+    1
+   ],
+   [
+    "ACT 21:32",
+    1
+   ],
+   [
+    "ACT 21:37",
+    1
+   ],
+   [
+    "ACT 21:39",
+    1
+   ],
+   [
+    "ACT 21:40",
+    1
+   ],
+   [
+    "ACT 22:25",
+    1
+   ],
+   [
+    "ACT 22:28",
+    1
+   ],
+   [
+    "ACT 22:30",
+    1
+   ],
+   [
+    "ACT 23:1",
+    1
+   ],
+   [
+    "ACT 23:3",
+    1
+   ],
+   [
+    "ACT 23:5",
+    1
+   ],
+   [
+    "ACT 23:6",
+    1
+   ],
+   [
+    "ACT 23:10",
+    1
+   ],
+   [
+    "ACT 23:11",
+    1
+   ],
+   [
+    "ACT 23:12",
+    1
+   ],
+   [
+    "ACT 23:14",
+    1
+   ],
+   [
+    "ACT 23:16",
+    2
+   ],
+   [
+    "ACT 23:17",
+    1
+   ],
+   [
+    "ACT 23:18",
+    1
+   ],
+   [
+    "ACT 23:20",
+    1
+   ],
+   [
+    "ACT 23:24",
+    1
+   ],
+   [
+    "ACT 23:31",
+    1
+   ],
+   [
+    "ACT 23:33",
+    1
+   ],
+   [
+    "ACT 24:1",
+    1
+   ],
+   [
+    "ACT 24:10",
+    1
+   ],
+   [
+    "ACT 24:23",
+    1
+   ],
+   [
+    "ACT 24:24",
+    1
+   ],
+   [
+    "ACT 24:26",
+    1
+   ],
+   [
+    "ACT 24:27",
+    1
+   ],
+   [
+    "ACT 25:2",
+    1
+   ],
+   [
+    "ACT 25:4",
+    1
+   ],
+   [
+    "ACT 25:6",
+    1
+   ],
+   [
+    "ACT 25:9",
+    1
+   ],
+   [
+    "ACT 25:10",
+    1
+   ],
+   [
+    "ACT 25:14",
+    1
+   ],
+   [
+    "ACT 25:19",
+    1
+   ],
+   [
+    "ACT 25:21",
+    1
+   ],
+   [
+    "ACT 25:23",
+    1
+   ],
+   [
+    "ACT 26:1",
+    2
+   ],
+   [
+    "ACT 26:24",
+    1
+   ],
+   [
+    "ACT 26:28",
+    1
+   ],
+   [
+    "ACT 26:29",
+    1
+   ],
+   [
+    "ACT 27:1",
+    1
+   ],
+   [
+    "ACT 27:3",
+    1
+   ],
+   [
+    "ACT 27:9",
+    1
+   ],
+   [
+    "ACT 27:11",
+    1
+   ],
+   [
+    "ACT 27:21",
+    1
+   ],
+   [
+    "ACT 27:24",
+    1
+   ],
+   [
+    "ACT 27:31",
+    1
+   ],
+   [
+    "ACT 27:33",
+    1
+   ],
+   [
+    "ACT 27:43",
+    1
+   ],
+   [
+    "ACT 28:3",
+    1
+   ],
+   [
+    "ACT 28:8",
+    1
+   ],
+   [
+    "ACT 28:15",
+    1
+   ],
+   [
+    "ACT 28:16",
+    1
+   ],
+   [
+    "ACT 28:17",
+    1
+   ],
+   [
+    "ACT 28:25",
+    1
+   ],
+   [
+    "ACT 28:30",
+    1
+   ],
+   [
+    "ROM 1:1",
+    1
+   ],
+   [
+    "1CO 1:1",
+    1
+   ],
+   [
+    "1CO 1:12",
+    1
+   ],
+   [
+    "1CO 1:13",
+    2
+   ],
+   [
+    "1CO 3:4",
+    1
+   ],
+   [
+    "1CO 3:5",
+    1
+   ],
+   [
+    "1CO 3:22",
+    1
+   ],
+   [
+    "1CO 16:21",
+    1
+   ],
+   [
+    "2CO 1:1",
+    1
+   ],
+   [
+    "2CO 10:1",
+    1
+   ],
+   [
+    "GAL 1:1",
+    1
+   ],
+   [
+    "GAL 5:2",
+    1
+   ],
+   [
+    "EPH 1:1",
+    1
+   ],
+   [
+    "EPH 3:1",
+    1
+   ],
+   [
+    "PHI 1:1",
+    1
+   ],
+   [
+    "COL 1:1",
+    1
+   ],
+   [
+    "COL 1:23",
+    1
+   ],
+   [
+    "COL 4:18",
+    1
+   ],
+   [
+    "1TH 1:1",
+    1
+   ],
+   [
+    "1TH 2:18",
+    1
+   ],
+   [
+    "2TH 1:1",
+    1
+   ],
+   [
+    "2TH 3:17",
+    1
+   ],
+   [
+    "1TI 1:1",
+    1
+   ],
+   [
+    "2TI 1:1",
+    1
+   ],
+   [
+    "TIT 1:1",
+    1
+   ],
+   [
+    "PHM 1:1",
+    1
+   ],
+   [
+    "PHM 1:9",
+    1
+   ],
+   [
+    "PHM 1:19",
+    1
+   ],
+   [
+    "2PE 3:15",
+    1
+   ]
+  ],
+  "John": [
+   [
+    "MAT 3:1",
+    1
+   ],
+   [
+    "MAT 3:4",
+    1
+   ],
+   [
+    "MAT 3:13",
+    1
+   ],
+   [
+    "MAT 3:14",
+    1
+   ],
+   [
+    "MAT 4:12",
+    1
+   ],
+   [
+    "MAT 4:21",
+    1
+   ],
+   [
+    "MAT 9:14",
+    1
+   ],
+   [
+    "MAT 10:2",
+    1
+   ],
+   [
+    "MAT 11:2",
+    1
+   ],
+   [
+    "MAT 11:4",
+    1
+   ],
+   [
+    "MAT 11:7",
+    1
+   ],
+   [
+    "MAT 11:11",
+    1
+   ],
+   [
+    "MAT 11:12",
+    1
+   ],
+   [
+    "MAT 11:13",
+    1
+   ],
+   [
+    "MAT 11:18",
+    1
+   ],
+   [
+    "MAT 14:2",
+    1
+   ],
+   [
+    "MAT 14:3",
+    1
+   ],
+   [
+    "MAT 14:4",
+    1
+   ],
+   [
+    "MAT 14:8",
+    1
+   ],
+   [
+    "MAT 14:10",
+    1
+   ],
+   [
+    "MAT 16:14",
+    1
+   ],
+   [
+    "MAT 17:1",
+    1
+   ],
+   [
+    "MAT 17:13",
+    1
+   ],
+   [
+    "MAT 21:25",
+    1
+   ],
+   [
+    "MAT 21:26",
+    1
+   ],
+   [
+    "MAT 21:32",
+    1
+   ],
+   [
+    "MAR 1:4",
+    1
+   ],
+   [
+    "MAR 1:6",
+    1
+   ],
+   [
+    "MAR 1:9",
+    1
+   ],
+   [
+    "MAR 1:14",
+    1
+   ],
+   [
+    "MAR 1:19",
+    1
+   ],
+   [
+    "MAR 1:29",
+    1
+   ],
+   [
+    "MAR 2:18",
+    2
+   ],
+   [
+    "MAR 3:17",
+    1
+   ],
+   [
+    "MAR 5:37",
+    1
+   ],
+   [
+    "MAR 6:14",
+    1
+   ],
+   [
+    "MAR 6:16",
+    1
+   ],
+   [
+    "MAR 6:17",
+    1
+   ],
+   [
+    "MAR 6:18",
+    1
+   ],
+   [
+    "MAR 6:20",
+    1
+   ],
+   [
+    "MAR 6:24",
+    1
+   ],
+   [
+    "MAR 6:25",
+    1
+   ],
+   [
+    "MAR 6:27",
+    1
+   ],
+   [
+    "MAR 8:28",
+    1
+   ],
+   [
+    "MAR 9:2",
+    1
+   ],
+   [
+    "MAR 9:38",
+    1
+   ],
+   [
+    "MAR 10:35",
+    1
+   ],
+   [
+    "MAR 10:41",
+    1
+   ],
+   [
+    "MAR 11:30",
+    1
+   ],
+   [
+    "MAR 11:32",
+    1
+   ],
+   [
+    "MAR 13:3",
+    1
+   ],
+   [
+    "MAR 14:33",
+    1
+   ],
+   [
+    "LUK 1:13",
+    1
+   ],
+   [
+    "LUK 1:60",
+    1
+   ],
+   [
+    "LUK 1:63",
+    1
+   ],
+   [
+    "LUK 3:2",
+    1
+   ],
+   [
+    "LUK 3:15",
+    1
+   ],
+   [
+    "LUK 3:16",
+    1
+   ],
+   [
+    "LUK 3:20",
+    1
+   ],
+   [
+    "LUK 5:10",
+    1
+   ],
+   [
+    "LUK 5:33",
+    1
+   ],
+   [
+    "LUK 6:14",
+    1
+   ],
+   [
+    "LUK 7:18",
+    1
+   ],
+   [
+    "LUK 7:19",
+    1
+   ],
+   [
+    "LUK 7:20",
+    1
+   ],
+   [
+    "LUK 7:22",
+    1
+   ],
+   [
+    "LUK 7:24",
+    2
+   ],
+   [
+    "LUK 7:28",
+    1
+   ],
+   [
+    "LUK 7:29",
+    1
+   ],
+   [
+    "LUK 7:33",
+    1
+   ],
+   [
+    "LUK 8:51",
+    1
+   ],
+   [
+    "LUK 9:7",
+    1
+   ],
+   [
+    "LUK 9:9",
+    1
+   ],
+   [
+    "LUK 9:19",
+    1
+   ],
+   [
+    "LUK 9:28",
+    1
+   ],
+   [
+    "LUK 9:49",
+    1
+   ],
+   [
+    "LUK 9:54",
+    1
+   ],
+   [
+    "LUK 11:1",
+    1
+   ],
+   [
+    "LUK 16:16",
+    1
+   ],
+   [
+    "LUK 20:4",
+    1
+   ],
+   [
+    "LUK 20:6",
+    1
+   ],
+   [
+    "LUK 22:8",
+    1
+   ],
+   [
+    "JOH 1:6",
+    1
+   ],
+   [
+    "JOH 1:15",
+    1
+   ],
+   [
+    "JOH 1:19",
+    1
+   ],
+   [
+    "JOH 1:26",
+    1
+   ],
+   [
+    "JOH 1:28",
+    1
+   ],
+   [
+    "JOH 1:32",
+    1
+   ],
+   [
+    "JOH 1:35",
+    1
+   ],
+   [
+    "JOH 1:40",
+    1
+   ],
+   [
+    "JOH 3:23",
+    1
+   ],
+   [
+    "JOH 3:24",
+    1
+   ],
+   [
+    "JOH 3:25",
+    1
+   ],
+   [
+    "JOH 3:26",
+    1
+   ],
+   [
+    "JOH 3:27",
+    1
+   ],
+   [
+    "JOH 4:1",
+    1
+   ],
+   [
+    "JOH 5:33",
+    1
+   ],
+   [
+    "JOH 5:36",
+    1
+   ],
+   [
+    "JOH 10:40",
+    1
+   ],
+   [
+    "JOH 10:41",
+    2
+   ],
+   [
+    "ACT 1:5",
+    1
+   ],
+   [
+    "ACT 1:13",
+    1
+   ],
+   [
+    "ACT 1:22",
+    1
+   ],
+   [
+    "ACT 3:1",
+    1
+   ],
+   [
+    "ACT 3:3",
+    1
+   ],
+   [
+    "ACT 3:4",
+    1
+   ],
+   [
+    "ACT 3:11",
+    1
+   ],
+   [
+    "ACT 4:6",
+    1
+   ],
+   [
+    "ACT 4:7",
+    1
+   ],
+   [
+    "ACT 4:13",
+    1
+   ],
+   [
+    "ACT 4:19",
+    1
+   ],
+   [
+    "ACT 8:14",
+    1
+   ],
+   [
+    "ACT 10:37",
+    1
+   ],
+   [
+    "ACT 11:16",
+    1
+   ],
+   [
+    "ACT 12:2",
+    1
+   ],
+   [
+    "ACT 12:12",
+    1
+   ],
+   [
+    "ACT 12:25",
+    1
+   ],
+   [
+    "ACT 13:5",
+    1
+   ],
+   [
+    "ACT 13:13",
+    1
+   ],
+   [
+    "ACT 13:24",
+    1
+   ],
+   [
+    "ACT 13:25",
+    1
+   ],
+   [
+    "ACT 15:37",
+    1
+   ],
+   [
+    "ACT 18:25",
+    1
+   ],
+   [
+    "ACT 19:3",
+    1
+   ],
+   [
+    "ACT 19:4",
+    1
+   ],
+   [
+    "GAL 2:9",
+    1
+   ],
+   [
+    "REV 1:1",
+    1
+   ],
+   [
+    "REV 1:4",
+    1
+   ],
+   [
+    "REV 1:9",
+    1
+   ],
+   [
+    "REV 22:8",
+    1
+   ]
+  ],
+  "Moses": [
+   [
+    "MAT 8:4",
+    1
+   ],
+   [
+    "MAT 17:3",
+    1
+   ],
+   [
+    "MAT 17:4",
+    1
+   ],
+   [
+    "MAT 19:7",
+    1
+   ],
+   [
+    "MAT 19:8",
+    1
+   ],
+   [
+    "MAT 22:24",
+    1
+   ],
+   [
+    "MAT 23:2",
+    1
+   ],
+   [
+    "MAR 1:44",
+    1
+   ],
+   [
+    "MAR 7:10",
+    1
+   ],
+   [
+    "MAR 9:4",
+    1
+   ],
+   [
+    "MAR 9:5",
+    1
+   ],
+   [
+    "MAR 10:3",
+    1
+   ],
+   [
+    "MAR 10:4",
+    1
+   ],
+   [
+    "MAR 12:19",
+    1
+   ],
+   [
+    "MAR 12:26",
+    1
+   ],
+   [
+    "LUK 2:22",
+    1
+   ],
+   [
+    "LUK 5:14",
+    1
+   ],
+   [
+    "LUK 9:30",
+    1
+   ],
+   [
+    "LUK 9:33",
+    1
+   ],
+   [
+    "LUK 16:29",
+    1
+   ],
+   [
+    "LUK 16:31",
+    1
+   ],
+   [
+    "LUK 20:28",
+    1
+   ],
+   [
+    "LUK 20:37",
+    1
+   ],
+   [
+    "LUK 24:27",
+    1
+   ],
+   [
+    "LUK 24:44",
+    1
+   ],
+   [
+    "JOH 1:17",
+    1
+   ],
+   [
+    "JOH 1:45",
+    1
+   ],
+   [
+    "JOH 3:14",
+    1
+   ],
+   [
+    "JOH 5:45",
+    1
+   ],
+   [
+    "JOH 5:46",
+    1
+   ],
+   [
+    "JOH 6:32",
+    1
+   ],
+   [
+    "JOH 7:19",
+    1
+   ],
+   [
+    "JOH 7:22",
+    2
+   ],
+   [
+    "JOH 7:23",
+    1
+   ],
+   [
+    "JOH 8:5",
+    1
+   ],
+   [
+    "JOH 9:28",
+    1
+   ],
+   [
+    "JOH 9:29",
+    1
+   ],
+   [
+    "ACT 3:22",
+    1
+   ],
+   [
+    "ACT 6:11",
+    1
+   ],
+   [
+    "ACT 6:14",
+    1
+   ],
+   [
+    "ACT 7:20",
+    1
+   ],
+   [
+    "ACT 7:22",
+    1
+   ],
+   [
+    "ACT 7:29",
+    1
+   ],
+   [
+    "ACT 7:31",
+    1
+   ],
+   [
+    "ACT 7:32",
+    1
+   ],
+   [
+    "ACT 7:35",
+    1
+   ],
+   [
+    "ACT 7:37",
+    1
+   ],
+   [
+    "ACT 7:40",
+    1
+   ],
+   [
+    "ACT 7:44",
+    1
+   ],
+   [
+    "ACT 13:39",
+    1
+   ],
+   [
+    "ACT 15:1",
+    1
+   ],
+   [
+    "ACT 15:5",
+    1
+   ],
+   [
+    "ACT 15:21",
+    1
+   ],
+   [
+    "ACT 21:21",
+    1
+   ],
+   [
+    "ACT 26:22",
+    1
+   ],
+   [
+    "ACT 28:23",
+    1
+   ],
+   [
+    "ROM 5:14",
+    1
+   ],
+   [
+    "ROM 9:15",
+    1
+   ],
+   [
+    "ROM 10:5",
+    1
+   ],
+   [
+    "ROM 10:19",
+    1
+   ],
+   [
+    "1CO 9:9",
+    1
+   ],
+   [
+    "1CO 10:2",
+    1
+   ],
+   [
+    "2CO 3:7",
+    1
+   ],
+   [
+    "2CO 3:13",
+    1
+   ],
+   [
+    "2CO 3:15",
+    1
+   ],
+   [
+    "2TI 3:8",
+    1
+   ],
+   [
+    "HEB 3:2",
+    1
+   ],
+   [
+    "HEB 3:3",
+    1
+   ],
+   [
+    "HEB 3:5",
+    1
+   ],
+   [
+    "HEB 3:16",
+    1
+   ],
+   [
+    "HEB 7:14",
+    1
+   ],
+   [
+    "HEB 8:5",
+    1
+   ],
+   [
+    "HEB 9:19",
+    1
+   ],
+   [
+    "HEB 10:28",
+    1
+   ],
+   [
+    "HEB 11:23",
+    1
+   ],
+   [
+    "HEB 11:24",
+    1
+   ],
+   [
+    "HEB 12:21",
+    1
+   ],
+   [
+    "JUD 1:9",
+    1
+   ],
+   [
+    "REV 15:3",
+    1
+   ]
+  ],
+  "Simon": [
+   [
+    "MAT 4:18",
+    1
+   ],
+   [
+    "MAT 10:2",
+    1
+   ],
+   [
+    "MAT 10:4",
+    1
+   ],
+   [
+    "MAT 13:55",
+    1
+   ],
+   [
+    "MAT 16:16",
+    1
+   ],
+   [
+    "MAT 16:17",
+    1
+   ],
+   [
+    "MAT 17:25",
+    1
+   ],
+   [
+    "MAT 26:6",
+    1
+   ],
+   [
+    "MAT 27:32",
+    1
+   ],
+   [
+    "MAR 1:16",
+    2
+   ],
+   [
+    "MAR 1:29",
+    1
+   ],
+   [
+    "MAR 1:30",
+    1
+   ],
+   [
+    "MAR 1:36",
+    1
+   ],
+   [
+    "MAR 3:16",
+    1
+   ],
+   [
+    "MAR 3:18",
+    1
+   ],
+   [
+    "MAR 6:3",
+    1
+   ],
+   [
+    "MAR 14:3",
+    1
+   ],
+   [
+    "MAR 14:37",
+    1
+   ],
+   [
+    "MAR 15:21",
+    1
+   ],
+   [
+    "LUK 4:38",
+    2
+   ],
+   [
+    "LUK 5:3",
+    1
+   ],
+   [
+    "LUK 5:4",
+    1
+   ],
+   [
+    "LUK 5:5",
+    1
+   ],
+   [
+    "LUK 5:8",
+    1
+   ],
+   [
+    "LUK 5:10",
+    2
+   ],
+   [
+    "LUK 6:14",
+    1
+   ],
+   [
+    "LUK 6:15",
+    1
+   ],
+   [
+    "LUK 7:40",
+    1
+   ],
+   [
+    "LUK 7:43",
+    1
+   ],
+   [
+    "LUK 7:44",
+    1
+   ],
+   [
+    "LUK 22:31",
+    2
+   ],
+   [
+    "LUK 23:26",
+    1
+   ],
+   [
+    "LUK 24:34",
+    1
+   ],
+   [
+    "JOH 1:40",
+    1
+   ],
+   [
+    "JOH 1:41",
+    1
+   ],
+   [
+    "JOH 1:42",
+    1
+   ],
+   [
+    "JOH 6:8",
+    1
+   ],
+   [
+    "JOH 6:68",
+    1
+   ],
+   [
+    "JOH 6:71",
+    1
+   ],
+   [
+    "JOH 12:4",
+    1
+   ],
+   [
+    "JOH 13:2",
+    1
+   ],
+   [
+    "JOH 13:6",
+    1
+   ],
+   [
+    "JOH 13:9",
+    1
+   ],
+   [
+    "JOH 13:24",
+    1
+   ],
+   [
+    "JOH 13:26",
+    1
+   ],
+   [
+    "JOH 13:36",
+    1
+   ],
+   [
+    "JOH 18:10",
+    1
+   ],
+   [
+    "JOH 18:15",
+    1
+   ],
+   [
+    "JOH 18:25",
+    1
+   ],
+   [
+    "JOH 20:2",
+    1
+   ],
+   [
+    "JOH 20:6",
+    1
+   ],
+   [
+    "JOH 21:2",
+    1
+   ],
+   [
+    "JOH 21:3",
+    1
+   ],
+   [
+    "JOH 21:7",
+    1
+   ],
+   [
+    "JOH 21:11",
+    1
+   ],
+   [
+    "JOH 21:15",
+    2
+   ],
+   [
+    "JOH 21:16",
+    1
+   ],
+   [
+    "JOH 21:17",
+    1
+   ],
+   [
+    "ACT 1:13",
+    1
+   ],
+   [
+    "ACT 8:9",
+    1
+   ],
+   [
+    "ACT 8:13",
+    1
+   ],
+   [
+    "ACT 8:18",
+    1
+   ],
+   [
+    "ACT 8:24",
+    1
+   ],
+   [
+    "ACT 9:43",
+    1
+   ],
+   [
+    "ACT 10:5",
+    1
+   ],
+   [
+    "ACT 10:6",
+    1
+   ],
+   [
+    "ACT 10:17",
+    1
+   ],
+   [
+    "ACT 10:18",
+    1
+   ],
+   [
+    "ACT 10:32",
+    2
+   ],
+   [
+    "ACT 11:13",
+    1
+   ],
+   [
+    "2PE 1:1",
+    1
+   ]
+  ],
+  "Abraham": [
+   [
+    "MAT 1:1",
+    1
+   ],
+   [
+    "MAT 1:2",
+    1
+   ],
+   [
+    "MAT 1:17",
+    1
+   ],
+   [
+    "MAT 3:9",
+    2
+   ],
+   [
+    "MAT 8:11",
+    1
+   ],
+   [
+    "MAT 22:32",
+    1
+   ],
+   [
+    "MAR 12:26",
+    1
+   ],
+   [
+    "LUK 1:55",
+    1
+   ],
+   [
+    "LUK 1:73",
+    1
+   ],
+   [
+    "LUK 3:8",
+    2
+   ],
+   [
+    "LUK 3:34",
+    1
+   ],
+   [
+    "LUK 13:16",
+    1
+   ],
+   [
+    "LUK 13:28",
+    1
+   ],
+   [
+    "LUK 16:22",
+    1
+   ],
+   [
+    "LUK 16:23",
+    1
+   ],
+   [
+    "LUK 16:24",
+    1
+   ],
+   [
+    "LUK 16:25",
+    1
+   ],
+   [
+    "LUK 16:29",
+    1
+   ],
+   [
+    "LUK 16:30",
+    1
+   ],
+   [
+    "LUK 19:9",
+    1
+   ],
+   [
+    "LUK 20:37",
+    1
+   ],
+   [
+    "JOH 8:33",
+    1
+   ],
+   [
+    "JOH 8:37",
+    1
+   ],
+   [
+    "JOH 8:39",
+    3
+   ],
+   [
+    "JOH 8:40",
+    1
+   ],
+   [
+    "JOH 8:52",
+    1
+   ],
+   [
+    "JOH 8:53",
+    1
+   ],
+   [
+    "JOH 8:56",
+    1
+   ],
+   [
+    "JOH 8:57",
+    1
+   ],
+   [
+    "JOH 8:58",
+    1
+   ],
+   [
+    "ACT 3:13",
+    1
+   ],
+   [
+    "ACT 3:25",
+    1
+   ],
+   [
+    "ACT 7:2",
+    1
+   ],
+   [
+    "ACT 7:8",
+    1
+   ],
+   [
+    "ACT 7:16",
+    1
+   ],
+   [
+    "ACT 7:17",
+    1
+   ],
+   [
+    "ACT 7:32",
+    1
+   ],
+   [
+    "ACT 13:26",
+    1
+   ],
+   [
+    "ROM 4:1",
+    1
+   ],
+   [
+    "ROM 4:2",
+    1
+   ],
+   [
+    "ROM 4:3",
+    1
+   ],
+   [
+    "ROM 4:9",
+    1
+   ],
+   [
+    "ROM 4:12",
+    1
+   ],
+   [
+    "ROM 4:13",
+    1
+   ],
+   [
+    "ROM 4:16",
+    1
+   ],
+   [
+    "ROM 4:18",
+    1
+   ],
+   [
+    "ROM 9:7",
+    1
+   ],
+   [
+    "ROM 11:1",
+    1
+   ],
+   [
+    "2CO 11:22",
+    1
+   ],
+   [
+    "GAL 3:6",
+    1
+   ],
+   [
+    "GAL 3:7",
+    1
+   ],
+   [
+    "GAL 3:8",
+    1
+   ],
+   [
+    "GAL 3:9",
+    1
+   ],
+   [
+    "GAL 3:14",
+    1
+   ],
+   [
+    "GAL 3:16",
+    1
+   ],
+   [
+    "GAL 3:18",
+    1
+   ],
+   [
+    "GAL 3:29",
+    1
+   ],
+   [
+    "GAL 4:22",
+    1
+   ],
+   [
+    "HEB 2:16",
+    1
+   ],
+   [
+    "HEB 6:13",
+    1
+   ],
+   [
+    "HEB 7:1",
+    1
+   ],
+   [
+    "HEB 7:2",
+    1
+   ],
+   [
+    "HEB 7:4",
+    1
+   ],
+   [
+    "HEB 7:5",
+    1
+   ],
+   [
+    "HEB 7:6",
+    1
+   ],
+   [
+    "HEB 7:9",
+    1
+   ],
+   [
+    "HEB 11:8",
+    1
+   ],
+   [
+    "HEB 11:17",
+    1
+   ],
+   [
+    "JAM 2:21",
+    1
+   ],
+   [
+    "JAM 2:23",
+    1
+   ],
+   [
+    "1PE 3:6",
+    1
+   ]
+  ],
+  "David": [
+   [
+    "MAT 1:1",
+    1
+   ],
+   [
+    "MAT 1:6",
+    2
+   ],
+   [
+    "MAT 1:17",
+    2
+   ],
+   [
+    "MAT 1:20",
+    1
+   ],
+   [
+    "MAT 9:27",
+    1
+   ],
+   [
+    "MAT 12:3",
+    1
+   ],
+   [
+    "MAT 12:23",
+    1
+   ],
+   [
+    "MAT 15:22",
+    1
+   ],
+   [
+    "MAT 20:30",
+    1
+   ],
+   [
+    "MAT 20:31",
+    1
+   ],
+   [
+    "MAT 21:9",
+    1
+   ],
+   [
+    "MAT 21:15",
+    1
+   ],
+   [
+    "MAT 22:42",
+    1
+   ],
+   [
+    "MAT 22:43",
+    1
+   ],
+   [
+    "MAT 22:45",
+    1
+   ],
+   [
+    "MAR 2:25",
+    1
+   ],
+   [
+    "MAR 10:47",
+    1
+   ],
+   [
+    "MAR 10:48",
+    1
+   ],
+   [
+    "MAR 11:10",
+    1
+   ],
+   [
+    "MAR 12:35",
+    1
+   ],
+   [
+    "MAR 12:36",
+    1
+   ],
+   [
+    "MAR 12:37",
+    1
+   ],
+   [
+    "LUK 1:27",
+    1
+   ],
+   [
+    "LUK 1:32",
+    1
+   ],
+   [
+    "LUK 1:69",
+    1
+   ],
+   [
+    "LUK 2:4",
+    2
+   ],
+   [
+    "LUK 2:11",
+    1
+   ],
+   [
+    "LUK 3:31",
+    1
+   ],
+   [
+    "LUK 6:3",
+    1
+   ],
+   [
+    "LUK 18:38",
+    1
+   ],
+   [
+    "LUK 18:39",
+    1
+   ],
+   [
+    "LUK 20:41",
+    1
+   ],
+   [
+    "LUK 20:42",
+    1
+   ],
+   [
+    "LUK 20:44",
+    1
+   ],
+   [
+    "JOH 7:42",
+    2
+   ],
+   [
+    "ACT 1:16",
+    1
+   ],
+   [
+    "ACT 2:25",
+    1
+   ],
+   [
+    "ACT 2:29",
+    1
+   ],
+   [
+    "ACT 2:34",
+    1
+   ],
+   [
+    "ACT 4:25",
+    1
+   ],
+   [
+    "ACT 7:45",
+    1
+   ],
+   [
+    "ACT 13:22",
+    2
+   ],
+   [
+    "ACT 13:34",
+    1
+   ],
+   [
+    "ACT 13:36",
+    1
+   ],
+   [
+    "ACT 15:16",
+    1
+   ],
+   [
+    "ROM 1:3",
+    1
+   ],
+   [
+    "ROM 4:6",
+    1
+   ],
+   [
+    "ROM 11:9",
+    1
+   ],
+   [
+    "2TI 2:8",
+    1
+   ],
+   [
+    "HEB 4:7",
+    1
+   ],
+   [
+    "HEB 11:32",
+    1
+   ],
+   [
+    "REV 3:7",
+    1
+   ],
+   [
+    "REV 5:5",
+    1
+   ],
+   [
+    "REV 22:16",
+    1
+   ]
+  ],
+  "Pilate": [
+   [
+    "MAT 27:2",
+    1
+   ],
+   [
+    "MAT 27:13",
+    1
+   ],
+   [
+    "MAT 27:17",
+    1
+   ],
+   [
+    "MAT 27:22",
+    1
+   ],
+   [
+    "MAT 27:24",
+    1
+   ],
+   [
+    "MAT 27:58",
+    2
+   ],
+   [
+    "MAT 27:62",
+    1
+   ],
+   [
+    "MAT 27:65",
+    1
+   ],
+   [
+    "MAR 15:1",
+    1
+   ],
+   [
+    "MAR 15:2",
+    1
+   ],
+   [
+    "MAR 15:4",
+    1
+   ],
+   [
+    "MAR 15:5",
+    1
+   ],
+   [
+    "MAR 15:9",
+    1
+   ],
+   [
+    "MAR 15:12",
+    1
+   ],
+   [
+    "MAR 15:14",
+    1
+   ],
+   [
+    "MAR 15:15",
+    1
+   ],
+   [
+    "MAR 15:43",
+    1
+   ],
+   [
+    "MAR 15:44",
+    1
+   ],
+   [
+    "LUK 3:1",
+    1
+   ],
+   [
+    "LUK 13:1",
+    1
+   ],
+   [
+    "LUK 23:1",
+    1
+   ],
+   [
+    "LUK 23:3",
+    1
+   ],
+   [
+    "LUK 23:4",
+    1
+   ],
+   [
+    "LUK 23:6",
+    1
+   ],
+   [
+    "LUK 23:11",
+    1
+   ],
+   [
+    "LUK 23:12",
+    1
+   ],
+   [
+    "LUK 23:13",
+    1
+   ],
+   [
+    "LUK 23:20",
+    1
+   ],
+   [
+    "LUK 23:24",
+    1
+   ],
+   [
+    "LUK 23:52",
+    1
+   ],
+   [
+    "JOH 18:29",
+    1
+   ],
+   [
+    "JOH 18:31",
+    1
+   ],
+   [
+    "JOH 18:33",
+    1
+   ],
+   [
+    "JOH 18:35",
+    1
+   ],
+   [
+    "JOH 18:37",
+    1
+   ],
+   [
+    "JOH 18:38",
+    1
+   ],
+   [
+    "JOH 19:1",
+    1
+   ],
+   [
+    "JOH 19:4",
+    1
+   ],
+   [
+    "JOH 19:5",
+    1
+   ],
+   [
+    "JOH 19:6",
+    1
+   ],
+   [
+    "JOH 19:8",
+    1
+   ],
+   [
+    "JOH 19:10",
+    1
+   ],
+   [
+    "JOH 19:12",
+    1
+   ],
+   [
+    "JOH 19:13",
+    1
+   ],
+   [
+    "JOH 19:15",
+    1
+   ],
+   [
+    "JOH 19:19",
+    1
+   ],
+   [
+    "JOH 19:21",
+    1
+   ],
+   [
+    "JOH 19:22",
+    1
+   ],
+   [
+    "JOH 19:31",
+    1
+   ],
+   [
+    "JOH 19:38",
+    2
+   ],
+   [
+    "ACT 3:13",
+    1
+   ],
+   [
+    "ACT 4:27",
+    1
+   ],
+   [
+    "ACT 13:28",
+    1
+   ],
+   [
+    "1TI 6:13",
+    1
+   ]
+  ],
+  "Mary": [
+   [
+    "MAT 1:16",
+    1
+   ],
+   [
+    "MAT 1:18",
+    1
+   ],
+   [
+    "MAT 1:20",
+    1
+   ],
+   [
+    "MAT 2:11",
+    1
+   ],
+   [
+    "MAT 13:55",
+    1
+   ],
+   [
+    "MAT 27:56",
+    2
+   ],
+   [
+    "MAT 27:61",
+    2
+   ],
+   [
+    "MAT 28:1",
+    2
+   ],
+   [
+    "MAR 6:3",
+    1
+   ],
+   [
+    "MAR 15:40",
+    2
+   ],
+   [
+    "MAR 15:47",
+    2
+   ],
+   [
+    "MAR 16:1",
+    2
+   ],
+   [
+    "MAR 16:9",
+    1
+   ],
+   [
+    "LUK 1:27",
+    1
+   ],
+   [
+    "LUK 1:30",
+    1
+   ],
+   [
+    "LUK 1:34",
+    1
+   ],
+   [
+    "LUK 1:38",
+    1
+   ],
+   [
+    "LUK 1:39",
+    1
+   ],
+   [
+    "LUK 1:41",
+    1
+   ],
+   [
+    "LUK 1:46",
+    1
+   ],
+   [
+    "LUK 1:56",
+    1
+   ],
+   [
+    "LUK 2:5",
+    1
+   ],
+   [
+    "LUK 2:16",
+    1
+   ],
+   [
+    "LUK 2:19",
+    1
+   ],
+   [
+    "LUK 2:34",
+    1
+   ],
+   [
+    "LUK 8:2",
+    1
+   ],
+   [
+    "LUK 10:39",
+    1
+   ],
+   [
+    "LUK 10:42",
+    1
+   ],
+   [
+    "LUK 24:10",
+    2
+   ],
+   [
+    "JOH 11:1",
+    1
+   ],
+   [
+    "JOH 11:2",
+    1
+   ],
+   [
+    "JOH 11:19",
+    1
+   ],
+   [
+    "JOH 11:20",
+    1
+   ],
+   [
+    "JOH 11:28",
+    1
+   ],
+   [
+    "JOH 11:31",
+    1
+   ],
+   [
+    "JOH 11:32",
+    1
+   ],
+   [
+    "JOH 11:45",
+    1
+   ],
+   [
+    "JOH 12:3",
+    1
+   ],
+   [
+    "JOH 19:25",
+    2
+   ],
+   [
+    "JOH 20:1",
+    1
+   ],
+   [
+    "JOH 20:11",
+    1
+   ],
+   [
+    "JOH 20:16",
+    1
+   ],
+   [
+    "JOH 20:18",
+    1
+   ],
+   [
+    "ACT 1:14",
+    1
+   ],
+   [
+    "ACT 12:12",
+    1
+   ],
+   [
+    "ROM 16:6",
+    1
+   ]
+  ],
+  "Herod": [
+   [
+    "MAT 2:1",
+    1
+   ],
+   [
+    "MAT 2:3",
+    1
+   ],
+   [
+    "MAT 2:7",
+    1
+   ],
+   [
+    "MAT 2:12",
+    1
+   ],
+   [
+    "MAT 2:13",
+    1
+   ],
+   [
+    "MAT 2:15",
+    1
+   ],
+   [
+    "MAT 2:16",
+    1
+   ],
+   [
+    "MAT 2:19",
+    1
+   ],
+   [
+    "MAT 2:22",
+    1
+   ],
+   [
+    "MAT 14:1",
+    1
+   ],
+   [
+    "MAT 14:3",
+    1
+   ],
+   [
+    "MAT 14:6",
+    2
+   ],
+   [
+    "MAR 6:14",
+    1
+   ],
+   [
+    "MAR 6:16",
+    1
+   ],
+   [
+    "MAR 6:17",
+    1
+   ],
+   [
+    "MAR 6:18",
+    1
+   ],
+   [
+    "MAR 6:20",
+    1
+   ],
+   [
+    "MAR 6:21",
+    1
+   ],
+   [
+    "MAR 6:22",
+    1
+   ],
+   [
+    "MAR 8:15",
+    1
+   ],
+   [
+    "LUK 1:5",
+    1
+   ],
+   [
+    "LUK 3:1",
+    1
+   ],
+   [
+    "LUK 3:19",
+    2
+   ],
+   [
+    "LUK 8:3",
+    1
+   ],
+   [
+    "LUK 9:7",
+    1
+   ],
+   [
+    "LUK 9:9",
+    1
+   ],
+   [
+    "LUK 13:31",
+    1
+   ],
+   [
+    "LUK 23:7",
+    2
+   ],
+   [
+    "LUK 23:8",
+    1
+   ],
+   [
+    "LUK 23:11",
+    1
+   ],
+   [
+    "LUK 23:12",
+    1
+   ],
+   [
+    "LUK 23:15",
+    1
+   ],
+   [
+    "ACT 4:27",
+    1
+   ],
+   [
+    "ACT 12:1",
+    1
+   ],
+   [
+    "ACT 12:6",
+    1
+   ],
+   [
+    "ACT 12:11",
+    1
+   ],
+   [
+    "ACT 12:19",
+    1
+   ],
+   [
+    "ACT 12:20",
+    1
+   ],
+   [
+    "ACT 12:21",
+    1
+   ],
+   [
+    "ACT 13:1",
+    1
+   ],
+   [
+    "ACT 23:35",
+    1
+   ]
+  ],
+  "James": [
+   [
+    "MAT 4:21",
+    1
+   ],
+   [
+    "MAT 10:2",
+    1
+   ],
+   [
+    "MAT 10:3",
+    1
+   ],
+   [
+    "MAT 13:55",
+    1
+   ],
+   [
+    "MAT 17:1",
+    1
+   ],
+   [
+    "MAT 27:56",
+    1
+   ],
+   [
+    "MAR 1:19",
+    1
+   ],
+   [
+    "MAR 1:29",
+    1
+   ],
+   [
+    "MAR 3:17",
+    2
+   ],
+   [
+    "MAR 3:18",
+    1
+   ],
+   [
+    "MAR 5:37",
+    2
+   ],
+   [
+    "MAR 6:3",
+    1
+   ],
+   [
+    "MAR 9:2",
+    1
+   ],
+   [
+    "MAR 10:35",
+    1
+   ],
+   [
+    "MAR 10:41",
+    1
+   ],
+   [
+    "MAR 13:3",
+    1
+   ],
+   [
+    "MAR 14:33",
+    1
+   ],
+   [
+    "MAR 15:40",
+    1
+   ],
+   [
+    "MAR 16:1",
+    1
+   ],
+   [
+    "LUK 5:10",
+    1
+   ],
+   [
+    "LUK 6:14",
+    1
+   ],
+   [
+    "LUK 6:15",
+    1
+   ],
+   [
+    "LUK 6:16",
+    1
+   ],
+   [
+    "LUK 8:51",
+    1
+   ],
+   [
+    "LUK 9:28",
+    1
+   ],
+   [
+    "LUK 9:54",
+    1
+   ],
+   [
+    "LUK 24:10",
+    1
+   ],
+   [
+    "ACT 1:13",
+    3
+   ],
+   [
+    "ACT 12:2",
+    1
+   ],
+   [
+    "ACT 12:17",
+    1
+   ],
+   [
+    "ACT 15:13",
+    1
+   ],
+   [
+    "ACT 21:18",
+    1
+   ],
+   [
+    "1CO 15:7",
+    1
+   ],
+   [
+    "GAL 1:19",
+    1
+   ],
+   [
+    "GAL 2:9",
+    1
+   ],
+   [
+    "GAL 2:12",
+    1
+   ],
+   [
+    "JAM 1:1",
+    1
+   ],
+   [
+    "JUD 1:1",
+    1
+   ]
+  ],
+  "Joseph": [
+   [
+    "MAT 1:16",
+    1
+   ],
+   [
+    "MAT 1:18",
+    1
+   ],
+   [
+    "MAT 1:19",
+    1
+   ],
+   [
+    "MAT 1:20",
+    1
+   ],
+   [
+    "MAT 1:24",
+    1
+   ],
+   [
+    "MAT 2:13",
+    1
+   ],
+   [
+    "MAT 2:19",
+    1
+   ],
+   [
+    "MAT 27:57",
+    1
+   ],
+   [
+    "MAT 27:59",
+    1
+   ],
+   [
+    "MAR 15:43",
+    1
+   ],
+   [
+    "MAR 15:45",
+    1
+   ],
+   [
+    "LUK 1:27",
+    1
+   ],
+   [
+    "LUK 2:4",
+    1
+   ],
+   [
+    "LUK 2:16",
+    1
+   ],
+   [
+    "LUK 2:33",
+    1
+   ],
+   [
+    "LUK 2:43",
+    1
+   ],
+   [
+    "LUK 3:23",
+    1
+   ],
+   [
+    "LUK 3:24",
+    1
+   ],
+   [
+    "LUK 3:26",
+    1
+   ],
+   [
+    "LUK 3:30",
+    1
+   ],
+   [
+    "LUK 4:22",
+    1
+   ],
+   [
+    "LUK 23:50",
+    1
+   ],
+   [
+    "JOH 1:45",
+    1
+   ],
+   [
+    "JOH 4:5",
+    1
+   ],
+   [
+    "JOH 6:42",
+    1
+   ],
+   [
+    "JOH 19:38",
+    1
+   ],
+   [
+    "ACT 1:23",
+    1
+   ],
+   [
+    "ACT 7:9",
+    1
+   ],
+   [
+    "ACT 7:13",
+    2
+   ],
+   [
+    "ACT 7:14",
+    1
+   ],
+   [
+    "ACT 7:18",
+    1
+   ],
+   [
+    "HEB 11:21",
+    1
+   ],
+   [
+    "HEB 11:22",
+    1
+   ],
+   [
+    "REV 7:8",
+    1
+   ]
+  ],
+  "Saul": [
+   [
+    "ACT 7:58",
+    1
+   ],
+   [
+    "ACT 8:1",
+    1
+   ],
+   [
+    "ACT 8:3",
+    1
+   ],
+   [
+    "ACT 9:1",
+    1
+   ],
+   [
+    "ACT 9:4",
+    2
+   ],
+   [
+    "ACT 9:8",
+    1
+   ],
+   [
+    "ACT 9:11",
+    1
+   ],
+   [
+    "ACT 9:17",
+    1
+   ],
+   [
+    "ACT 9:19",
+    1
+   ],
+   [
+    "ACT 9:22",
+    1
+   ],
+   [
+    "ACT 9:24",
+    1
+   ],
+   [
+    "ACT 9:26",
+    1
+   ],
+   [
+    "ACT 11:25",
+    1
+   ],
+   [
+    "ACT 11:30",
+    1
+   ],
+   [
+    "ACT 12:25",
+    1
+   ],
+   [
+    "ACT 13:1",
+    1
+   ],
+   [
+    "ACT 13:2",
+    1
+   ],
+   [
+    "ACT 13:7",
+    1
+   ],
+   [
+    "ACT 13:9",
+    1
+   ],
+   [
+    "ACT 13:21",
+    1
+   ],
+   [
+    "ACT 22:7",
+    2
+   ],
+   [
+    "ACT 22:13",
+    1
+   ],
+   [
+    "ACT 26:14",
+    2
+   ]
+  ],
+  "Cephas": [
+   [
+    "JOH 1:42",
+    1
+   ],
+   [
+    "1CO 1:12",
+    1
+   ],
+   [
+    "1CO 3:22",
+    1
+   ],
+   [
+    "1CO 9:5",
+    1
+   ],
+   [
+    "1CO 15:5",
+    1
+   ],
+   [
+    "GAL 2:9",
+    1
+   ]
+  ]
+ }
+}

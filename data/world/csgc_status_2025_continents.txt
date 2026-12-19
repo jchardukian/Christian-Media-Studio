@@ -1,0 +1,23 @@
+# Christians by continent, transcribed verbatim (rows 33-40, plus row 10) from:
+#   "Status of Global Christianity, 2025, in the Context of 1900-2050", Center for the Study of Global Christianity
+#   (CSGC), Gordon-Conwell Theological Seminary. Gina A. Zurlo and Todd M. Johnson, eds., World Christian Database
+#   (Leiden/Boston: Brill, accessed January 2025). Derived from Gina A. Zurlo, Todd M. Johnson and Peter F. Crossing,
+#   "World Christianity 2025: Regional Perspectives", International Bulletin of Mission Research 49 (1), January 2025, pp. 62-74.
+# Copy read: https://silkwavemission.com//e-letter/year_2025/e-news/02/Status-of-Global-Christianity-2025.pdf
+#   (one-page PDF, created 2025-01-07; read 2026-12-11 with pdftotext -layout). Publisher page for the series:
+#   https://www.gordonconwell.edu/center-for-global-christianity/research/quick-facts/ (not opened in this task).
+# Columns: 1900, 1970, 2000, 2020, trend % p.a. 2020-2025, 2025, 2050. 2025 is an estimate and 2050 a projection;
+# every figure is an estimate of the World Christian Database.
+# Dated overtakes, quoted from the abstract of that same article (Zurlo, Johnson & Crossing, "World Christianity 2025:
+#   Regional Perspectives", IBMR 49 (1), 2025, pp. 62-74, doi:10.1177/23969393241283291; copy read:
+#   https://silkwavemission.com//e-letter/year_2025/e-news/02/zurlo-et-al-2024-world-christianity-2025-regional-perspectives.pdf):
+#   "Africa became the continent with the most Christians in 2018, passing Latin America (which passed Europe in 2014)."
+10. Christians                         558,346,000  1,216,131,000  1,987,905,000  2,519,505,000   0.98  2,645,317,000  3,312,204,000
+33. Global North                       459,901,000    692,870,000    816,126,000    840,612,000  -0.41    823,714,000    729,541,000
+34. Europe (including Russia; 4 regions)  380,647,000  490,507,000    562,062,000    566,985,000  -0.54    551,934,000    473,649,000
+35. Northern America (1 region)         79,254,000    202,363,000    254,063,000    273,627,000  -0.14    271,779,000    255,892,000
+36. Global South                        98,445,000    523,261,000  1,171,779,000  1,678,893,000   1.65  1,821,603,000  2,582,663,000
+37. Africa (5 regions)                   9,640,000    137,866,000    383,463,000    663,664,000   2.59    754,229,000  1,288,574,000
+38. Asia (5 regions)                    21,966,000     97,390,000    281,094,000    385,052,000   1.60    416,786,000    581,869,000
+39. Latin America (3 regions)           62,002,000    269,960,000    482,856,000    600,589,000   0.64    620,116,000    678,906,000
+40. Oceania (4 regions)                  4,837,000     18,045,000     24,366,000     29,589,000   0.59     30,472,000     33,314,000

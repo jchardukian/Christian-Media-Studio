@@ -1,0 +1,205 @@
+{
+ "episode": "race001-short",
+ "working_title": "Who's Named Most in the Bible?",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Who's named most in the Bible? We counted people's names, from Genesis to Revelation.",
+   "sync": [
+    [
+     "named",
+     "GEN 4:1"
+    ],
+    [
+     "in",
+     "GEN 4:10"
+    ],
+    [
+     "Bible?",
+     "GEN 5:1"
+    ],
+    [
+     "names,",
+     "GEN 6:9"
+    ],
+    [
+     "Revelation.",
+     "GEN 8:1"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Adam, Cain and Noah lead early. Then Abraham. Then Jacob takes over.",
+   "sync": [
+    [
+     "Adam,",
+     "GEN 11:10"
+    ],
+    [
+     "Noah",
+     "GEN 14:1"
+    ],
+    [
+     "Abraham.",
+     "GEN 22:15"
+    ],
+    [
+     "Jacob",
+     "pass:Jacob>Abraham"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "In Exodus, Moses passes Jacob, and he holds first place for a long time.",
+   "sync": [
+    [
+     "Exodus,",
+     "EXO 10:1"
+    ],
+    [
+     "passes",
+     "pass:Moses>Jacob"
+    ],
+    [
+     "time.",
+     "RUT 1:1"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Then Saul and David flood the books of Samuel.",
+   "sync": [
+    [
+     "Saul",
+     "1SA 9:1"
+    ],
+    [
+     "Samuel.",
+     "2SA 12:1"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "In First Chronicles, David finally passes Moses.",
+   "sync": [
+    [
+     "Chronicles,",
+     "1CH 6:1"
+    ],
+    [
+     "passes",
+     "pass:David>Moses"
+    ],
+    [
+     "Moses.",
+     "1CH 20:1"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "Now the Gospels. Jesus surges from zero, past Jacob, past Saul.",
+   "sync": [
+    [
+     "Now",
+     "MAL 4:1"
+    ],
+    [
+     "Jesus",
+     "MAT 1:1"
+    ],
+    [
+     "Jacob,",
+     "pass:Jesus>Jacob"
+    ],
+    [
+     "Saul.",
+     "pass:Jesus>Saul"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "In First Thessalonians, he passes Moses.",
+   "sync": [
+    [
+     "Thessalonians,",
+     "COL 4:1"
+    ],
+    [
+     "passes",
+     "pass:Jesus>Moses"
+    ],
+    [
+     "Moses.",
+     "1TH 3:1"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "But on the last page, David is still first. 1,139 mentions. Jesus, 979.",
+   "sync": [
+    [
+     "page,",
+     "end"
+    ]
+   ],
+   "highlight": [
+    [
+     "David",
+     "David"
+    ],
+    [
+     "Jesus,",
+     "Jesus"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "That's counting names as written. Jesus is also called Christ, Lord, and Son of Man. Count Christ as well, and Jesus leads.",
+   "extend": [
+    "Count",
+    "Jesus"
+   ],
+   "highlight": [
+    [
+     "That's",
+     "Jesus"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Follow for more.",
+   "endcard": true
+  }
+ ],
+ "race_start": "GEN 4:1",
+ "opening_note": "Owner 2026-12-11: movement and rank swaps from the first second, so the race runs Genesis 4-7 under the opening question; Adam, Cain and Noah have all led by the time they are named."
+}

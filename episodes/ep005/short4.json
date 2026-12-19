@@ -1,0 +1,83 @@
+{
+ "episode": "ep005-short4",
+ "working_title": "Even John the Baptist Had a Question for Jesus",
+ "extra": true,
+ "note": "Extra Short re-cut at $0 from existing narration and clips (tools/recut_narration.py). Draft, not approved.",
+ "beats": [
+  {
+   "id": "j1",
+   "scene": "hook",
+   "text": "Even John the Baptist sent Jesus a question.",
+   "kind": "commentary",
+   "src": [
+    "long:b09.0"
+   ]
+  },
+  {
+   "id": "j2",
+   "scene": "prison",
+   "text": "From prison, he sent his disciples to ask, [[MAT 11:3|Are you he who comes, or should we look for another?]]",
+   "kind": "scripture",
+   "src": [
+    "long:b09.1"
+   ],
+   "cards": [
+    {
+     "ref": "MAT 11:3",
+     "text": "Are you he who comes, or should we look for another?"
+    }
+   ]
+  },
+  {
+   "id": "j3",
+   "scene": "honest",
+   "text": "Some readers think John asked mainly for his disciples' sake. Many take it as his own honest question. Either way, Jesus didn't scold him.",
+   "kind": "commentary",
+   "src": [
+    "long:b10.0",
+    "long:b10.1",
+    "long:b10.2"
+   ]
+  },
+  {
+   "id": "j4",
+   "scene": "report",
+   "text": "He told them to report what they had heard and seen: [[MAT 11:5|the blind receive their sight, the lame walk]].",
+   "kind": "scripture",
+   "src": [
+    "long:b10.3"
+   ],
+   "cards": [
+    {
+     "ref": "MAT 11:5",
+     "text": "the blind receive their sight, the lame walk"
+    }
+   ]
+  },
+  {
+   "id": "j5",
+   "scene": "greatest",
+   "text": "And as they left, Jesus told the crowd, [[MAT 11:11|among those who are born of women there has not arisen anyone greater than John the Baptizer]].",
+   "kind": "scripture",
+   "src": [
+    "long:b10.4"
+   ],
+   "cards": [
+    {
+     "ref": "MAT 11:11",
+     "text": "among those who are born of women there has not arisen anyone greater than John the Baptizer"
+    }
+   ]
+  },
+  {
+   "id": "j6",
+   "scene": "send",
+   "text": "Is doubt a sin? Our full video looks at what the Bible says.",
+   "kind": "commentary",
+   "src": [
+    "short1:t5.0",
+    "short1:t5.1"
+   ]
+  }
+ ]
+}

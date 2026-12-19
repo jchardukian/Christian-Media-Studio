@@ -1,0 +1,18 @@
+{
+ "_note": "race006 entity style: colour follows the tribe (never the rank). No faces: a tribe is not one person, so each bar and the spotlight show a code-drawn tribal standard (tools/race/tribe_banners.py; Num 2:2 'every man by his own standard'). Banner colours are a design choice; the text gives none. Subtitles name the tribe's ancestor as Genesis 29-30, 35:18 and 41:50-52 give him.",
+ "entities": {
+  "Reuben":   {"color": "#2a7fc9", "subtitle": "Jacob's firstborn, son of Leah"},
+  "Simeon":   {"color": "#c0392b", "subtitle": "Son of Jacob and Leah"},
+  "Gad":      {"color": "#3aa6a0", "subtitle": "Son of Jacob and Zilpah"},
+  "Judah":    {"color": "#e0a830", "subtitle": "Son of Jacob and Leah"},
+  "Issachar": {"color": "#8a5cc9", "subtitle": "Son of Jacob and Leah"},
+  "Zebulun":  {"color": "#2a9bb0", "subtitle": "Son of Jacob and Leah"},
+  "Ephraim":  {"color": "#4f9a4a", "subtitle": "Joseph's younger son"},
+  "Manasseh": {"color": "#d0702e", "subtitle": "Joseph's firstborn son"},
+  "Benjamin": {"color": "#b8508f", "subtitle": "Rachel's youngest son"},
+  "Dan":      {"color": "#5a64d8", "subtitle": "Son of Jacob and Bilhah"},
+  "Asher":    {"color": "#8aa84a", "subtitle": "Son of Jacob and Zilpah"},
+  "Naphtali": {"color": "#a0704a", "subtitle": "Son of Jacob and Bilhah"}
+ },
+ "tie_order": ["Judah", "Dan", "Simeon", "Zebulun", "Issachar", "Naphtali", "Reuben", "Gad", "Asher", "Ephraim", "Benjamin", "Manasseh"]
+}

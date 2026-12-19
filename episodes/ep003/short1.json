@@ -1,0 +1,36 @@
+{
+ "episode": "ep003-short1",
+ "working_title": "Even Jesus Prayed 'Please Remove This Cup'",
+ "beats": [
+  {
+   "id": "w1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Even Jesus asked God to take his suffering away."
+  },
+  {
+   "id": "w2",
+   "scene": "garden",
+   "kind": "scripture",
+   "text": "The night before the cross, in Gethsemane, he prayed, [[MAR 14:36|Please remove this cup from me. However, not what I desire, but what you desire.]]",
+   "cards": [
+    {
+     "ref": "MAR 14:36",
+     "text": "Please remove this cup from me. However, not what I desire, but what you desire."
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "The next morning, he was crucified. Christians believe God was doing something far bigger. So if your prayer hasn't been answered the way you hoped, it doesn't mean God stopped listening. Jesus has been there."
+  },
+  {
+   "id": "w4",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "What the Bible says about unanswered prayer is in our full video."
+  }
+ ]
+}

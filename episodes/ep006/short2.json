@@ -1,0 +1,76 @@
+{
+ "episode": "ep006-short2",
+ "status": "v1 built 2026-12-14 at $0 (Kokoro bm_george, owned Moses clips, p000 Moses pillar, code-drawn claim/verse/verdict card). Not approved, not scheduled. From ep006 section 4 (the third-man check).",
+ "working_title": "Moses Never Died? The Bible Says He Did",
+ "target_length": "about 35 s",
+ "visual_plan": "0 s: x2 (Moses close, moving from frame 0) under the hook title; x5 under the DEU 34:6 card; m1 (Jesus walking) and r1 (Elijah) under a MAT 17:3 label; the claim -> verse -> verdict card (code-drawn, 9:16) for DEU 34:5 with the stamp 'SCRIPTURE SAYS HE DIED'; the p000 Moses pillar (120 years, Deuteronomy 34:7); x6, x7, then r8 (Elijah from behind, walking into the sunrise) under the question and the end card. Chimes: 2 (open + DEU 34:5).",
+ "accuracy_note": "DEU 34:6 is about the grave, not the death; DEU 34:5 and 34:7 state the death outright. MAT 17:3 (the transfiguration) is why some think Moses was taken; the Short does not say how Moses appeared there. The closing question points to the long-form (Enoch, Hebrews 11:5; Elijah, 2 Kings 2:11).",
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Moses never died? Here's why some think so, and what the Bible actually says."
+  },
+  {
+   "id": "h2",
+   "scene": "nmoses",
+   "kind": "scripture",
+   "text": "First, his grave. Deuteronomy says [[DEU 34:6|no man knows where his tomb is to this day]].",
+   "cards": [
+    {
+     "ref": "DEU 34:6",
+     "text": "no man knows where his tomb is to this day",
+     "display_text": "…no man knows where his tomb is to this day."
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": "nmoses",
+   "kind": "scripture",
+   "text": "Centuries later, on a mountain with Jesus, [[MAT 17:3|Moses and Elijah appeared to them talking with him]].",
+   "cards": [
+    {
+     "ref": "MAT 17:3",
+     "text": "Moses and Elijah appeared to them talking with him",
+     "style": "label",
+     "display_text": "…Moses and Elijah appeared to them talking with him."
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "nverdict",
+   "kind": "scripture",
+   "text": "But the same chapter says it plainly. [[DEU 34:5|So Moses the servant of the LORD died there in the land of Moab]]. Two verses later: [[DEU 34:7|Moses was one hundred twenty years old when he died.]]",
+   "cards": [
+    {
+     "ref": "DEU 34:5",
+     "text": "So Moses the servant of the LORD died there in the land of Moab",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "nverdict",
+   "kind": "commentary",
+   "text": "The mystery is his grave, not his death. So who was taken without dying?"
+  },
+  {
+   "id": "h6",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Follow for the full story."
+  }
+ ],
+ "endcard": {
+  "kicker": "WHO NEVER DIED?",
+  "lines": [
+   "Follow for",
+   "the full story"
+  ],
+  "size": 104
+ }
+}

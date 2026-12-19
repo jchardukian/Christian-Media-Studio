@@ -1,0 +1,323 @@
+# Analytics log (free sources only: Buffer post metrics; no vidIQ credits)
+
+Buffer refreshes metrics about once a day and can lag up to ~24 h, so an early zero may only mean the numbers haven't come in yet.
+
+## ep001 pilot: first read (2026-12-07 22:31 UTC)
+| Post | Platform | Published | Buffer metrics as of | Views | Likes | Comments | Other |
+|---|---|---|---|---|---|---|---|
+| Long-form "How to Forgive Someone Who Never Said Sorry" (`KuD5yJNbcB8`, Buffer `6b1482e81c202fc1dc273481`) | YouTube | 2026-12-06 22:01 UTC | 2026-12-07 18:00 UTC (~20 h after posting) | 0 | 0 | 0 | eng. rate 0% |
+| Short "A Debt That Would Take 164,000 Years to Repay" (`HByZ5RB3ZBQ`, Buffer `6b147fa9b4760ec00e18e0e6`) | YouTube | 2026-12-07 18:04 UTC | 2026-12-07 18:06 UTC (2 min after posting) | 0 | 0 | 0 | |
+| Same Short (Buffer `6b147fab8f3fff7d728d6c0e`) | TikTok | not yet: scheduled 2026-12-08 01:00 UTC (Dec 7, 7 PM CT) | — | — | — | — | |
+
+**Read:** no data yet. The long-form's snapshot was taken about 20 h after posting and the Short's 2 minutes after, so these zeros are not a real result. YouTube Studio (owner access) shows live numbers: views, impressions and click-through rate. Next free reads come with the scheduled check-ins: ep002 on Dec 17, and the 7-day long-form read-outs (ep002 Dec 20, ep003 ~Dec 25).
+
+Still open from `episodes/ep001/publish.md`: Buffer shows the long-form's AI label as off; the owner should set "Altered or synthetic content" to Yes in Studio.
+
+## Owner report (2026-12-08, from YouTube Studio)
+- **ep001 YouTube Short** "A Debt That Would Take 164,000 Years to Repay" (`HByZ5RB3ZBQ`, posted Dec 7 12:04 PM CT): about **450 views, 35 likes, 3 subscribers** at about 1 day. That is a like rate of about 7.8% of views. These are the channel's first subscribers from a Short.
+- Owner update (2026-12-08, later): the same Short is at **515 views and 7 subscribers** (about 1 subscriber per 74 views). The ep001 long-form still has **0 views**. Owner: "Shorts are going to be the key early."
+
+## Owner report (2026-12-10, 8:54 PM CT, YouTube Studio screenshot)
+Channel: **10 subscribers**. Last 28 days: **1.0K views, 5.1 watch hours**.
+
+| Short | Age | Views | Likes | Like rate | Comments |
+|---|---|---|---|---|---|
+| "'Be Still' Comes in a Psalm About War" (v006) | 3 h 23 min | 98 | 24 | **24.5%** | 0 |
+| "What Forgiveness Is NOT" (Short 2) | 1 d 8 h | 249 | 9 | 3.6% | 0 |
+| "A Debt That Would Take 164,000 Years to Repay" (ep001 Short) | 3 d 8 h | 810 | 57 | 7.0% | 2 |
+
+**Read:**
+- Like rates are strong, and v006's is unusually high.
+- Views are low, because YouTube is still showing each Short to small test audiences.
+- The deciding numbers are "viewed vs swiped away" and average % viewed. I've asked the owner for the Studio Shorts analytics screens.
+- The ep001 Short grew from 515 to 810 views between Dec 8 and Dec 10, so Shorts keep picking up views for days after posting.
+
+## Owner Studio screenshot, 2026-12-12 (about 2:33 PM CT)
+Source: owner's YouTube Studio app (`docs/analytics-screens/studio-2026-12-12.jpg`).
+
+**Channel**
+- Subscribers: 17 (14 earlier this week).
+- Last 28 days: 1.5K views, 6.2 watch hours.
+
+**Latest Shorts**
+
+| Short | Age | Views | Likes | Comments | Likes per view |
+|---|---|---|---|---|---|
+| v007 "David's First Giant Was His Own Brother…" (proven-topic Short) | 2 h 30 m | 156 | 17 | 0 | 10.9% |
+| ep001 Short 3 "What If They Never Apologize?" | 1 d 2 h | 355 | 24 | 2 | 6.8% |
+
+**Notes**
+- v007's first-hours like rate is the best we have recorded. It is the first Short moved up because of the proven-topic research (owner, 2026-12-09).
+- The sample is small and the two Shorts are at different ages.
+- For the weekly review: get "viewed vs swiped away" and average % viewed from Studio for v007 and ep001 Short 3.
+
+## ep001 at 7 days (Buffer metrics refreshed 2026-12-13 03:37–04:14 UTC; read 2026-12-13 22:20 UTC)
+| Post | Platform | Views | Likes | Comments | Eng. rate | Avg watch |
+|---|---|---|---|---|---|---|
+| Long-form "How to Forgive Someone Who Never Said Sorry" (`KuD5yJNbcB8`) | YouTube | 0 | 0 | 0 | 0% | — |
+| Short 1 "A Debt That Would Take 164,000 Years to Repay" | YouTube | 810 | 57 | 2 | 7.28% | — |
+| Short 1 | TikTok | 429 (reach 412) | 48 | 0 | 11.19% | 19.3 s of 59.4 s |
+| Short 2 "What Forgiveness Is NOT" | YouTube | 252 | 10 | 0 | 3.97% | — |
+| Short 2 | TikTok | 74 | 5 | 0 (1 share) | 8.11% | 5.9 s of 44.0 s |
+| Short 3 "What If They Never Apologize?" | YouTube | 369 | 24 | 2 | 7.05% | — |
+| Short 3 | TikTok | 61 | 1 | 0 | 1.64% | 5.5 s of 51.2 s |
+
+Takeaways: the long-form still has 0 views after 7 days. The number-hook Short (164,000 years) beats the two concept Shorts on both platforms (TikTok average watch 19 s vs about 6 s), matching the viewed-vs-swiped finding.
+
+## Subscribers, last 28 days (Studio screenshot 2026-12-14, `docs/analytics-screens/yt-subscribers-28d-2026-12-14.png`)
++22 total. Daily: spike of ~7 around Dec 7–8, near 0 on Dec 10, then rising to ~7 on Dec 13.
+
+| Short | Subs | Views (latest known) | Views per sub |
+|---|---|---|---|
+| A Debt That Would Take 164,000 Years to Repay | 8 | 810 | ~100 |
+| David's First Giant Was His Own Brother | 7 | 701 | ~100 |
+| What If They Never Apologize? | 6 | 369 | ~62 |
+| 'Be Still' Comes in a Psalm About War | 2 | — | — |
+| What Forgiveness Is NOT | 0 | 252 | — |
+
+Read: the two number/twist hooks bring the most subscribers; "Never Apologize" converts best per view despite a weaker swipe rate, so emotional "what do I do" topics may convert viewers who stay. "Forgiveness Is NOT" (list, no hook) brought none. Keep testing hook-first openings on emotional topics.
+
+## Dashboard snapshot (owner screenshot 2026-12-14 ~6:40 PM local, `docs/analytics-screens/yt-dashboard-2026-12-14.png`)
+- 25 subscribers; last 28 days: 2.2K views, 11.3 watch hours.
+- "Who's Named Most in the Bible? #shorts" (race Short): **853 views, 39 likes, 4 comments in its first 6 h 36 min** — the fastest start on the channel so far (the 164,000-year Short took ~3 days to reach 810).
+- "David's First Giant Was His Own Brother": 827 views, 69 likes at 1 d 6 h.
+- ep002 long-form "What Jesus Said About Worrying About Tomorrow": 0 views at 2 h 37 min.
+Read: the data-race format is the strongest early performer; keep Sun/Wed races and prioritise race-style ideas.
+
+## Like rate by Short (YouTube, Buffer metrics at 2026-12-14 07:07 UTC; owner note: race001 has the most views but "only 55 likes")
+Screenshot: `analytics-screens/yt-dashboard-2026-12-14b.png`. Channel totals: 3.7K views and 19.9 watch hours over 28 days.
+
+| Short | Views | Likes | Like rate | Comments |
+|---|---|---|---|---|
+| Be Still (v006) | 151 | 27 | 17.9% | 0 |
+| David's brother (v007) | 849 | 71 | 8.4% | 0 |
+| Debt / 164,000 years (ep001 s1) | 810 | 57 | 7.0% | 2 |
+| Never apologize (ep001 s3) | 390 | 24 | 6.2% | 2 |
+| **Who's named most (race001)** | 1,143 | 49 (owner sees 55) | **4.3–4.8%** | **4 (most)** |
+| Forgiveness is NOT (ep001 s2) | 252 | 10 | 4.0% | 0 |
+
+Reading:
+- The race reaches the widest, most casual audience: the most views and the most comments, but a lower like rate. The story Shorts move people more per view.
+- For monetization, views, watch time and subscribers count more than likes. So the race format stays.
+- Cheap fix, $0, for future races: end on a direct question viewers can answer in one word ("Who did you guess? Comment the name."). The question goes on screen for the last 2 s and in the pinned comment (race006/007 already have question pins). A one-line "like if you guessed right" is optional, and never begging.
+
+## Weekly review read, 2026-12-14 (Buffer metrics + public RSS; $0)
+Sources:
+- Buffer `list_posts` with metrics. YouTube rows were refreshed 2026-12-14 07:07 UTC and TikTok rows 03:15 UTC.
+- Our channel's public RSS feed, read 2026-12-14 19:25 UTC by `tools/channel_tracker.py`. It gives exact public view counts, more recent than Buffer's.
+- Earlier RSS snapshots (Dec 10 02:28, Dec 12 21:54 UTC) and the owner's Studio screenshots. Together these give views at fixed ages.
+
+Long-forms are judged at 7 days and Shorts at 48 h. Where no read was taken at exactly 48 h, the nearest reads before and after are shown, and the 48 h figure is marked "≈" or "est.".
+
+### YouTube
+| Post | Format | Posted (CT) | Length | Buffer views / likes / comments | RSS views (age) | Views ≈48 h |
+|---|---|---|---|---|---|---|
+| ep001 long-form "How to Forgive Someone Who Never Said Sorry" | story long-form | Sun Dec 6 4:01 PM | 10:06 | 2 / 1 / 0 | 2 (7.9 d) | 7 d: **~1** |
+| ep001 Short 1 "A Debt That Would Take 164,000 Years…" | episode Short (number hook) | Mon Dec 7 12:04 PM | 59 s | 810 / 57 / 2 | 810 (7.1 d) | est. 650–800 (owner ~515 at ~1.3 d; RSS 804 at 56 h) |
+| ep001 Short 2 "What Forgiveness Is NOT" | episode Short (list) | Wed Dec 9 12:08 PM | 44 s | 252 / 10 / 0 | 252 (5.0 d) | ≈250 (207 at 8 h; 253 at 76 h) |
+| v006 "'Be Still' Comes in a Psalm About War" | Verse in Context | Thu Dec 10 5:31 PM | 36 s | 151 / 27 / 0 | 151 (3.8 d) | ≈140 (140 at 46 h) |
+| ep001 Short 3 "What If They Never Apologize?" | episode Short (question) | Fri Dec 11 12:08 PM | 51 s | 390 / 24 / 2 | 389 (3.1 d) | ≈375 (360 at 28 h; 389 at 73 h) |
+| v007 "David's First Giant Was His Own Brother" | proven-topic story Short | Sat Dec 12 12:04 PM | 45 s | 849 / 71 / 0 | 872 (49 h) | **≈870** |
+| race001 "Who's Named Most in the Bible?" | data race | Sun Dec 13 12:04 PM | 55 s | 1,143 / 49 / 4 (at 13 h) | **1,351 (25 h)** | pending (due Dec 15 12 PM CT) |
+| ep002 long-form "What Jesus Said About Worrying About Tomorrow" | story long-form | Sun Dec 13 4:03 PM | 6:02 | 1 / 1 / 0 | 1 (21 h) | 7 d read due Dec 20 |
+| ep002 Short 1 "You Lose a Month a Year to Worry" | episode Short (number hook) | Mon Dec 14 12:10 PM | 37 s | 0 (2 min) | 44 (1.3 h) | pending (Dec 16) |
+
+### TikTok (Buffer, read 2026-12-14 03:15 UTC)
+| Post | Posted (CT) | Age at read | Views | Reach | Likes | Comments | Shares | Avg watch (of length) | Total watch |
+|---|---|---|---|---|---|---|---|---|---|
+| ep001 Short 1 (Debt) | Dec 7 7:03 PM | 6.3 d | 429 | 413 | 48 | 0 | 0 | 19.3 s of 59 s (32%) | 141.8 min |
+| ep001 Short 2 (Forgiveness NOT) | Dec 9 7:04 PM | 4.1 d | 74 | 70 | 5 | 0 | 1 | 5.9 s of 44 s (13%) | 7.8 min |
+| v006 Be Still | Dec 10 4:03 PM | 3.2 d | 57 | 54 | 0 | 0 | 0 | 3.9 s of 36 s (11%) | 3.8 min |
+| ep001 Short 3 (Never Apologize) | Dec 11 7:05 PM | 2.1 d (≈48 h) | 61 | 56 | 1 | 0 | 0 | 5.5 s of 51 s (11%) | 5.7 min |
+| v007 David | Dec 12 7:03 PM | 1.1 d | 64 | (not reported) | 3 | 0 | 0 | 8.1 s of 45 s (18%) | 9.1 min |
+| race001 | Dec 13 4:04 PM | 5.2 h | 67 | (not reported) | 0 | 0 | 0 | 9.1 s of 55 s (17%) | 10.3 min |
+| ep002 long-form | Dec 13 7:04 PM | 2.2 h | 31 | (not reported) | 0 | 0 | 0 | 4.1 s of 6:02 (1%) | 2.3 min |
+
+TikTok has 3 followers and 58 total likes (public profile, Dec 14). Apart from the Debt Short, every post stalls at about 55–75 views, which looks like TikTok's first test batch. The longest average watch times so far are the number-hook Short (19 s), the race (9 s) and David (8 s).
+
+### Race vs story Shorts at about the same age (YouTube)
+Following the PR #1 reviewer's framing. "n/a" means the number is not available from free sources and needs Studio.
+
+| Metric | race001 | v007 David | Debt (ep001 s1) | Never Apologize (s3) |
+|---|---|---|---|---|
+| Views at ~1 day | **1,351 (25 h)** | ~827 (30 h, owner) | ~450 (~1 d, owner) | 360 (28 h) |
+| Views at 48 h | pending | ≈870 | est. 650–800 | ≈375 |
+| Engaged views | n/a | n/a | n/a | n/a |
+| Viewed vs swiped (stayed %) | **n/a (need Studio)** | 44.8% | 53.3% | 33.4% |
+| Avg % viewed | n/a | n/a | n/a | n/a |
+| Likes per 100 views | 4.3 (Buffer) to 4.8 (owner's 55) | 8.4 | 7.0 | 6.2 |
+| Comments per 1,000 views | **3.5** (4) | 0 | 2.5 | 5.1 |
+| Subscribers per 1,000 views | n/a (race001 not yet in the subs screen) | ~10 (7) | ~10 (8) | ~16 (6) |
+
+Reading, with a sample of one race:
+- The race reached the most people fastest. It is the only Short that kept growing strongly on day 2 without a second push: +208 views between 13 h and 25 h.
+- Story Shorts win on likes per view.
+- Whether the race converts viewers to subscribers is still unknown. That is the deciding metric for monetization, so it needs the Studio subscriber screen.
+- Long-forms remain at ~0 organic views (ep001 has 2 views after 8 days). This is a discovery problem, not a retention one: nothing is feeding them impressions yet.
+
+### Budget triggers (spend-ledger rule, 2026-12-12)
+No Short is near 100K views (best: 1,351). No trigger is met, so the budget is unchanged.
+
+## Owner Studio screenshots, 2026-12-15 (~2:49 and 3:14 PM local; `docs/analytics-screens/yt-subscribers-28d-2026-12-15.png`, `yt-dashboard-2026-12-15.png`)
+- **37 total subscribers** (+29 in 28 days). 28-day views 4.7K, watch time 22.9 h.
+- **p000 Lifespans ("Who Lived 969 Years?", $0 3D pillar): 581 views, 31 likes (5.3%), 2 comments at 3 h 9 min.** The fastest start of any Short so far (race001 needed about 10 h for a similar count).
+- Worry month Short (ep002 s1): 920 views, 24 likes at 1 d 3 h. ep002 long-form: 1 view at 1 d 23 h.
+
+### Subscribers per 1,000 views (28-day subs from Studio; views from Buffer 2026-12-15 08:31 UTC, Worry from the owner's screen)
+| Short | Format | Subs | Views | Subs / 1K views |
+|---|---|---|---|---|
+| Never Apologize (ep001 s3) | episode Short, question | 6 | 389 | **15.4** |
+| Be Still (v006) | Verse in Context | 2 | 151 | 13.2 |
+| Debt (ep001 s1) | episode Short, number hook | 8 | 811 | 9.9 |
+| v007 David | proven-topic story | 7 | 875 | 8.0 |
+| Worry month (ep002 s1) | episode Short, number hook | 4 | 920 | 4.3 |
+| race001 | data race | 4 | 1,443 | **2.8** |
+| Forgiveness Is NOT (ep001 s2) | episode Short, list | 0 | 253 | 0 |
+| Long-forms (ep001, ep002) | long-form | 0 | 5 / 1 | — |
+
+Reading (small samples, one Short per format):
+- **Races reach the most people but convert the fewest to subscribers** (2.8 per 1K, about a third of the story Shorts). Keep races for reach, not as the main subscriber engine.
+- **Story and personal Shorts convert best** (8–15 per 1K). For monetization, the story/emotional Shorts carry subscriber growth.
+- The **$0 3D pillar** (lifespans) has the fastest first hours of any Short; check its subscribers at the next review before drawing conclusions.
+- Long-forms have very few views (5 and 1); impressions, CTR and traffic sources are unknown until Studio screens show them.
+- Caveat: the ratios mix Studio's 28-day subscriber counts with Buffer view counts taken at a different time; at the next review compare at matched 24 h / 72 h windows from Studio alone.
+- Still needed from Studio: viewed-vs-swiped and average % viewed for race001 and p000.
+
+### Owner update, 2026-12-15 evening
+- **44 subscribers** (37 at 3:14 PM). The p000 lifespans Short (posted 12 PM CT) is at about 1K views. If most of the +7 came from it, that is roughly **7 subscribers per 1K views**, about 2.5× race001 (2.8) and close to the story Shorts (8–10). To be confirmed with Studio's per-video subscriber screen.
+- Reading: the $0 3D pillar format reaches like a race and may convert closer to a story Short. More 3D pillars are worth making (owner's $0 preference), alongside story Shorts.
+
+### Owner Studio screenshot, 2026-12-15 ~8 PM local (`docs/analytics-screens/yt-dashboard-2026-12-15-evening.png`)
+- **53 subscribers** (37 at 3:14 PM, 44 later that afternoon): +16 in about 5 hours.
+- **v008 leper ("Why Did Jesus Touch Him Before Healing…"), proven-topic story Short:** 315 views, **62 likes (19.7%)**, 4 comments at 2 h 28 min. Highest like rate of any Short with real reach.
+- **p000 lifespans ($0 3D pillar):** 1.2K views, 59 likes (4.9%), 2 comments at 7 h 54 min.
+- The +16 came from both Shorts; Studio's per-video subscriber screen is needed to split it.
+- Reading: a proven topic with a twist (v007 David, v008 leper) earns strong likes and comments; the 3D pillar brings reach. Both fit the plan: story Shorts plus $0 3D pillars, races secondary.
+
+- 2026-12-16: owner reports **56 subscribers**.
+
+### Owner Studio screenshot, 2026-12-15 ~10:30 PM local (`docs/analytics-screens/yt-dashboard-2026-12-15-1030pm.png`)
+- **59 subscribers.**
+- **v008 leper:** 524 views, **105 likes (20.0%)**, 4 comments at 4 h 59 min. The like rate held at 20% as views grew; highest of any Short.
+- **p000 lifespans:** 1.3K views, 69 likes (5.3%) at 10 h 24 min (growth slowing: +100 views in ~2.5 h).
+- **Worry month (ep002 s1):** 981 views, 26 likes at 1 d 10 h.
+
+## Subscribers, last 28 days (owner screenshot 2026-12-16 ~8:18 AM, `docs/analytics-screens/yt-subscribers-28d-2026-12-16.png`)
+- **+58 in 28 days; 61 total** (owner). Dec 15 alone: about +29 (the chart's spike).
+- Subscribers by video (28 d): **v008 leper 16**, **p000 lifespans 13**, v007 David 9, Debt 8, Never Apologize 6, Worry month 5.
+- In one day the leper story Short and the $0 3D lifespans pillar became the top two subscriber sources. Verse in Context story Shorts (v007, v008) together: 25.
+- Owner (2026-12-16): Verse in Context "seems to be working well"; build a reusable asset library so these get cheaper over the next month or two.
+
+## 2026-12-16 viewed vs swiped (YouTube Studio, 28 days; owner screenshot `analytics-screens/yt-viewed-vs-swiped-28d-2026-12-16.png`)
+Channel average: stayed to watch 43.2%, swiped away 56.8%.
+
+| Short | Stayed to watch |
+|---|---|
+| A Debt That Would Take 164,000 Years (number) | 53.4% |
+| Why Did Jesus Touch Him Before Healing (story, question) | 50.6% |
+| Who's Named Most in the Bible? (race) | 48.9% |
+| David's First Giant Was His Own Brother (story, twist) | 41.8% |
+| Who Lived 969 Years? Lifespans (3D to scale) | 40.8% |
+| You Lose a Month a Year to Worry (number, advice) | 37.8% |
+| What Forgiveness Is NOT (advice) | 35.3% |
+
+The list was cut off below Forgiveness. Read: question, number and twist hooks hold best, and advice holds worst, which fits the Dec 13 reading. Lifespans has the most views but only 40.8% stayed, so its reach is not coming from the swipe rate. Its first frame (a "969 YEARS" title over a still-looking scene) is the one to improve in the 3D format. The new test Shorts (p005–p008) open on a question or number over moving 3D imagery.
+
+## 2026-12-17: subscribers, 28 days (Studio, owner screenshot `analytics-screens/yt-subscribers-28d-2026-12-17.png`)
+- +74 in 28 days. Daily: about 29 on Dec 16 (best day), about 16 on Dec 17 (partial day).
+- Subscribers gained by Short:
+
+| Short | Subscribers |
+|---|---|
+| Leper ("Why Did Jesus Touch Him Before Healing…", Verse in Context story) | 21 |
+| Lifespans ("Who Lived 969 Years?", 3D pillar p000) | 19 |
+| David's brother | 9 |
+| Debt | 8 |
+| Never Apologize | 6 |
+| Worry | 5 |
+
+- Read: story-in-context and number/3D Shorts bring nearly all the subscribers. Advice Shorts trail.
+
+## Weekly review read, 2026-12-17 (Buffer metrics + RSS snapshots; $0)
+Sources:
+- Buffer `list_posts` (status sent, with metrics) for YouTube and TikTok only. YouTube metrics refreshed 2026-12-17 14:11 UTC; TikTok 2026-12-17 00:18 UTC (the ep002 Short 2 TikTok row has not been refreshed since before it posted, so its zeros mean nothing yet).
+- Our rows in `data/research/channel_snapshots.jsonl` (RSS snapshots Dec 10, 12, 14, 16 15:54 and 17 16:45 UTC). These give views at fixed ages; the tracker was not re-run.
+- Studio subscriber counts: owner screenshot 2026-12-17 (section above).
+
+Shorts are compared at 48 h, long-forms at 7 days. "≈" means read within ~3 h of the fixed age; "est." means interpolated between two reads.
+
+### YouTube, views at fixed age
+| Post | Format | Posted (CT) | Slot | Length | 48 h / 7 d views | Buffer now (views / likes / comments, age) | Likes % | Stayed % (Studio) | Subs (Studio 28 d) | Subs / 1K views |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ep001 long-form "How to Forgive Someone Who Never Said Sorry" | story long-form | Sun Dec 6 4:01 PM | LF 4 PM | 10:06 | 7 d: ~1 | 10 / 1 / 0 (10.7 d) | — | — | 0 | — |
+| Debt "164,000 Years" (ep001 s1) | episode Short, number | Mon Dec 7 12:04 PM | B | 59 s | est. 650–800 | 811 / 57 / 2 (9.8 d) | 7.0 | 53.4 | 8 | 9.9 |
+| What Forgiveness Is NOT (ep001 s2) | episode Short, list/advice | Wed Dec 9 12:08 PM | B | 44 s | ≈250 | 253 / 10 / 0 | 4.0 | 35.3 | 0 | 0 |
+| Be Still (v006) | Verse in Context | Thu Dec 10 5:31 PM | C | 36 s | ≈140 | 151 / 27 / 0 | 17.9 | 19.2 (Dec 14) | 2 (Dec 16) | 13 |
+| Never Apologize (ep001 s3) | episode Short, question/advice | Fri Dec 11 12:08 PM | B | 51 s | ≈375 | 389 / 24 / 2 | 6.2 | 33.4 (Dec 14) | 6 | 15.4 |
+| David's brother (v007) | Verse in Context story, proven topic | Sat Dec 12 12:04 PM | B | 45 s | ≈870 | 951 / 110 / 0 | 11.6 | 41.8 | 9 | 9.5 |
+| race001 Who's Named Most | data race | Sun Dec 13 12:04 PM | B | 55 s | ≈1,450 (1,443 at 38 h; 1,482 at 70 h) | 1,504 / 63 / 5 | 4.2 | 48.9 | <5 (4 on Dec 15) | ~2.7 |
+| ep002 long-form "What Jesus Said About Worrying About Tomorrow" | story long-form | Sun Dec 13 4:02 PM | LF 4 PM | 6:02 | 7 d due Dec 20 (1 at 3.8 d) | 1 / 1 / 0 | — | — | 0 | — |
+| Worry month (ep002 s1) | episode Short, number/advice | Mon Dec 14 12:10 PM | B | 37 s | ≈982 (46 h) | 982 / 26 / 0 | 2.6 | 37.8 | 5 | 5.1 |
+| Lifespans "Who Lived 969 Years?" (p000) | 3D number/scale pillar ($0) | Tue Dec 15 12:06 PM | B | 25 s | ≈2,130 (2,120 at 47 h) | 2,092 / 138 / 2 | 6.6 | 40.8 | 19 | 9.0 |
+| Leper "Why Did Jesus Touch Him…" (v008) | Verse in Context story, proven topic | Tue Dec 15 5:31 PM | C | 41 s | est. 1,150–1,200 (1,090 at 41 h; 48 h read due Dec 17 5:31 PM CT) | 1,064 / 238 / 4 (39 h) | **22.4** | 50.6 | **21** | **19.3** |
+| race002 Most-Named Woman | data race | Wed Dec 16 12:09 PM | B | 56 s | pending (228 at 23 h; race001 had 1,351 at 25 h) | 228 / 7 / 0 | 3.1 | — | — | — |
+| 3 Things When Worry Wakes You (ep002 s2) | episode Short, list/advice | Wed Dec 16 5:31 PM | C | 45 s | pending (101 at 17 h) | 96 / 9 / 2 | 9.4 | — | — | — |
+| Phil 4:13 Written From Prison (v003) | Verse in Context | Thu Dec 17 7:32 AM | A | 39 s | pending (115 at 3 h) | 82 / 8 / 0 | 9.8 | — | — | — |
+
+Rolling median of the previous 6 YouTube Shorts at 48 h (declared baseline in `posting-time-experiment.md`): race001 375 (n=5) → ratio 3.9; Worry month 550 → 1.8; Lifespans 623 → 3.4; Leper 926 → ≈1.3 (est.).
+
+### TikTok (Buffer, refreshed 2026-12-17 00:18 UTC)
+| Post | Posted (CT) | Age at read | Views | Likes | Avg watch (of length) |
+|---|---|---|---|---|---|
+| Debt | Dec 7 7:03 PM | 9.0 d | 429 | 48 | 19.3 s of 59 s |
+| Forgiveness Is NOT | Dec 9 7:04 PM | 7.0 d | 74 | 5 | 5.9 s of 44 s |
+| Be Still | Dec 10 4:03 PM | 6.1 d | 58 | 0 | 3.8 s of 36 s |
+| Never Apologize | Dec 11 7:05 PM | 5.0 d | 62 | 1 | 5.4 s of 51 s |
+| David | Dec 12 7:03 PM | 4.0 d | 64 | 3 | 8.1 s of 45 s |
+| race001 | Dec 13 4:03 PM | 3.1 d | 75 | 2 | 9.7 s of 55 s |
+| ep002 long-form | Dec 13 7:04 PM | 3.0 d | 56 | 0 | 7.1 s of 6:02 |
+| Worry month | Dec 14 7:04 PM | 2.0 d (≈48 h) | 7 | 1 | 1.9 s of 37 s |
+| Leper | Dec 15 12:09 PM | 1.3 d | 51 | 1 | 4.5 s of 41 s |
+| Lifespans | Dec 15 2:05 PM | 1.2 d | 87 | 3 | 5.6 s of 25 s |
+| race002 | Dec 16 4:04 PM | 2 h | 58 | 0 | 9.1 s of 56 s |
+| ep002 s2 (3 a.m.) | Dec 16 7:05 PM | — | not refreshed | — | — |
+
+TikTok is unchanged: every post except Debt sits at 50–90 views (Worry month at 7). It is not a signal yet.
+
+### Read (small samples: one or two posts per format)
+- **Reach at 48 h:** Lifespans 3D (≈2,130) > race001 (≈1,450) > Leper (est. ~1,175) > Worry month (≈982) > David (≈870) > Debt (est. ~725) > Never Apologize (≈375) > Forgiveness Is NOT (≈250) > Be Still (≈140).
+- **Subscribers:** Leper 21 and Lifespans 19 brought 40 of the 68 subscribers attributed to Shorts. Leper converts at 19 per 1K views, twice anything with comparable reach.
+- **race002 is the week's miss:** 228 views at 23 h against race001's 1,351 at 25 h, 3.1% likes. Same format, same slot, weaker topic.
+- **Long-forms:** still near zero (ep001 10 views in 10.7 d; ep002 1 view in 3.8 d).
+
+## 2026-12-18 morning (Studio, owner screenshots `analytics-screens/yt-realtime-48h-2026-12-18.png`, `yt-dashboard-2026-12-18.png`)
+- 76 subscribers (+3 since Dec 17). Last 28 days: 8.4K views, 37.5 watch hours.
+- Views in the last 48 h: 1,982 in total.
+
+| Short | Views in last 48 h |
+|---|---|
+| Lifespans (posted a few days earlier) | 776 |
+| Leper | 639 |
+| Most-named woman (race002) | 243 |
+| Philippians 4:13 | 154 |
+| 3 a.m. worry | 103 |
+
+- **Philippians 4:13** (first 14 h): 154 views, **85.6% average viewed** (our best), 12–13 likes (about 8%), 0 comments. Strong retention, but YouTube hasn't pushed it yet.
+- **3 a.m. worry** (first 1 day 4 h): 103 views, 9 likes, 2 comments.
+- **Lifetime top:**
+
+| Short | Lifetime views |
+|---|---|
+| Lifespans | 2.0K |
+| race001 | 1.5K |
+| Leper | 1.0K |
+| Worry | 987 |
+| David | 953 |
+
+- **Read:** the older winners (lifespans, leper) still bring most new views; newer posts start slow. Subscriber growth slowed to +3 overnight, against the ~21/day needed.
+
+## 2026-12-19 snapshot (owner screenshot, Studio app 10:55)
+- 87 subscribers (+11 since Dec 18). 28 days: 9.0K views, 39.4 watch hours.
+- **Elijah v017 "Elijah Thought He Was Alone. God Said 7…"**: 1.1K views in its first 10 h 48 min, **92.6% average viewed**, 95 likes (~8.6%), 2 comments. Ranked 3 of 10. Best first-day start of any Short so far, which meets the playbook's sequel trigger.
+- ep003 long-form "3 Things to Do When God Doesn't Answer…": 0 views in its first 6 h 51 min (long-forms remain near 0 on this channel).
+- Screenshot: docs/analytics-screens/yt-dashboard-2026-12-19.png

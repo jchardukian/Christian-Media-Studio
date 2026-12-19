@@ -1,0 +1,42 @@
+{
+ "episode": "ep004-short3",
+ "working_title": "3 Things to Do When You Keep Failing at the Same Thing",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "text": "Same failure, again? Here are three things to try.",
+   "kind": "commentary"
+  },
+  {
+   "id": "s2",
+   "scene": "step1",
+   "text": "One. Confess it honestly, and soon. [[1JO 1:9|If we confess our sins, he is faithful and righteous to forgive us]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "1JO 1:9",
+     "text": "If we confess our sins, he is faithful and righteous to forgive us"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "step2",
+   "text": "Two. Plan your way out before the moment comes. Notice when it usually happens, and decide now what you'll do instead.",
+   "kind": "commentary"
+  },
+  {
+   "id": "s4",
+   "scene": "step3",
+   "text": "Three. Don't fight it alone. Tell one trusted friend, a pastor or a priest. And for an addiction, get a doctor or a counselor involved too. If anyone is in danger, get help right away.",
+   "kind": "commentary"
+  },
+  {
+   "id": "s5",
+   "scene": "send",
+   "text": "The full video is on our channel.",
+   "kind": "commentary"
+  }
+ ]
+}

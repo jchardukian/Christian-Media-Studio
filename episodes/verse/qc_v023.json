@@ -1,0 +1,83 @@
+{
+ "video": "deliverables/review/videos/verse_v023_v1.mp4",
+ "sha256": "daa0ba65c5afb41583ac4c492fbc1ff9a6993fdf122279a3b99247da1786b88a",
+ "tiktok_video": "deliverables/review/videos/verse_v023_v1_tt.mp4",
+ "tiktok_sha256": "1731e18f080ef60841e1ebce7c68ac301d3c86ba740fef1bb20928b2ebe21aba",
+ "date": "2026-12-18",
+ "duration": {
+  "youtube": 41.607,
+  "tiktok": 41.607
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": {
+   "youtube": 1248,
+   "tiktok": 1248
+  },
+  "audio": "AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "motion": {
+  "audit_motion": "audit_motion.py 23: VIOLATIONS 0 (9 clips incl. k1b, 9 shots, forward only, speeds 0.85-0.95, no stills in the first 10 s or anywhere; 1248 track frames: 0 frozen runs >= 0.3 s, 0 repeated frames; k4 and k6 kept inside USABLE)",
+  "freezes": "freezedetect (1 s): none in either file",
+  "longest_shot": "k8 10.96 s (one unbroken move under the viewer line and the end card); payoff k7 5.9 s"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "peak_dbfs": -1.8,
+   "lra": 1.3
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "peak_dbfs": -1.8,
+   "lra": 1.3
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   14.24
+  ],
+  "note": "tools/sfx_mix.py --events versen2 (cap 2): the open and THE VERSE (Mark 1:45). The main-card chime is moved into the pause before 'So' (14.64 s) with chime_shift -0.25 / chime_duck 0.40, as v022, so it can't mask the short first word; ASR hears 'So'."
+ },
+ "asr": {
+  "youtube": "108/108 on the final mp4 (faster-whisper small.en, one pass): every word heard, including 'So' after the chime; only punctuation differs.",
+  "tiktok": "same audio track as YouTube (silent end cards on both)."
+ },
+ "scripture": "tools/scripture.py episodes/verse/v023.json: OK, 9 quotations verbatim WEB. Card display text (MAR 1:44 whole verse, MAR 1:45 excerpt with leading ellipsis, MAR 1:45 'People came to him from everywhere.') checked by hand.",
+ "second_check": [
+  "Mark 1:43 'strictly warned him'; 1:44 'See that you say nothing to anybody, but go show yourself to the priest...' (label shows the whole verse, so the Moses/priest half is on screen).",
+  "Mark 1:45 'But he went out, and began to proclaim it much' and 'so that Jesus could no more openly enter into a city, but was outside in desert places. People came to him from everywhere.' (WEB 1:45 ends 'People came to him from everywhere.').",
+  "Leviticus 13:46 'His dwelling shall be outside of the camp.' (spoken only; v008 showed it as a card).",
+  "Interpretation labelled in the narration: 'Mark doesn't say it, but it's as if they traded places.' Not claimed: that the man went back into town, that Jesus was banned or became unclean.",
+  "'Town' for 'city' (Greek polis; small Galilean towns) noted in v023.json; 'openly' kept because Mark 2:1 has him back in Capernaum."
+ ],
+ "hook": "'After one healing, Jesus / couldn't openly enter a town' big title (70 px, y 1250) from frame 0 with the caption 'AFTER ONE' (first word aligned at 0.0 s; the TTS voice starts at 0.25 s, the house --tight lead-in, as v019-v022). Moving clip k1 (take 3): villagers point, Jesus turns his back on the village and walks off to the right.",
+ "contact_sheet": "deliverables/review/verse_v023_contact.png",
+ "frame_qc": [
+  "All 8 pictures checked side by side with v008's m1/m5 (Jesus) and m7/m3/m8 (the man) before any clip: same face, hair, beard, cream robe + terracotta mantle; the man's dark beard, loose hair and torn grey-brown cloak, skin clean. Hands and group counts checked (k1 5 people, k2 2, k4 4, k6 5, k8 7).",
+  "k8 picture take 1: villagers walked toward the camera, away from a small Jesus, with a village close behind (read as people leaving him) -> picture retake ($0.08): Jesus faces the camera, villagers seen from behind walking to him in open wilderness.",
+  "k1 clip take 1: Jesus walked up the road INTO the village (contradicts the hook) and extra villagers appeared -> retake ($0.21). Take 2 still walked a few steps toward the village before leaving the road -> take 3 ($0.21): he turns his back and leaves to the right. Take 3 = hook; take 2's tail (stepping off the road over the wall while the villagers come) = k1b under 'So Jesus could no more openly enter into a city'.",
+  "k4: a woman with a baby steps out of a doorway from ~2.75 s -> used to 2.70 s (USABLE). k6: two extra men walk in from ~2.9 s -> used to 2.61 s; k5 carries 'Remember the law?' and k6 cuts in on the Lev 13:46 line.",
+  "Final checked at 2 fps (84 frames) on both masters: faces consistent, no warped hands or bodies, no text in pictures; tag/pill/captions/cards inside the safe area (captions y 1560, labels at 1440 and 520, main card at 1400); no overlap between captions and cards (captions step aside under cards).",
+  "First render showed the two label cards with doubled quotation marks (script display_text already had quotes) -> display_text quotes removed, overlay re-rendered ($0).",
+  "Silent end card: the YouTube 'Subscribe for more verses in context' and TikTok 'Follow for more verses in context' cards dissolve in 0.25 s after the last spoken word (39.06 s) over the blurred live k8 (finish.sh SILENT_END, verse_common cfg.silentEnd), so the viewer line is the last thing heard; ~2.1 s of silence was added after the narration's 0.7 s tail for the card. Kicker 'VERSE IN CONTEXT · PART 2' and the Nunito pill on the card.",
+  "Digits on screen: pill 'Mark 1:43–45', kicker '2', card and label references, end-card pill: all Nunito (numFont, ENDCARD_NUM_NUNITO=1). Captions are Nunito."
+ ],
+ "weak_spots": [
+  "Hook visual: in k1 take 3 the villagers walk away into the village while Jesus leaves; it reads as 'he turns away from the town', but the villagers' direction is not the 'crowds pressing in' of 1:45.",
+  "k3 has a soft, out-of-focus foreground band in the bottom ~20% (under the 1:44 label, mostly covered).",
+  "k8: a second small head shows behind the father's shoulder near the end of the clip (~9 s of the clip), only under the blurred end card.",
+  "The 1:44 label (whole verse, 30 words) is up ~2.4 s: too short to read in full; the spoken part is in the first line.",
+  "Jesus' face is small in k8 (wide shot); identity is carried by the costume and the earlier close-ups."
+ ],
+ "spend": "Owner hard cap $3.11 (planned $2.53). Spent $3.03: 9 pictures $0.72 (8 + k8 retake), seven 5 s clips $1.47, one 10 s clip $0.42, two k1 clip retakes $0.42. Ledger 52.58 -> 55.61; fal.py CAP lowered to 55.61. No ElevenLabs, vidIQ or other paid service used.",
+ "pass": true
+}

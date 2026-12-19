@@ -1,0 +1,264 @@
+{
+ "episode": "race009-short",
+ "working_title": "The Prophet Whose Donkey Talked Is Named More Than Isaiah",
+ "race_start": "EXO 15:20",
+ "opening_note": "Chart and Moses' face on screen from frame 0 (after Exod 15:19, Moses 124); Miriam pops in on 'prophet' (Exod 15:20), Balaam pops in on 'donkey' (Num 22:5) and passes Miriam for second on 'talked' (Num 22:20), all within about 1.5 s; the spotlight follows Balaam from 'donkey'. Every value on screen is a real cumulative count at a real verse (verse-level table, value_snap); movement between verses is animation.",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "The prophet whose donkey talked is named more often than Isaiah.",
+   "sync": [
+    [
+     "prophet",
+     "EXO 15:21"
+    ],
+    [
+     "donkey",
+     "NUM 22:6"
+    ],
+    [
+     "talked",
+     "pass:Balaam>Miriam"
+    ],
+    [
+     "Isaiah.",
+     "NUM 25:1"
+    ]
+   ],
+   "highlight": [
+    [
+     "donkey",
+     "Balaam"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Moses takes first place in Exodus and never gives it back. The real race is for second.",
+   "sync": [
+    [
+     "Exodus",
+     "NUM 27:1"
+    ],
+    [
+     "back.",
+     "end:DEU"
+    ],
+    [
+     "second.",
+     "JDG 1:1"
+    ]
+   ],
+   "highlight": [
+    [
+     "Moses",
+     "Moses"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Balaam holds it through Judges, until Samuel passes him.",
+   "sync": [
+    [
+     "Judges,",
+     "JDG 6:1"
+    ],
+    [
+     "Samuel",
+     "1SA 9:1"
+    ],
+    [
+     "passes",
+     "pass:Samuel>Balaam"
+    ],
+    [
+     "him.",
+     "1SA 16:1"
+    ]
+   ],
+   "highlight": [
+    [
+     "Balaam",
+     "Balaam"
+    ],
+    [
+     "Samuel",
+     "Samuel"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Elijah climbs into third in Second Kings, the moment Elisha picks up his mantle.",
+   "sync": [
+    [
+     "Elijah",
+     "1KI 17:2"
+    ],
+    [
+     "climbs",
+     "1KI 19:21"
+    ],
+    [
+     "Kings,",
+     "2KI 2:1"
+    ],
+    [
+     "mantle.",
+     "pass:Elijah>Balaam"
+    ]
+   ],
+   "highlight": [
+    [
+     "Elijah",
+     "Elijah"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "Then comes Jeremiah's own book. He passes Elijah and closes in on Samuel.",
+   "sync": [
+    [
+     "Jeremiah's",
+     "JER 1:1"
+    ],
+    [
+     "passes",
+     "pass:Jeremiah>Elijah"
+    ],
+    [
+     "Samuel.",
+     "end:JER"
+    ]
+   ],
+   "highlight": [
+    [
+     "Jeremiah's",
+     "Jeremiah"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "In the Gospels, Matthew names Jeremiah three times. Now he's two behind.",
+   "sync": [
+    [
+     "Gospels,",
+     "MAT 1:1"
+    ],
+    [
+     "three",
+     "MAT 27:10"
+    ],
+    [
+     "behind.",
+     "ACT 1:1"
+    ]
+   ],
+   "highlight": [
+    [
+     "Jeremiah",
+     "Jeremiah"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "But Acts and Hebrews name Samuel three more times.",
+   "sync": [
+    [
+     "Acts",
+     "ACT 3:24"
+    ],
+    [
+     "Hebrews",
+     "HEB 11:32"
+    ],
+    [
+     "times.",
+     "HEB 11:33"
+    ]
+   ],
+   "highlight": [
+    [
+     "Samuel",
+     "Samuel"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "And Isaiah never catches Balaam. 63 to 53.",
+   "sync": [
+    [
+     "Isaiah",
+     "JUD 1:1"
+    ],
+    [
+     "Balaam.",
+     "REV 2:15"
+    ],
+    [
+     "63",
+     "end"
+    ]
+   ],
+   "highlight": [
+    [
+     "Isaiah",
+     "Isaiah"
+    ],
+    [
+     "Balaam.",
+     "Balaam"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Final count: Moses, 857. Samuel, 143. Jeremiah, 138.",
+   "highlight": [
+    [
+     "Moses,",
+     "Moses"
+    ],
+    [
+     "Samuel,",
+     "Samuel"
+    ],
+    [
+     "Jeremiah,",
+     "Jeremiah"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "A new Bible race every Sunday and Wednesday. Follow so you don't miss the next one.",
+   "endcard": true,
+   "note": "Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md)."
+  }
+ ]
+}

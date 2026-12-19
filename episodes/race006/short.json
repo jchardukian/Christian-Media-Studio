@@ -1,0 +1,210 @@
+{
+ "episode": "race006-short",
+ "working_title": "One Tribe Lost 37,100 Men. Which One?",
+ "race_start": 0,
+ "opening_note": "Chart and Reuben's standard on screen from frame 0 (Num 1:21, the first tribe counted). Simeon pops in and takes first place on 'tribe' (about 0.3 s), Gad and Judah pop in and Judah takes the lead by 'Israel' (about 1 s); the whole first census is on the chart by 'one?'. Every value on screen is the number a verse states (Numbers 1 and 26, WEB); movement between rows is animation.",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "One tribe of Israel lost 37,100 fighting men in the wilderness. Which one?",
+   "sync": [
+    [
+     "tribe",
+     1
+    ],
+    [
+     "Israel",
+     2
+    ],
+    [
+     "lost",
+     3
+    ],
+    [
+     "fighting",
+     5
+    ],
+    [
+     "wilderness.",
+     8
+    ],
+    [
+     "one?",
+     11
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "In the first count, Judah led, with 74,600.",
+   "highlight": [
+    [
+     "Judah",
+     "Judah"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Simeon was third, with 59,300.",
+   "highlight": [
+    [
+     "Simeon",
+     "Simeon"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "A generation later, Moses counted again.",
+   "sync": [
+    [
+     "counted",
+     11
+    ],
+    [
+     "again.",
+     12
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Reuben dropped a little. Then Simeon: 22,200.",
+   "sync": [
+    [
+     "Simeon:",
+     12
+    ],
+    [
+     "22,200.",
+     13
+    ]
+   ],
+   "highlight": [
+    [
+     "Simeon:",
+     "Simeon"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "From third place to last. Down 37,100.",
+   "highlight": [
+    [
+     "From",
+     "Simeon"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "The Bible doesn't say why. But just before this count, 24,000 died in a plague.",
+   "sync": [
+    [
+     "Bible",
+     13
+    ],
+    [
+     "before",
+     14
+    ],
+    [
+     "count,",
+     15
+    ],
+    [
+     "24,000",
+     16
+    ],
+    [
+     "plague.",
+     17
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Meanwhile Manasseh, last in the first count, grew by 20,500.",
+   "sync": [
+    [
+     "Meanwhile",
+     17
+    ],
+    [
+     "Manasseh,",
+     18
+    ]
+   ],
+   "highlight": [
+    [
+     "Manasseh,",
+     "Manasseh"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Final count: Judah still first. Simeon, last.",
+   "sync": [
+    [
+     "Final",
+     19
+    ],
+    [
+     "count:",
+     23
+    ]
+   ],
+   "highlight": [
+    [
+     "Judah",
+     "Judah"
+    ],
+    [
+     "Simeon,",
+     "Simeon"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "rend",
+   "kind": "scripture",
+   "text": "But of the men in that first count, [[NUM 26:65|There was not a man left of them, except Caleb the son of Jephunneh, and Joshua the son of Nun.]]",
+   "cards": [
+    {
+     "text": "There was not a man left of them, except Caleb the son of Jephunneh, and Joshua the son of Nun.",
+     "ref": "NUM 26:65"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "A new Bible race every Sunday and Wednesday. Follow so you don't miss the next one.",
+   "endcard": true,
+   "note": "Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md)."
+  }
+ ]
+}

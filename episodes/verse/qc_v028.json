@@ -1,0 +1,89 @@
+{
+ "video": "deliverables/review/videos/verse_v028_v1.mp4",
+ "sha256": "3685e12dd75f1509f8b9671035c3d7f8f562ae69253dc1fdfd5271b248c3cdfa",
+ "tiktok_video": "deliverables/review/videos/verse_v028_v1_tt.mp4",
+ "tiktok_sha256": "a90ba638f3e3facdf3068ae78e1c454fe501fab27df476d4f65bb873b0311311",
+ "date": "2026-12-19",
+ "duration": {
+  "youtube": 41.349,
+  "tiktok": 41.349
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": {
+   "youtube": 1240,
+   "tiktok": 1240
+  },
+  "audio": "AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "motion": {
+  "audit_motion": "audit_motion.py 28: VIOLATIONS 0 (8 clips, 8 shots, forward only, speeds 0.85-0.90, no stills anywhere; 1240 track frames: 0 frozen runs >= 0.3 s, 0 repeated frames; el1 and el7 kept inside USABLE). The last 2.8 s are a hold of el8's last frame (he is standing still in the entrance) under the blurred silent end card with END_DRIFT push-in, as v012/v013; it starts 0.25 s before the card dissolves in.",
+  "freezes": "freezedetect (1 s): none in either file",
+  "near_still_verse_shot": "el6 (THE VERSE) is framed with a visible push-in, zoom 1.25 -> 1.32 over 5.9 s (MOVE_EP), plus rising smoke.",
+  "first_10_s": "4 moving clips (el1 wind 0-3.4, el2 quake 3.4-5.75, el3 fire 5.75-9.1, el4 firelit face from 9.1); no stills",
+  "longest_shot": "el8 11.8 s moving + 2.8 s held under the end card (one unbroken walk to the cave entrance under the payoff label, the label line and the viewer line); el6 THE VERSE 5.9 s"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "peak_dbfs": -1.5,
+   "lra": 1.4
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "peak_dbfs": -1.5,
+   "lra": 1.4
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   16.96
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE (1 Kings 19:12), in the pause before 'After' (17.11 s). Music ducked ~20 dB (linear 0.1) from 16.6 s to 23.75 s (ramps 0.8 s / 1.0 s) under 'still small voice' and the Hebrew line, as planned ($0)."
+ },
+ "asr": {
+  "youtube": "107/107 on the final mp4 (faster-whisper small.en): every word heard, incl. 'LORD', 'Carmel', 'Elijah', 'mantle'.",
+  "tiktok": "107/107 (same audio track)."
+ },
+ "captions": "Word captions from build/v028_words.json (aligned to the narration, ASR 107/107). Against ASR on the final mp4: median offset 0.00 s, max 0.40 s (the two-word group 'Weeks earlier,'). Captions hide while a card or the 1KI 19:13 label is up (house behaviour), so the label carries 'When Elijah heard it ... went out'.",
+ "scripture": "tools/scripture.py episodes/verse/v028.json: OK, 5 quotations verbatim WEB. Card text checked by hand: 1KI 19:12 main card '…After the fire, there was a still small voice.'; 1KI 19:13 label shows the whole clause incl. 'and stood in the entrance of the cave'.",
+ "interpretation_labels": "Kept exactly as scripted: 'The Hebrew can mean a thin whisper, or even a thin silence.', 'Kings never explains the quiet.', 'But if God feels quiet right now, the quiet is where he spoke to Elijah.'",
+ "hook": "Frame 1 (0.0 s): big two-line title 'A wind tore the mountains. / God wasn't in it.' (y 1250, below Elijah's face), kicker 'VERSE IN CONTEXT · PART 2', pill '1 Kings 19:11–13', first caption 'A WIND TORE THE' over el1 (Elijah braced at the cave mouth in the wind, rocks breaking). Voice onset 0.26 s (house --tight lead-in). Title shrinks into the tag at 3.5-4.1 s.",
+ "digits": "Every digit on screen is Nunito: pill (numFont), card and label references (Nunito), captions (Nunito), end-card pill (ENDCARD_NUM_NUNITO=1). The hook has no digits.",
+ "end_card": "Silent, after the last spoken line (38.55 s) + 0.25: YouTube 'Subscribe for more / verses in context', TikTok 'Follow for more / verses in context', over the blurred live el8 (finish.sh SILENT_END).",
+ "contact_sheet": "deliverables/review/verse_v028_contact.png",
+ "picture_gate": "All 8 pictures checked side by side with r1/R_elijah.png and r2 before any clip money: el4 take 1 came back letterboxed (black bars) and daylit -> retake; el7 take 1 in afternoon daylight right after el6's dusk -> retake in blue dusk. All faces match v017's Elijah (grey-streaked long hair, full greying beard, dark-brown hair-cloth mantle, wide leather belt); hands checked (el1, el2, el5, el7): five fingers, no extra hands.",
+ "frame_qc": "Frames checked at 2 fps (83 YouTube; TikTok differs only in the end card, checked at 40.5 s). Faces: one Elijah, consistent with v017 in every shot; el8 seen only from behind with the mantle over his head (face never shown). Hands: clean. No warped bodies, no extra people anywhere. God never depicted: no figure or shape in the wind, fire or smoke; no light beam. Text: kicker/pill in the top safe area, the THE VERSE card mid-frame, the 19:13 label high (y ~380-620) clear of the pill and of Elijah, captions at y 1560 clear of the right-hand button column; no text overlaps.",
+ "fixes": [
+  "el4 picture take 1 letterboxed + daylit -> picture retake ($0.08), full frame, firelit.",
+  "el7 picture take 1 in afternoon daylight after el6's dusk -> picture retake ($0.08) in blue dusk, head bowed (continuity).",
+  "el1 clip take 1 had Elijah walk OUT of the cave into the wind (contradicts the payoff 'The wind didn't bring Elijah out') -> clip retake ($0.21). Take 2 holds him at the mouth, turning and shielding his face, to 2.3 s, then he walks out too: used to 2.89 s only (0.85x -> 0-3.4 s), cut into the earthquake at 3.4 s.",
+  "el6 clip take 1 grew a thin glowing ember streak rising straight up through the VERSE shot (~0.5-4 s): could read as a beam standing for the voice -> clip retake ($0.21). Take 2 has a shooting star across the top of the sky from ~1.3 s: framed out ($0) by framing el6 low (MOVE_EP zoom 1.25->1.32, centre y 0.60); checked at 4 fps, never on screen.",
+  "el7 clip: from ~3.2 s he covers his face with his HANDS (the text says mantle) -> used to 3.12 s only ($0); el8 carries the mantle over his head.",
+  "Clip prompts for the smoke/dust shots (el1, el3, el5, el6) drop LIVE's 'no smoke, no mist' so the prompt does not contradict the shot."
+ ],
+ "weak_spots": [
+  "el1 (hook): Elijah takes a half step forward while shielding his face at ~2.5-3.4 s; it reads as bracing in the wind, not as walking out, but it is not the plan's 'step back into the cave'.",
+  "el6 (THE VERSE / Hebrew line): a small natural flame flares with rising sparks at ~20.4-21.6 s, under 'The Hebrew can mean a thin whisper' (plain fire, no shape); the plan wanted total stillness. The shot is also slightly soft (framed in 1.25-1.32x).",
+  "el7 is a short shot (3.7 s) and el8 is long (11.8 s moving + 2.8 s hold); in el8 he reaches the entrance by ~30 s and then stands still, so the last ~8 s are a near-still figure with only the smoke and a slow camera push moving.",
+  "el5 (daylight, smoke) and el6 (dusk) jump in time of day; el4 has little motion beyond the push-in.",
+  "The 1KI 19:13 label is up ~4.2 s for a 21-word clause, so captions are hidden for 'When Elijah heard it ... went out'."
+ ],
+ "spend": {
+  "total": 3.11,
+  "cap": 3.11,
+  "planned": 2.53,
+  "items": "10 pictures $0.80 (8 + el4/el7 retakes); 7 x 5 s clips $1.47; 1 x 10 s clip $0.42; 2 x 5 s clip retakes (el1, el6) $0.42",
+  "fal_cap": "55.61 -> 58.72 for the build; spend total is now exactly 58.72, so CAP stays 58.72 (= the spend total)",
+  "other_services": "none (no ElevenLabs, no vidIQ); narration Kokoro bm_george local $0"
+ },
+ "pass": true
+}

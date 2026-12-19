@@ -1,0 +1,310 @@
+{
+ "format": {
+  "duration_s": 3536.04,
+  "size_mb": 437.7,
+  "kbps": 1038,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "24/1",
+    "pix_fmt": "yuv420p"
+   },
+   {
+    "codec_name": "aac",
+    "r_frame_rate": "0/0",
+    "sample_rate": "48000"
+   }
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -4.5,
+  "lra_lu": 2.9
+ },
+ "decode_errors": 0,
+ "freezedetect_info": {
+  "spans_over_2s": 288,
+  "longest_s": 4.25,
+  "spans_over_5s": 0
+ },
+ "black_spans": [
+  [
+   3533.92,
+   3536.0
+  ]
+ ],
+ "speech_level_by_section_dbfs": {
+  "intro": -16.96,
+  "4": -17.16,
+  "23": -17.01,
+  "121": -17.06,
+  "91": -17.09,
+  "46": -17.1,
+  "62": -17.02,
+  "131": -17.17,
+  "16": -17.12,
+  "27": -17.19,
+  "34": -17.11,
+  "103": -17.13,
+  "8": -17.09,
+  "19": -17.13,
+  "33": -17.18,
+  "84": -17.1,
+  "42": -17.17,
+  "43": -16.94,
+  "86": -17.07,
+  "32": -17.14,
+  "65": -17.03,
+  "85": -17.11,
+  "61": -17.04,
+  "116": -17.12,
+  "138": -17.11,
+  "145": -17.1,
+  "146": -17.16,
+  "147": -17.14,
+  "113": -17.09,
+  "125": -17.16,
+  "130": -17.03,
+  "126": -17.24,
+  "127": -17.11,
+  "128": -17.13,
+  "133": -17.27,
+  "134": -16.89,
+  "outro": -17.22
+ },
+ "speech_level_spread_db": 0.38,
+ "asr": {
+  "matched": 6784,
+  "words": 6836,
+  "share": 0.9924,
+  "differences": [
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "search",
+    "put"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "surely",
+    "every"
+   ],
+   [
+    "earth",
+    "earths"
+   ],
+   [
+    "evil",
+    "evils"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "",
+    "as"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "forever more",
+    "forevermore"
+   ],
+   [
+    "forever more",
+    "forevermore"
+   ],
+   [
+    "hear",
+    "dear"
+   ],
+   [
+    "oh",
+    "o"
+   ],
+   [
+    "oh",
+    "o"
+   ],
+   [
+    "oh",
+    "o"
+   ],
+   [
+    "depart",
+    "not"
+   ],
+   [
+    "their",
+    "the"
+   ],
+   [
+    "forgive",
+    "give"
+   ],
+   [
+    "lyre",
+    "liar"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "",
+    "god"
+   ],
+   [
+    "hermon",
+    "herman"
+   ],
+   [
+    "mizar",
+    "miser"
+   ],
+   [
+    "",
+    "for"
+   ],
+   [
+    "oh",
+    "o"
+   ],
+   [
+    "oh",
+    "o"
+   ],
+   [
+    "lead",
+    "light"
+   ],
+   [
+    "truth",
+    "truths"
+   ],
+   [
+    "forever more",
+    "forevermore"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "selah",
+    "zellow zellow"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "heart",
+    "hearts"
+   ],
+   [
+    "you",
+    "youth"
+   ],
+   [
+    "faraway",
+    "far away"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "wrath",
+    "wraths"
+   ],
+   [
+    "selah",
+    "zellow"
+   ],
+   [
+    "soul",
+    "souls"
+   ],
+   [
+    "forever more",
+    "forevermore"
+   ],
+   [
+    "forever more",
+    "forevermore"
+   ],
+   [
+    "lead",
+    "light"
+   ],
+   [
+    "you",
+    "youth"
+   ],
+   [
+    "forever more look",
+    "forevermore"
+   ]
+  ]
+ },
+ "scripture": {
+  "verified_verbatim": 392,
+  "problems": []
+ },
+ "captions": {
+  "count": 1101,
+  "longest_chars": 62,
+  "overlaps": 0,
+  "last_end_s": 3512.27,
+  "shortest_s": 1.02
+ },
+ "chimes": 0,
+ "motion": {
+  "frames": 84865,
+  "duration_s": 3536.04,
+  "rule": "motionless = <0.1% of pixels changed by >=3 levels over the preceding 1 s; violation = run >4 s (i.e. >5 s with nothing moving)",
+  "motionless_frames": 0,
+  "longest_motionless_run_s": 0,
+  "violations": [],
+  "one_second_change_share_min": 0.0014,
+  "one_second_change_share_median": 0.0106,
+  "frame_to_frame_still_share_info": 0.679,
+  "first_10s_every_second_moving": true,
+  "first_10s_still_frames": 111,
+  "changed_pixel_share_median": 0.0002,
+  "changed_pixel_share_p1": 0.0,
+  "mean_abs_change_median": 0.017,
+  "black_tail_s": 1.29,
+  "luma_mean_median": 30.5,
+  "luma_max": 50.9,
+  "one_frame_glitches": [],
+  "pass": true
+ }
+}

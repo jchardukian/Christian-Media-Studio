@@ -1,0 +1,284 @@
+{
+ "episode": "verse_v026 / pillars_p009_adam_to_80",
+ "masters": {
+  "verse_v026_v1.mp4": {
+   "duration": 36.733,
+   "streams": [
+    {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "nb_frames": "1102"
+    },
+    {
+     "codec_name": "aac",
+     "r_frame_rate": "0/0",
+     "nb_frames": "1723"
+    }
+   ],
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.5,
+   "motion_per_second": [
+    2.81,
+    2.3,
+    3.68,
+    4.89,
+    9.41,
+    7.1,
+    5.7,
+    6.51,
+    6.65,
+    7.94,
+    5.74,
+    7.04,
+    6.51,
+    4.0,
+    13.07,
+    4.48,
+    1.48,
+    0.91,
+    0.58,
+    0.79,
+    3.31,
+    12.65,
+    8.07,
+    1.81,
+    1.14,
+    0.86,
+    0.65,
+    1.37,
+    3.27,
+    5.4,
+    5.98,
+    4.86,
+    12.09,
+    5.37,
+    2.2,
+    0.07,
+    0.06
+   ],
+   "min_motion": 0.06,
+   "longest_still_s": 1.63,
+   "darkest_frame_luma": 35.4,
+   "brightest_frame_luma": 101.3,
+   "asr": {
+    "script_words": 91,
+    "matched": 89,
+    "pct": 97.8,
+    "differences": [
+     "one -> a",
+     "its -> it's"
+    ],
+    "heard": "If Adam lived 930 years, why do we only live to 80? Noah, 950. Then the flood, his son Shem, 600. Abraham, 175. Moses, 120. Before the flood, God had said, his days will be 120 years. Readers still debate whether that meant a lifespan. Later, Psalm 90 says, the days of our years are 70 or even by reason of strength, 80 years. It's heading names who wrote it. Moses, the man who lived to 120."
+   },
+   "sha256": "12d044f4623a439d0b944d5e0eea2f4c0b5af458c56667ca5c7b898e31ec83bd",
+   "size_mb": 29.3
+  },
+  "verse_v026_v1_tt.mp4": {
+   "duration": 36.733,
+   "streams": [
+    {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "nb_frames": "1102"
+    },
+    {
+     "codec_name": "aac",
+     "r_frame_rate": "0/0",
+     "nb_frames": "1723"
+    }
+   ],
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.5,
+   "motion_per_second": [
+    2.81,
+    2.3,
+    3.68,
+    4.89,
+    9.41,
+    7.1,
+    5.7,
+    6.51,
+    6.65,
+    7.94,
+    5.74,
+    7.04,
+    6.51,
+    4.0,
+    13.07,
+    4.48,
+    1.48,
+    0.91,
+    0.58,
+    0.79,
+    3.31,
+    12.65,
+    8.07,
+    1.81,
+    1.14,
+    0.86,
+    0.65,
+    1.37,
+    3.27,
+    5.4,
+    5.98,
+    4.86,
+    12.09,
+    5.37,
+    2.19,
+    0.07,
+    0.06
+   ],
+   "min_motion": 0.06,
+   "longest_still_s": 1.63,
+   "darkest_frame_luma": 35.1,
+   "brightest_frame_luma": 101.3,
+   "asr": {
+    "script_words": 91,
+    "matched": 89,
+    "pct": 97.8,
+    "differences": [
+     "one -> a",
+     "its -> it's"
+    ],
+    "heard": "If Adam lived 930 years, why do we only live to 80? Noah, 950. Then the flood, his son Shem, 600. Abraham, 175. Moses, 120. Before the flood, God had said, his days will be 120 years. Readers still debate whether that meant a lifespan. Later, Psalm 90 says, the days of our years are 70 or even by reason of strength, 80 years. It's heading names who wrote it. Moses, the man who lived to 120."
+   },
+   "sha256": "719821910284cb9ecab90cbb5a462ef4368ff11077195ec7064837addc78c71a",
+   "size_mb": 29.3
+  },
+  "verse_v026_v1_short_tt.mp4": {
+   "duration": 28.767,
+   "streams": [
+    {
+     "codec_name": "h264",
+     "width": 1080,
+     "height": 1920,
+     "r_frame_rate": "30/1",
+     "nb_frames": "863"
+    },
+    {
+     "codec_name": "aac",
+     "r_frame_rate": "0/0",
+     "nb_frames": "1350"
+    }
+   ],
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.5,
+   "motion_per_second": [
+    2.8,
+    2.29,
+    3.66,
+    4.87,
+    9.4,
+    7.09,
+    5.69,
+    6.5,
+    6.64,
+    7.93,
+    5.73,
+    7.03,
+    6.5,
+    3.99,
+    8.54,
+    2.04,
+    1.15,
+    0.89,
+    0.63,
+    1.31,
+    3.07,
+    5.27,
+    6.16,
+    4.4,
+    12.24,
+    5.71,
+    2.36,
+    0.09,
+    0.07
+   ],
+   "min_motion": 0.07,
+   "longest_still_s": 1.6,
+   "darkest_frame_luma": 35.1,
+   "brightest_frame_luma": 101.3,
+   "asr": {
+    "script_words": 69,
+    "matched": 68,
+    "pct": 98.6,
+    "differences": [
+     "its -> it's"
+    ],
+    "heard": "If Adam lived 930 years, why do we only live to 80? Noah 950. Then the flood, his son Shem 600. Abraham 175. Moses 120. Later Psalm 90 says, the days of our years are 70 or even by reason of strength 80 years. It's heading names who wrote it. Moses, the man who lived to 120."
+   },
+   "sha256": "9f111230712f10cf9532738ac03a8737a412252666df5404259e6b787cf3216d",
+   "size_mb": 22.3
+  }
+ },
+ "chimes": [
+  0.25,
+  27.69
+ ],
+ "chimes_short_cut": [
+  0.25,
+  19.723
+ ],
+ "text_on_screen_2d": [
+  "ADAM LIVED",
+  "930 YEARS.",
+  "WHY DO WE ONLY",
+  "LIVE TO 80?",
+  "BIBLE LIFESPANS · TO SCALE",
+  "GENESIS 6:3 (WEB)",
+  "so his days will be one hundred twenty years.",
+  "PSALM 90:10 (WEB)",
+  "“The days of our years are seventy, or even by reason of strength eighty years…”",
+  "A LIFESPAN LIMIT?",
+  "OR 120 YEARS UNTIL THE FLOOD?",
+  "PSALM 90:10 · 70–80 YEARS",
+  "80",
+  "US?",
+  "THE FLOOD",
+  "",
+  "120 YEARS",
+  "GENESIS 6:3",
+  "BY MOSES",
+  "PSALM 90'S HEADING",
+  "930",
+  "ADAM",
+  "80",
+  "US?",
+  "120 YEARS",
+  "MOSES",
+  "BIBLE LIFESPANS TO SCALE",
+  "Genesis 5:5 · Psalm 90:10",
+  "Subscribe for more",
+  "Bible numbers",
+  "Follow for more",
+  "Bible numbers"
+ ],
+ "numbers_in_2d_text": [
+  "10",
+  "120",
+  "3",
+  "5",
+  "6",
+  "70",
+  "80",
+  "90",
+  "930"
+ ],
+ "digit_font": "all on-screen digits are Nunito (3D numbers: NunitoBlack; hook, pills, chips, card refs, tag, end-card ref: Nunito)",
+ "safe_zone_pill_hits": [
+  "80",
+  "BY MOSES",
+  "THE FLOOD"
+ ],
+ "safe_zone_visual_review": "crude box check above flags pills that pass x>930 while the camera moves; reviewed frame by frame at 2 fps: the hook 'US? 80' pill sits at x~850-1000 px, y~1150 (edge of the right-hand button column) for ~1 s while the camera dollies; the end 'US? 80' pill floats at y~850, above the column; 'THE FLOOD' and 'BY MOSES' are clear of it in the reviewed frames. No text under the captions except the caption 'ITS HEADING' over the plaque's 80 for ~0.5 s (28.3-28.9 s)."
+}

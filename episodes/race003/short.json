@@ -1,0 +1,206 @@
+{
+ "episode": "race003-short",
+ "working_title": "Faith, Hope or Love: Which Does the New Testament Say Most?",
+ "race_start": "MAT 6:31",
+ "opening_note": "Chart and Love's spotlight on screen from frame 0 (Love 6, Faith 1 after Matt 6:30); Hope pops in on 'hope' (Matt 12:21), Faith takes first place on 'love:' (Matt 16:8, about 1.3 s) and Love takes it back on 'most?' (Matt 23:6). Every value on screen is a real cumulative count at a real verse (verse-level table).",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Faith, hope and love: which one does the New Testament say most?",
+   "sync": [
+    [
+     "hope",
+     "MAT 12:22"
+    ],
+    [
+     "love:",
+     "pass:Faith>Love"
+    ],
+    [
+     "most?",
+     "pass:Love>Faith"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "In the Gospels, they swap first place again and again.",
+   "sync": [
+    [
+     "Gospels,",
+     "MAR 1:1"
+    ],
+    [
+     "swap",
+     "pass:Faith>Love"
+    ],
+    [
+     "again",
+     "pass:Love>Faith"
+    ],
+    [
+     "again.",
+     "LUK 6:1"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "Then John's Gospel uses love 49 times. Faith? Not once.",
+   "sync": [
+    [
+     "John's",
+     "JOH 1:1"
+    ],
+    [
+     "Faith?",
+     "JOH 15:1"
+    ],
+    [
+     "once.",
+     "end:JOH"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Paul's letters bring faith roaring back.",
+   "sync": [
+    [
+     "Paul's",
+     "ROM 1:1"
+    ],
+    [
+     "back.",
+     "ROM 16:1"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "But First Corinthians 13 says the greatest of these is love.",
+   "sync": [
+    [
+     "First",
+     "1CO 1:1"
+    ],
+    [
+     "love.",
+     "1CO 14:1"
+    ]
+   ],
+   "cards": [
+    {
+     "text": "The greatest of these is love.",
+     "ref": "1CO 13:13"
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Then Hebrews 11. By faith, by faith, by faith. And faith takes first place.",
+   "sync": [
+    [
+     "Then",
+     "PHM 1:1"
+    ],
+    [
+     "Hebrews",
+     "HEB 11:1"
+    ],
+    [
+     "first",
+     "pass:Faith>Love"
+    ],
+    [
+     "place.",
+     "HEB 13:1"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "It stays on top through James, until First John. God is love.",
+   "sync": [
+    [
+     "James,",
+     "JAM 2:1"
+    ],
+    [
+     "until",
+     "1JO 1:1"
+    ],
+    [
+     "love.",
+     "pass:Love>Faith"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Final count: love, 278. Faith, 247. Hope, 86.",
+   "sync": [
+    [
+     "count:",
+     "end"
+    ]
+   ],
+   "highlight": [
+    [
+     "love,",
+     "Love"
+    ],
+    [
+     "Faith,",
+     "Faith"
+    ],
+    [
+     "Hope,",
+     "Hope"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Hope comes third, but Hebrews calls it an anchor of the soul.",
+   "highlight": [
+    [
+     "Hope",
+     "Hope"
+    ]
+   ],
+   "cards": [
+    {
+     "text": "an anchor of the soul",
+     "ref": "HEB 6:19"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "A new Bible race every Sunday and Wednesday. Follow so you don't miss the next one.",
+   "endcard": true,
+   "note": "Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md)."
+  }
+ ]
+}
