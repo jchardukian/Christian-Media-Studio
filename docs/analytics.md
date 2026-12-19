@@ -321,3 +321,6 @@ TikTok is unchanged: every post except Debt sits at 50–90 views (Worry month a
 - **Elijah v017 "Elijah Thought He Was Alone. God Said 7…"**: 1.1K views in its first 10 h 48 min, **92.6% average viewed**, 95 likes (~8.6%), 2 comments. Ranked 3 of 10. Best first-day start of any Short so far, which meets the playbook's sequel trigger.
 - ep003 long-form "3 Things to Do When God Doesn't Answer…": 0 views in its first 6 h 51 min (long-forms remain near 0 on this channel).
 - Screenshot: docs/analytics-screens/yt-dashboard-2026-12-19.png
+
+## 2026-12-19 28-day Shorts breakdown (owner screenshots)
+See docs/strategy-from-analytics-2026-12-19.md for the per-Short table and the rules that follow from it. Story + twist Shorts lead on stay and subscribers per view. 3D numbers lead on views. Races convert poorly. Advice and abstract verse explainers stall.
