@@ -2,11 +2,11 @@
 # Verse Shorts: overlay render (--alpha) -> track + overlay + mix -> dissolve into the end card at the last beat ("Follow for
 # more verses in context"), which the narration speaks over the card. usage: finish.sh [1] … [10]   (run from anywhere)
 set -e; cd "$(dirname "$0")/.."; R=../..
-LIVE_END=${LIVE_END-"7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23"}   # Shorts whose end card runs over the live track (no frozen background)
-END_DRIFT=${END_DRIFT-"12 13 14 16 17 18 19 20 21 22 23"}   # follow CTA (2026-12-12): opt-in slow push-in (1.0 -> 1.07x) on the blurred live end card background,
+LIVE_END=${LIVE_END-"7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 28"}   # Shorts whose end card runs over the live track (no frozen background)
+END_DRIFT=${END_DRIFT-"12 13 14 16 17 18 19 20 21 22 23 28"}   # follow CTA (2026-12-12): opt-in slow push-in (1.0 -> 1.07x) on the blurred live end card background,
                                 # so a held last frame under the card keeps moving (owner rule: no still > 5 s)
-SILENT_END=${SILENT_END-"23"}   # v023 (2026-12-18): silent end card AFTER the last spoken line (last beat end + 0.25 s), not over it
-REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13" "Matthew 18:20" "Romans 8:28" "Psalm 46:10" "1 Samuel 17:28–37" "Mark 1:40–42" "Numbers 13–14" "Exodus 3–4" "Matthew 2:1–12" "1 Kings 19:1–8" "2 Kings 6:1–7" "2 Kings 5:1–14" "Luke 2:8–16" "Numbers 13–14 · Joshua 14" "1 Kings 19" "Matthew 2:1–16" "Jonah 1:17–2:10" "Exodus 7:8–13" "Luke 4:16–30" "Mark 15:33–36 · Psalm 22" "Mark 1:43–45")
+SILENT_END=${SILENT_END-"23 28"}   # v023 (2026-12-18): silent end card AFTER the last spoken line (last beat end + 0.25 s), not over it
+REFS=("" "Jeremiah 29:11" "Matthew 7:1" "Philippians 4:13" "Matthew 18:20" "Romans 8:28" "Psalm 46:10" "1 Samuel 17:28–37" "Mark 1:40–42" "Numbers 13–14" "Exodus 3–4" "Matthew 2:1–12" "1 Kings 19:1–8" "2 Kings 6:1–7" "2 Kings 5:1–14" "Luke 2:8–16" "Numbers 13–14 · Joshua 14" "1 Kings 19" "Matthew 2:1–16" "Jonah 1:17–2:10" "Exodus 7:8–13" "Luke 4:16–30" "Mark 15:33–36 · Psalm 22" "Mark 1:43–45" "" "" "" "" "1 Kings 19:11–13")
 for n in ${@:-1 2 3}; do
  v=v$(printf %03d $n)
  cat ai/verse_common.js ai/${v}_overlay.js > ai/out/_${v}_scenes.js

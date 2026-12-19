@@ -572,5 +572,67 @@ EDIT['23'] = [(0.00, 'k1', 0.00, 0.86), (3.92, 'k2', 0.00, 0.90), (7.42, 'k3', 0
 USABLE.update({'k4': 2.72,   # QC 2026-12-18: from ~2.75 s a woman with a baby steps out of the left doorway (new person); used to 2.70 s
                'k6': 2.70})  # QC 2026-12-18: from ~2.9 s two extra men walk in at the left and right; used to 2.61 s
 V23 = V23 + [('k1b', 0.0, 'clip', [], '', 'k1 take 2 (see above); no new generation')]
+# ---- v028 (2026-12-19): Elijah Part 2 (1 Kings 19:11-13), sequel to v017. Owner approved 2026-12-19, hard cap $3.11 incl.
+# retakes (fal.py CAP 55.61 -> 58.72). Built as v023 (PHOTO, _FULL, LIVE, forward-only EDIT, silent end card). Shot ids el1-el8
+# (no el* files in img/ or clip/; e1-e4 exist, so the exact-id lookup stays unambiguous). Every Elijah picture is an edit with
+# v017's own on-screen stills as references: r1 (= R_elijah.png, the face), r2 (full figure in profile), r8 (from behind).
+# el3 and el6 have no people (text-to-picture). God is never depicted. el8 is the 10 s clip (clip10).
+_V28NOTE = {'r1': "Elijah looks exactly like the prophet in the {w} reference picture (same face, long untamed dark hair streaked with grey, full rough greying beard, coarse dark-brown hair-cloth mantle over an undyed tunic). ",
+            'r2': "Elijah's full figure also matches the prophet in the dark-brown hair-cloth mantle and wide leather belt in the {w} reference picture (same face, hair length, mantle, belt); take only him, none of the other people, the altar or the fire in it. ",
+            'r8': "Seen from behind, Elijah matches the prophet walking on the path in the {w} reference picture (same long dark-grey hair, dark-brown hair-cloth mantle, leather belt, undyed tunic); take only him. "}
+def _v28():
+    d = _json.loads((ROOT / 'episodes/verse/v028.json').read_text()); out = []
+    for s in d['shots']:
+        r = s['refs']; w = lambda i: ('first', 'second', 'third')[i]
+        pre = (''.join(_V28NOTE[x.split('.')[0]].format(w=w(i)) for i, x in enumerate(r)) + 'Same photographic style as the reference pictures. ') if r else ''
+        k = 'clip10' if s.get('seconds') == 10 else s['kind']
+        out.append((s['id'], 0.0, k, r, PHOTO + ' ' + _FULL + pre + s['picture_prompt'], s['clip_prompt'] + LIVE))
+    return out
+V28 = _v28()
+# el1 (dust), el3 (fire smoke), el5 (smoke past the mouth) and el6 (smoke threads in still air) show smoke or dust on purpose,
+# so their clip prompts drop LIVE's "no smoke, no mist" (which would contradict the shot); the rest keep LIVE as is.
+V28 = [s if s[0] not in ('el1', 'el3', 'el5', 'el6') else s[:5] + (s[5].replace(' no smoke, no mist, no text.', ' no text.'),) for s in V28]
+# Picture QC 2026-12-19 (v028): el4 take 1 (img/raw/el4_take1_letterbox.png) came back as a wide band between black bars
+# (not full frame) and lit by daylight, not firelight -> take 2 ($0.08) with a stronger full-frame clause and the face filling
+# the frame. el7 take 1 (img/raw/el7_take1_daylight.png) was in bright afternoon light right after el6's dusk -> take 2 ($0.08)
+# in cool blue dusk light (face and hands of take 1 were fine; it is kept as the fallback).
+_EL_FULL = ("IMPORTANT: a single tall vertical portrait-format photograph that fills the entire 9:16 frame edge to edge; absolutely "
+            "no black bars, no letterbox, no bands above or below, no inset image. ")
+V28 = [s if s[0] != 'el4' else s[:4] + (s[4].replace(_FULL, _FULL + _EL_FULL).replace(
+           "Close-up inside the dark cave: the face of Elijah", "Tall vertical close-up filling the whole frame, inside the dark cave at night: the head and shoulders of Elijah").replace(
+           "lit only by the flickering orange glow of a fire outside the cave mouth", "lit only by the strong warm orange glow of a fire burning outside the cave mouth, deep shadow on the far side of his face, the dark rock wall behind him filling the top of the frame"),) + s[5:]
+       for s in V28]
+V28 = [s if s[0] != 'el7' else s[:4] + (s[4].replace(
+           "in soft, cool dusk light from the mouth", "in soft, cool blue dusk light after sunset from the cave mouth (no sunlight; beyond the mouth the peaks are dark blue-grey under a deep blue evening sky)"),) + s[5:]
+       for s in V28]
+# Clip QC 2026-12-19 (v028): el1 take 1 (clip/raw/el1_take1_walks_out.mp4) had Elijah turn and walk OUT of the cave into the
+# wind from ~0.8 s: the opposite of the payoff ("The wind didn't bring Elijah out. The quiet did."). Retaken ($0.21): he stays
+# at the mouth and steps back into the cave. el6 take 1 (clip/raw/el6_take1_light_streak.mp4) grew a thin glowing ember streak
+# rising straight up (~0.5-4.0 s) in THE VERSE shot: it could read as a beam of light standing for the voice (God is never
+# depicted). Retaken ($0.21) with no sparks or streaks. el7 (he puts his hands over his face from ~3 s, not the mantle) is used
+# only to ~3.0 s (USABLE); el8 covers "he wrapped his face in his mantle, went out".
+V28 = [s if s[0] != 'el1' else s[:5] + ("Steady camera with a very slow push-in. Elijah stays at the cave mouth in the left foreground the whole "
+       "time: the violent wind whips his hair and mantle, he turns his face away from the blast toward the camera, shields his face "
+       "with his forearm and takes one step BACK into the cave, toward the camera. He never walks out of the cave and never turns his "
+       "back to the camera. Outside, dust and sand stream past and rocks break off the ridge and tumble down the slope. Exactly one "
+       "person; no new people appear." + LIVE.replace(' no smoke, no mist, no text.', ' no text.'),) for s in V28]
+V28 = [s if s[0] != 'el6' else s[:5] + ("Slow, steady push-in toward the dark cave mouth for the whole clip. Total stillness: a few thin grey "
+       "wisps of smoke rise slowly from the burnt scrub and fade; the last red embers dim; the evening sky stays the same. Nothing else "
+       "moves. No sparks, no flying embers, no glowing streaks or lines of light, no lightning, no shooting stars, no light beams, no "
+       "shapes in the smoke, no people." + LIVE.replace(' no smoke, no mist, no text.', ' no text.'),) for s in V28]
+USABLE.update({'el7': 3.0})   # QC 2026-12-19: from ~3.1 s Elijah covers his face with his hands (not the mantle); used to 3.0 s
+# Retakes 2026-12-19 (v028; the $3.11 cap is now fully used, so no further paid takes): el1 take 2 has him braced at the mouth,
+# turning from the blast and shielding his face (0-2.3 s), then he walks out onto the slope (~2.5 s on): used to 2.89 s only.
+# el6 take 2 has no ember streak but a shooting star crosses the TOP of the sky from ~1.3 s (and a small natural flame flares
+# low left ~1.8-3 s): build_track frames el6 low (MOVE_EP zoom 1.25 -> 1.32, centre y 0.60), so the top ~20% of the clip, where
+# the streak runs, is never on screen (checked frame by frame). el7 used to 3.12 s (hands rise to his mouth from ~3.2 s).
+USABLE.update({'el1': 2.90, 'el7': 3.12})
+# v028 edit (2026-12-19), cut on build/v028_words.json: el1 hook (wind) 0-3.4, cut into el2 (quake) just before "Then an
+# earthquake"; el3 fire on "Then a fire"; el4 face on "Weeks earlier ... Carmel"; el5 on "God said, Go out"; el6 THE VERSE from
+# 17.15 (main card up from ~16.9); el7 on "a thin silence ... The quiet did"; el8 from 26.75 ("When Elijah heard it ... went
+# out", label, the last two lines), held under the silent blurred end card for its last 2.8 s (END_DRIFT keeps it moving).
+EDIT['28'] = [(0.00, 'el1', 0.00, 0.85), (3.40, 'el2', 0.00, 0.90), (5.75, 'el3', 0.00, 0.90), (9.10, 'el4', 0.00, 0.87),
+              (13.10, 'el5', 0.00, 0.87), (17.15, 'el6', 0.00, 0.85), (23.08, 'el7', 0.00, 0.85), (26.75, 'el8', 0.00, 0.85),
+              (38.55, 'el8', None, 0, True)]
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
-ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19, '20': V20, '21': V21, '22': V22, '23': V23}
+ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19, '20': V20, '21': V21, '22': V22, '23': V23, '28': V28}
