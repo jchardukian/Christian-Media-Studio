@@ -1,0 +1,267 @@
+{
+ "episode": "verse-v028",
+ "working_title": "A Wind Tore the Mountains. God Wasn't in It (Elijah Part 2)",
+ "status": "DRAFT APPROVAL PACK (2026-12-19): script, shot plan and cost only. NOT approved. Nothing generated, spent, uploaded or scheduled. Pack: episodes/verse/publish.md, 'v028: Elijah Part 2 ... APPROVAL PACK'.",
+ "format": "story Short (Verse in Context frame), sequel to v017 ('Elijah Thought He Was Alone. God Said 7,000', 1 Kings 19). Same look as v017: v012's Elijah, big two-line hook title from frame 0, kicker + pill, word captions, Kokoro bm_george narration, ~40 s. Built as v023: new photoreal clips (v017's clips are not reused on screen; Part 1 was posted days ago), forward-only edit, blurred live end card.",
+ "why_now": "v017 had 1.1K views in its first 10.8 h with 92.6% average viewed (2026-12-19): our best first-day start. Success playbook (docs/research/success-playbook-2026-12-18.md): post a same-format sequel within 1-3 days.",
+ "series": {
+  "part": 2,
+  "part_1": "verse-v017",
+  "story_choice": "1 Kings 19:11-13: wind, earthquake, fire, then 'a still small voice'. It is the very next scene after Part 1's 'I, even I only, am left' (19:10), in the same cave on the same mountain, with the same single character, so the look carries over exactly. It does not restate Part 1's payoff (the 7,000, 19:18). Rejected: 19:5-8 (angel, forty days) was already v012 and a line of v017; 19:19-21 (Elisha's call) was v017's closing line; 2 Kings 2:11 (chariot of fire) is strong but years later, needs horses of fire and Elisha (higher AI risk), and is kept as a Part 3 candidate (hook: 'The Bible never says Elijah rode the chariot of fire': 2:11 says the chariot 'separated them; and Elijah went up by a whirlwind').",
+  "note": "Kicker 'VERSE IN CONTEXT · PART 2' for the whole video. YouTube related video = v017; pinned comment points to Part 1."
+ },
+ "kicker": "VERSE IN CONTEXT · PART 2",
+ "numFont": true,
+ "reference_pill": "1 Kings 19:11–13",
+ "hook_title": {
+  "lines": [
+   "A wind tore the mountains.",
+   "God wasn't in it."
+  ],
+  "note": "Same promise as the first spoken sentence and the title. Spoken hook, not scripture, so no quotation marks (1 Kings 19:11: 'a great and strong wind tore the mountains ... but the LORD was not in the wind'). Frame-1 text drops the spoken 'apart' to stay short. No digits in the hook; the pill and kicker digits are Nunito (numFont + ENDCARD_NUM_NUNITO=1)."
+ },
+ "frame_1": "0.0 s: big white two-line hook title over a moving clip (el1): from just inside a cave mouth high on a granite mountain, a violent wind tears across the slope, rocks break and tumble, dust streams past; Elijah, in the foreground, turns his face from the blast. Kicker VERSE IN CONTEXT · PART 2, pill '1 Kings 19:11–13'. Narration starts at ~0.25 s (house --tight lead-in, as v019-v023). Chime 1 at 0.30 s.",
+ "beats": [
+  {
+   "id": "w1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "A wind tore the mountains apart. God wasn't in it.",
+   "source_note": "1 Kings 19:11 'a great and strong wind tore the mountains and broke in pieces the rocks before the LORD; but the LORD was not in the wind.' 'Apart' paraphrases 'tore ... broke in pieces'. A broken assumption (where else would God be?); the answer is held to ~16 s."
+  },
+  {
+   "id": "w2",
+   "scene": "quake_fire",
+   "kind": "commentary",
+   "text": "Then an earthquake. Then a fire. He wasn't in those either.",
+   "source_note": "1 Kings 19:11-12 'After the wind there was an earthquake; but the LORD was not in the earthquake. After the earthquake a fire passed; but the LORD was not in the fire.' Order checked: wind, earthquake, fire, voice."
+  },
+  {
+   "id": "w3",
+   "scene": "carmel",
+   "kind": "commentary",
+   "text": "Weeks earlier, on Mount Carmel, God had answered him by fire.",
+   "source_note": "Stakes / contradiction and the Part 1 link (Part 1 showed the Carmel fire at ~6 s). 1 Kings 18:24 'The God who answers by fire, let him be God'; 18:37 Elijah prays 'Hear me, LORD, hear me'; 18:38 'Then the LORD's fire fell'. 'Weeks earlier': after Carmel he fled to Beersheba, went 'a day's journey into the wilderness' (19:4), then 'forty days and forty nights to Horeb' (19:8): at least six weeks. Not said: an exact number of days."
+  },
+  {
+   "id": "w4",
+   "scene": "command",
+   "kind": "scripture",
+   "text": "God said, [[1KI 19:11|Go out and stand on the mountain before the LORD.]]",
+   "cards": [],
+   "source_note": "Spoken only (captions show it), so there is no card in the first 10 s and never two cards in a row before the payoff (§4 rule 9). Speaker: 19:9 'the LORD's word came to him'; 19:11 'He said'. This sets up the payoff: the text next has Elijah go out only at 19:13."
+  },
+  {
+   "id": "w5",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "[[1KI 19:12|After the fire, there was a still small voice.]]",
+   "cards": [
+    {
+     "ref": "1KI 19:12",
+     "main": true,
+     "text": "After the fire, there was a still small voice.",
+     "display_text": "…After the fire, there was a still small voice."
+    }
+   ],
+   "source_note": "THE VERSE (main card, chime 2, kept soft). Music drops to near-silence under this line and the next ($0 mix choice that acts out the verse). Answers the hook's 'then where?' at ~16 s; the payoff (what the quiet did) is held to ~24-30 s."
+  },
+  {
+   "id": "w6",
+   "scene": "hebrew",
+   "kind": "commentary",
+   "text": "The Hebrew can mean a thin whisper, or even a thin silence.",
+   "source_note": "TRANSLATION NOTE, labelled ('can mean'). qol demamah daqqah: demamah (H1827, 3 uses) = silence / calm / whisper: Job 4:16 WEB 'Silence, then I heard a voice', Psalm 107:29 WEB 'a calm'; BDB 'silence ... whisper'. daqqah (H1851 daq) = thin, small, fine: Genesis 41:6 WEB 'thin' heads of grain, Exodus 16:14 the fine manna. Checked twice: local WEB for the comparison verses; biblehub interlinear 1 Kings 19:12 and lexicon pages for H1827/H1851 (2026-12-19). Not claimed: that 'silence' is the only right reading; the description gives the range (KJV/WEB 'still small voice', HCSB 'a soft whisper', NASB 'a gentle blowing')."
+  },
+  {
+   "id": "w7",
+   "scene": "payoff",
+   "kind": "scripture",
+   "text": "The wind didn't bring Elijah out. The quiet did. [[1KI 19:13|When Elijah heard it, he wrapped his face in his mantle, went out]].",
+   "cards": [
+    {
+     "ref": "1KI 19:13",
+     "style": "label",
+     "text": "When Elijah heard it, he wrapped his face in his mantle, went out, and stood in the entrance of the cave.",
+     "display_text": "When Elijah heard it, he wrapped his face in his mantle, went out, and stood in the entrance of the cave."
+    }
+   ],
+   "source_note": "PAYOFF, after the main card (a second card is fine here). Text-backed: 19:11 tells him to go out; the first time the text says he 'went out' is 19:13, and it ties it to hearing the voice ('When Elijah heard it'). A close reading, not a quoted statement: the text never says where he was during the wind, earthquake and fire; the description says so. The label shows the whole clause incl. 'stood in the entrance of the cave'."
+  },
+  {
+   "id": "w8",
+   "scene": "label",
+   "kind": "commentary",
+   "text": "Kings never explains the quiet.",
+   "source_note": "INTERPRETATION LABEL (§4 rule 13): 1 Kings gives no reason why the LORD was not in the wind, earthquake or fire, and no meaning for the quiet. Everything after this is application."
+  },
+  {
+   "id": "w9",
+   "scene": "turn",
+   "kind": "commentary",
+   "text": "But if God feels quiet right now, the quiet is where he spoke to Elijah.",
+   "source_note": "The one line turned to the viewer (§4 rule 8), last spoken line, loops back to the hook (wind vs quiet), no spoken CTA (§4 rule 7). Grounded: 19:13 'a voice came to him'; 19:15 'The LORD said to him'. Application, not a claim the text makes about the viewer. Not said: that God was 'in' the voice (the text doesn't say that either)."
+  }
+ ],
+ "narration_words": 107,
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "YouTube master: SILENT card (shown, not spoken), after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END, as v023). TikTok master: the same card reading 'Follow for more / verses in context' (build/v028_tt.json), also silent.",
+  "kicker": "VERSE IN CONTEXT · PART 2"
+ },
+ "characters": {
+  "Elijah": "the Elijah of v012 and v017 (series look): Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff). Face shown, the same face in every shot.",
+  "God": "never depicted (as v012): wind, earthquake and fire are plain natural events; the 'still small voice' is shown only as stillness and Elijah listening, never as light, a figure or a mouth."
+ },
+ "face_consistency": [
+  "Reference pictures are v017's own on-screen stills (v012's r-series in episodes/verse/ai/img, shown in v017 at 0-4 s, 6-8 s and 14 s): r1.png (tight face close-up; identical to R_elijah.png, the series reference) + r2.png (full figure in profile: mantle, belt, hair length) for every shot that shows his face; r8.png (from behind, mantle and hair) added for el8, which shows him from behind.",
+  "Every Elijah picture is an edit-with-references call (never text-only), with the exact v012 character text repeated in the prompt and a 'keep the face exactly as in the reference' line. el3 and el6 have no people: text-to-picture, same price.",
+  "Gate: all 8 pictures are made first ($0.64) and checked on a contact sheet beside r1 and r2 (face, grey streaks, beard, hair length, mantle colour and texture, belt). No clip money until every picture passes; a drifted face gets one picture retake ($0.08).",
+  "Clips are image-to-video from the approved picture; negative prompt includes 'morphing face'. QC compares mid- and last-used frames to the first."
+ ],
+ "period": "Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "el1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "r1.png",
+    "r2.png"
+   ],
+   "covers": "0.0-~3.4 s HOOK under the big title (frame 1). 'A wind tore the mountains apart. God wasn't in it.'",
+   "picture_prompt": "Keep Elijah's face, hair, beard, mantle and belt exactly as in the reference pictures of him. Late afternoon, hard light and flying dust. View from just inside the mouth of a natural rock cave high on a bare granite mountain, looking out: in the left foreground Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff) stands at the cave mouth, three-quarter side view, his face clearly visible, one hand braced on the rock, his mantle and hair whipped by a violent wind; outside, a great wind tears across the mountainside: streams of dust and sand, broom bushes bent flat, rocks breaking off a ridge and tumbling down the slope. Exactly one person. Keep the upper-middle of the frame (sky and dust) clear of detail for the title. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "A violent wind roars across the mountainside; rocks crack off the ridge and tumble down the slope; dust and sand stream past the cave mouth; Elijah turns his face away from the blast and steps back into the cave. The camera slowly pushes in. Natural speed. No new people appear."
+  },
+  {
+   "id": "el2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "r1.png",
+    "r2.png"
+   ],
+   "covers": "~3.4-~5.4 s 'Then an earthquake.' (first ~2 s of the clip)",
+   "picture_prompt": "Keep Elijah's face, hair, beard, mantle and belt exactly as in the reference pictures of him. Inside the dim rock cave, daylight from the mouth behind him: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff) crouches low against the rough cave wall, his face clearly visible in three-quarter view, looking up in alarm as the ground shakes; dust and small stones fall from the cave roof; one of his hands is flat on the rock wall, the other on his knee. Medium shot. Exactly one person; two hands with five fingers each. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The cave shakes: dust and small stones fall from the roof, loose rocks rattle across the floor; Elijah braces himself against the wall and looks up. Slight, natural camera vibration only. Hands keep their shape; no new hands appear."
+  },
+  {
+   "id": "el3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "covers": "~5.4-~7.5 s 'Then a fire. He wasn't in those either.'",
+   "picture_prompt": "Dusk on a bare granite mountainside: a fast fire sweeps across the dry scrub and white-flowering broom bushes, tall bright orange flames and rolling dark smoke under a deep red sky; the dark mouth of a rock cave small in the cliff at the right edge of the frame. Plain natural flame only. No people. Wide shot, eye-level. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The fire races across the slope from left to right, flames leaping and smoke rolling upward; sparks drift. The camera drifts slowly sideways. Natural speed. No people, no shapes in the flames."
+  },
+  {
+   "id": "el4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "r1.png",
+    "r2.png"
+   ],
+   "covers": "~7.5-~11.5 s 'Weeks earlier, on Mount Carmel, God had answered him by fire.'",
+   "picture_prompt": "Keep Elijah's face, hair, beard, mantle and belt exactly as in the reference pictures of him. Close-up inside the dark cave: the face of Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff), lit only by the flickering orange glow of a fire outside the cave mouth, weary and troubled, eyes looking out toward the firelight, sweat and dust on his brow. Face clearly visible, three-quarter view. Hands out of frame. Exactly one person. Shallow depth of field. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Orange firelight flickers across Elijah's face; he watches the fire outside, blinks slowly and his jaw tightens. Very slow push-in. Small, natural movements."
+  },
+  {
+   "id": "el5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "r1.png",
+    "r2.png"
+   ],
+   "covers": "~11.5-~15.5 s 'God said, Go out and stand on the mountain before the LORD.' (spoken only, no card)",
+   "picture_prompt": "Keep Elijah's face, hair, beard, mantle and belt exactly as in the reference pictures of him. Medium-wide view from deep inside the rock cave toward the bright cave mouth, where grey smoke drifts past outside: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff) sits on the rock floor in the shadow, knees drawn up, mantle around him, his face visible in profile, looking toward the light. He has not moved toward it. Exactly one person. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Smoke drifts slowly across the bright cave mouth; Elijah stays seated, turns his head toward the light, then lowers his eyes. The camera slowly pushes toward him. No new people appear."
+  },
+  {
+   "id": "el6",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "covers": "~15.5-~21.2 s THE VERSE 'After the fire, there was a still small voice.' (main card) + start of the Hebrew line",
+   "picture_prompt": "The same granite mountainside just after the fire, at dusk: blackened scrub, a few last glowing embers, thin threads of smoke rising straight up in perfectly still air, a calm blue-violet evening sky with the first star; the dark cave mouth small in the cliff at the right. Utter calm. No people. Leave the middle of the frame calm for the verse card. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Total stillness: thin threads of smoke rise straight up and fade; the last embers dim; nothing else moves. Slow, steady push-in toward the cave mouth (keep the camera moving the whole time)."
+  },
+  {
+   "id": "el7",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "r1.png",
+    "r2.png"
+   ],
+   "covers": "~21.2-~27.0 s '... or even a thin silence. The wind didn't bring Elijah out. The quiet did.'",
+   "picture_prompt": "Keep Elijah's face, hair, beard, mantle and belt exactly as in the reference pictures of him. Close view inside the dark cave in soft, cool dusk light from the mouth: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff) sits utterly still, head bowed, then begins to lift it, listening; his face clearly visible in three-quarter view; one hand holds the edge of his dark-brown hair-cloth mantle near his shoulder. Exactly one person; one hand visible with five fingers. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Elijah slowly lifts his head toward the cave mouth, listening, his eyes widening a little; then he slowly draws the edge of his mantle up over his head and across his face. Very slow push-in. Hands keep their shape; no new hands appear."
+  },
+  {
+   "id": "el8",
+   "kind": "clip",
+   "seconds": 10,
+   "refs": [
+    "r8.png",
+    "r2.png"
+   ],
+   "covers": "~27.0 s-end: 'When Elijah heard it, he wrapped his face in his mantle, went out.' (1KI 19:13 label ~28 s), 'Kings never explains the quiet.', the viewer line, then the silent end card over the blurred live clip (only the tail under the blurred card may run slower than 0.85x).",
+   "picture_prompt": "Keep Elijah's face, hair, beard, mantle and belt exactly as in the reference pictures of him. From inside the dark cave, behind him: Elijah (a lean, weathered prophet in his fifties, long untamed dark hair streaked with grey and a full rough beard, a coarse dark-brown hair-cloth mantle over a plain undyed tunic, a wide leather belt at his waist, simple sandals, no staff), his dark-brown hair-cloth mantle drawn over his head and across his face, walks slowly toward the cave entrance, framed by the dark rock, beyond it a calm clear evening sky over still granite peaks and a faint thread of smoke far below. Seen from behind; long hair and mantle as in the reference. Exactly one person. 9:16 vertical. Iron Age Israel, ninth century BC: Horeb, God's Mountain (1 Kings 19:8): bare, rugged granite peaks and slopes with dry scrub and white-flowering desert broom bushes, a natural rock cave; historically plausible clothing; no modern objects. God is not depicted: wind, earthquake and fire are plain natural events with no figure, face, eye, hand or shape in them, and no beam or glow standing for a voice. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Elijah walks slowly to the cave entrance and stops, standing still in the opening, his mantle over his head; the evening air is calm, only the hem of his mantle stirs. The camera slowly pulls back into the cave, leaving him small, framed by dark rock against the quiet sky. Natural speed. No new people appear."
+  }
+ ],
+ "clip_negative_prompt": "Clip negative prompt (fal.py default): blur, distortion, morphing face, extra fingers, text, subtitles, fast motion, camera shake.",
+ "shot_timing_note": "PLAN at v023's measured pace (108 words -> 41.6 s incl. card): 107 words -> ~38.9 s speech + ~2.3 s silent card ≈ 41.2 s (Part 1: 40.9 s). Kokoro is not installed in this session, so narration was NOT rendered for timing; re-render at build and set cuts on build/v028_words.json. Plan: el1 0-3.4 | el2 3.4-5.4 | el3 5.4-7.5 | el4 7.5-11.5 | el5 11.5-15.5 | el6 15.5-21.2 | el7 21.2-27.0 | el8 27.0-end (end card ~38.9-41.2; el8 needs ~14 s: 10 s clip at 0.85x = 11.8 s, the last ~2.4 s under the blurred card run slower, as v012/v013 allowed). First 10 s = 4 moving clips, no stills anywhere; longest hold ~5.8 s (el6/el7, at 0.85-0.9x) except el8 (10 s clip under the closing lines and card). Forward only. Chimes 2: 0.30 s open; THE VERSE ~15.6 s (soft; music drops to near-silence under w5-w6). Cards: 1KI 19:12 main ~15.6 s, 1KI 19:13 label ~28 s. If the measured narration runs over ~40 s, cut 'Then a fire.' is NOT an option (it is in the verse order); cut w8 into w9 instead ('Kings never explains it. But if God feels quiet...') or trim the 19:13 quote to '...he wrapped his face in his mantle'.",
+ "cost": {
+  "prices": "fal prices as in episodes/verse/ai/fal.py (PRICE): picture (edit with references, or text-to-picture) $0.08; 5 s clip $0.21; 10 s clip $0.42. Narration (Kokoro bm_george, local), music, sound mix, build: $0.",
+  "planned": {
+   "pictures": "8 x $0.08 = $0.64",
+   "clips_5s": "7 x $0.21 = $1.47",
+   "clips_10s": "1 x $0.42 = $0.42",
+   "total": 2.53
+  },
+  "retake_reserve": {
+   "pictures": "2 x $0.08 = $0.16",
+   "clips_5s": "2 x $0.21 = $0.42 (or one el8 10 s retake)",
+   "total": 0.58
+  },
+  "hard_cap": 3.11,
+  "fal_py_cap_on_approval": "CAP 55.61 (current spend total, unchanged by this pack) + 3.11 = 58.72, or FAL_CAP=58.72 for this batch; lowered to the spend total afterwards.",
+  "lean_option": "Drop el2 and ask el1's clip for the wind then a tremor ($2.24, cap $2.82). Not recommended: one clip asked to do two events usually does neither well, and it costs the first 10 s a cut.",
+  "rule": "All 8 pictures are made and checked on a contact sheet first; no clip money until every face, hand and background passes. Trim before any retake; a picture retake ($0.08) before a clip retake ($0.21). Nothing is spent without the owner's yes on this pack."
+ },
+ "self_review": [
+  "HOOK (harsh): 'A wind tore the mountains apart. God wasn't in it.' 9 words, concrete noun in word 2, a broken assumption about a famous text (§4 rule 2), said in ~3 s. Weak spots: (1) no name in the first sentence; Part 1's hook led with 'Elijah' and the title carries 'Elijah Part 2' to make up for it; (2) 'God wasn't in it' can read as a hot take until the viewer hears it is the verse, which is the point but a few may swipe as 'theology debate'; (3) viewers who know 'still small voice' can guess the end, so the payoff is the Hebrew note and 'the quiet brought him out', not the verse itself. Alt hook kept ready: 'Elijah waited for God in a wind that broke rocks. God wasn't in it.' (13 words, over the 12-word rule).",
+  "SECOND LOOP: the Carmel line at ~8 s (God answered by fire there, not here) is a real contradiction from the text and ties to Part 1's fire shot. 'Weeks earlier' is the softest word; checked as at least six weeks (19:4 + 19:8).",
+  "ACCURACY: 3 WEB quotations verbatim (tools/scripture.py). Order wind -> earthquake -> fire -> voice checked twice (19:11-12). Speaker of 'Go out' = the LORD (19:9, 19:11). Hebrew gloss checked against the local WEB uses of the same words and two lexicon pages. Labelled: 'can mean' (translation), 'Kings never explains the quiet' (no reason given), the viewer line (application). The payoff 'The quiet did' is a close reading of 19:13 ('When Elijah heard it ... went out'), stated because 19:13 ties the two; the description says the text never says where he stood during the wind, earthquake and fire.",
+  "STRUCTURE (§4): first words at ~0.25 s are the hook; no card in the first 10 s; one card before the payoff; payoff (~24-31 s) in the last third of ~41 s; last spoken line turns to the viewer and loops to the hook; no spoken CTA. Length ~41 s sits in the 31-60 s band §4 rule 6 warns about; kept because Part 1 held 92.6% at 40.9 s and a sequel should feel the same.",
+  "CHEAP / AI-WEIRD RISKS: el1 (rocks breaking + wind + a person) is the hardest frame-1 shot; el2 hands on the wall; el7 hand drawing the mantle over his face; el8 must not show his face sliding out of the mantle. No crowds, no animals, no text. God never shown: no shapes in wind or fire, no light beam for the voice. el6 is a near-still landscape: the clip must keep a visible push-in so audit_motion/freezedetect pass.",
+  "PART-1 QUALITY: same narrator, same Elijah (refs r1/r2/r8 = the stills v017 showed), same kicker + pill layout, same length; one character only, so face drift is the main risk and the picture gate covers it."
+ ],
+ "publish": {
+  "youtube_title": "A Wind Tore the Mountains. God Wasn't in It | Elijah Part 2 #shorts",
+  "alt_titles": [
+   "God Wasn't in the Wind, the Earthquake or the Fire | Elijah Part 2 #shorts",
+   "After the Fire, a Still Small Voice | Elijah Part 2 #shorts"
+  ],
+  "youtube_description": "Part 2 of Elijah at God's mountain (1 Kings 19). In Part 1, Elijah told God, \"I, even I only, am left\" (19:10), and God answered with seven thousand (19:18).\n\nWeeks earlier, on Mount Carmel, God had answered Elijah by fire (1 Kings 18:24, 18:36-38). Now, at a cave on Horeb, \"God's Mountain\" (19:8-9), he is told, \"Go out and stand on the mountain before the LORD.\" Then \"a great and strong wind tore the mountains and broke in pieces the rocks before the LORD; but the LORD was not in the wind. After the wind there was an earthquake; but the LORD was not in the earthquake. After the earthquake a fire passed; but the LORD was not in the fire. After the fire, there was a still small voice. When Elijah heard it, he wrapped his face in his mantle, went out, and stood in the entrance of the cave\" (19:11-13).\n\nA translation note: the Hebrew words behind \"still small voice\" are hard to put into English. Demamah can mean silence, calm or a whisper (compare Job 4:16; Psalm 107:29), and daqqah means thin or fine. English Bibles range from \"a still small voice\" (WEB, KJV) to \"a soft whisper\" (HCSB) and \"a gentle blowing\" (NASB).\n\nWhat the text does not say: where Elijah stood during the wind, earthquake and fire (19:13 is the first time it says he went out), or why the LORD was not in them. \"The quiet brought him out\" is our reading of 19:13, and the last line is an application, not a claim the text makes. Then the voice asked again, \"What are you doing here, Elijah?\", and the LORD gave him new work (19:13-16).\n\nRead the context: 1 Kings 18:20-19:18.\n\nVerse in Context explains one well-known Bible passage at a time. Subscribe for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization: the Bible does not describe the cave or Elijah's movements in this detail). This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Elijah #1Kings19 #VerseInContext #Christian",
+  "pinned_comment": "Part 1: Elijah thought he was the only one left. God said 7,000 (1 Kings 19:10-18) - linked above.",
+  "related_video": "v017 (YouTube 'related video' field)",
+  "part_1_backlink": "Once v028 is live, add a line to v017's description: 'Part 2: the wind, the earthquake, the fire, and the still small voice (1 Kings 19:11-13).' Needs the owner's OK (v017 is already live).",
+  "hashtags": [
+   "#Bible",
+   "#Elijah",
+   "#1Kings19",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "Part 2: a wind tore the mountains. God wasn't in it. (1 Kings 19:11-13) Part 1 is on our profile. #Bible #Elijah #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "shot_id_note": "Shot ids use the unique prefix 'el' (no files named el* in episodes/verse/ai/img or clip; 'e1'-'e4' exist, so shots.py's exact-id lookup stays unambiguous)."
+}

@@ -737,3 +737,140 @@ Narration, music, mix and build: $0. On approval, fal.py CAP 52.58 → 55.69, th
 **Not scheduled, not uploaded** (no R2, no Buffer). Publish text: `v026.json` → `publish`.
 
 **Rebuild ($0):** steps 1–9 in `episodes/pillars/p009_adam_to_80/sources.md` (Blender 4.0 Eevee, `--scale 0.6 --samples 16`, ~10 s a frame).
+
+# v028: Elijah Part 2, 1 Kings 19:11–13. APPROVAL PACK (DRAFT, 2026-12-19)
+
+**Status: DRAFT, not approved. $0 spent.** Nothing generated, uploaded or scheduled; fal.py CAP unchanged (55.61). Script and shot plan: `episodes/verse/v028.json`. Sequel to v017 ("Elijah Thought He Was Alone. God Said 7,000"), which had **1.1K views in its first 10.8 h and 92.6% average viewed** (2026-12-19), our best first-day start. The success playbook says to post a same-format sequel within 1–3 days, so build Dec 20 and post Dec 20–21 if approved.
+
+**Owner decisions needed:**
+1. Script below: yes / changes.
+2. Spend: **$2.53 planned, hard cap $3.11 incl. retakes**.
+3. After v028 is live: add a "Part 2" line to v017's description (v017 is already live).
+
+**Why this beat:** the wind, earthquake, fire and "still small voice" (19:11–13) is the very next scene after Part 1's "I, even I only, am left". It happens in the same cave, has the same one character, and does not restate Part 1's 7,000 payoff. The other beats were weaker here:
+- 19:5–8 was v012 and a line of v017.
+- Elisha's call was v017's last line.
+- The chariot of fire (2 Kings 2:11) is held for a possible Part 3, with the hook "The Bible never says Elijah rode the chariot of fire". 2:11 says the chariot "separated them; and Elijah went up by a whirlwind".
+
+## Title, hook, frame 1
+
+- **YouTube title:** A Wind Tore the Mountains. God Wasn't in It | Elijah Part 2 #shorts
+  - Alt: God Wasn't in the Wind, the Earthquake or the Fire | Elijah Part 2 #shorts
+  - Alt: After the Fire, a Still Small Voice | Elijah Part 2 #shorts
+- **Hook (spoken from ~0.25 s, the house lead-in):** "A wind tore the mountains apart. God wasn't in it."
+- **Frame 1:** a big two-line title, "A wind tore the mountains. / God wasn't in it.", over a moving clip. Seen from inside a cave mouth, a violent wind breaks rocks off the slope while Elijah turns from the blast. The top kicker reads **VERSE IN CONTEXT · PART 2** and the pill reads "1 Kings 19:11–13". All digits are in Nunito.
+- **Hook critique:**
+  - The first sentence has no name. Part 1 opened on "Elijah"; here the title carries "Elijah Part 2".
+  - "God wasn't in it" can sound like a hot take until it turns out to be the verse.
+  - Viewers who know "still small voice" can guess the end. So the real payoff is the Hebrew note and "the quiet did", not the verse itself.
+  - Backup hook: "Elijah waited for God in a wind that broke rocks. God wasn't in it." It is 13 words, one over the 12-word rule.
+
+## Full narration (107 words, ~39 s + ~2.3 s silent end card ≈ 41 s; Part 1 was 40.9 s)
+
+> A wind tore the mountains apart. God wasn't in it.
+> Then an earthquake. Then a fire. He wasn't in those either.
+> Weeks earlier, on Mount Carmel, God had answered him by fire.
+> God said, "Go out and stand on the mountain before the LORD." *(1KI 19:11, spoken only)*
+> "After the fire, there was a still small voice." *(1KI 19:12, THE VERSE card)*
+> The Hebrew can mean a thin whisper, or even a thin silence. *(translation note, labelled "can mean")*
+> The wind didn't bring Elijah out. The quiet did. "When Elijah heard it, he wrapped his face in his mantle, went out." *(1KI 19:13, label card)*
+> Kings never explains the quiet. *(interpretation label)*
+> But if God feels quiet right now, the quiet is where he spoke to Elijah.
+
+**Voice and sound:**
+- The only voice is the narrator, Kokoro bm_george, with the house settings (`--tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`). There are no character voices.
+- There are **2 chimes**: the open at 0.30 s, and THE VERSE at ~15.6 s, kept soft.
+- The music drops to near-silence under "still small voice" and the Hebrew line ($0).
+- The YouTube close is a **silent** card reading "Subscribe for more / verses in context". It is shown but not spoken. The TikTok card reads "Follow for more / verses in context". Neither line is spoken.
+
+**Timing is not yet measured:** Kokoro is not installed in this session, so the timings are planned at v023's measured pace and need to be measured at build.
+
+**Scripture:** `python3 tools/scripture.py episodes/verse/v028.json` gives "OK: 5 scripture quotations verified verbatim" (WEB).
+
+**Second, independent check of every claim:**
+- **Order and wording:** the order is wind → earthquake → fire → voice, and "the LORD was not in" each of the first three (19:11–12, re-read in the local WEB).
+- **Who said "Go out":** the LORD (19:9 "the LORD's word came to him", 19:11 "He said").
+- **Carmel:** "answers by fire" is 18:24, and "Then the LORD's fire fell" is 18:38, after Elijah's "Hear me, LORD" in 18:37.
+- **"Weeks earlier":** he went a day's journey (19:4), then "forty days and forty nights to Horeb" (19:8), so at least six weeks.
+- **The payoff reading:** 19:9–12 never says "went out". 19:13 is the first time, and it ties going out to hearing the voice: "When Elijah heard it".
+- **The Hebrew:** *demamah* (H1827, 3 uses) means silence, calm or whisper (WEB Job 4:16 "Silence", Ps 107:29 "a calm"; BDB "silence… whisper"). *Daqqah* (H1851) means thin or fine (WEB Gen 41:6 "thin"). Both were checked on the biblehub interlinear and lexicon pages on 2026-12-19.
+- **Translations named in the description:** KJV/WEB, HCSB ("a soft whisper") and NASB ("a gentle blowing") were confirmed on the same interlinear page.
+
+**What is labelled:**
+- The translation note ("can mean").
+- "Kings never explains the quiet". The text gives no reason the LORD was not in the wind, earthquake or fire.
+- The last line, which is application.
+- The description adds that the text never says where Elijah stood during the wind, earthquake and fire. "The quiet did" is our reading of 19:13. The pictures are a dramatization.
+- **Not said:** that God was "in" the voice, a number of days, or anything about the chariot.
+
+## Scripture cards (on screen)
+
+| ~Time | Card | Text (WEB) |
+|---|---|---|
+| 15.6 s | **THE VERSE**, 1KI 19:12 | "…After the fire, there was a still small voice." |
+| ~28 s | label, 1KI 19:13 | "When Elijah heard it, he wrapped his face in his mantle, went out, and stood in the entrance of the cave." |
+
+The first 10 s have no card, and only one card comes before the payoff. 19:11 is spoken only and shown in the word captions.
+
+## Shot list (8 photoreal clips, forward only; exact prompts in v028.json)
+
+| Shot | ~Time | Picture | Motion | Refs (v017's own stills) |
+|---|---|---|---|---|
+| el1 (5 s) | 0–3.4 | Hook: from inside the cave mouth, wind tears the slope, rocks break; Elijah in the foreground, face visible | Rocks tumble, dust streams, he turns from the blast; slow push-in | r1, r2 |
+| el2 (5 s) | 3.4–5.4 | Earthquake: Elijah crouched against the cave wall, dust falling | Cave shakes, stones fall | r1, r2 |
+| el3 (5 s) | 5.4–7.5 | Fire sweeps the scrub on the mountainside at dusk; no people, no shapes in the flame | Flames race across, smoke rolls; lateral drift | none (text-to-picture) |
+| el4 (5 s) | 7.5–11.5 | Close: Elijah's face lit by firelight in the dark cave (the Carmel line) | Light flickers, he blinks; slow push-in | r1, r2 |
+| el5 (5 s) | 11.5–15.5 | Elijah sits deep in the cave, facing the smoky bright mouth; he does not go out | Smoke drifts, he looks to the light, lowers his eyes | r1, r2 |
+| el6 (5 s) | 15.5–21.2 | **THE VERSE:** the burnt slope in dead-still dusk air, smoke threads rising straight up | Embers fade; steady push-in toward the cave | none (text-to-picture) |
+| el7 (5 s) | 21.2–27.0 | Close: Elijah lifts his head, listening | He draws his mantle over his face | r1, r2 |
+| el8 (10 s) | 27.0–end | **Payoff:** from behind, Elijah, mantle over his head, walks to the cave entrance and stands against the quiet sky | Camera pulls back into the cave; end card over the blurred live clip | r8, r2 |
+
+**Motion:**
+- The first 10 s are 4 moving clips, and there are no stills anywhere.
+- The longest hold is ~5.8 s (el6 or el7, at 0.85–0.9x), apart from the 10 s closing clip.
+- el8 has to fill ~14 s. Only the tail under the blurred card runs slower, as v012 and v013 allowed.
+- v017's clips are **not** reused on screen, because Part 1 went out days ago.
+
+**Faces:**
+- Every Elijah picture is an edit call that uses the stills v017 showed as references: r1 (the face; identical to `R_elijah.png`), r2 (full figure) and r8 (from behind). Each call also repeats the exact v012 character text.
+- All 8 pictures are made and checked side by side with r1 and r2 before any clip money is spent.
+- God is never depicted: no figure or shape in the wind or fire, and no light for the voice.
+
+## Cost and cap (fal prices as in `episodes/verse/ai/fal.py`)
+
+| Item | Count | Price | Total |
+|---|---|---|---|
+| Picture (6 edits with refs + 2 text-to-picture) | 8 | $0.08 | $0.64 |
+| 5 s clip | 7 | $0.21 | $1.47 |
+| 10 s clip | 1 | $0.42 | $0.42 |
+| **Planned** | | | **$2.53** |
+| Retake reserve: 2 pictures + 2 × 5 s clips (or one 10 s el8 retake) | | | $0.58 |
+| **Hard cap (incl. retakes)** | | | **$3.11** |
+
+Narration, music, mix and build cost $0. On approval, the fal.py CAP goes from 55.61 to **58.72** (or `FAL_CAP=58.72`), then is lowered to the spend total afterwards. The CAP has **not** been changed by this pack.
+
+**Lean option, not recommended:** drop el2 and ask el1 to show both the wind and a tremor, for $2.24 (cap $2.82). One clip asked to show two events usually does neither well.
+
+## Risks and weak spots
+
+- **Hook:** it has no name in sentence 1; see the critique above.
+- **Payoff:** "The wind didn't bring Elijah out. The quiet did." is a close reading of 19:13, not a quoted statement. It is supported (19:13 is the first "went out", and it is tied to "When Elijah heard it"), and the description labels it. A careful commenter may still push back.
+- **Length:** at ~41 s it is in the 31–60 s band that §4 rule 6 warns about. It is kept to match Part 1, which held 92.6% at 40.9 s. The narration is not measured yet. If it runs over ~42 s, fold w8 into w9 ("Kings never explains it. But…") or trim the 19:13 quote.
+- **Hebrew line:** "a thin silence" is a gloss that is fair to the lexicons but less familiar. Some viewers will hear it as a new teaching. "Can mean" and the description's range of translations cover this.
+- **AI shots:**
+  - el1 (wind, breaking rocks and a person in frame 1) is the hardest.
+  - el2 and el7 have hands.
+  - In el8 his face must stay under the mantle.
+  - el6 is nearly still, so it needs a visible push-in to pass audit_motion and freezedetect.
+  - Fix plan: trim first, then a $0.08 picture retake before any $0.21 clip retake.
+- **Sameness:** cave interiors in el2, el4, el5 and el7 could feel samey. Each prompt changes the light (daylight, fire-orange, smoke-grey, cool dusk).
+- **Release:** check the posting slot against the schedule before booking. Nothing has been scheduled.
+
+## Publish text, pinned comment and related video (draft)
+
+- **YouTube description:** as in `v028.json` → `publish.youtube_description`. It quotes 1 Kings 19:11–13 in full, gives the Carmel references, the translation note, "what the text does not say", and the same AI, dramatization and WEB disclosures as v023.
+- **Related video:** **v017**, set in the YouTube "related video" field. Every Shorts viewer gets a tap-through to Part 1.
+- **Pinned comment (YouTube):** "Part 1: Elijah thought he was the only one left. God said 7,000 (1 Kings 19:10-18) - linked above."
+- **v017 backlink (after v028 is live, needs the owner's OK):** add to v017's description: "Part 2: the wind, the earthquake, the fire, and the still small voice (1 Kings 19:11-13)."
+- **TikTok caption:** "Part 2: a wind tore the mountains. God wasn't in it. (1 Kings 19:11-13) Part 1 is on our profile. #Bible #Elijah #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)" TikTok has no related-video field, so the caption points to the profile. Optionally pin Part 1 on the TikTok profile.
+- **AI label:** on (YouTube and TikTok).
