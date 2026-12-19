@@ -908,3 +908,17 @@ All R2 uploads were sha256-verified. Titles drop "#shorts" and use 3 hashtags, p
 Owner steps once each one is live:
 - Set Related video: v028 → Elijah Part 1 (v017), v023 → leper Part 1 (v008).
 - Pin the comment for each from its publish block.
+
+## 2026-12-19: queue rebalanced to 2 YouTube posts a day through Jan 12 (owner: "Yes")
+
+New production is paused until the style decision on Jan 9–10. Five already-scheduled posts were moved from days with 3 YouTube posts into days with 1. Their TikTok copies moved with them. No new content; nothing else changed. All 10 were checked in Buffer after the edit (times CT).
+
+| Video | Was (YT) | Now YT | Buffer YT | Now TT | Buffer TT |
+|---|---|---|---|---|---|
+| v011 wise men | Wed Dec 23 7:30 AM | Fri Dec 25 6:30 PM | 6b1aada659c3064330a58d81 | Fri Dec 25 7:30 PM | 6b1aada9c25757311ffd322d |
+| ep004 Short 2 (Romans 7) | Wed Dec 30 5:30 PM | Sat Jan 2 6:30 PM | 6b1711f19a556b6460c2d2f1 | Sat Jan 2 7:30 PM | 6b1711f69b6489a2147d1973 |
+| v004 Matthew 18:20 | Mon Dec 21 7:30 AM | Tue Jan 5 12 PM | 6b18138c9dfa47e966cf243f | Tue Jan 5 6 PM | 6b181399b560f0d30db80925 |
+| ep003 Short 2 (Psalm 13) | Tue Dec 22 12 PM | Thu Jan 7 6:30 PM | 6b16d13b61e966098b09f8b8 | Thu Jan 7 4 PM | 6b16d14b35ee36147d1af448 |
+| ep003 Short 1 (Mark 14:36) | Sun Dec 20 12 PM | Sat Jan 9 6:30 PM | 6b16d11347b9bc0d1dd322ed | Sat Jan 9 12 PM | 6b16d145d4e0b52ed9977f30 |
+
+Result: from Dec 20 to Jan 9, YouTube has 2 or more posts every day, except Jan 10–12, which keep 1 each. Nothing finished and approved is left to fill them. The two unreviewed ep002 worry Shorts were left out: they're advice-style and their end card points to a Dec 8 poll.

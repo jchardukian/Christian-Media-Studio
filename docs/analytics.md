@@ -324,3 +324,6 @@ TikTok is unchanged: every post except Debt sits at 50–90 views (Worry month a
 
 ## 2026-12-19 28-day Shorts breakdown (owner screenshots)
 See docs/strategy-from-analytics-2026-12-19.md for the per-Short table and the rules that follow from it. Story + twist Shorts lead on stay and subscribers per view. 3D numbers lead on views. Races convert poorly. Advice and abstract verse explainers stall.
+
+## 2026-12-19 evening (owner message)
+- 103 YouTube subscribers (88 that morning). Owner's next target: 1,000.
