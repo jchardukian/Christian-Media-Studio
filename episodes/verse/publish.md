@@ -927,3 +927,9 @@ Result: from Dec 20 to Jan 9, YouTube has 2 or more posts every day, except Jan 
 - v003, v002, v006, v007 and v008 published on YouTube and TikTok, and so did race001 and race002. Metrics are in `docs/analytics.md`.
 - v004 isn't posting Dec 21 any more: it moved to Jan 5 on Dec 19 (owner approved). Pin its safety comment then.
 - R2 cleanup done 2026-12-20 after the owner approved it; see docs/analytics.md.
+
+## 2026-12-20: posting-gap rule
+- **Owner rule:** "never go more than 18 hours without a posted video". Later: "As long as there's not 22 hours without a post I'm fine."
+- **What moved:** 22 YouTube posts (Dec 21–31) moved to 10 AM and 7 PM CT. A wider retime of 78 posts was stopped by the owner, and nothing else moved.
+- **YouTube now:** no gap of 22 hours or more through Jan 10. Jan 10–17 has 1 post a day (24-hour gaps), and only new Shorts can fill them.
+- **TikTok now:** gaps of 24–31 hours on Dec 21, 23, 26, 29 and Jan 6, plus Jan 10–17. Left as they are, pending the owner.
