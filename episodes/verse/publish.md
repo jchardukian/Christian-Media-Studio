@@ -933,3 +933,18 @@ Result: from Dec 20 to Jan 9, YouTube has 2 or more posts every day, except Jan 
 - **What moved:** 22 YouTube posts (Dec 21–31) moved to 10 AM and 7 PM CT. A wider retime of 78 posts was stopped by the owner, and nothing else moved.
 - **YouTube now:** no gap of 22 hours or more through Jan 10. Jan 10–17 has 1 post a day (24-hour gaps), and only new Shorts can fill them.
 - **TikTok now:** gaps of 24–31 hours on Dec 21, 23, 26, 29 and Jan 6, plus Jan 10–17. Left as they are, pending the owner.
+
+## 2026-12-20: queue now ends Jan 14 (owner: "We can move some forward so the last scheduled post ends around Jan 13")
+No new videos. Five posts from Jan 14–17 moved into the Jan 10–13 evenings, and each TikTok copy moved 1 h after its YouTube post (times CT):
+
+| Video | YT | TT |
+|---|---|---|
+| v020 | Sun Jan 10 9 PM | 10 PM |
+| p004 Og | Mon Jan 11 9 PM | 10 PM |
+| v022 | Tue Jan 12 9 PM | 10 PM |
+| v021 | Wed Jan 13 9 PM | 10 PM |
+| race009 (last post) | Thu Jan 14 12 PM | 1 PM |
+
+- **Gaps:** Jan 9–14 now has 2 posts a day with no gap over about 18 h.
+- **Race day:** race009 moves off its Sunday slot, so it's a one-off Thursday race.
+- **Earlier TikTok gaps:** the Dec 21–Jan 6 gaps are unchanged.
