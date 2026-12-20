@@ -926,4 +926,4 @@ Result: from Dec 20 to Jan 9, YouTube has 2 or more posts every day, except Jan 
 ## 2026-12-20 check-in: batch 1, batch 2 and races published
 - v003, v002, v006, v007 and v008 published on YouTube and TikTok, and so did race001 and race002. Metrics are in `docs/analytics.md`.
 - v004 isn't posting Dec 21 any more: it moved to Jan 5 on Dec 19 (owner approved). Pin its safety comment then.
-- R2 cleanup (verse_v002*, v003*, v006, race001_short_v4*, race002_short_v2*) is NOT done. The standing rule needs fresh owner approval for each deletion. None of these files is used by a scheduled post; Buffer has already copied the TikTok videos to its own storage.
+- R2 cleanup done 2026-12-20 after the owner approved it; see docs/analytics.md.

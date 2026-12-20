@@ -345,3 +345,23 @@ Readout:
 - On YouTube, race001 has the most views but the lowest like rate (4%), against 24% for the leper story. That fits the 28-day Studio data: races bring views, stories bring subscribers.
 - race002 got about a sixth of race001's views. Its end follow line can't be judged from this: Buffer doesn't show follows, and its TikTok average watch is the best here.
 - On TikTok, every Short is under 100 views. Watch times of 4–14 s mean most viewers leave in the first quarter.
+
+## 2026-12-20 subscribers by Short, 28 days (owner screenshot `analytics-screens/yt-subs-by-short-28d-2026-12-20.png`)
+| Short | Subs gained |
+|---|---|
+| 'Judge Not': What Jesus Said Next (v002, posted Dec 19) | 28 |
+| Why Did Jesus Touch Him (v008, leper) | 26 |
+| Who Lived 969 Years? (3D) | 20 |
+| Elijah Thought He Was Alone | 11 |
+| David's First Giant | 9 |
+| A Debt That Would Take 164,000 Years | 8 |
+| What If They Never Apologize? | 6 |
+| You Lose a Month a Year to Worry | 5 |
+| Who's Named Most (race001) | 4 |
+| 3 Things to Do When Worry Wakes You | 2 |
+| 'Be Still' (v006) | 2 |
+
+Owner: Judge Not had about 870 views, so about 32 subs per 1K, the best rate yet, reached in under 2 days. It's a famous-quote explainer, but with a twist ("what Jesus said next"). Phil 4:13 and Be Still, quote explainers without a strong twist, didn't convert. Treat this as one young data point and recheck it at 72 h before Jan 9–10.
+
+## 2026-12-20 R2 cleanup (owner: "Yes delete them")
+Deleted 10 objects, and each now returns 404 publicly: verse_v002.mp4, verse_v002_c3.mp4, verse_v003.mp4, verse_v003_c3.mp4, verse_v006.mp4, race001_short_v4.mp4, race001_short_v4_c3.mp4, race002_short_v2.mp4, race002_short_v2_c3.mp4, race002_short_v2_c4.mp4.
