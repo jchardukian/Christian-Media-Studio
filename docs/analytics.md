@@ -365,3 +365,10 @@ Owner: Judge Not had about 870 views, so about 32 subs per 1K, the best rate yet
 
 ## 2026-12-20 R2 cleanup (owner: "Yes delete them")
 Deleted 10 objects, and each now returns 404 publicly: verse_v002.mp4, verse_v002_c3.mp4, verse_v003.mp4, verse_v003_c3.mp4, verse_v006.mp4, race001_short_v4.mp4, race001_short_v4_c3.mp4, race002_short_v2.mp4, race002_short_v2_c3.mp4, race002_short_v2_c4.mp4.
+
+## 2026-12-20 11:19 AM: Judge Not (v002) detail (owner screenshot `analytics-screens/yt-judgenot-overview-2026-12-20.png`)
+- **Views and subscribers:** 871 views and +28 subscribers at about 23 h.
+- **Views stopped growing at about 12 h.** The feed test ended there and didn't widen to a bigger audience. The subscriber line was still climbing at the right edge of the chart, which is cropped, so its exact end time isn't visible.
+- **Traffic sources:** Shorts feed 839 (96%), YouTube search 28 (3%), other 4. Search on day 1 suggests people type "judge not" style queries. That's the kind of traffic that can keep a Short alive after the feed push ends.
+- **Retention:** not processed yet (YouTube says up to 2 days).
+- **Takeaway:** it converts well, but the feed didn't widen it. The swipe or retention numbers will show why, so recheck when retention is in.
