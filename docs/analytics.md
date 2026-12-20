@@ -327,3 +327,21 @@ See docs/strategy-from-analytics-2026-12-19.md for the per-Short table and the r
 
 ## 2026-12-19 evening (owner message)
 - 103 YouTube subscribers (88 that morning). Owner's next target: 1,000.
+
+## 2026-12-20 publish check (Buffer metrics, last refreshed Dec 19 ~2:30–3:20 PM CT; free, no vidIQ)
+All 10 posts on the check list published. YouTube Buffer metrics give views / likes / comments only. TikTok adds average watch time.
+
+| Short | Format | YT views / likes / comments | TT views / avg watch |
+|---|---|---|---|
+| race001 Who's named most (Dec 13) | race | 1,512 / 64 / 5 | 75 / 9.7 s of 55 s |
+| v008 Leper (Dec 15) | story | 1,251 / 301 / 4 | 51 / 4.5 s of 41 s |
+| v007 David's brother (Dec 12) | story | 953 / 110 / 0 | 64 / 8.1 s of 45 s |
+| race002 Most-named woman (Dec 16, first with end follow line) | race | 250 / 7 / 0 | 80 / 13.6 s of 56 s |
+| v002 Judge not (Dec 19) | famous-quote explainer | 220 / 38 / 4 (~1 day) | not refreshed yet |
+| v003 Phil 4:13 (Dec 17) | famous-quote explainer | 173 / 14 / 0 | 30 / 5.3 s of 39 s |
+| v006 Be still (Dec 10) | famous-quote explainer | 152 / 27 / 0 | 58 / 3.6 s of 36 s |
+
+Readout:
+- On YouTube, race001 has the most views but the lowest like rate (4%), against 24% for the leper story. That fits the 28-day Studio data: races bring views, stories bring subscribers.
+- race002 got about a sixth of race001's views. Its end follow line can't be judged from this: Buffer doesn't show follows, and its TikTok average watch is the best here.
+- On TikTok, every Short is under 100 views. Watch times of 4–14 s mean most viewers leave in the first quarter.
