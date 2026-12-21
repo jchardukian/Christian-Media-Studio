@@ -443,3 +443,30 @@ Tracker run: 2026-12-14 19:25 UTC, 29 channels, 623 rows appended to `data/resea
 2. One 15–25 s "single moment" Short, built from clips we already own ($0 re-cut): one miracle beat, no setup.
 3. Canonical angel/spirit-realm details as Verse-in-Context-style questions, kept to the text: Jude 9 and Daniel 10:12–13 are explicit; the interpretation stays separate.
 4. Keep Elijah/Elisha in the mix into January; widow's oil and the raven/Cherith brook are canonical moments we haven't covered.
+
+## Status update: weekly review 2026-12-21
+No tracker run in this review: it reuses today's scan (`scan-2026-12-21.md`, snapshot 2026-12-21 16:45 UTC). Production is paused until the Jan 9–10 style decision, so "adopted" means "in the already-built queue" and nothing new is being built. Numbers: `docs/analytics.md` ("Weekly review read, 2026-12-21"). Samples are 1–3 posts per line.
+
+### Recommendation status
+| # | Recommendation | Status | Evidence so far (ours, YouTube 48 h unless stated) |
+|---|---|---|---|
+| 1 | Question titles on half of Shorts | **Testing; not a rule on its own** | A question helps a strong topic (Lifespans 2,130, race001 1,450, Leper ~1,130) but doesn't rescue a weak one (race003 "Faith, Hope or Love: Which…?" 100 at 20 h; Never Apologize 375). A named character or a specific number plus a twist predicts better (Elijah ~1,190, Judge Not ~1,000, David 870). |
+| 2 | Verse reference in story-Short titles | **Testing (in the queue)** | Leper ("\| Mark 1") ~1,130 is the only clean case. v011–v019 scheduled titles carry a reference (from Dec 25). Read them in the Jan 9–10 review. |
+| 3 | Open on a face, 1–3 huge words | **Adopted** | Elijah (face open) stayed 56.2%, our best; plain text-card opens are the worst (Be Still 19%). |
+| 4 | Saturday long-form | **Moot** | Long-forms get ~0 on any day (ep001 ~1, ep002 3 at 7 d; ep003 3 at 2.8 d). The day isn't the problem; nothing sends viewers to them. |
+| 5 | Tracker at every review | **Adopted** | Run in the Dec 21 scan. |
+| 6 | Shorts mix: ≥2 of 3 story/puzzle | **Adopted** | Now the Dec 19 strategy rule (story + twist core). |
+| 7 | Elijah/Elisha mini-series | **Adopted; working** | Elijah v017 ~1,190, 56% stayed; Part 2 v028 1,019 at 16 h (Part 1 had 1,177 at 23 h). Parts 1–3 (v012–v014) post Dec 26–30. |
+| 8 | Christmas-angle Short | **Adopted, scheduled** | Blake Rev 12 posts on YouTube tonight (TikTok 1 view at 1 h); v015 shepherds and v011 wise men Dec 25, v018 Jan 6. No read yet. |
+| 9 | "Full story" long-forms | **Testing; failing** | 19 views across 3 long-forms. See the 2026-12-21 weekly review for the watch-hours problem. |
+| 10 | 75–90 s question Short | **Not tested** (paused) | |
+| 11 | Recurring visual identity | **Partly adopted** | Races and 3D pillars have a fixed look; no result tied to it. |
+| 12 | Giants (canonical only) | **Adopted, scheduled** | p004 Og's bed Jan 11. No read yet. |
+| 13 | Keep cadence, no added volume | **Adopted** | Queue runs to Jan 14 (race009 last). Owner gap rule: no 22 h without a post. |
+| new | Data-race Shorts, 2 a week | **Testing; failing. Recommend dropping new builds** | race001 ~1,450, then race002 ~240 and race003 100 at 20 h. 2.6–4 subs per 1K, the lowest of any format. Built stock runs to Jan 14 (race004–race009); nothing new is built during the pause. |
+| new | Numbers in long-form titles | **Adopted; no visible effect** | ep003 "3 Things…" has 3 views. Titles can't fix zero impressions. |
+| new (12-19) | Story + twist as the core format | **Adopted** | Story scenes: David 870, Leper ~1,130, Elijah ~1,190; 9–21 subs per 1K. |
+| new (12-20) | "What the text really says" / misquoted-verse twist | **Testing; best converter** | Judge Not ~1,000 at 47 h, 28 subs (~32 per 1K), 3% search traffic on day 1. One post. Competitors' version of this lane is rising (scan 12-21 TL;DR 3). Plain quote explainers without a twist stay dropped (Be Still ~140, Phil 4:13 ~173). |
+| new (12-17) | Sequels to hits | **Adopted; first result positive** | Elijah Part 2 is level with Part 1 at the same age. Leper Part 2 posts Dec 22. |
+| new (12-15) | 3D numbers as the $0 reach slot | **Adopted; second result weaker** | Lifespans ~2,130 and 20 subs; Sizes ~745 at 41 h, 2.3% likes. p005, p008, p006 post Dec 22–31. |
+| new | Advice / episode Shorts | **Dropped for new builds** | Worry ~982 was the outlier; the rest 107–375, 0–6 subs. Already-scheduled ones stay. |

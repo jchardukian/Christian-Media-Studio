@@ -372,3 +372,67 @@ Deleted 10 objects, and each now returns 404 publicly: verse_v002.mp4, verse_v00
 - **Traffic sources:** Shorts feed 839 (96%), YouTube search 28 (3%), other 4. Search on day 1 suggests people type "judge not" style queries. That's the kind of traffic that can keep a Short alive after the feed push ends.
 - **Retention:** not processed yet (YouTube says up to 2 days).
 - **Takeaway:** it converts well, but the feed didn't widen it. The swipe or retention numbers will show why, so recheck when retention is in.
+
+## Weekly review read, 2026-12-21 (Buffer metrics + RSS snapshots; $0, read only)
+Sources:
+- Buffer `list_posts` (status sent, with metrics), YouTube + TikTok, 42 sent posts. YouTube metrics last refreshed 2026-12-20 23:54 UTC; TikTok 2026-12-21 19:24 UTC.
+- Our rows in `data/research/channel_snapshots.jsonl` (RSS snapshots Dec 17 16:45, Dec 19 16:45 and Dec 21 16:45 UTC; the Dec 21 snapshot came from today's scan, the tracker was not re-run).
+- Studio: owner screenshots Dec 19 (28-day Shorts table), Dec 20 (subscribers by Short; Judge Not traffic sources). Subscribers: 103 (Dec 19 evening), 111 (Dec 20 ~3 PM).
+
+Shorts at 48 h, long-forms at 7 d. "≈" = a read within ~7 h of 48 h; "est." = interpolated between two RSS reads; "pending" = not 48 h old yet.
+
+### YouTube, new this week (posted Dec 16–21, CT)
+| Post | Format | Posted (CT) | Slot | Length | 48 h / 7 d views | RSS reads (views @ age) | Buffer (views / likes / comments, Dec 20 23:54 UTC) | Likes % | Subs (Studio 28 d, Dec 20) | Subs / 1K |
+|---|---|---|---|---|---|---|---|---|---|---|
+| race002 Most-Named Woman | race | Wed Dec 16 12:09 PM | B | 56 s | est. ~240 | 228 @ 23 h; 250 @ 70 h | 250 / 7 / 0 | 2.8 | 1 (Dec 19) | 4.0 |
+| 3 Things When Worry Wakes You (ep002 s2) | episode Short, list/advice | Wed Dec 16 5:31 PM | C | 45 s | est. ~107 | 101 @ 17 h; 109 @ 65 h | 109 / 9 / 2 | 8.3 | 2 | 18 (tiny n) |
+| Phil 4:13 From Prison (v003) | plain famous-quote explainer | Thu Dec 17 7:32 AM | A | 39 s | ≈173 (51 h) | 115 @ 3 h; 173 @ 51 h; 173 @ 99 h | 173 / 14 / 0 | 8.1 | 0 | 0 |
+| Elijah Thought He Was Alone (v017) | story scene | Fri Dec 18 12:08 PM | B | 41 s | est. ~1,190 | 1,177 @ 23 h; 1,200 @ 71 h | 1,194 / 100 / 4 | 8.4 | 11 | 9.2 |
+| ep003 long-form "3 Things to Do When God Doesn't Answer Your Prayer" | long-form | Fri Dec 18 4:04 PM | LF | 5:49 | 7 d due Dec 25 | 0 @ 19 h; 3 @ 67 h | 1 / 1 / 0 | — | 0 | — |
+| 'Judge Not': What Jesus Said Next (v002) | misquoted-verse twist | Sat Dec 19 12:07 PM | B | 39 s | ≈998 (46.6 h) | 998 @ 46.6 h (Studio: 871 @ ~23 h) | 858 / 129 / 6 | 15.0 | **28** | **~32** (28 at 871 views) |
+| A 90-Foot Gold Statue? Bible Sizes to Scale (p001) | 3D numbers | Sat Dec 19 5:31 PM | C | 21 s | est. ~745 | 731 @ 41 h | 682 / 16 / 0 (24 h) | 2.3 | not in Dec 20 screenshot | — |
+| race003 Faith, Hope or Love | race | Sun Dec 20 3:03 PM | — | 51 s | pending (100 @ 19.7 h) | 100 @ 19.7 h | 29 / 2 / 2 (3 h) | — | — | — |
+| Elijah Part 2, "A Wind Tore the Mountains" (v028) | story scene (sequel) | Sun Dec 20 6:31 PM | — | 41 s | pending (**1,019 @ 16.2 h**) | 1,019 @ 16.2 h | 0 (not refreshed) | — | — | — |
+| If Adam Lived 930 Years, Why Do We Only Live to 80? (v026) | story/number question | Mon Dec 21 10:05 AM | — | 37 s | pending (140 @ 0.7 h) | 140 @ 0.7 h | 0 (not refreshed) | — | — | — |
+| Blake Rev 12 painting (a002) | painting | Mon Dec 21 7 PM (scheduled) | — | 48 s | not live on YouTube yet | — | — | — | — | — |
+
+Earlier Shorts, 48 h values unchanged from the Dec 17 read except Leper, now interpolated from the full RSS series: 1,090 @ 41 h → 1,251 @ 89 h, so **est. ~1,110–1,150** (was est. 1,150–1,200).
+
+### Long-forms (views at 7 d)
+| Long-form | Posted (CT) | 7 d | Lifetime now (RSS Dec 21) |
+|---|---|---|---|
+| ep001 How to Forgive Someone Who Never Said Sorry | Sun Dec 6 | ~1 | 13 (15 d) |
+| ep002 What Jesus Said About Worrying About Tomorrow | Sun Dec 13 | **3** (3 at 5.8 d and 7.8 d) | 3 |
+| ep003 3 Things to Do When God Doesn't Answer Your Prayer | Fri Dec 18 | due Dec 25 | 3 (2.8 d) |
+
+All three long-forms together: 19 views. Long-form watch time is effectively 0 hours.
+
+### TikTok (Buffer, refreshed 2026-12-21 19:24 UTC; age at that read)
+| Post | Posted (CT) | Age | Views | Likes | Avg watch (of length) |
+|---|---|---|---|---|---|
+| race002 | Wed Dec 16 4:04 PM | 4.9 d | 81 | 6 | 13.4 s of 56 s |
+| 3 a.m. worry (ep002 s2) | Wed Dec 16 7:05 PM | 4.8 d | 60 | 0 | 4.1 s of 45 s |
+| Phil 4:13 | Thu Dec 17 7:05 PM | 3.8 d | 30 | 0 | 5.3 s of 39 s |
+| Elijah | Fri Dec 18 12:08 PM | 3.1 d | 60 | 4 | 6.0 s of 41 s |
+| ep003 long-form | Fri Dec 18 7:05 PM | 2.8 d | 65 | 2 | 7.4 s of 5:49 |
+| Sizes 3D | Sat Dec 19 5:31 PM | 1.8 d | 70 | 0 | 7.7 s of 21 s |
+| Judge Not | Sat Dec 19 9:32 PM | 1.7 d | 26 | 1 | 4.3 s of 39 s |
+| race003 | Sun Dec 20 4:04 PM | 0.9 d | 90 | 2 | 5.4 s of 51 s |
+| Elijah Part 2 | Sun Dec 20 7:32 PM | 0.7 d | 0 | 0 | not refreshed |
+| Blake painting | Mon Dec 21 12:09 PM | 1 h | 1 | 0 | — |
+| Adam 930 vs 80 | Mon Dec 21 1:05 PM | 0.3 h | 11 | 0 | 9.9 s of 37 s |
+
+TikTok is unchanged: every post since Debt (430) sits at 0–90 views, and average watch is 4–13 s. Judge Not, our best YouTube converter, got 26 views on TikTok.
+
+### Subscribers
+| Read | Subs | Change |
+|---|---|---|
+| Dec 16 | 61 | |
+| Dec 17 | 73 | +12 |
+| Dec 18 AM | 76 | +3 |
+| Dec 19 10:55 AM | 87 | +11 |
+| Dec 19 evening | 103 | +16 (Judge Not + Elijah day) |
+| Dec 20 ~3 PM | 111 | +8 in ~20 h |
+
+- Dec 16 → Dec 20: +50 in ~4.3 days, **about 11.6 a day**. Needed from Dec 20: 889 in 42 days = **about 21–22 a day**.
+- YouTube Shorts lifetime views (RSS, Dec 21, all 18 Shorts): about 13.4K. The 10M-in-90-days bar is about 750× away.

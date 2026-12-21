@@ -69,6 +69,24 @@ If an episode's Shorts are noticeably stronger or weaker as content (hook, topic
 | Leper | TT | Verse v008 | B 12 PM | Tue | Dec 15 12:09 PM | 51 at 1.3 d | — | — | 4.5 s (11%) | — | 2.0 | no | |
 | Lifespans | TT | 3D pillar | 2 PM | Tue | Dec 15 2:05 PM | 87 at 1.2 d | — | — | 5.6 s (22%) | — | 3.4 | no | |
 | race002 | TT | race | C 4 PM | Wed | Dec 16 4:04 PM | 58 at 2 h | — | — | 9.1 s (16%) | — | 0 | no | |
+| race002 (48 h update) | YT | race | B 12 PM | Wed | Dec 16 12:09 PM | est. ~240 | 1,056 (6) | 0.23 | — | 1 | 2.8 | no | weak topic; replaces "pending" above |
+| ep002 Short 2 (48 h update) | YT | ep002 Short 2 | C 5:30 PM | Wed | Dec 16 5:31 PM | est. ~107 | 1,056 (6) | 0.10 | — | 2 | 8.3 | no | list/advice; replaces "pending" above |
+| Phil 4:13 (48 h update) | YT | Verse v003 | A 7:30 AM | Thu | Dec 17 7:32 AM | ≈173 (51 h) | 1,056 (6) | 0.16 | 85.6% avg viewed at 14 h | 0 | 8.1 | no | plain quote explainer; replaces "pending" above |
+| Elijah (v017) | YT | Verse v017 | B 12 PM | Fri | Dec 18 12:08 PM | est. ~1,190 | 611 (6) | 1.9 | stayed 56.2%; 92.6% avg viewed at 11 h | 11 | 8.4 | no | story scene |
+| ep003 long-form | YT | ep003 | 4 PM | Fri | Dec 18 4:04 PM | 7 d pending (3 at 2.8 d) | — | — | | 0 | | no | read Dec 25 |
+| Judge Not (v002) | YT | Verse v002 | B 12 PM | Sat | Dec 19 12:07 PM | ≈998 (46.6 h) | 685 (6) | 1.5 | pending (Studio) | 28 | 15.0 | no | misquoted-verse twist; 3% search traffic |
+| Sizes 3D (p001) | YT | 3D pillar | C 5:30 PM | Sat | Dec 19 5:31 PM | est. ~745 (731 at 41 h) | 619 (6) | 1.2 | | | 2.3 | no | 21 s |
+| race003 | YT | race | 3 PM (new) | Sun | Dec 20 3:03 PM | pending (100 at 19.7 h) | | | | | | no | read Dec 22 |
+| Elijah Part 2 (v028) | YT | Verse v028 | 6:30 PM (new) | Sun | Dec 20 6:31 PM | pending (1,019 at 16.2 h) | | | | | | no | sequel; read Dec 22 |
+| Adam 930 vs 80 (v026) | YT | Verse v026 | 10 AM (new) | Mon | Dec 21 10:05 AM | pending (140 at 0.7 h) | | | | | | no | read Dec 23 |
+| ep002 Short 2 | TT | ep002 Short 2 | D 7 PM | Wed | Dec 16 7:05 PM | 60 at 4.8 d | — | — | 4.1 s (9%) | — | 0 | no | |
+| race002 | TT | race | C 4 PM | Wed | Dec 16 4:04 PM | 81 at 4.9 d | — | — | 13.4 s (24%) | — | 7.4 | no | |
+| Phil 4:13 | TT | Verse v003 | D 7 PM | Thu | Dec 17 7:05 PM | 30 at 3.8 d | — | — | 5.3 s (14%) | — | 0 | no | |
+| Elijah | TT | Verse v017 | B 12 PM | Fri | Dec 18 12:08 PM | 60 at 3.1 d | — | — | 6.0 s (15%) | — | 6.7 | no | |
+| ep003 long-form | TT | ep003 | D 7 PM | Fri | Dec 18 7:05 PM | 65 at 2.8 d | — | — | 7.4 s (2%) | — | 3.1 | no | |
+| Sizes 3D | TT | 3D pillar | 5:30 PM | Sat | Dec 19 5:31 PM | 70 at 1.8 d | — | — | 7.7 s (37%) | — | 0 | no | |
+| Judge Not | TT | Verse v002 | E 9:30 PM | Sat | Dec 19 9:32 PM | 26 at 1.7 d | — | — | 4.3 s (11%) | — | 3.8 | no | |
+| race003 | TT | race | C 4 PM | Sun | Dec 20 4:04 PM | 90 at 0.9 d | — | — | 5.4 s (11%) | — | 2.2 | no | |
 
 ### Interim note (2026-12-17 weekly review)
 - YouTube slot C (5:30 PM) now has 3 posts: Be Still ≈140, Leper est. ~1,175, ep002 s2 pending. The spread is content, not clock. Slot A got its first post today (Phil 4:13, 115 at 3 h, a fast start for a Verse in Context Short).
@@ -92,3 +110,9 @@ _Revised 2026-12-07 after review: the long-form test is narrowed to Sun vs Wed, 
 - The rotation starts properly with the Dec 15–Jan 10 queue, which uses slots A 7:30 AM, B 12 PM, C 5:30 PM and D 8:30 PM, and TikTok slots 6:30 AM, 12 PM, 2 PM, 4 PM, 7 PM and 9:30 PM.
 - TikTok views cluster at 55–75 whatever the slot. With 3 followers, that is the first test batch, so TikTok slot reads will say little until a post breaks out.
 - Each 48 h value is taken from the nearest reads on either side of 48 h. Buffer keeps no history, so the weekly review should take an RSS snapshot every 1–2 days (run `tools/channel_tracker.py`) to get clean 48 h YouTube reads.
+
+### Interim note (2026-12-21 weekly review)
+- Rolling median (previous 6 YouTube Shorts at 48 h) was 611–1,056 this week (it uses estimates for Leper and race002); a ratio is logged where the 48 h value exists.
+- **YouTube by slot (all Shorts with a 48 h value, n=15):** B 12 PM n=10, median ~930 (240–2,130); C 5:30 PM n=4, median ~440 (107–1,130); A 7:30 AM n=1 (173). Every strong-topic Short except Leper went out at 12 PM, so the slot gap is still content. No conclusion.
+- From Dec 20 the YouTube queue uses 10 AM and 7 PM CT (owner's 22-hour gap rule), so the A/B/C/D rotation is effectively over; future reads compare 10 AM vs 7 PM.
+- TikTok: 0–90 views whatever the slot (Judge Not at 9:30 PM got 26). Still no signal. Mid-January read-out stays as planned, flagged as holiday weeks.
