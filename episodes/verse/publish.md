@@ -948,3 +948,9 @@ No new videos. Five posts from Jan 14–17 moved into the Jan 10–13 evenings, 
 - **Gaps:** Jan 9–14 now has 2 posts a day with no gap over about 18 h.
 - **Race day:** race009 moves off its Sunday slot, so it's a one-off Thursday race.
 - **Earlier TikTok gaps:** the Dec 21–Jan 6 gaps are unchanged.
+
+## 2026-12-21: queued YouTube titles cleaned up (owner: "Sure")
+- Removed "#shorts" from all 44 queued YouTube titles. Each was read back from Buffer to confirm.
+- race004 (Wed Dec 23) is now "Which Continent Has the Most Christians?" It was "Europe Isn't the Most Christian Continent Anymore".
+- race005 (Sun Jan 10) is now "After Jesus, Who's Named Most in the New Testament?" It was "Paul Wrote 13 Letters, but Peter Is Named More". The new title matches the Short's own opening line.
+- Owner direction, same day: stop producing formats that aren't working (races, plain quote explainers, advice). Put the effort into story scenes, "what the verse really says" twists, and watch hours. Already-scheduled races still post. The Mon/Thu review task was updated to match.
