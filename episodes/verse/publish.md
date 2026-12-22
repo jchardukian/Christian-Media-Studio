@@ -986,3 +986,21 @@ The six `_h` masters are on R2: `<prefix>/verse_v00{1,4,5}_h_{yt,tt}.mp4`, each 
 | v004 | `6b18138c9dfa47e966cf243f`, Tue Jan 5 12:00 PM → verse_v004_h_yt.mp4 | `6b181399b560f0d30db80925`, Tue Jan 5 6:00 PM → verse_v004_h_tt.mp4 |
 
 The old `verse_v00{1,4,5}_c3.mp4` files stay on R2 until the owner approves deleting them.
+
+### Hook-test measurement plan (2026-12-22, following the ChatGPT review on PR #1)
+- **Exact dates (CT):**
+  - Romans 8:28: YouTube Sun Dec 27 10 AM; TikTok Dec 27 9:30 PM
+  - Jeremiah 29:11: YouTube **Tue Dec 29 7 PM**; TikTok Dec 29 6:30 AM
+  - Matthew 18:20: YouTube Tue Jan 5 12 PM; TikTok Jan 5 6 PM
+- **What to record:** at 24 h, 72 h and 7 d, per platform:
+  - stayed-to-watch %
+  - engaged views
+  - average % viewed
+  - subscribers per 1K views
+  - traffic sources
+- **What to compare against:** other verse-twist posts at the same age, such as Judge Not (35.2% stayed, 119% viewed).
+- **Caveats:**
+  - This is not a randomized A/B test, so topic effects remain.
+  - Swipe-away % doesn't show *when* viewers left, so it doesn't prove a first-second drop.
+  - Matthew 18:20 will be under 7 days old on Jan 9–10, so its result is provisional.
+- **Other rules:** no further re-edits unless a factual or playback defect turns up. The old `_c3` masters are kept on R2.
