@@ -636,3 +636,12 @@ EDIT['28'] = [(0.00, 'el1', 0.00, 0.85), (3.40, 'el2', 0.00, 0.90), (5.75, 'el3'
               (38.55, 'el8', None, 0, True)]
 SEQ = {}   # legacy cut-sequence hook of build_track.plan (v007's old re-use plan, retired 2026-12-09)
 ALL = {'1': V1, '2': V2, '3': V3, '4': V4, '5': V5, '6': V6, '7': V7, '8': V8, '9': V9, '10': V10, '11': V11, '12': V12, '13': V13, '14': V14, '15': V15, '19': V19, '20': V20, '21': V21, '22': V22, '23': V23, '28': V28}
+# 2026-12-22 hook re-edits of the scheduled v001/v004/v005 (owner: "Yes, re-edit those three"), opt-in through VSUF=_h in
+# build_track.py / audit_motion.py / finish.sh: the same clips (no new pictures or clips, $0), the hook clip first and moving
+# from frame 0, cut times re-timed to the new narration (build/v00N_h_narration_timings.json; each cut sits in the pause
+# before a beat, so the 0.4 s dissolve falls between words). v001: a1 is forward only (NOPP), so a2 still enters at 4.6 s.
+# Without VSUF, V1/V4/V5 and every other Short build exactly as before.
+_retime = lambda V, cuts: [(s[0], t) + tuple(s[2:]) for s, t in zip(V, cuts)]
+VARIANT = {('1', '_h'): _retime(V1, [0.0, 4.6, 19.15]),            # a1 hook (j1), a2 from 4.6 (j1-j3), a3 from j4 (THE VERSE)
+           ('4', '_h'): _retime(V4, [0.0, 6.95, 17.98, 25.48]),    # d1 hook (g1), d2 g2, d3 g3 (THE VERSE), d4 g4-g5
+           ('5', '_h'): _retime(V5, [0.0, 6.91, 13.67, 21.66])}    # e1 hook (r0-r1), e2 r2, e3 r3 (THE VERSE), e4 r4-r6

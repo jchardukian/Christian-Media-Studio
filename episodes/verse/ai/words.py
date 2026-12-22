@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Caption words for a verse Short: aligned words (tools/align_words.py) + gold highlights. usage: words.py N"""
-import json, re, sys, pathlib
+"""Caption words for a verse Short: aligned words (tools/align_words.py) + gold highlights. usage: words.py N
+VSUF=_h (opt-in, hook re-edits 2026-12-22): read/write build/v00N_h_words.json / _extra.json instead (same highlights)."""
+import json, os, re, sys, pathlib
 B = pathlib.Path(__file__).resolve().parents[1] / 'build'; n = sys.argv[1]
 HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'^(judge|judged|hypocrite|beam|speck|fruits|humbly|harsh)',
       '3': r'^(prisoner|content|contentment|christ|strength|strengthens|harder)',
@@ -24,7 +25,9 @@ HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'
       '22': r"^(cry|cross|psalm|darkness|sixth|ninth|eloi|forsaken|elijah|vinegar|22|david|heard|praise|whole)$",
       '23': r"^(healing|openly|town|touched|healed|strictly|warned|nothing|proclaim|outside|desert|law|camp|traded|places|everywhere|found)$",
       '28': r"^(wind|tore|mountains|earthquake|fire|carmel|answered|still|small|voice|hebrew|whisper|silence|quiet|mantle)$"}[n]
-W = json.load(open(B / f'v{int(n):03d}_words.json'))
-for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip('.,!?:;\'"')))
-json.dump({'words': W}, open(B / f'v{int(n):03d}_extra.json', 'w'))
+V = f'v{int(n):03d}' + os.environ.get('VSUF', '')
+W = json.load(open(B / f'{V}_words.json'))
+QS = '.,!?:;\'"' + ('‘’“”' if os.environ.get('VSUF') else '')   # _h: captions use curly quotes (2026-12-22)
+for w in W: w['hl'] = bool(re.search(HL, w['w'].lower().strip(QS)))
+json.dump({'words': W}, open(B / f'{V}_extra.json', 'w'))
 print(n, len(W), 'words,', sum(w['hl'] for w in W), 'highlighted')

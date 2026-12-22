@@ -1,0 +1,83 @@
+{
+ "episode": "verse-v001-h",
+ "working_title": "Jeremiah 29:11 Was First Written to Exiles. Here's Why That Matters",
+ "beats": [
+  {
+   "id": "j1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Everyone quotes Jeremiah 29:11. But it was first written to exiles in Babylon.",
+   "source_note": "Jeremiah 29:1 (the letter sent 'from Jerusalem ... to Babylon') and 29:4 ('to all the captives')."
+  },
+  {
+   "id": "j2",
+   "scene": "exiles",
+   "text": "Through Jeremiah, God wrote to exiles from Jerusalem in Babylon, [[JER 29:5|Plant gardens and eat their fruit.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JER 29:5",
+     "text": "Plant gardens and eat their fruit."
+    }
+   ]
+  },
+  {
+   "id": "j3",
+   "scene": "exiles",
+   "text": "The wait would be long. God says, [[JER 29:10|After seventy years are accomplished for Babylon, I will visit you]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JER 29:10",
+     "text": "After seventy years are accomplished for Babylon, I will visit you"
+    }
+   ]
+  },
+  {
+   "id": "j4",
+   "scene": "verse",
+   "text": "And then, [[JER 29:11|For I know the thoughts that I think toward you]] [[JER 29:11|thoughts of peace, and not of evil, to give you hope and a future.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JER 29:11",
+     "text": "For I know the thoughts that I think toward you",
+     "main": true
+    },
+    {
+     "ref": "JER 29:11",
+     "text": "thoughts of peace, and not of evil, to give you hope and a future."
+    }
+   ]
+  },
+  {
+   "id": "j5",
+   "scene": "point",
+   "text": "And 'you' here is plural: a whole people. Many Christians see in it God's heart for his people, not a promise that every plan works out.",
+   "kind": "commentary"
+  },
+  {
+   "id": "j6",
+   "scene": "send",
+   "text": "Subscribe for more verses in context.",
+   "kind": "commentary",
+   "tiktok_text": "Follow for more verses in context."
+  }
+ ],
+ "status": "2026-12-22 hook re-edit of the scheduled Short (owner: fix the opening). Opens on a twist line over a moving clip with a big hook_title from frame 0 and no scripture card in the hook (analytics: quote-card openings lose ~65% in the first second; moving shot + twist line keeps 50-56%). Everything after the hook is the original script. YouTube master: close beat and card 'Subscribe for more verses in context'; TikTok master: the close beat's tiktok_text and the default 'Follow for more' card (build/v00N_h_tt.json).",
+ "based_on": "v001.json",
+ "hook_title": {
+  "lines": [
+   "First written",
+   "to exiles"
+  ],
+  "note": "Spoken hook, not scripture. Jeremiah 29:1 and 29:4: a letter 'to all the captives whom I have caused to be carried away captive from Jerusalem to Babylon'."
+ },
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "YouTube master (owner 2026-12-14: 'Subscribe' close on YouTube). TikTok master: the close beat's tiktok_text and the default 'Follow for more / verses in context' card."
+ }
+}

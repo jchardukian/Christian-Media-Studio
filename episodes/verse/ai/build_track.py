@@ -3,12 +3,16 @@
 one smooth camera drift, ping-pong (forward then backward) where a slot is longer than a clip, PPLOOP = ping-pong twice,
 QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N = 1 to 8)
 v007/v008 (2026-12-09, opt-in through shots.EDIT): a forward-only edit with hard cuts instead (edit_plan / build_edit): no
-ping-pong, no loop, no held picture, no last-frame tail; a clip may be slowed (frame-blended) but never reversed."""
-import json, pathlib, subprocess, sys
+ping-pong, no loop, no held picture, no last-frame tail; a clip may be slowed (frame-blended) but never reversed.
+VSUF=_h (opt-in, hook re-edits 2026-12-22): plan on build/v00N_h_narration_timings.json with the re-timed shot list
+shots.VARIANT[(N, "_h")] and write out/vN_h_track.mp4; without VSUF every Short builds exactly as before."""
+import json, os, pathlib, subprocess, sys
 import shots
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
 B = ROOT / 'episodes/verse/build'; OUT = HERE / 'out'; OUT.mkdir(exist_ok=True)
 FPS, XF, W, H = 30, 0.4, 1080, 1920
+VSUF = os.environ.get('VSUF', '')
+TIM = lambda n: B / f'v{int(n):03d}{VSUF}_narration_timings.json'
 def run(*a): subprocess.run([str(x) for x in a], check=True)
 def dur(p): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)]))
 
@@ -53,8 +57,8 @@ def segs(sid, d):
 
 def plan(n):
     """Shots in order; each runs from its cut time to the next cut (+XF for the 0.4 s dissolve); the last runs to the end."""
-    T = json.load(open(B / f'v{int(n):03d}_narration_timings.json')); END = T['duration']
-    sh = shots.SEQ.get(n, shots.ALL[n]); cuts = [0.0] + [s[1] for s in sh[1:]]
+    T = json.load(open(TIM(n))); END = T['duration']
+    sh = getattr(shots, 'VARIANT', {}).get((n, VSUF)) or shots.SEQ.get(n, shots.ALL[n]); cuts = [0.0] + [s[1] for s in sh[1:]]
     return [(s[0], cuts[i], (cuts[i + 1] + XFD.get(sh[i + 1][0], XF)) if i + 1 < len(sh) else END) for i, s in enumerate(sh)]
 
 def shot_video(sid, d, out):
@@ -86,7 +90,7 @@ def shot_video(sid, d, out):
 
 def edit_plan(n):
     """shots.EDIT[n] -> [(clip id, t0, t1, clip in s, speed, cont)]; the last entry runs to the end of the narration."""
-    T = json.load(open(B / f'v{int(n):03d}_narration_timings.json')); END = T['duration']; E = shots.EDIT[n]; out = []
+    T = json.load(open(TIM(n))); END = T['duration']; E = shots.EDIT[n]; out = []
     for i, e in enumerate(E):
         t0, cid, cin, sp = e[:4]; t1 = E[i + 1][0] if i + 1 < len(E) else END
         out.append((cid, t0, t1, cin, sp, len(e) > 4 and e[4]))
@@ -126,18 +130,18 @@ def build_edit(n):
         f = OUT / f'v{n}_shot{gi:02d}_{g[0][0]}.mp4'
         run('ffmpeg', '-v', 'error', '-y', '-i', tmp / f'v{n}_e{gi}_raw.mp4', '-vf', f'{zp},setsar=1', '-frames:v', nfr, '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f); files.append(f)
     (tmp / f'v{n}_track.txt').write_text(''.join(f"file '{f}'\n" for f in files))
-    run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}_track.txt', '-c', 'copy', OUT / f'v{n}_track.mp4')
-    print('track', dur(OUT / f'v{n}_track.mp4'))
+    run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}_track.txt', '-c', 'copy', OUT / f'v{n}{VSUF}_track.mp4')
+    print('track', dur(OUT / f'v{n}{VSUF}_track.mp4'))
 
-if __name__ == '__main__' and sys.argv[1] in shots.EDIT: build_edit(sys.argv[1])
+if __name__ == '__main__' and sys.argv[1] in shots.EDIT and not VSUF: build_edit(sys.argv[1])
 elif __name__ == '__main__':
     n = sys.argv[1]; pl = plan(n); files = []
     for sid, t0, t1 in pl:
-        f = OUT / f'v{n}_shot_{sid}.mp4'; print(sid, f'{t0:.2f}-{t1:.2f}', [round(x, 2) if isinstance(x, float) else x for x in segs(sid, t1 - t0)], flush=True)
+        f = OUT / f'v{n}{VSUF}_shot_{sid}.mp4'; print(sid, f'{t0:.2f}-{t1:.2f}', [round(x, 2) if isinstance(x, float) else x for x in segs(sid, t1 - t0)], flush=True)
         shot_video(sid, t1 - t0, f); files.append(f)
     inp = []; [inp.extend(['-i', f]) for f in files]; fc = []; prev = '[0:v]'
     for i in range(1, len(files)):
         lab = f'[x{i}]' if i < len(files) - 1 else '[vout]'
         fc.append(f'{prev}[{i}:v]xfade=transition=fade:duration={XFD.get(pl[i][0], XF):.4f}:offset={pl[i][1]:.3f}{lab}'); prev = lab
-    run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', '[vout]', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', OUT / f'v{n}_track.mp4')
-    print('track', dur(OUT / f'v{n}_track.mp4'))
+    run('ffmpeg', '-v', 'error', '-y', *inp, '-filter_complex', ';'.join(fc), '-map', '[vout]', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', OUT / f'v{n}{VSUF}_track.mp4')
+    print('track', dur(OUT / f'v{n}{VSUF}_track.mp4'))

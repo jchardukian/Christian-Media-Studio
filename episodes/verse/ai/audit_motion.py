@@ -77,7 +77,7 @@ def audit_edit(n):
 
 bad_total = 0
 for n in (sys.argv[1:] or ['1', '2', '3', '4', '5', '6', '7', '8']):
-    if n in bt.shots.EDIT: bad_total += audit_edit(n); continue
+    if n in bt.shots.EDIT and not bt.VSUF: bad_total += audit_edit(n); continue
     tl = timeline(n); bad = []
     hook = [(a, min(b, HOOK), lab) for a, b, k, lab in tl if k == 'still' and a < HOOK - 0.01]
     run = None
@@ -87,7 +87,7 @@ for n in (sys.argv[1:] or ['1', '2', '3', '4', '5', '6', '7', '8']):
             if run and run[1] - run[0] > MAXRUN + 0.05 and run[0] >= HOOK - 0.01: bad.append(run)
             run = None
     anim = sum(b - a for a, b, k, _ in tl if k == 'anim'); tot = tl[-1][1]
-    print(f'== v{int(n):03d}: {tot:.1f} s, animated {anim:.1f} s ({100*anim/tot:.0f}%)')
+    print(f'== v{int(n):03d}{bt.VSUF}: {tot:.1f} s, animated {anim:.1f} s ({100*anim/tot:.0f}%)')
     print('  stills in first 10 s:', ', '.join(f'{lab} {a:.1f}-{b:.1f}' for a, b, lab in hook) or 'none')
     print(f'  picture runs > 5 s after the hook: {len(bad)}')
     for a, b, labs in bad: print(f'    {a:6.1f}-{b:6.1f} ({b-a:4.1f} s) {" ".join(dict.fromkeys(labs))}')

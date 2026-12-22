@@ -1,0 +1,72 @@
+{
+ "short": "v005_h",
+ "date": "2026-12-22",
+ "reference": "Romans 8:28",
+ "script": "episodes/verse/v005_h.json",
+ "first_spoken_line": "The verse on sympathy cards was written in a chapter about suffering.",
+ "hook_title": [
+  "Written in a chapter",
+  "about suffering"
+ ],
+ "hook_timing": "hook title on screen from frame 0, shrinks into the tag at 3.0-3.6 s; voice starts 0.25 s; first clip moving from frame 0; no scripture card before ~4.9 s (r1 label)",
+ "shots": "e1 (woman reading a sympathy card) 0-7.31 s, e2 from 6.91 s, e3 from 13.67 s (THE VERSE), e4 from 21.66 s",
+ "audit_motion": "0 violations (no stills in the first 10 s, no picture run > 5 s)",
+ "chimes": "2: 0.30 s open, 13.95 s THE VERSE (ROM 8:28)",
+ "scripture": "scripture.py OK, 10 verbatim WEB",
+ "digits_in_nunito": "numFont overlay + ENDCARD_NUM_NUNITO=1",
+ "cost_usd": 0,
+ "masters": {
+  "youtube": {
+   "file": "deliverables/review/videos/verse_v005_h_yt.mp4",
+   "sha256": "74b79c456b4d85b2a131314ed301cff96b57f99585cc51208a46a8f39ca40db1",
+   "duration_s": 38.967,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.2,
+   "true_peak_dbtp": -1.6,
+   "lra_lu": 1.2,
+   "captions": {
+    "words": 107,
+    "matched": 105,
+    "median_offset_s": 0.0,
+    "max_abs_offset_s": 1.04,
+    "within_0.4s": 98,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25
+   },
+   "asr_faster_whisper_small_en_chunked": "105/107",
+   "asr_differences": [
+    "r2: 'groan' -> 'grown'",
+    "r6: 'verses' -> 'versus'"
+   ]
+  },
+  "tiktok": {
+   "file": "deliverables/review/videos/verse_v005_h_tt.mp4",
+   "sha256": "84f23d4044aa954d15b37c073ee11e4c0f9b63339300da576398b7055105b314",
+   "duration_s": 38.667,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra_lu": 1.2,
+   "captions": {
+    "words": 107,
+    "matched": 105,
+    "median_offset_s": 0.0,
+    "max_abs_offset_s": 0.54,
+    "within_0.4s": 103,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25
+   },
+   "asr_faster_whisper_small_en_chunked": "105/107",
+   "asr_differences": [
+    "r2: 'groan' -> 'grown'",
+    "r6: 'verses' -> 'versus'"
+   ]
+  }
+ },
+ "asr_note": "\"groan\"->\"grown\" (homophone), \"verses\"->\"versus\". Every word heard; differences are number formatting or homophones.",
+ "captions_note": "Captions are the script words (align_words.py); straight quotes made curly. Caption offsets > 0.4 s only on the close beat (hidden under the end card) and one word at a card hand-over (captions hidden under the card)."
+}
