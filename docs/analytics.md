@@ -436,3 +436,6 @@ TikTok is unchanged: every post since Debt (430) sits at 0–90 views, and avera
 
 - Dec 16 → Dec 20: +50 in ~4.3 days, **about 11.6 a day**. Needed from Dec 20: 889 in 42 days = **about 21–22 a day**.
 - YouTube Shorts lifetime views (RSS, Dec 21, all 18 Shorts): about 13.4K. The 10M-in-90-days bar is about 750× away.
+
+## 2026-12-22 (owner message)
+- 133 YouTube subscribers (111 on Dec 20 at 3 PM CT, 103 on Dec 19 evening).
