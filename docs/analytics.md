@@ -439,3 +439,10 @@ TikTok is unchanged: every post since Debt (430) sits at 0–90 views, and avera
 
 ## 2026-12-22 (owner message)
 - 133 YouTube subscribers (111 on Dec 20 at 3 PM CT, 103 on Dec 19 evening).
+
+## 2026-12-22 3:05 PM: Judge Not (v002) at ~3 days (owner screenshots `yt-judgenot-retention-2026-12-22.png`, `yt-judgenot-engagement-2026-12-22.png`)
+- **Views and subscribers:** 1,020 views, +29 subscribers (28 per 1K views). 356 engaged views, 350 unique viewers.
+- **Swipe rate:** 35.2% stayed to watch, 64.8% swiped away. That's the weakest stayed rate of our story-type winners: Elijah 56%, Leper 50%, Debt 53%.
+- **Retention:** average view duration 0:46 on a 39 s Short (119%). The curve stays above 100% to the end, so people who stay watch it through and replay it.
+- **Subscribers per engaged view:** 29 / 356 ≈ 8%, our best conversion by far.
+- **Read:** the content converts very well. What limits it is the first second: 2 of 3 viewers swipe before it starts, and that's also why the feed stopped pushing it at ~12 h. Fix for the Jan format: open on motion and the misquote itself (e.g. the verse spoken over a moving scene), not a still text card.
