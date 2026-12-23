@@ -1004,3 +1004,14 @@ The old `verse_v00{1,4,5}_c3.mp4` files stay on R2 until the owner approves dele
   - Swipe-away % doesn't show *when* viewers left, so it doesn't prove a first-second drop.
   - Matthew 18:20 will be under 7 days old on Jan 9–10, so its result is provisional.
 - **Other rules:** no further re-edits unless a factual or playback defect turns up. The old `_c3` masters are kept on R2.
+
+### 2026-12-23: "Then…" title test (owner: "You have the autonomy to do whatever… titles, etc")
+These are YouTube titles only; the TikTok posts are unchanged. Each title and time was read back.
+
+| Short | Post | Date (UTC) | New title |
+|---|---|---|---|
+| v014 Naaman | `6b1aadb3619aa8b764fe1c0e` | Dec 29 01:00 | A Great General Was Too Proud to Wash. Then His Servants Spoke Up \| 2 Kings 5 |
+| v013 ax head | `6b1aadb959c3064330a597f6` | Dec 31 01:00 | A Borrowed Axe Sank in the Jordan. Then the Iron Floated \| 2 Kings 6 |
+| v010 Moses | `6b19a2503c728527582ac4a1` | Jan 4 23:30 | Moses Gave God 5 Excuses. The Fifth Made God Angry \| Exodus 4 |
+
+Sources: 2 Kings 5:11–14 (rage, the servants persuade him), 2 Kings 6:6 (the iron floats), Exodus 4:13–14 (the LORD's anger). Compare these with the old-style verse titles at matched ages in the Jan 9 pack.

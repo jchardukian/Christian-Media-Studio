@@ -645,3 +645,23 @@ _retime = lambda V, cuts: [(s[0], t) + tuple(s[2:]) for s, t in zip(V, cuts)]
 VARIANT = {('1', '_h'): _retime(V1, [0.0, 4.6, 19.15]),            # a1 hook (j1), a2 from 4.6 (j1-j3), a3 from j4 (THE VERSE)
            ('4', '_h'): _retime(V4, [0.0, 6.95, 17.98, 25.48]),    # d1 hook (g1), d2 g2, d3 g3 (THE VERSE), d4 g4-g5
            ('5', '_h'): _retime(V5, [0.0, 6.91, 13.67, 21.66])}    # e1 hook (r0-r1), e2 r2, e3 r3 (THE VERSE), e4 r4-r6
+# 2026-12-23 ~20 s cuts of the scheduled v012/v013 ($0 test: do shorter, single-moment Shorts hold more viewers than the
+# ~40 s cuts?), opt-in through VSUF=_s: forward-only EDIT lists (same rules and audit as EDIT) on
+# build/v01N_s_narration_timings.json, the same clips (no new pictures or clips). build_track.py / audit_motion.py use
+# VARIANT[(N, '_s')] in place of EDIT[N] only when VSUF=_s; without it EDIT['12'] / EDIT['13'] build exactly as before.
+# v012_s: r1 (the face, moving from frame 0) under the hook; r3 (he sinks under the bush) and r1's rest (head bowed, lips
+# moving) under 19:4 (THE VERSE, low); r4 from 0.55 s so the angel's hand lands on "touched" (~10.2 s), r5 (the angel
+# speaks, Elijah's eyes open) under "Arise and eat!" (label); r6 from 2.2 s (bread in hand, the jar, he lies down on
+# "Sleep"), r7's second touch on "Twice", r8 (the journey) from "Only then", 1.0x to the end card, 0.64x under it (no hold).
+VARIANT[('12', '_s')] = [(0.00, 'r1', 0.00, 1.0), (2.80, 'r3', 1.00, 1.0), (4.90, 'r1', 2.80, 0.98), (7.15, 'r4', 0.55, 1.0),
+                         (10.80, 'r5', 0.00, 1.0), (12.50, 'r6', 2.20, 1.0), (14.70, 'r7', 0.00, 1.0), (15.50, 'r8', 0.00, 1.0),
+                         (17.34, 'r8', 1.84, 0.64, True)]
+# v013_s: t4's swing from frame 0 under the hook (to 2.20 s: the whole ax flies from ~2.35 s, QC 2026-12-10), the four
+# prophets turning to the water (t5's start), t4's splash only (from 3.40 s), t1's turn and cry (from 2.30 s) under 6:5
+# (THE VERSE, low); t6 (stick thrown, the iron breaking the surface; used to 2.45 s, USABLE) and t7 (the iron floating, he
+# lifts it; MOVE['t7'] keeps the staff's ax head out) under 6:6; t5's relief under "No king. No army."; t7's rest (he holds
+# the iron) under "Just a borrowed tool, and God cared"; only the tail under the blurred end card is slower, then the
+# opt-in hold (1.78 s, END_DRIFT keeps it moving), as in v013.
+VARIANT[('13', '_s')] = [(0.00, 't4', 0.00, 1.0), (2.20, 't5', 0.00, 1.0), (3.00, 't4', 3.40, 1.0), (4.10, 't1', 2.30, 0.90),
+                         (7.10, 't6', 0.00, 0.858), (9.95, 't7', 0.00, 1.0), (11.15, 't5', 0.80, 0.95), (13.10, 't7', 1.20, 0.86),
+                         (16.42, 't7', 4.055, 0.5, True), (18.36, 't7', None, 0, True)]

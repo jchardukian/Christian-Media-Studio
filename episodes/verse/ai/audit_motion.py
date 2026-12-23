@@ -18,9 +18,9 @@ def audit_edit(n):
     exists), frame checks: no frozen run >= 0.3 s, and no frame that repeats an earlier frame of the same clip (catches a
     reversed or looped segment). Returns the number of violations."""
     import json, subprocess, numpy as np
-    pl = bt.edit_plan(n); bad = []; T = json.load(open(bt.B / f'v{int(n):03d}_narration_timings.json'))
+    pl = bt.edit_plan(n); bad = []; T = json.load(open(bt.TIM(n)))   # VSUF=_s (2026-12-23): the variant's timings
     OFF = T['beats'][-1]['start'] - 0.35; used = {}
-    print(f'== v{int(n):03d} (forward-only edit): {pl[-1][2]:.2f} s, {len({e[0] for e in pl})} clips, {sum(not e[5] for e in pl)} shots')
+    print(f'== v{int(n):03d}{bt.VSUF} (forward-only edit): {pl[-1][2]:.2f} s, {len({e[0] for e in pl})} clips, {sum(not e[5] for e in pl)} shots')
     import re as _re                                              # Shorts whose end card is blurred over the live track
     LIVE = (_re.search(r'LIVE_END=\$\{LIVE_END-"([^"]*)"\}', (bt.HERE / 'finish.sh').read_text()) or [None, ''])[1].split()
     DRIFT = (_re.search(r'END_DRIFT=\$\{END_DRIFT-"([^"]*)"\}', (bt.HERE / 'finish.sh').read_text()) or [None, ''])[1].split()
@@ -48,7 +48,7 @@ def audit_edit(n):
             bad.append(f'{cid} @ {t0:.2f}: same clip back to back')
         used.setdefault(cid, []).append((cin, c1))
     if len(used) > 9: bad.append(f'{len(used)} distinct clips (max 9)')
-    trk = bt.OUT / f'v{n}_track.mp4'
+    trk = bt.OUT / f'v{n}{bt.VSUF}_track.mp4'
     if trk.exists():
         raw = subprocess.check_output(['ffmpeg', '-v', 'error', '-i', str(trk), '-vf', 'scale=72:128,format=gray', '-f', 'rawvideo', '-'])
         F = np.frombuffer(raw, np.uint8).reshape(-1, 128, 72).astype(np.float32); nf = len(F)
@@ -77,7 +77,7 @@ def audit_edit(n):
 
 bad_total = 0
 for n in (sys.argv[1:] or ['1', '2', '3', '4', '5', '6', '7', '8']):
-    if n in bt.shots.EDIT and not bt.VSUF: bad_total += audit_edit(n); continue
+    if n in bt.shots.EDIT and (not bt.VSUF or (n, bt.VSUF) in bt.shots.VARIANT): bad_total += audit_edit(n); continue
     tl = timeline(n); bad = []
     hook = [(a, min(b, HOOK), lab) for a, b, k, lab in tl if k == 'still' and a < HOOK - 0.01]
     run = None

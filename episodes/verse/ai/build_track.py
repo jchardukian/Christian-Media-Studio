@@ -5,7 +5,10 @@ QC trims (CLIPMAX), 0.4 s dissolves between shots. usage: build_track.py N   (N 
 v007/v008 (2026-12-09, opt-in through shots.EDIT): a forward-only edit with hard cuts instead (edit_plan / build_edit): no
 ping-pong, no loop, no held picture, no last-frame tail; a clip may be slowed (frame-blended) but never reversed.
 VSUF=_h (opt-in, hook re-edits 2026-12-22): plan on build/v00N_h_narration_timings.json with the re-timed shot list
-shots.VARIANT[(N, "_h")] and write out/vN_h_track.mp4; without VSUF every Short builds exactly as before."""
+shots.VARIANT[(N, "_h")] and write out/vN_h_track.mp4; without VSUF every Short builds exactly as before.
+VSUF=_s (opt-in, ~20 s cuts of v012/v013, 2026-12-23): an EDIT Short with shots.VARIANT[(N, "_s")] builds that forward-only
+edit list (build_edit, same rules) on build/v01N_s_narration_timings.json; its intermediates and out/vN_s_track.mp4 carry the
+suffix, so EDIT[N] and its files are untouched."""
 import json, os, pathlib, subprocess, sys
 import shots
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -90,7 +93,7 @@ def shot_video(sid, d, out):
 
 def edit_plan(n):
     """shots.EDIT[n] -> [(clip id, t0, t1, clip in s, speed, cont)]; the last entry runs to the end of the narration."""
-    T = json.load(open(TIM(n))); END = T['duration']; E = shots.EDIT[n]; out = []
+    T = json.load(open(TIM(n))); END = T['duration']; E = (VSUF and shots.VARIANT.get((n, VSUF))) or shots.EDIT[n]; out = []
     for i, e in enumerate(E):
         t0, cid, cin, sp = e[:4]; t1 = E[i + 1][0] if i + 1 < len(E) else END
         out.append((cid, t0, t1, cin, sp, len(e) > 4 and e[4]))
@@ -108,32 +111,32 @@ def build_edit(n):
     for gi, g in enumerate(groups):
         parts = []
         for j, (cid, t0, t1, cin, sp, cont) in enumerate(g):
-            nf = round(t1 * FPS) - round(t0 * FPS); clip = src(cid)[1]; part = tmp / f'v{n}_e{gi}_{j}.mp4'
+            nf = round(t1 * FPS) - round(t0 * FPS); clip = src(cid)[1]; part = tmp / f'v{n}{VSUF}_e{gi}_{j}.mp4'
             if sp == 0:              # opt-in end-card hold (v012/v013 2026-12-10): repeat the previous segment's last frame;
                 # audit_motion.py allows it only as the last entry, under the blurred live end card (LIVE_END), at most 3 s
                 assert cont and j and parts, 'a hold must continue the previous segment of the same shot'
-                run('ffmpeg', '-v', 'error', '-y', '-sseof', '-0.2', '-i', parts[-1], '-update', '1', '-frames:v', 1, tmp / f'v{n}_e{gi}_{j}_last.png')
-                run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', tmp / f'v{n}_e{gi}_{j}_last.png', '-vf', f'fps={FPS},setsar=1', '-frames:v', nf, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', part)
+                run('ffmpeg', '-v', 'error', '-y', '-sseof', '-0.2', '-i', parts[-1], '-update', '1', '-frames:v', 1, tmp / f'v{n}{VSUF}_e{gi}_{j}_last.png')
+                run('ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', tmp / f'v{n}{VSUF}_e{gi}_{j}_last.png', '-vf', f'fps={FPS},setsar=1', '-frames:v', nf, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', part)
                 print(f'  {cid:4} {t0:6.2f}-{t1:6.2f}  hold of the last frame under the end card', flush=True); parts.append(part); continue
             tf = f'setpts=(PTS-STARTPTS)/{sp},framerate=fps={FPS}' if sp != 1 else f'setpts=PTS-STARTPTS,fps={FPS}'
             run('ffmpeg', '-v', 'error', '-y', '-ss', f'{cin:.3f}', '-i', clip, '-vf', f'{tf},{vf0}', '-frames:v', nf, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', part)
             got = int(subprocess.check_output(['ffprobe', '-v', 'error', '-count_frames', '-select_streams', 'v', '-show_entries', 'stream=nb_read_frames', '-of', 'csv=p=0', str(part)]))
             if got < nf: raise SystemExit(f'{cid} @ {t0:.2f}: clip runs out ({got} of {nf} frames); no freeze padding allowed')
             print(f'  {cid:4} {t0:6.2f}-{t1:6.2f}  clip {cin:.2f}-{cin + (t1 - t0) * sp:.2f} s at {sp}x', flush=True); parts.append(part)
-        (tmp / f'v{n}_e{gi}.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts))
-        run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}_e{gi}.txt', '-c', 'copy', tmp / f'v{n}_e{gi}_raw.mp4')
+        (tmp / f'v{n}{VSUF}_e{gi}.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts))
+        run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}{VSUF}_e{gi}.txt', '-c', 'copy', tmp / f'v{n}{VSUF}_e{gi}_raw.mp4')
         nfr = sum(round(e[2] * FPS) - round(e[1] * FPS) for e in g)
         _, z0, z1, x0, y0, x1, y1 = MOVE_EP.get((n, g[0][0]), MOVE.get(g[0][0], CLIPMOVE))
         pz = f'(0.5-0.5*cos(PI*on/{max(1, nfr - 1)}))'
         z = f'({z0}+({z1}-{z0})*{pz})'; cx = f'({x0}+({x1}-{x0})*{pz})'; cy = f'({y0}+({y1}-{y0})*{pz})'
         zp = f"zoompan=z='{z}':x='max(0,min(iw-iw/zoom,{cx}*iw-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih-ih/zoom/2))':d=1:s={W}x{H}:fps={FPS}"
-        f = OUT / f'v{n}_shot{gi:02d}_{g[0][0]}.mp4'
-        run('ffmpeg', '-v', 'error', '-y', '-i', tmp / f'v{n}_e{gi}_raw.mp4', '-vf', f'{zp},setsar=1', '-frames:v', nfr, '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f); files.append(f)
-    (tmp / f'v{n}_track.txt').write_text(''.join(f"file '{f}'\n" for f in files))
-    run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}_track.txt', '-c', 'copy', OUT / f'v{n}{VSUF}_track.mp4')
+        f = OUT / f'v{n}{VSUF}_shot{gi:02d}_{g[0][0]}.mp4'
+        run('ffmpeg', '-v', 'error', '-y', '-i', tmp / f'v{n}{VSUF}_e{gi}_raw.mp4', '-vf', f'{zp},setsar=1', '-frames:v', nfr, '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', f); files.append(f)
+    (tmp / f'v{n}{VSUF}_track.txt').write_text(''.join(f"file '{f}'\n" for f in files))
+    run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}{VSUF}_track.txt', '-c', 'copy', OUT / f'v{n}{VSUF}_track.mp4')
     print('track', dur(OUT / f'v{n}{VSUF}_track.mp4'))
 
-if __name__ == '__main__' and sys.argv[1] in shots.EDIT and not VSUF: build_edit(sys.argv[1])
+if __name__ == '__main__' and sys.argv[1] in shots.EDIT and (not VSUF or (sys.argv[1], VSUF) in shots.VARIANT): build_edit(sys.argv[1])
 elif __name__ == '__main__':
     n = sys.argv[1]; pl = plan(n); files = []
     for sid, t0, t1 in pl:
