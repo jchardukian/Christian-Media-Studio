@@ -661,7 +661,7 @@ VARIANT[('12', '_s')] = [(0.00, 'r1', 0.00, 1.0), (2.80, 'r3', 1.00, 1.0), (4.90
 # (THE VERSE, low); t6 (stick thrown, the iron breaking the surface; used to 2.45 s, USABLE) and t7 (the iron floating, he
 # lifts it; MOVE['t7'] keeps the staff's ax head out) under 6:6; t5's relief under "No king. No army."; t7's rest (he holds
 # the iron) under "Just a borrowed tool, and God cared"; only the tail under the blurred end card is slower, then the
-# opt-in hold (1.78 s, END_DRIFT keeps it moving), as in v013.
+# opt-in hold (1.82 s, END_DRIFT keeps it moving), as in v013.
 VARIANT[('13', '_s')] = [(0.00, 't4', 0.00, 1.0), (2.20, 't5', 0.00, 1.0), (3.00, 't4', 3.40, 1.0), (4.10, 't1', 2.30, 0.90),
                          (7.10, 't6', 0.00, 0.858), (9.95, 't7', 0.00, 1.0), (11.15, 't5', 0.80, 0.95), (13.10, 't7', 1.20, 0.86),
-                         (16.42, 't7', 4.055, 0.5, True), (18.36, 't7', None, 0, True)]
+                         (16.44, 't7', 4.072, 0.5, True), (18.34, 't7', None, 0, True)]

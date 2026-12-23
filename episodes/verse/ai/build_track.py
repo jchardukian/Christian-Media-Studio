@@ -36,7 +36,11 @@ CLIPMOVE = ('gentle', 1.04, 1.07, .5, .5, .5, .5)                  # starts slig
 MOVE_EP = {('16', 'j2'): ('gentle', 1.75, 1.85, .5, .62, .5, .58),
            ('20', 'q4'): ('gentle', 1.10, 1.12, .5, .45, .5, .45),   # v020: light floor band in the bottom ~8% of q4 / ~3% of q7 framed out
            ('20', 'q7'): ('gentle', 1.07, 1.09, .5, .46, .5, .46),
-           ('28', 'el6'): ('gentle', 1.25, 1.32, .5, .60, .5, .60)}   # v028 el6: framed low so a shooting star across the top of the take-2 sky is never on screen; visible push-in
+           ('28', 'el6'): ('gentle', 1.25, 1.32, .5, .60, .5, .60),   # v028 el6: framed low so a shooting star across the top of the take-2 sky is never on screen; visible push-in
+           # opt-in per shot (short+VSUF, clip, clip start s), 2026-12-23: v013_s's first t7 shot (clip 0-1.20 s) is framed wide so
+           # the floating iron head (x ~0.63-0.70) stays on screen under "made the iron float"; the staff's ax head grows only
+           # from ~1.8 s, so MOVE['t7'] (the 1.5x push-in) still frames the later t7 shot as in v013
+           ('13_s', 't7', 0.0): ('gentle', 1.08, 1.14, .55, .60, .58, .62)}
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42),
         'x2': ('gentle', 1.10, 1.13, .56, .5, .56, .5),
         't7': ('gentle', 1.50, 1.53, .35, .62, .35, .62),   # v013 t7: Elisha's staff grows an ax head from ~1.8 s (top right); the push-in on the young prophet keeps it out   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame
@@ -126,7 +130,7 @@ def build_edit(n):
         (tmp / f'v{n}{VSUF}_e{gi}.txt').write_text(''.join(f"file '{p.name}'\n" for p in parts))
         run('ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp / f'v{n}{VSUF}_e{gi}.txt', '-c', 'copy', tmp / f'v{n}{VSUF}_e{gi}_raw.mp4')
         nfr = sum(round(e[2] * FPS) - round(e[1] * FPS) for e in g)
-        _, z0, z1, x0, y0, x1, y1 = MOVE_EP.get((n, g[0][0]), MOVE.get(g[0][0], CLIPMOVE))
+        _, z0, z1, x0, y0, x1, y1 = MOVE_EP.get((n + VSUF, g[0][0], g[0][3]), MOVE_EP.get((n, g[0][0]), MOVE.get(g[0][0], CLIPMOVE)))
         pz = f'(0.5-0.5*cos(PI*on/{max(1, nfr - 1)}))'
         z = f'({z0}+({z1}-{z0})*{pz})'; cx = f'({x0}+({x1}-{x0})*{pz})'; cy = f'({y0}+({y1}-{y0})*{pz})'
         zp = f"zoompan=z='{z}':x='max(0,min(iw-iw/zoom,{cx}*iw-iw/zoom/2))':y='max(0,min(ih-ih/zoom,{cy}*ih-ih/zoom/2))':d=1:s={W}x{H}:fps={FPS}"

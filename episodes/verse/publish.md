@@ -1015,3 +1015,60 @@ These are YouTube titles only; the TikTok posts are unchanged. Each title and ti
 | v010 Moses | `6b19a2503c728527582ac4a1` | Jan 4 23:30 | Moses Gave God 5 Excuses. The Fifth Made God Angry \| Exodus 4 |
 
 Sources: 2 Kings 5:11–14 (rage, the servants persuade him), 2 Kings 6:6 (the iron floats), Exodus 4:13–14 (the LORD's anger). Compare these with the old-style verse titles at matched ages in the Jan 9 pack.
+
+## 2026-12-23: 20 s cuts v012/v013
+
+**Why:** a **$0** test of whether shorter, single-moment Shorts hold more viewers than our usual ~40 s cuts. It used local rendering only and the Shorts' own pictures and clips (r1–r8, t1–t7). No fal, vidIQ or paid API was used. Nothing was uploaded or scheduled; Buffer and R2 are untouched. The scheduled `verse_v012`/`verse_v013` masters and `v012.json`/`v013.json` are unchanged.
+
+**What:** four beats and a close, about 20 s, built with the same method as the `_h` re-edits:
+- Hook title from frame 0 over the strongest moving clip.
+- The series kicker stays (`ELIJAH & ELISHA · N OF 3`).
+- One THE VERSE card (low) and one undimmed label on the payoff.
+- Curly apostrophes; every digit in Nunito.
+- Two masters each: YouTube "Subscribe…" close and card, TikTok "Follow…".
+
+The edits are forward-only `EDIT` lists in `shots.VARIANT[('12'|'13', '_s')]`.
+
+| | Hook (spoken / title) | Payoff footage | YouTube / TikTok |
+|---|---|---|---|
+| v012_s | "Elijah asked God to let him die." / Elijah asked / to die (over r1, his face) | r4: the angel's hand lands on "touched"; r5: the angel speaks under the "…Arise and eat!" label (1KI 19:5) | 22.3 s / 22.0 s |
+| v013_s | "A borrowed ax head sank in the Jordan." / A borrowed / ax head (over t4, the swing) | t6: the iron breaks the surface; t7, framed wide: the iron floats as he reaches for it, under the "…made the iron float." label (2KI 6:6) | 20.2 s / 19.8 s |
+
+**Files:**
+- Masters: `deliverables/review/videos/verse_v01N_s_yt.mp4` and `verse_v01N_s_tt.mp4`
+- Contact sheets: `deliverables/review/verse_v01N_s_contact.png`
+- Scripts: `episodes/verse/v01N_s.json`; TikTok scripts: `build/v01N_s_tt.json`
+- Overlays: `ai/v01N_s_overlay.js`
+- QC with SHA256: `episodes/verse/qc_v01N_s.json`
+
+**QC (all four files):**
+- Decode errors: 0. freezedetect (1 s): none.
+- Loudness: −14.2/−14.3 LUFS; true peak −1.5 dBTP (v012) and −2.0 dBTP (v013).
+- Chimes: 2 (open + THE VERSE).
+- audit_motion.py: 0 violations. Every entry is a moving clip; nothing past a QC trim (t6 2.45 s; t4 cut before the whole-ax flaw); r7 is kept before 5.20 s; t7's later shot uses MOVE['t7']. Track frames: 0 frozen runs and 0 repeated frames. v013's only hold is 1.82 s under the blurred live end card with END_DRIFT.
+- ASR (faster-whisper small.en, chunked at beat gaps, final audio): v012 50/51 ("Naarman"); v013 51/52 ("axe").
+- Captions: median 0.01 s from the voice, max 0.38 s.
+- scripture.py: OK.
+
+**Pronunciation fix ($0):** in v013_s, the default "Elisha" (ih-LEE-shuh) was heard as "Alicia" in the chunked ASR (small.en and medium.en). It is narrated with `--phon "Elisha=ɪlˈaɪʃə"` (ih-LY-shuh), so it differs from the v013/v014 originals.
+
+**Rebuild ($0)**, from the repo root:
+1. Narrate: `python3 tools/narrate.py episodes/verse --script v01N_s.json --out v01N_s_narration --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`. For v013, add `--phon "Elisha=ɪlˈaɪʃə"`. For TikTok, use `--script build/v01N_s_tt.json --out v01N_s_tt_narration`.
+2. Align words: `python3 tools/align_words.py episodes/verse/build/v01N_s[_tt]_narration.wav …_narration_timings.json …_words.json`. Then change straight apostrophes to curly in the words files.
+3. Captions: `VSUF=_s[_tt] python3 episodes/verse/ai/words.py N`.
+4. Music: `python3 tools/music.py episodes/verse --timings v01N_s_narration_timings.json --out v01N_s_music.wav`.
+5. Mix: `python3 tools/sfx_mix.py episodes/verse --timings v01N_s[_tt]_narration_timings.json --narration v01N_s[_tt]_narration.wav --music v01N_s_music.wav --out v01N_s[_tt]_mix.wav --events versen2 --max_chimes 2`.
+6. Track and audit: `cd episodes/verse/ai && VSUF=_s python3 build_track.py N && VSUF=_s python3 audit_motion.py N`.
+7. YouTube master: `VSUF=_s ENDCARD_NUM_NUNITO=1 ENDCARD_SPEC=$PWD/../v01N_s.json bash finish.sh N`.
+8. TikTok master: `VSUF=_s ENDCARD_NUM_NUNITO=1 KEEP_OVERLAY=1 ENDCARD_SPEC=$PWD/../build/v01N_s_tt.json MIX=build/v01N_s_tt_mix.wav OUTV=build/v01N_s_tt.mp4 bash finish.sh N`.
+9. Contact sheet: `VSUF=_s python3 contact.py N …`.
+
+The default LIVE_END/END_DRIFT already cover 12 and 13.
+
+**Builder changes (opt-in):** with `VSUF`, an EDIT Short that has a `VARIANT[(N, VSUF)]` entry builds and audits that edit list. Its intermediates carry the suffix. `MOVE_EP` also takes an opt-in key `(N+VSUF, clip, clip start)`, used only for v013_s's first t7 shot. Without VSUF, every Short builds exactly as before. Intermediates were deleted for disk space; the timing and word JSONs are kept.
+
+**Weak spots:**
+- v012_s: the r4→r5 cut comes just as the angel's hand reaches Elijah, so the touch itself is seen in r5's close-up. The 19:5 label sits over the top of Elijah's head in r5, at the place v012's QC chose.
+- v013_s: t5 (0.8 s) is a quick cutaway before the splash. The 6:6 label sits low, in the captions' place, so Elisha's face stays clear.
+- The angel still reads somewhat like a stock Jesus image (v012 QC flag 1).
+- The card chime comes ~0.5 s before the card appears (house rule: chime on the quote's sentence).

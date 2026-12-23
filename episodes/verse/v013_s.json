@@ -1,0 +1,84 @@
+{
+ "episode": "verse-v013-s",
+ "working_title": "Why Does the Bible Record a Miracle for a Borrowed Axe?",
+ "status": "2026-12-23 ~20 s cut of the scheduled v013 ($0 test: do shorter, single-moment Shorts hold more viewers than the ~40 s cuts?). Opens on the swing (t4) moving from frame 0 with a big hook title; four beats, then the close. Same clips (t1-t7), no new pictures or clips. YouTube master: 'Subscribe for the next story in context'; TikTok master: the close beat's tiktok_text and card (build/v013_s_tt.json). Originals untouched.",
+ "based_on": "v013.json",
+ "series": {
+  "name": "Elijah & Elisha",
+  "part": 3,
+  "of": 3,
+  "marker": "Elijah & Elisha · 3 of 3"
+ },
+ "reference_pill": "2 Kings 6:1–7",
+ "hook_title": {
+  "lines": [
+   "A borrowed",
+   "ax head"
+  ],
+  "series_line": "Elijah & Elisha · 3 of 3",
+  "note": "Spoken hook, not scripture. Spelling 'ax' follows the WEB."
+ },
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "A borrowed ax head sank in the Jordan.",
+   "source_note": "2 Kings 6:4 ('When they came to the Jordan'), 6:5 ('the ax head fell into the water'; 'it was borrowed')."
+  },
+  {
+   "id": "s2",
+   "scene": "loss",
+   "kind": "scripture",
+   "text": "The man cried out, [[2KI 6:5|Alas, my master! For it was borrowed.]]",
+   "cards": [
+    {
+     "ref": "2KI 6:5",
+     "main": true,
+     "text": "Alas, my master! For it was borrowed.",
+     "display_text": "…Alas, my master! For it was borrowed."
+    }
+   ],
+   "source_note": "6:5 ('Then he cried out and said'); 'The man' is the one cutting the tree (6:5 'as one was cutting down a tree'), not Elisha."
+  },
+  {
+   "id": "s3",
+   "scene": "float",
+   "kind": "scripture",
+   "text": "Elisha cut a stick, threw it in, and [[2KI 6:6|made the iron float.]]",
+   "cards": [
+    {
+     "ref": "2KI 6:6",
+     "style": "label",
+     "text": "made the iron float.",
+     "display_text": "…made the iron float."
+    }
+   ],
+   "source_note": "'Elisha cut a stick, threw it in' paraphrases 6:6 ('He cut down a stick, threw it in there'); 'the man of God' of 6:6 is Elisha."
+  },
+  {
+   "id": "s4",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "No king. No army. Just a borrowed tool, and God cared about that too.",
+   "source_note": "Commentary, as in v013. 'God cared about that too' is an inference from a miracle done by 'the man of God' (6:6); the text gives no comment of its own."
+  },
+  {
+   "id": "s5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Subscribe for the next story in context.",
+   "tiktok_text": "Follow for the next story in context.",
+   "source_note": "Last part of the series, so no tease. YouTube 'Subscribe' close (owner 2026-12-14); TikTok keeps 'Follow'."
+  }
+ ],
+ "endcard": {
+  "kicker": "ELIJAH & ELISHA · 3 of 3",
+  "lines": [
+   "Subscribe for",
+   "the next story",
+   "in context"
+  ],
+  "note": "YouTube master. TikTok master: build/v013_s_tt.json ('Follow for / the next story / in context')."
+ }
+}
