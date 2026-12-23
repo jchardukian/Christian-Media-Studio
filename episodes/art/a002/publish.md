@@ -37,3 +37,9 @@ Alternatives:
 **TikTok caption:** Many Christians see a Christmas scene in Revelation, and it has a dragon in it. "She gave birth to a son… who is to rule all the nations with a rod of iron" (Rev 12:5). Why read the child as Jesus? It's an interpretation; here's the link. #Bible #Revelation #Christmas #WilliamBlake #BibleTok (Synthetic voice; public-domain painting, National Gallery of Art; Scripture: WEB, public domain.)
 
 **AI label:** YouTube "altered or synthetic content": yes, because of the synthetic voice. TikTok: AI-generated content label on.
+
+## TikTok 48 h snapshot (Buffer, metrics updated 2026-12-23 17:25Z, ~47 h after the 18:10Z send)
+- **Views and reach:** 104 video views, reach 41.
+- **Engagement:** 3 likes, 1 comment, 0 shares (engagement rate 3.85%).
+- **Watch time:** 6.15 s average, 10.9 min total.
+- **5,000-view gate:** far below it on TikTok. The YouTube 48 h check follows at 2026-12-24 00:15Z.
