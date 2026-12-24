@@ -1129,3 +1129,13 @@ Intermediates (overlays, tracks, renders) were deleted for disk space; narration
 - v030: 24.9 s, at the top of the window; the last shot (ey5) runs at 0.66x for ~1.8 s before the card.
 - v031: Paul's face is close to, not identical with, the race001 portrait; the papyrus shows illegible marks.
 - v032: the fire is a column rising from the altar (it is not seen falling); ca5 runs at 0.79x.
+
+### 2026-12-24: test design fixes (following the ChatGPT review on PR #1)
+- **Ax head title reverted.** v013 (`6b1aadb959c3064330a597f6`, Dec 31) is back to "Why Does the Bible Record a Miracle for a Borrowed Axe? | 2 Kings 6". The test now has one variable per Short:
+  - v012 and v013: duration only (if the owner approves the 20 s swap)
+  - v014 and v010: title only
+  - v001, v004 and v005: hook only
+  - v029–v032: new format
+- **What to compare** (matched age): engaged views, stayed-to-watch %, absolute average view duration, and subscribers per 1K engaged views. Average % viewed rises mechanically on shorter Shorts, so don't use it alone.
+- **v032 payoff:** checked on the contact sheet. It cuts from Elijah praying, with arms raised over the soaked altar, straight to the altar in flames on "fire fell", so the reversal reads. No change.
+- **Remaining batch budget:** the unused $3.77 of the v029–v032 cap is not carried over.
