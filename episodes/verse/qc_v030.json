@@ -1,0 +1,87 @@
+{
+ "video": "deliverables/review/videos/verse_v030_v1.mp4",
+ "sha256": "edd1cfbb530d2abcbe7977a26c8cd28c8f2c202d9e707d2466b4a1bb56b79d37",
+ "tiktok_video": "deliverables/review/videos/verse_v030_v1_tt.mp4",
+ "tiktok_sha256": "d2962097f1b7b9fb7f54e35cfb58c92682c42037e2e7d5c4c824736977de778b",
+ "date": "2026-12-23",
+ "duration": {
+  "youtube": 24.942,
+  "tiktok": 24.942
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "audit_motion": "VIOLATIONS 0 — track frames 748 (24.93 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.03",
+  "edit": "ey1 0-2.95 (hook, used to 2.51 s before the fist comes down) | ey2 2.95-7.10 | ey5 7.10-9.85 | ey3 9.85-15.75 (THE VERSE 5:39 card ~9.9-17.2) | ey2 15.75-17.05 (tail) | ey4 17.05-20.95 (judges, used to 3.31 s before a dust puff) | ey5 20.95-24.94 (0.66x; end card from 22.74)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 1.7
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 1.7
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   10.03
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beat gaps of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 70,
+   "words": 70,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 70,
+   "words": 70,
+   "diffs": []
+  },
+  "note": "70/70"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 70,
+   "median_s": 0.01,
+   "max_s": 0.36
+  },
+  "tiktok": {
+   "matched_words": 70,
+   "median_s": 0.01,
+   "max_s": 0.36
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the voice onset; first caption on frame 1 (voice at 0.25 s, house lead-in)."
+ },
+ "scripture": "OK: 3 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "hook": "Big hook title on frame 1 over a moving clip; the first spoken line ends by ~2.2-3.6 s.",
+ "frames": "checked at 2 fps (YouTube master) and every clip at 1 s steps: no extra fingers/limbs, no warped faces, no stray text; God is never depicted. Picture fixes listed in shots.py (QC 2026-12-23).",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1; v032 hook title set in Nunito 900).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "spend": {
+  "total": 1.53,
+  "pictures": "6 ($0.48: ey1-ey5 + ey3 re-frame; ey3 cropped above a seam, $0)",
+  "clips": "5 ($1.05)"
+ },
+ "weak_spots": "24.9 s is at the top of the 15-25 s window (script tightened by two words and the card shortened to 1.75 s of silence); ey5's last shot runs at 0.66x (slow-motion smile) for ~1.8 s before the end card; ey3 is upscaled ~1.45x from a crop (softer, mostly under the dimmed card); the 'Scholars note' line is scholars' reading, labelled."
+}

@@ -1,0 +1,166 @@
+{
+ "episode": "verse-v030",
+ "working_title": "'An Eye for an Eye': What Jesus Said Next (Matthew 5)",
+ "status": "BUILT 2026-12-23 (owner approved the batch v029-v032, hard cap $10.00 incl. retakes). NOT uploaded, NOT scheduled. Build notes: publish.md '2026-12-23: new-format batch v029–v032'.",
+ "format": "NEW FORMAT TEST (2026-12-23): 15-25 s incl. the end card, one single moment, opening on the conflict. Built as v023/v028: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, big hook title from frame 0, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.').",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Matthew 5:38–39",
+ "hook_title": {
+  "lines": [
+   "‘An eye for an eye’",
+   "What Jesus said next"
+  ],
+  "note": "Re-angles 'Judge Not': What Jesus Said Next (v002), our best subscriber converter."
+ },
+ "beats": [
+  {
+   "id": "b1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "‘An eye for an eye’ really is in the Bible.",
+   "source_note": "Exodus 21:24, Leviticus 24:20, Deuteronomy 19:21 (WEB \"eye for eye\")."
+  },
+  {
+   "id": "b2",
+   "scene": "turn",
+   "kind": "commentary",
+   "text": "But hear what Jesus said next."
+  },
+  {
+   "id": "b3",
+   "scene": "said",
+   "kind": "scripture",
+   "text": "[[MAT 5:38|You have heard that it was said, ‘An eye for an eye, and a tooth for a tooth.’]]",
+   "cards": [],
+   "source_note": "Spoken only (captions)."
+  },
+  {
+   "id": "b4",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "[[MAT 5:39|But I tell you, don’t resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also.]]",
+   "cards": [
+    {
+     "ref": "MAT 5:39",
+     "main": true,
+     "text": "But I tell you, don’t resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also."
+    }
+   ],
+   "source_note": "THE VERSE (main card)."
+  },
+  {
+   "id": "b5",
+   "scene": "court",
+   "kind": "commentary",
+   "text": "Scholars note the old law limited punishment in court.",
+   "source_note": "LABELLED as scholars' reading ('Scholars note'; tightened from 'Many scholars note' to keep the Short under 25 s). Support in the text: Exodus 21:22 the penalty is what 'the judges allow', then 21:23-24 'life for life, eye for eye'; Deuteronomy 19:17-18 the case stands 'before the priests and the judges' who 'make diligent inquisition', then 19:21 'eye for eye'. So the rule sat inside a court process and set a measure (no more than the injury). Not claimed: that it was never applied literally."
+  },
+  {
+   "id": "b6",
+   "scene": "further",
+   "kind": "commentary",
+   "text": "Jesus went further.",
+   "source_note": "Matthew 5:39-42 (the personal response goes beyond the court measure). Last spoken line."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Jesus": "Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) (refs m1/m5), seated teaching on the hillside (Matthew 5:1 \"he sat down\").",
+  "the angry man": "the angry man (a broad-shouldered labourer in his thirties, short black beard, rough brown wool tunic, a faded ochre head-cloth)"
+ },
+ "period": "First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "ey1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "0-~3.3 s HOOK (big title) \"An eye for an eye really is in the Bible.\"",
+   "picture_prompt": "Late morning on a grassy hillside above the Sea of Galilee, a crowd of ordinary villagers sitting on the slope. In the foreground the angry man (a broad-shouldered labourer in his thirties, short black beard, rough brown wool tunic, a faded ochre head-cloth) has sprung to his feet, his face furious, his right fist raised high as if to strike another man in front of him (a thin young man in a grey tunic, seen in profile, leaning back and lifting a hand to shield himself). Three seated people nearby turn to look, alarmed. Exactly five people in focus, more people small and blurred in the distance. Everyone with two arms and two hands. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The angry man shouts and shakes his raised fist, about to strike; the young man flinches back; the people around turn and stare. He does not strike. Handheld-feeling slow push-in. No new people appear."
+  },
+  {
+   "id": "ey2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m1.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle walking in front in the first reference picture (same face, hair, beard, cream robe, terracotta mantle); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "~3.3-~9 s \"But listen to what Jesus said next. You have heard that it was said...\"",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Late morning on the grassy hillside above the Sea of Galilee, the lake shining behind. Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) sits on a large flat rock, teaching, his face clearly visible in three-quarter view, calm and serious, one hand raised slightly as he speaks. In the foreground, seen from behind and out of focus, the heads and shoulders of three seated listeners. Exactly four people. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks to the crowd, calm and earnest, gesturing gently with his open hand; the listeners in the foreground stay still. Slow push-in. No new people appear."
+  },
+  {
+   "id": "ey3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ey1.png"
+   ],
+   "ref_note": "Keep his face exactly as in the reference picture. ",
+   "covers": "~9-~16 s THE VERSE card (5:39): the angry man lowers his fist",
+   "picture_prompt": "The same angry man as in the reference picture (same face, beard, brown tunic, ochre head-cloth), now standing still on the grassy hillside, medium close-up from the waist up, his right fist still half raised, his face turning from anger to thought as he listens to someone off camera. Soft late-morning light, the lake blurred behind. Exactly one person in focus. Two arms, two hands. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The man slowly lowers his raised fist and opens his hand, his anger fading into thought; he breathes out. Slow push-in. No new people appear."
+  },
+  {
+   "id": "ey4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "~16-~20 s \"Many scholars note the old law limited punishment in court.\"",
+   "picture_prompt": "At the stone gate of an ancient Israelite town in the early morning, three elderly judges (white and grey beards, plain undyed wool mantles, simple head-cloths) sit on a long stone bench in the gateway; before them two men in plain tunics stand waiting for judgment. The eldest judge in the middle raises one hand calmly as he speaks. Exactly five people, all fully inside the frame, everyone with two arms and two hands. 9:16 vertical. Iron Age Israel: historically plausible clothing and architecture; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The eldest judge speaks calmly, raising his hand; the other judges nod; the two men listen in silence. Slow push-in. No new people appear."
+  },
+  {
+   "id": "ey5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m5.png",
+    "m1.png"
+   ],
+   "ref_note": "Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the man in the cream robe and terracotta-red mantle walking in front in the second reference picture (same face, hair, beard, cream robe, terracotta mantle); take only him. ",
+   "covers": "~20 s-end \"Jesus went further.\" + silent end card",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Close-up, head and shoulders: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) on the hillside above the Sea of Galilee, warm late-morning light, a soft breeze in his hair, his face clearly visible, gentle and resolute, looking at the listeners just off camera. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks a few gentle words, then a faint warm smile; the breeze moves his hair and mantle. Slow push-in. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "'An Eye for an Eye': What Jesus Said Next | Matthew 5",
+  "youtube_description": "\"An eye for an eye\" is in the law (Exodus 21:24; Deuteronomy 19:21), set inside a court ruling by judges (Exodus 21:22; Deuteronomy 19:17-18). Then Jesus said, \"But I tell you, don't resist him who is evil; but whoever strikes you on your right cheek, turn to him the other also\" (Matthew 5:38-39).\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Matthew5 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#Matthew5",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "'An eye for an eye' really is in the Bible. Here's what Jesus said next (Matthew 5:38-39). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "5 pictures + 5 clips = $1.45",
+  "batch_cap": "v029-v032 together: hard cap $10.00 incl. retakes (fal.py CAP 58.72 -> 68.72, lowered to the spend total after the build)"
+ },
+ "shot_id_note": "Shot id prefixes ja/ey/mo/ca: no files with these names existed in ai/img or ai/clip.",
+ "script_tightening": "Tightened 2026-12-23 to fit 25 s: 'But listen to what Jesus said next.' -> 'But hear what Jesus said next.'; 'Many scholars note' -> 'Scholars note'. Meaning unchanged.",
+ "build": {
+  "edit": "ey1 0-2.95 (hook, used to 2.51 s before the fist comes down) | ey2 2.95-7.10 | ey5 7.10-9.85 | ey3 9.85-15.75 (THE VERSE 5:39 card ~9.9-17.2) | ey2 15.75-17.05 (tail) | ey4 17.05-20.95 (judges, used to 3.31 s before a dust puff) | ey5 20.95-24.94 (0.66x; end card from 22.74)",
+  "spend": 1.53,
+  "qc": "episodes/verse/qc_v030.json",
+  "weak_spots": "24.9 s is at the top of the 15-25 s window (script tightened by two words and the card shortened to 1.75 s of silence); ey5's last shot runs at 0.66x (slow-motion smile) for ~1.8 s before the end card; ey3 is upscaled ~1.45x from a crop (softer, mostly under the dimmed card); the 'Scholars note' line is scholars' reading, labelled."
+ }
+}

@@ -68,7 +68,8 @@
     if (!H.label) {
     const scrim = el('rect', { x: -10, y: hy - half, width: 1100, height: 2 * half, fill: `url(#${sid})` }, hookL);
     const tg = g(hookL);
-    const title = S.title(tg, { text: H.lines.join(' '), lines: H.lines, x: 0, y: 0, size: hs, maxW: 960, color: CREAM });
+    // H.font (opt-in, v032 2026-12-23): the hook title in another face (Nunito 900), so digits in the hook are Nunito
+    const title = S.title(tg, { text: H.lines.join(' '), lines: H.lines, x: 0, y: 0, size: hs, maxW: 960, color: CREAM, ...(H.font ? { font: H.font, weight: H.weight || 900 } : {}) });
     S.overlays.push(t => {
       const k = ease.inOut(inv(HS, HS + 0.6, t));               // 0 = big, 1 = landed in the tag
       const y = hy + (TAG_Y - hy) * k, sc = 1 - 0.72 * k;

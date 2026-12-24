@@ -1072,3 +1072,60 @@ The default LIVE_END/END_DRIFT already cover 12 and 13.
 - v013_s: t5 (0.8 s) is a quick cutaway before the splash. The 6:6 label sits low, in the captions' place, so Elisha's face stays clear.
 - The angel still reads somewhat like a stock Jesus image (v012 QC flag 1).
 - The card chime comes ~0.5 s before the card appears (house rule: chime on the quote's sentence).
+
+
+## 2026-12-23: new-format batch v029–v032
+
+**Why:** the owner approved four new-format Shorts (single moment, opens on the conflict, 15–25 s) with a hard cap of **$10.00 incl. retakes**. `fal.py` CAP went 58.72 → 68.72 for the build, then down to the spend total **64.95**. Only fal.ai was paid for (nano-banana-2 pictures $0.08, Kling 2.5 Turbo Std 5 s clips $0.21); no vidIQ or OpenAI. Nothing was uploaded or scheduled; Buffer and R2 are untouched. Nothing is committed.
+
+| | Moment, hook title | YouTube = TikTok length | Spend | SHA256 YouTube / TikTok |
+|---|---|---|---|---|
+| v029 | Mark 5:39–42, "They laughed at Jesus" | 16.3 s | $1.40 | `ef63464c8eff…` / `d159a1c4e859…` |
+| v030 | Matthew 5:38–39, "'An eye for an eye' / What Jesus said next" | 24.9 s | $1.53 | `edd1cfbb530d…` / `d2962097f1b7…` |
+| v031 | 1 Timothy 6:6–10, "Not in the Bible" | 19.0 s | $1.77 | `54d41c9dbdeb…` / `8015addb6e8c…` |
+| v032 | 1 Kings 18:22–38, "Elijah mocked 450 prophets" | 18.7 s | $1.53 | `90dae8b2e36f…` / `f9196524655b…` |
+
+**Spend: $6.23 of $10.00** = 28 pictures $2.24 (19 planned + 9 retakes/re-frames) + 19 clips $3.99 (no clip retakes). Per Short: v029 $1.40, v030 $1.53, v031 $1.77, v032 $1.53.
+
+**Files:**
+- Masters: `deliverables/review/videos/verse_v0NN_v1.mp4` (YouTube, "Subscribe / for more.") and `verse_v0NN_v1_tt.mp4` (TikTok, "Follow / for more."). Silent end card over the blurred live closing clip; every digit in Nunito (`ENDCARD_NUM_NUNITO=1`; v032's hook title in Nunito 900 via the new opt-in `H.font`).
+- Contact sheets: `deliverables/review/verse_v0NN_contact.png`
+- Scripts with publish blocks (YouTube title, description, hashtags, TikTok caption) and a `build` block: `episodes/verse/v0NN.json`; TikTok card specs: `build/v0NN_tt.json`
+- Overlays: `ai/v0NN_overlay.js`; shots/edits: appended to `ai/shots.py` (`_nf`, `EDIT['29'..'32']`)
+- QC with SHA256: `episodes/verse/qc_v0NN.json`
+- fal logs: `ai/images_v029_v032.log`, `ai/clips_v029_v032.log`
+
+**QC (all eight files):**
+- Hook title on frame 1 over a moving clip; the conflict line is spoken in the first 2–3.6 s.
+- Decode errors: 0. freezedetect (1 s): none.
+- Loudness: −14.1 to −14.3 LUFS; true peak −1.4 to −1.7 dBTP.
+- Chimes: 2 (open + THE VERSE card).
+- audit_motion.py: 0 violations; 0 frozen runs ≥ 0.3 s, 0 repeated frames. Every clip is cut before its QC flaw (ey1 2.55 s, ey4 3.32 s, mo4 2.50 s, ca1 4.40 s in `USABLE`).
+- ASR (faster-whisper small.en, chunked at beat gaps, final mp4s): v029 36/37 ("twelve" → "12"), v030 70/70, v031 46/46, v032 40/43 ("four hundred fifty" → "450"): number formatting only.
+- Captions: median 0.01–0.02 s from the voice, max 0.25–0.55 s (beat-initial words snapped to the voice onset).
+- scripture.py: OK (5/3/4/3 quotations, WEB verbatim). Numbers checked: Mark 5:42 twelve years; 1 Kings 18:22 450, 18:26 morning until noon, 18:33–35 water (four jars, three times).
+- Frames checked at 2 fps; God the Father never shown (v032's fire is plain fire); v029 has no corpse imagery (the girl lies as asleep).
+
+**Script changes:** v030 was tightened to fit 25 s ("But hear what Jesus said next.", "Scholars note the old law limited punishment in court.", labelled as scholars' reading per Exodus 21:24 / Deuteronomy 19:18–21). v032's planned 18:38 label was dropped (spoken and captioned only) so the fire stays clear. v032 is narrated with `--say "LORD’s=Lord's"`. **Accuracy fix ($0):** v032's line "Then he soaked his own altar with water and prayed once." became "Then he had his altar soaked with water and prayed once." (1 Kings 18:33–35: others poured the water); re-voiced with the same settings and both masters rebuilt (18.7 s; QC re-run: scripture OK, audit 0 violations, ASR 40/43 with only "450" as digits, −14.2 LUFS, −1.7 dBTP, 2 chimes, captions median 0.01 s / max 0.40 s).
+
+**Picture fixes:** nano-banana returned several pictures as an inset band between blurred bands. ja1, mo1, mo5 and ca5 were retaken full-frame (mo1 twice, then re-framed from its take 2); ja4, ey3 and mo3 were re-framed from take 1. ja4's re-frame had a seam across the legs and was retaken fresh (refs m5 + ja3). ey3 and mo3 seams were fixed at $0 by cropping above the seam and upscaling (softer; mostly under the dimmed card).
+
+**Rebuild ($0)**, from the repo root, NN = 29..32:
+1. Narrate: `python3 tools/narrate.py episodes/verse --script v0NN.json --out v0NN_narration --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7` (v032: add `--say "LORD’s=Lord's"`).
+2. Pad the narration wav with silence for the end card (+2.1 s; v030 +1.75 s) and set `duration` and `end_card_silence` in the timings JSON.
+3. Align: `python3 tools/align_words.py episodes/verse/build/v0NN_narration.wav …_narration_timings.json …_words.json`; straight → curly quotes; snap each beat's first word to the beat start (+0.03 s) and the first word to 0.0.
+4. Captions: `python3 episodes/verse/ai/words.py NN`.
+5. Music: `python3 tools/music.py episodes/verse --timings v0NN_narration_timings.json --out v0NN_music.wav`.
+6. Mix: `python3 tools/sfx_mix.py episodes/verse --timings v0NN_narration_timings.json --narration v0NN_narration.wav --music v0NN_music.wav --out v0NN_mix.wav --events versen2 --max_chimes 2`.
+7. Track and audit: `cd episodes/verse/ai && python3 build_track.py NN && python3 audit_motion.py NN`.
+8. YouTube: `ENDCARD_NUM_NUNITO=1 bash finish.sh NN` (LIVE_END/END_DRIFT/SILENT_END defaults now include 29–32).
+9. TikTok: `KEEP_OVERLAY=1 ENDCARD_NUM_NUNITO=1 ENDCARD_SPEC=$PWD/../build/v0NN_tt.json OUTV=build/v0NN_tt.mp4 bash finish.sh NN` (same mix; the end card is silent).
+10. Contact sheet: `python3 contact.py NN /abs/path/deliverables/review/verse_v0NN_contact.png`.
+
+Intermediates (overlays, tracks, renders) were deleted for disk space; narration, timings, words, music, mix, pictures and clips are kept.
+
+**Weak spots:**
+- v029: the mourners' laughter softens into smiles by ~2 s; in ja4 the girl is already standing at the cut and hugs Jesus rather than walking to her mother.
+- v030: 24.9 s, at the top of the window; the last shot (ey5) runs at 0.66x for ~1.8 s before the card.
+- v031: Paul's face is close to, not identical with, the race001 portrait; the papyrus shows illegible marks.
+- v032: the fire is a column rising from the altar (it is not seen falling); ca5 runs at 0.79x.

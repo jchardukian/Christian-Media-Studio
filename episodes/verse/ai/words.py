@@ -24,7 +24,11 @@ HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'
       '21': r"^(hometown|cliff|nazareth|isaiah|spirit|today|fulfilled|amazed|joseph's|prophet|wrath|brow|middle|capernaum|teaching)$",
       '22': r"^(cry|cross|psalm|darkness|sixth|ninth|eloi|forsaken|elijah|vinegar|22|david|heard|praise|whole)$",
       '23': r"^(healing|openly|town|touched|healed|strictly|warned|nothing|proclaim|outside|desert|law|camp|traded|places|everywhere|found)$",
-      '28': r"^(wind|tore|mountains|earthquake|fire|carmel|answered|still|small|voice|hebrew|whisper|silence|quiet|mantle)$"}[n]
+      '28': r"^(wind|tore|mountains|earthquake|fire|carmel|answered|still|small|voice|hebrew|whisper|silence|quiet|mantle)$",
+      '29': r"^(twelve-year-old|died|dead|asleep|ridiculed|hand|girl|up|immediately|rose|walked)$",
+      '30': r"^(eye|really|bible|jesus|next|tooth|resist|evil|strikes|cheek|other|scholars|limited|court|further)$",
+      '31': r"^(money|root|evil|isn’t|bible|paul|actually|love|godliness|contentment|gain)$",
+      '32': r"^(four|hundred|fifty|baal|morning|nothing|mocked|aloud|god|soaked|water|once|fire|fell|consumed)$"}[n]
 V = f'v{int(n):03d}' + os.environ.get('VSUF', '')
 W = json.load(open(B / f'{V}_words.json'))
 QS = '.,!?:;\'"' + ('‘’“”' if os.environ.get('VSUF') else '')   # _h: captions use curly quotes (2026-12-22)

@@ -665,3 +665,65 @@ VARIANT[('12', '_s')] = [(0.00, 'r1', 0.00, 1.0), (2.80, 'r3', 1.00, 1.0), (4.90
 VARIANT[('13', '_s')] = [(0.00, 't4', 0.00, 1.0), (2.20, 't5', 0.00, 1.0), (3.00, 't4', 3.40, 1.0), (4.10, 't1', 2.30, 0.90),
                          (7.10, 't6', 0.00, 0.858), (9.95, 't7', 0.00, 1.0), (11.15, 't5', 0.80, 0.95), (13.10, 't7', 1.20, 0.86),
                          (16.44, 't7', 4.072, 0.5, True), (18.34, 't7', None, 0, True)]
+# ---- v029-v032 (2026-12-23): new-format batch (15-25 s, one single moment, opening on the conflict). Owner approved the batch,
+# hard cap $10.00 incl. retakes (fal.py CAP 58.72 -> 68.72). Built as v023/v028 (PHOTO, _FULL, LIVE, forward-only EDIT, silent
+# blurred live end card). Shot id prefixes ja (v029 Mark 5), ey (v030 Matthew 5), mo (v031 1 Timothy 6), ca (v032 1 Kings 18):
+# no files with these names existed. Each script shot carries its own reference note ('ref_note': the v023 Jesus notes for m1/m5,
+# the v028 Elijah notes for r1/r2, race001's photoreal Paul portrait, or the batch's own earlier picture for a recurring person).
+# 'smoke_ok' shots (fire and steam on purpose) drop LIVE's "no smoke, no mist". Additive only: nothing above changes.
+def _nf(n):
+    d = _json.loads((ROOT / f'episodes/verse/v{n}.json').read_text()); out = []
+    for s in d['shots']:
+        pre = (s.get('ref_note', '') + 'Same photographic style as the reference pictures. ') if s['refs'] else ''
+        cp = s['clip_prompt'] + (LIVE.replace(' no smoke, no mist, no text.', ' no text.') if s.get('smoke_ok') else LIVE)
+        out.append((s['id'], 0.0, s['kind'], s['refs'], PHOTO + ' ' + _FULL + pre + s['picture_prompt'], cp))
+    return out
+V29, V30, V31, V32 = (_nf(n) for n in ('029', '030', '031', '032'))
+ALL.update({'29': V29, '30': V30, '31': V31, '32': V32})
+# Picture QC 2026-12-23 (v029-v032): ja1, mo1, mo5 and ca5 take 1 (img/raw/*_take1_inset.png) came back as a near-square band
+# between blurred bands (not full frame) -> take 2 ($0.08 each) with v028's stronger full-frame clause (_EL_FULL).
+_NF_FULL = ('ja1', 'mo1', 'mo5', 'ca5')
+V29, V30, V31, V32 = ([s if s[0] not in _NF_FULL else s[:4] + (s[4].replace(_FULL, _FULL + _EL_FULL),) + s[5:] for s in V] for V in (V29, V30, V31, V32))
+ALL.update({'29': V29, '30': V30, '31': V31, '32': V32})
+# mo1 take 2 (img/raw/mo1_take2_inset.png) was again a band between blurred bands -> take 3 ($0.08) re-frames take 2 as one
+# full-bleed tall photograph (the g3/z4/u2 fix), so the merchant, the table and the coins stay as drawn.
+_MO1 = ("Re-frame the scene in the reference picture as ONE single continuous full-bleed tall vertical photograph that fills the whole "
+        "9:16 frame edge to edge: extend it upward (the dim storeroom wall, shelves with clay jars) and downward (the front of the rough "
+        "wooden table and more spilled coins); no blurred, blank or repeated bands, no inset picture. The same man, face, green robe, "
+        "pose, hands, coins, pouch and lamp. ")
+V31 = [s if s[0] != 'mo1' else s[:3] + (['raw/mo1_take2_inset.png'], PHOTO + ' ' + _MO1 + s[4].split('no inset picture. ', 2)[-1]) + s[5:] for s in V31]
+ALL['31'] = V31
+# ja4, ey3 and mo3 take 1 (img/raw/*_take1_inset.png, edits of ja3/ey1/mo1) were also bands between blurred bands -> take 2
+# ($0.08 each) re-frames each take 1 as one full-bleed tall photograph (same people, faces, poses), as mo1 take 3.
+_REFRAME = ("Re-frame the scene in the reference picture as ONE single continuous full-bleed tall vertical photograph that fills the whole "
+            "9:16 frame edge to edge: extend it upward and downward with more of the same place; no blurred, blank or repeated bands, no "
+            "inset picture. Keep the same people, faces, clothes, poses, hands and light exactly as they are. ")
+_rf = lambda s: s[:3] + ([f'raw/{s[0]}_take1_inset.png'], PHOTO + ' ' + _REFRAME + _EL_FULL + s[4].split('Same photographic style as the reference pictures. ', 1)[-1]) + s[5:]
+V29 = [_rf(s) if s[0] == 'ja4' else s for s in V29]; V30 = [_rf(s) if s[0] == 'ey3' else s for s in V30]
+V31 = [_rf(s) if s[0] == 'mo3' else s for s in V31]
+ALL.update({'29': V29, '30': V30, '31': V31})
+# ja4 take 2 (img/raw/ja4_take2_seam.png) is full frame but has a hard seam across the bed and the legs at y ~0.75 -> take 3
+# ($0.08): a fresh edit with Jesus' series reference first (m5) and ja3 for the room, girl and parents, plus _EL_FULL.
+KEEPJ_NF = "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. "
+V29 = [s if s[0] != 'ja4' else s[:3] + (['m5.png', 'ja3.png'], PHOTO + ' ' + _FULL + _EL_FULL + _json.loads((ROOT / 'episodes/verse/v029.json').read_text())['shots'][2]['ref_note']
+       + "The room, the girl, her father and her mother look exactly like those in the second reference picture (same faces, hair, clothes, light). "
+       "Same photographic style as the reference pictures. " + KEEPJ_NF + [x for x in _json.loads((ROOT / 'episodes/verse/v029.json').read_text())['shots'] if x['id'] == 'ja4'][0]['picture_prompt'].replace(
+       "The same room, the same four people as in the reference picture (same Jesus, girl, father, mother, same clothes and light). ", "")) + s[5:] for s in V29]
+ALL['29'] = V29
+# ey3 and mo3 take 2 (img/raw/ey3_take2_seam.png, mo3_take2_seam.png) are full frame but keep a hard seam where take 1's band
+# ended (y ~0.69 / ~0.78): $0 fix, cropped to 9:16 above the seam (ey3 x 140-671, y 0-944; mo3 x 163-768, y 0-1075) and
+# upscaled to 768x1376 before the clip.
+# Clip QC 2026-12-23 (v029-v032): ey1 from ~2.6 s the fist comes down on the young man (a strike) -> used to 2.51 s; ey4 from
+# ~3.4 s a puff of dust/smoke rises in the gateway (house rule: no vapour) -> used to 3.30 s; mo4 from ~2.6 s his hands fuse
+# into odd fists -> used to 2.50 s; ca1 Elijah drifts out of frame at the left from ~4.5 s -> used to 4.40 s.
+USABLE.update({'ey1': 2.55, 'ey4': 3.32, 'mo4': 2.50, 'ca1': 4.40})
+# Edits (2026-12-23), cut in the pauses of build/v0NN_words.json; forward only, hard cuts; the last clip runs under the silent
+# blurred end card (speed below 0.85 only after audit_motion's end-card offset).
+EDIT['29'] = [(0.00, 'ja1', 0.00, 0.90), (2.50, 'ja2', 0.00, 0.90), (6.15, 'ja1', 2.40, 1.0), (7.70, 'ja3', 0.00, 0.90),
+              (10.95, 'ja4', 0.00, 0.93)]
+EDIT['30'] = [(0.00, 'ey1', 0.00, 0.85), (2.95, 'ey2', 0.00, 0.94), (7.10, 'ey5', 0.00, 0.85), (9.85, 'ey3', 0.00, 0.85),
+              (15.75, 'ey2', 3.91, 0.85), (17.05, 'ey4', 0.00, 0.85), (20.95, 'ey5', 2.40, 0.66)]
+EDIT['31'] = [(0.00, 'mo1', 0.00, 0.90), (3.75, 'mo2', 0.00, 0.95), (5.95, 'mo3', 0.00, 0.90), (9.35, 'mo4', 0.00, 0.95),
+              (11.75, 'mo2', 2.15, 0.95), (13.30, 'mo5', 0.00, 0.88)]
+EDIT['32'] = [(0.00, 'ca1', 0.00, 0.85), (5.15, 'ca2', 0.00, 0.90), (8.65, 'ca3', 0.00, 0.95), (10.75, 'ca4', 0.00, 0.90),
+              (12.50, 'ca5', 0.00, 0.79)]
