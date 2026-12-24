@@ -470,3 +470,33 @@ No tracker run in this review: it reuses today's scan (`scan-2026-12-21.md`, sna
 | new (12-17) | Sequels to hits | **Adopted; first result positive** | Elijah Part 2 is level with Part 1 at the same age. Leper Part 2 posts Dec 22. |
 | new (12-15) | 3D numbers as the $0 reach slot | **Adopted; second result weaker** | Lifespans ~2,130 and 20 subs; Sizes ~745 at 41 h, 2.3% likes. p005, p008, p006 post Dec 22–31. |
 | new | Advice / episode Shorts | **Dropped for new builds** | Worry ~982 was the outlier; the rest 107–375, 0–6 subs. Already-scheduled ones stay. |
+
+## Status update: weekly review 2026-12-24
+Tracker re-run (RSS snapshot 2026-12-24 19:24 UTC); the competitor scan was not redone (`scan-2026-12-23.md`, ~26 h old). Owner direction Dec 22–23: no regular long-forms, near-term goal is subscribers and viral Shorts, autonomy to produce and retitle within a spending cap. Numbers: `docs/analytics.md` ("Weekly review read, 2026-12-24"). Samples are 1–4 posts per line; posts from Dec 21 are holiday week.
+
+### Recommendation status
+| # | Recommendation | Status | Evidence so far (ours, YouTube 48 h unless stated) |
+|---|---|---|---|
+| 1 | Question titles on half of Shorts | **Testing; topic-dependent** | Big-number questions reach furthest (Adam "930…80?" 1,247, Noah "How Long…?" 1,022). Open questions without a number or character don't (race003 122; race004 "Which Continent…?" 540 at 27 h even after the retitle). |
+| 2 | Verse reference in story-Short titles | **Testing (in the queue)** | Leper Pt 2 ("\| Mark 1") ~990 est., Elijah Pt 2 1,096. The v011–v019 reads come from Dec 25. |
+| 3 | Open on a face, 1–3 huge words | **Adopted; extended** | The hook re-edits (v001, v004, v005) and the new format (v029–v032) all open on a moving clip with a big title. First reads come Dec 26–Jan 7. |
+| 4 | Saturday long-form | **Moot** | Long-forms paused by the owner (Dec 22–23); 22 lifetime views across three. |
+| 5 | Tracker at every review | **Adopted** | Run Dec 24. |
+| 6 | Shorts mix: ≥2 of 3 story/puzzle | **Adopted** | |
+| 7 | Elijah/Elisha mini-series | **Adopted; steady, no breakout** | Pt 2 1,096 at 48 h (92% of Pt 1). Parts 1–3 of the Elisha set (v012–v014) post Dec 26–30; v012 posts as a 20 s cut. |
+| 8 | Christmas-angle Short | **Live; weak first read** | The Blake Rev 12 painting got ~610–650 (0.62× median). v015 shepherds and v011 wise men post Dec 25. |
+| 9 | "Full story" long-forms | **Stopped (owner, Dec 22–23)** | 22 views across three, under 1 watch hour. ep004–ep006 stay scheduled (Dec 26, Dec 30, Jan 3). |
+| 10 | 75–90 s question Short | **Dropped** | The direction is now shorter (16–25 s), not longer. |
+| 11 | Recurring visual identity | **Partly adopted** | No result tied to it. |
+| 12 | Giants (canonical only) | **Adopted, scheduled** | p004 Og's bed Jan 11. |
+| 13 | Keep cadence, no added volume | **Changed** | The owner allows 3 a day on some days. YouTube runs 3 a day Dec 24–27, then 2. No YouTube gap of 22 h or more through Jan 14; TikTok has 4 (known, left as is). |
+| new | Data-race Shorts | **Failing; no new builds** | race003 122, race004 540 at 27 h. 3 of 4 races are under ~600. Input for Jan 9–10: swap the queued race005–race009 (Jan 10–14) if the new format wins. |
+| new | Numbers in long-form titles | **Moot** | Long-forms stopped. |
+| new (12-19) | Story + twist as the core format | **Adopted; ~1K floor** | Six story/sequel posts at 850–1,190. None broke through. |
+| new (12-20) | Misquoted-verse twist | **Best converter; testing more** | Judge Not 29 subs at 1,020 views (Studio Dec 22), but only 35.2% stayed. v030 ("An eye for an eye", Dec 25) and v031 (money, Dec 27) are this lane in the new format. Competitor signal: 1260 Days' "If God Is Love, Why Does He Judge?" reached 1.8M in ~1.1 days. |
+| new (12-17) | Sequels to hits | **Adopted; ~90% of Part 1** | Elijah Pt 2 92%, Leper Pt 2 ~90% at the same age. A safe floor, but no breakout: one sequel per hit. |
+| new (12-15) | 3D numbers as the $0 reach slot | **Adopted; recovered** | Noah's ark 1,022 (TikTok 207, best since Debt), after Sizes 738. p008 Methuselah posts Dec 24 7 PM; p006 Dec 31. |
+| new (12-21) | Painting explainers | **Stopped** | Blake Rev 12 ~610–650 YouTube and 104 TikTok in 48 h, under the owner's 5K bar for more paintings. |
+| new (12-23) | 16–25 s single-moment Shorts (v029–v032) | **Testing; live from Dec 24** | 48 h reads Dec 26–29. Rule for Jan 9–10: if 2 of 4 beat ~2,000 at 48 h, or stay 50%+ with Judge-Not-level subscribers, it becomes the default. |
+| new (12-22/23) | Hook re-edits, 20 s cuts, "Then…" titles | **Testing; scheduled** | One variable per Short. See `episodes/verse/publish.md` (Dec 22–24). |
+| new | Advice / episode Shorts | **Dropped for new builds** | Elena (ep003) 198 at 18 h. Already-scheduled ones stay. |

@@ -446,3 +446,64 @@ TikTok is unchanged: every post since Debt (430) sits at 0–90 views, and avera
 - **Retention:** average view duration 0:46 on a 39 s Short (119%). The curve stays above 100% to the end, so people who stay watch it through and replay it.
 - **Subscribers per engaged view:** 29 / 356 ≈ 8%, our best conversion by far.
 - **Read:** the content converts very well. What limits it is the first second: 2 of 3 viewers swipe before it starts, and that's also why the feed stopped pushing it at ~12 h. Fix for the Jan format: open on motion and the misquote itself (e.g. the verse spoken over a moving scene), not a still text card.
+
+## Weekly review read, 2026-12-24 (Buffer metrics + RSS snapshots; $0, read only)
+Sources:
+- Buffer `posts` (status sent, with metrics), YouTube + TikTok, 52 sent posts. YouTube metrics last refreshed 2026-12-24 11:18 UTC; TikTok 16:27 UTC.
+- Our rows in `data/research/channel_snapshots.jsonl` (RSS snapshots Dec 21 16:45, Dec 23 16:45, Dec 24 19:24 UTC; `tools/channel_tracker.py` re-run for the last one).
+- Studio: Judge Not screenshots of Dec 22 (above). Subscribers: 133 (Dec 22). No newer Studio data.
+
+Shorts at 48 h (interpolated between RSS reads; "est." = extrapolated from the nearest read; "pending" = not 48 h old). Rolling median = previous 6 YouTube Shorts at 48 h.
+
+### YouTube, new since the Dec 21 read (CT)
+| Post | Format | Posted (CT) | 48 h | RSS reads (views @ age) | 72 h | Buffer views / likes / comments (Dec 24 11:18 UTC) | Likes % | Rolling median | Ratio |
+|---|---|---|---|---|---|---|---|---|---|
+| race003 Faith, Hope or Love | race | Sun Dec 20 3:03 PM | 122 | 100 @ 19.7 h; 137 @ 67.7 h; 137 @ 94.3 h | 137 | 137 / 7 / 2 | 5.1 | 489 | 0.25 |
+| Elijah Part 2 (v028) | story sequel | Sun Dec 20 6:31 PM | 1,096 | 1,019 @ 16.2 h; 1,136 @ 64.2 h; 1,139 @ 90.9 h | 1,137 | 1,139 / 63 / 4 | 5.5 | 454 | 2.42 |
+| If Adam Lived 930 Years… (v026) | number question (story) | Mon Dec 21 10:05 AM | 1,247 | 140 @ 0.7 h; 1,263 @ 48.7 h; 1,316 @ 75.3 h | 1,309 | 1,307 / 21 / 4 | 1.6 | 868 | 1.44 |
+| Revelation 12 \| William Blake (a002) | painting | Mon Dec 21 7:05 PM | 653 (609 in the Dec 23 read) | 641 @ 39.7 h; 679 @ 66.3 h | — | 678 / 18 / 2 | 2.7 | 1,047 | 0.62 |
+| It Rained 40 Days. How Long Was Noah in the Ark? (p005) | 3D numbers | Tue Dec 22 10:06 AM | 1,022 | 889 @ 24.7 h; 1,041 @ 51.3 h | — | 1,025 / 35 / 0 | 3.4 | 868 | 1.18 |
+| After One Healing, Jesus Couldn't Openly Enter a Town (Leper Pt 2) | story sequel | Tue Dec 22 7:03 PM | est. ~990 | 935 @ 15.7 h; 982 @ 42.3 h | — | 965 / 107 / 4 | 11.1 | 880 | ~1.1 |
+| Which Continent Has the Most Christians? (race004) | race | Wed Dec 23 10:07 AM | pending | 62 @ 0.6 h; 540 @ 27.3 h | — | 518 / 10 / 2 | 1.9 | 1,022 | — |
+| She Prayed the Same Prayer Every Night for 6 Months (ep003 Short, Elena) | episode Short | Wed Dec 23 7:04 PM | pending | 198 @ 18.3 h | — | 133 / 11 / 0 | 8.3 | 1,059 | — |
+| 3 Things to Do When God Seems Silent (ep003 Short) | episode Short (list) | Thu Dec 24 10:06 AM | pending | 36 @ 3.3 h | — | 0 (not refreshed) | — | 1,022 | — |
+| v029 They Laughed at Jesus (new format) | story twist, 16 s | Thu Dec 24 2 PM (scheduled) | not live at read time | — | — | — | — | — | — |
+
+Earlier Shorts at 48 h, recomputed from the full RSS series (unchanged within ±10 views): Judge Not 998 (1,021 @ 121 h), Sizes 738, Elijah 1,189, Leper 1,113, Lifespans 2,126, race001 1,418.
+
+### Long-forms (lifetime, RSS Dec 24)
+| Long-form | Posted (CT) | Views now (age) |
+|---|---|---|
+| ep001 How to Forgive Someone Who Never Said Sorry | Sun Dec 6 | 15 (17.9 d) |
+| ep002 What Jesus Said About Worrying About Tomorrow | Sun Dec 13 | 4 (10.9 d) |
+| ep003 3 Things to Do When God Doesn't Answer Your Prayer | Fri Dec 18 | 3 (5.9 d); 7 d read due Dec 25 |
+
+Total 22 views. Long-form watch time is under 1 hour.
+
+### TikTok (Buffer, refreshed 2026-12-24 16:27 UTC; age at that read)
+| Post | Posted (CT) | Age | Views | Likes | Avg watch |
+|---|---|---|---|---|---|
+| Elijah Part 2 | Sun Dec 20 7:32 PM | 3.6 d | **0** (reach 0; check the post is live) | 0 | 0 |
+| Blake painting | Mon Dec 21 12:09 PM | 2.9 d | 104 | 3 | 6.2 s of 48 s |
+| Adam 930 vs 80 | Mon Dec 21 1:05 PM | 2.9 d | 120 | 6 | 14.0 s of 37 s |
+| Noah's ark 3D | Tue Dec 22 5:04 PM | 1.7 d | **207** | 15 | 9.6 s of ~25 s |
+| Leper Part 2 | Tue Dec 22 7:32 PM | 1.6 d | 58 | 2 | 5.2 s |
+| race004 | Wed Dec 23 1:07 PM | 0.9 d | 98 | 1 | 7.7 s |
+| Elena (ep003 Short) | Wed Dec 23 4:04 PM | 0.8 d | 63 | 2 | 3.2 s |
+
+Older TikTok posts barely moved since Dec 21 (race003 93, Sizes 71, Judge Not 26). Noah's ark at 207 is the best TikTok since Debt (430).
+
+### Subscribers
+| Read | Subs | Change |
+|---|---|---|
+| Dec 16 | 61 | |
+| Dec 20 ~3 PM | 111 | +50 in ~4.3 d |
+| Dec 22 | 133 | +22 in ~2 d |
+
+- Dec 16 → Dec 22: +72 in ~6 days, **about 12 a day**. Needed from Dec 22: 867 in 40 days = **about 22 a day**. At 12 a day, ~610 by Jan 31.
+- YouTube Shorts lifetime views (RSS, Dec 24, all Shorts): about 18.3K.
+- Budget triggers (`docs/spend-ledger.md`): none met. No Short has reached 100K.
+
+### Scheduled queue (Buffer, read 2026-12-24 ~19:30 UTC)
+- YouTube: 46 scheduled through Jan 14 12 PM CT. No gap of 22 h or more, counting from the last sent post (Dec 24 10:06 AM CT).
+- TikTok: 46 scheduled through Jan 14 1 PM CT. Gaps of 22 h or more: Dec 23 4:04 PM → Dec 24 3 PM (22.9 h); Dec 26 3 PM → Dec 27 3 PM (24.0 h); Dec 29 12 PM → Dec 30 7 PM (31.0 h); Jan 6 2 PM → Jan 7 4 PM (26.0 h). Reported only, not changed.

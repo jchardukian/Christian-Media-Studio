@@ -87,6 +87,22 @@ If an episode's Shorts are noticeably stronger or weaker as content (hook, topic
 | Sizes 3D | TT | 3D pillar | 5:30 PM | Sat | Dec 19 5:31 PM | 70 at 1.8 d | — | — | 7.7 s (37%) | — | 0 | no | |
 | Judge Not | TT | Verse v002 | E 9:30 PM | Sat | Dec 19 9:32 PM | 26 at 1.7 d | — | — | 4.3 s (11%) | — | 3.8 | no | |
 | race003 | TT | race | C 4 PM | Sun | Dec 20 4:04 PM | 90 at 0.9 d | — | — | 5.4 s (11%) | — | 2.2 | no | |
+| race003 (48 h update) | YT | race | 3 PM | Sun | Dec 20 3:03 PM | 122 | 489 (6) | 0.25 | — | — | 5.1 | no | replaces "pending" above |
+| Elijah Part 2 (48 h update) | YT | Verse v028 | 6:30 PM | Sun | Dec 20 6:31 PM | 1,096 | 454 (6) | 2.42 | | | 5.5 | no | sequel, 92% of Part 1; replaces "pending" above |
+| Adam 930 vs 80 (48 h update) | YT | Verse v026 | 10 AM | Mon | Dec 21 10:05 AM | 1,247 | 868 (6) | 1.44 | | | 1.6 | yes | number question; replaces "pending" above |
+| Blake Rev 12 (a002) | YT | painting | 7 PM | Mon | Dec 21 7:05 PM | 653 (609 Dec 23 read) | 1,047 (6) | 0.62 | | | 2.7 | yes | painting test stops |
+| Noah's ark (p005) | YT | 3D pillar | 10 AM | Tue | Dec 22 10:06 AM | 1,022 | 868 (6) | 1.18 | | | 3.4 | yes | ~25 s, $0 3D |
+| Leper Part 2 | YT | Verse sequel | 7 PM | Tue | Dec 22 7:03 PM | est. ~990 (982 at 42 h) | 880 (6) | ~1.1 | | | 11.1 | yes | sequel, ~90% of Part 1 |
+| race004 continents | YT | race | 10 AM | Wed | Dec 23 10:07 AM | pending (540 at 27 h) | 1,022 (6) | — | | | 1.9 | yes | read Dec 25 |
+| Elena (ep003 Short) | YT | ep003 Short | 7 PM | Wed | Dec 23 7:04 PM | pending (198 at 18 h) | 1,059 (6) | — | | | 8.3 | yes | read Dec 25 |
+| God Seems Silent (ep003 Short) | YT | ep003 Short | 10 AM | Thu | Dec 24 10:06 AM | pending (36 at 3 h) | 1,022 (6) | — | | | | yes | read Dec 26 |
+| Elijah Part 2 | TT | Verse v028 | 7:30 PM | Sun | Dec 20 7:32 PM | 0 at 3.6 d | — | — | 0 | — | 0 | no | reach 0: check the post is live |
+| Blake Rev 12 | TT | painting | 12 PM | Mon | Dec 21 12:09 PM | 104 at 2.9 d | — | — | 6.2 s (13%) | — | 3.8 | yes | |
+| Adam 930 vs 80 | TT | Verse v026 | 1 PM | Mon | Dec 21 1:05 PM | 120 at 2.9 d | — | — | 14.0 s (38%) | — | 5.0 | yes | |
+| Noah's ark | TT | 3D pillar | 5 PM | Tue | Dec 22 5:04 PM | 207 at 1.7 d | — | — | 9.6 s (~38%) | — | 7.2 | yes | best TikTok since Debt |
+| Leper Part 2 | TT | Verse sequel | 7:30 PM | Tue | Dec 22 7:32 PM | 58 at 1.6 d | — | — | 5.2 s | — | 3.4 | yes | |
+| race004 | TT | race | 1 PM | Wed | Dec 23 1:07 PM | 98 at 0.9 d | — | — | 7.7 s | — | 2.0 | yes | |
+| Elena (ep003 Short) | TT | ep003 Short | 4 PM | Wed | Dec 23 4:04 PM | 63 at 0.8 d | — | — | 3.2 s | — | 3.2 | yes | |
 
 ### Interim note (2026-12-17 weekly review)
 - YouTube slot C (5:30 PM) now has 3 posts: Be Still ≈140, Leper est. ~1,175, ep002 s2 pending. The spread is content, not clock. Slot A got its first post today (Phil 4:13, 115 at 3 h, a fast start for a Verse in Context Short).
@@ -116,3 +132,8 @@ _Revised 2026-12-07 after review: the long-form test is narrowed to Sun vs Wed, 
 - **YouTube by slot (all Shorts with a 48 h value, n=15):** B 12 PM n=10, median ~930 (240–2,130); C 5:30 PM n=4, median ~440 (107–1,130); A 7:30 AM n=1 (173). Every strong-topic Short except Leper went out at 12 PM, so the slot gap is still content. No conclusion.
 - From Dec 20 the YouTube queue uses 10 AM and 7 PM CT (owner's 22-hour gap rule), so the A/B/C/D rotation is effectively over; future reads compare 10 AM vs 7 PM.
 - TikTok: 0–90 views whatever the slot (Judge Not at 9:30 PM got 26). Still no signal. Mid-January read-out stays as planned, flagged as holiday weeks.
+
+### Interim note (2026-12-24 weekly review)
+- From Dec 20 the YouTube queue posts at **10 AM and 7 PM CT** (plus 2 PM for v029–v032 from Dec 24). This week's 48 h reads: 10 AM n=2 (Adam 1,247, Noah 1,022); 7 PM n=2 (Blake ~650, Leper Pt 2 ~990 est.); 6:30 PM Elijah Pt 2 1,096; 3 PM race003 122. Again content explains the spread (the two weak ones are a painting and a race), so **no slot conclusion**.
+- All posts from Dec 21 are flagged holiday. The mid-January read compares 10 AM, 2 PM and 7 PM, weighting holiday posts lower.
+- TikTok: 0–207 whatever the slot. Noah's ark (5 PM) at 207 is the high point, and Elijah Pt 2 at 0 is likely a posting problem, not a slot result.
