@@ -1139,3 +1139,19 @@ Intermediates (overlays, tracks, renders) were deleted for disk space; narration
 - **What to compare** (matched age): engaged views, stayed-to-watch %, absolute average view duration, and subscribers per 1K engaged views. Average % viewed rises mechanically on shorter Shorts, so don't use it alone.
 - **v032 payoff:** checked on the contact sheet. It cuts from Elijah praying, with arms raised over the soaked altar, straight to the altar in flames on "fire fell", so the reversal reads. No change.
 - **Remaining batch budget:** the unused $3.77 of the v029–v032 cap is not carried over.
+
+### 2026-12-24: scheduled v029–v032 and swapped the 20 s cuts (owner: "Let's get them posted sooner than later but you can schedule whenever you think is best")
+The R2 masters are uploaded, and each public SHA256 matches its local file (v032: 90dae8b2e36f / f9196524655b). Each post was read back.
+
+| Short | YouTube (CT) | TikTok (CT) |
+|---|---|---|
+| v029 They Laughed at Jesus | `6b2c918ef4651c6202d06559` Thu Dec 24 2 PM | `6b2c918efbf01ead73e94ead` 3 PM |
+| v030 An Eye for an Eye | `6b2c918fa67e7d5caa6a7a07` Fri Dec 25 2 PM | `6b2c918ffbf01ead73e94eae` 3 PM |
+| v032 Elijah Mocked 450 | `6b2c9190f3f624c49fb5a02b` Sat Dec 26 2 PM | `6b2c91912880381f192fe579` 3 PM |
+| v031 Money Root of All Evil | `6b2c9191cf4001168b4ff8bc` Sun Dec 27 2 PM | `6b2c9192f3f624c49fb5a02d` 4 PM (after race006) |
+
+- **YouTube metadata:** short, public, category 27, AI disclosure on, notify subscribers on, the same as v022. v032's description now says "had his altar drenched".
+- **20 s swaps:**
+  - v012 → `verse_v012_s_yt.mp4` (YouTube `6b1aadad10743a008f03e1cc`, Dec 26 10 AM) and `verse_v012_s_tt.mp4` (TikTok `6b1aadafc25757311ffd3246`, Dec 26 6:30 AM)
+  - v013 → `verse_v013_s_yt.mp4` (`6b1aadb959c3064330a597f6`) and `verse_v013_s_tt.mp4` (`6b1aadbd619aa8b764fe2426`), both Dec 30 7 PM
+- **Old masters:** the old `_c4` files stay on R2.
