@@ -43,3 +43,9 @@ Alternatives:
 - **Engagement:** 3 likes, 1 comment, 0 shares (engagement rate 3.85%).
 - **Watch time:** 6.15 s average, 10.9 min total.
 - **5,000-view gate:** far below it on TikTok. The YouTube 48 h check follows at 2026-12-24 00:15Z.
+
+## YouTube 48 h check and verdict (2026-12-24 00:15Z)
+- **YouTube (sent 2026-12-22 01:05Z):** 609 views, 17 likes, 2 comments. Buffer's metrics are from 2026-12-23 07:13Z, about 30 h after the send, so the true 48 h figure may be somewhat higher.
+- **TikTok:** 104 views, unchanged at about 52 h.
+- **Verdict:** both platforms are far below the 5,000-view gate in 48 h, so **no more painting Shorts** (owner rule 2026-12-13).
+- **R2:** `art_a002_v1.mp4` stays on R2 until the owner approves deleting it. Both posts show sent.
