@@ -8,7 +8,9 @@ VSUF=_h (opt-in, hook re-edits 2026-12-22): plan on build/v00N_h_narration_timin
 shots.VARIANT[(N, "_h")] and write out/vN_h_track.mp4; without VSUF every Short builds exactly as before.
 VSUF=_s (opt-in, ~20 s cuts of v012/v013, 2026-12-23): an EDIT Short with shots.VARIANT[(N, "_s")] builds that forward-only
 edit list (build_edit, same rules) on build/v01N_s_narration_timings.json; its intermediates and out/vN_s_track.mp4 carry the
-suffix, so EDIT[N] and its files are untouched."""
+suffix, so EDIT[N] and its files are untouched.
+VSUF=_f (opt-in, first-frame re-edits v030-v032, 2026-12-25): the same mechanism with shots.VARIANT[(N, "_f")] and MOVE_EP
+(N_f, clip, clip start) punch-ins on the opener."""
 import json, os, pathlib, subprocess, sys
 import shots
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parents[2]
@@ -40,7 +42,14 @@ MOVE_EP = {('16', 'j2'): ('gentle', 1.75, 1.85, .5, .62, .5, .58),
            # opt-in per shot (short+VSUF, clip, clip start s), 2026-12-23: v013_s's first t7 shot (clip 0-1.20 s) is framed wide so
            # the floating iron head (x ~0.63-0.70) stays on screen under "made the iron float"; the staff's ax head grows only
            # from ~1.8 s, so MOVE['t7'] (the 1.5x push-in) still frames the later t7 shot as in v013
-           ('13_s', 't7', 0.0): ('gentle', 1.08, 1.14, .55, .60, .58, .62)}
+           ('13_s', 't7', 0.0): ('gentle', 1.08, 1.14, .55, .60, .58, .62),
+           # first-frame re-edits (VSUF=_f, 2026-12-25): v030_f opens punched in on the angry man's face and raised fist (ey1),
+           # face at ~0.4 of the frame height so the hook title (y 1250) sits on his chest, not his face
+           ('30_f', 'ey1', 0.0): ('gentle', 1.60, 1.68, .55, .43, .55, .43),
+           # v032_f opens on ca2 (Elijah shouting, hand cupped to his mouth) as a face close-up; its later segment keeps CLIPMOVE
+           ('32_f', 'ca2', 0.0): ('gentle', 1.88, 1.95, .53, .47, .53, .47),
+           # v031_f: mo1 (coins spilling) framed on the man's face and hands rather than the whole table
+           ('31_f', 'mo1', 0.0): ('gentle', 1.45, 1.50, .5, .40, .5, .40)}
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42),
         'x2': ('gentle', 1.10, 1.13, .56, .5, .56, .5),
         't7': ('gentle', 1.50, 1.53, .35, .62, .35, .62),   # v013 t7: Elisha's staff grows an ax head from ~1.8 s (top right); the push-in on the young prophet keeps it out   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame

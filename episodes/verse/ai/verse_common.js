@@ -47,7 +47,10 @@
       pill.setAttribute('transform', `translate(540,${TAG_Y}) scale(${1 + 0.07 * land})`);
       // cfg.tagHide (opt-in, ep006 spin-off Shorts 2026-12-14): [[t0, t1], ...] spans where the tag fades out (e.g. over a portrait)
       const hid = (cfg.tagHide || []).reduce((m, [a, b]) => Math.max(m, ramp(t, a, a + 0.3) * (1 - ramp(t, b - 0.3, b))), 0);
-      const vis = (1 - st.card) * (1 - ramp(t, SEND - 0.2, SEND + 0.3)) * (1 - hid);
+      // cfg.tagIn (opt-in, first-frame re-edits v030_f-v032_f 2026-12-25): the tag is hidden until tagIn s, then fades in over 0.3 s,
+      // so frame 0 carries only the picture and the hook title
+      const tin = cfg.tagIn === undefined ? 1 : ramp(t, cfg.tagIn, cfg.tagIn + 0.3);
+      const vis = (1 - st.card) * (1 - ramp(t, SEND - 0.2, SEND + 0.3)) * (1 - hid) * tin;
       tag.setAttribute('opacity', vis.toFixed(3)); kick.setAttribute('opacity', 1);
     });
 

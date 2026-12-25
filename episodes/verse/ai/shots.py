@@ -727,3 +727,17 @@ EDIT['31'] = [(0.00, 'mo1', 0.00, 0.90), (3.75, 'mo2', 0.00, 0.95), (5.95, 'mo3'
               (11.75, 'mo2', 2.15, 0.95), (13.30, 'mo5', 0.00, 0.88)]
 EDIT['32'] = [(0.00, 'ca1', 0.00, 0.85), (5.15, 'ca2', 0.00, 0.90), (8.65, 'ca3', 0.00, 0.95), (10.75, 'ca4', 0.00, 0.90),
               (12.50, 'ca5', 0.00, 0.79)]
+# 2026-12-25 first-frame re-edits (VSUF=_f, $0, the same clips and narration): owner Studio data showed v029 keeping only
+# 31.6% of feed viewers on a wide first frame with three text layers, while close-up face openers kept 50-56%. Opt-in through
+# VSUF=_f: the series tag waits until 2.5 s (overlay cfg.tagIn) and the opener is the strongest close-up/action framing.
+# v030_f: no close-up clip of the angry man exists, so ey1 (the raised fist, 0-2.51 s as before) is punched in on his face
+# and fist (build_track MOVE_EP ('30_f', 'ey1', 0.0)); the cut times are unchanged (same narration).
+VARIANT[('30', '_f')] = list(EDIT['30'])
+# v032_f: opens on ca2 (Elijah calling out, hand cupped to his mouth: the mocking shot the hook title names) under "Four hundred
+# fifty prophets of Baal", cuts to the frantic prophets (ca1 from 1.5 s, used to 4.22 s < USABLE 4.40) on "cried out all
+# morning... Nothing happened", then back to ca2's rest (arm raised) under "Elijah mocked them: Cry aloud" (THE VERSE). ca2's two
+# segments do not overlap (0-1.76 s / 1.80-4.95 s). ca2's opener is a face close-up (punched in ~1.9x, MOVE_EP ('32_f', 'ca2', 0.0)).
+VARIANT[('32', '_f')] = [(0.00, 'ca2', 0.00, 0.90), (1.95, 'ca1', 1.50, 0.85), (5.15, 'ca2', 1.80, 0.90)] + list(EDIT['32'][2:])
+# v031_f: mo1 (the greedy face over the spilling coins) stays the opener, the edit is unchanged; it is framed on his face and
+# hands (MOVE_EP ('31_f', 'mo1', 0.0), owner 2026-12-25: open on a face close-up where possible).
+VARIANT[('31', '_f')] = list(EDIT['31'])

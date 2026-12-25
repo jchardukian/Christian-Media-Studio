@@ -1155,3 +1155,56 @@ The R2 masters are uploaded, and each public SHA256 matches its local file (v032
   - v012 → `verse_v012_s_yt.mp4` (YouTube `6b1aadad10743a008f03e1cc`, Dec 26 10 AM) and `verse_v012_s_tt.mp4` (TikTok `6b1aadafc25757311ffd3246`, Dec 26 6:30 AM)
   - v013 → `verse_v013_s_yt.mp4` (`6b1aadb959c3064330a597f6`) and `verse_v013_s_tt.mp4` (`6b1aadbd619aa8b764fe2426`), both Dec 30 7 PM
 - **Old masters:** the old `_c4` files stay on R2.
+
+## 2026-12-25: first-frame re-edits v030–v032
+
+**Why:** in the owner's Studio data, v029 kept only 31.6% of feed viewers. Its first frame was a wide group shot with three text layers. Of the viewers who stayed, ~14.5% subscribed. Shorts that opened on a close-up face kept 50–56%. On Dec 25 the owner asked for a close-up of the main character's face on frame 0 where possible. Cost: **$0**. Everything was rendered locally from the same pictures, clips, narration and mix: no fal, produce.py, vidIQ or paid API, and `fal.py` CAP is unchanged. Not uploaded by this step, and nothing is committed.
+
+| | First 2.5 s (all three: tag hidden 0–2.5 s, fades in by 2.8 s; hook title from frame 0, clear of the face) | Length | SHA256 YouTube / TikTok |
+|---|---|---|---|
+| v030_f | ey1 (raised fist) punched in from the wide group to 1.60–1.68x on the angry man's face and fist; same cut times | 24.9 s | `68bee69f2ce8…` / `f89dcda3af4f…` |
+| v032_f | opens on ca2 as a face close-up (~1.9x): Elijah shouting, hand cupped to his mouth. Cut on "cried" (1.95 s) to the frantic prophets (ca1 1.50–4.22 s), then ca2's rest (1.80–4.95 s) at 5.15 s on "Elijah mocked them", as before | 18.7 s | `f54fe5ee8f58…` / `b47f55dae64c…` |
+| v031_f | mo1 (coin spill) kept, framed 1.45–1.50x on the man's face and hands; same cut times | 19.0 s | `7f55b90056d9…` / `1d1061174283…` |
+
+**Files:** masters `deliverables/review/videos/verse_v0NN_f.mp4` (YouTube) and `verse_v0NN_f_tt.mp4` (TikTok), with the same end cards as `_v1`. Contact sheets (0–3 s in 0.5 s steps, then every 2 s): `deliverables/review/verse_v0NN_f_contact.png`. QC: `episodes/verse/qc_v0NN_f.json`.
+
+**Code (opt-in, other Shorts render as before):**
+- `verse_common.js`: `cfg.tagIn` hides the tag until that time.
+- `ai/v0NN_f_overlay.js`: `tagIn: 2.5`.
+- `shots.py`: `VARIANT[(N, '_f')]`.
+- `build_track.py`: `MOVE_EP` punch-ins `('30_f','ey1',0.0)`, `('32_f','ca2',0.0)`, `('31_f','mo1',0.0)`.
+- `build/v0NN_f_{narration_timings,extra,words}.json`: copies of the v0NN files.
+
+**QC (all six files):**
+- audit_motion: 0 violations (forward only, 0 frozen runs, 0 repeated frames, no stills in the first 10 s).
+- Decode errors: 0. freezedetect: none.
+- Loudness: −14.2/−14.2/−14.3 LUFS; true peak −1.5/−1.7/−1.4 dBTP.
+- Chimes: 2. The decoded audio is bit-identical to each `_v1` master.
+- ASR (chunked faster-whisper): 70/70, 40/43 (only "four hundred fifty" → "450") and 46/46.
+- Captions: median 0.01 s; max 0.36/0.40/0.25 s.
+- scripture.py: OK.
+
+**Rebuild ($0)**, from `episodes/verse/ai`:
+1. `VSUF=_f python3 build_track.py NN && VSUF=_f python3 audit_motion.py NN`
+2. `VSUF=_f MIX=build/v0NN_mix.wav ENDCARD_NUM_NUNITO=1 bash finish.sh NN`
+3. TikTok: add `KEEP_OVERLAY=1 ENDCARD_SPEC=$PWD/../build/v0NN_tt.json OUTV=build/v0NN_f_tt.mp4`.
+4. Move the files to `deliverables/review/videos/verse_v0NN_f*.mp4`.
+
+Intermediates were deleted.
+
+**Weak spots:**
+- No clip has a true close-up, so each punch-in is an upscale (~2.2–3x of the 716 px clips) and is softer than the other shots.
+- v032_f shows Elijah shouting for ~1.9 s while the voice says the prophets cried out; the hook title names his mocking.
+- v031_f's hook title sits over his hands and the coins. A lower title (y 1420) collided with the captions.
+- Captions are on screen from frame 0, so the opening has two text layers (hook + caption).
+
+### 2026-12-25: first-frame re-edits swapped into Buffer (owner: "Yeah swap them in")
+The R2 masters' public SHA256 values match the local files. Each post was read back.
+
+| Short | YouTube post | TikTok post | New file |
+|---|---|---|---|
+| v030 | `6b2c918fa67e7d5caa6a7a07` | `6b2c918ffbf01ead73e94eae` | `verse_v030_f` |
+| v032 | `6b2c9190f3f624c49fb5a02b` | `6b2c91912880381f192fe579` | `verse_v032_f` |
+| v031 | `6b2c9191cf4001168b4ff8bc` | `6b2c9192f3f624c49fb5a02d` | `verse_v031_f` |
+
+Times are unchanged. The `_v1` masters stay on R2. **Test:** v029's stayed % (31.6%, old first frame) against v030–v032 (face close-up first frame, no tag for 2.5 s), all at matched age.
