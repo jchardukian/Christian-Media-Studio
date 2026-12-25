@@ -507,3 +507,12 @@ Older TikTok posts barely moved since Dec 21 (race003 93, Sizes 71, Judge Not 26
 ### Scheduled queue (Buffer, read 2026-12-24 ~19:30 UTC)
 - YouTube: 46 scheduled through Jan 14 12 PM CT. No gap of 22 h or more, counting from the last sent post (Dec 24 10:06 AM CT).
 - TikTok: 46 scheduled through Jan 14 1 PM CT. Gaps of 22 h or more: Dec 23 4:04 PM → Dec 24 3 PM (22.9 h); Dec 26 3 PM → Dec 27 3 PM (24.0 h); Dec 29 12 PM → Dec 30 7 PM (31.0 h); Jan 6 2 PM → Jan 7 4 PM (26.0 h). Reported only, not changed.
+
+## 2026-12-24 7:12 PM CT: Studio home (owner screenshot `yt-studio-home-2026-12-24.png`)
+- **Subscribers:** 184 (133 on Dec 22, so +51 in 2 days).
+- **Last 28 days:** 18.0K views, 87.2 watch hours.
+- **v029 "They Laughed at Jesus. Then a Dead Girl Stood Up":** at 5 h 11 min, 860 views, 142 likes (16.5% likes per view, our highest by far), 3 comments. The owner reports **40+ subscribers from it today**.
+- **ep003 "3 Things to Do When God Seems Silent"** (advice) at 9 h 6 min: 269 views, 20 likes.
+- **p008 Methuselah** at 9 min: 52 views, 2 likes.
+- **Read:** this is the first new-format test, 16 s long, with a "They … Then…" title and the conflict in the first frame. Its early pace is about 2× our usual and it converts subscribers strongly. One video is a small sample; the 48 h read comes Dec 26.
+- **Owner approval:** up to $10 for a second batch of new-format Shorts, used only if 2 of the 4 v029–v032 pass about 2K views at 48 h (or keep 50%+ of viewers with Judge-Not-level subscribers). They would replace the queued races on Jan 10–14.
