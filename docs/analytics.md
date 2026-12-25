@@ -516,3 +516,16 @@ Older TikTok posts barely moved since Dec 21 (race003 93, Sizes 71, Judge Not 26
 - **p008 Methuselah** at 9 min: 52 views, 2 likes.
 - **Read:** this is the first new-format test, 16 s long, with a "They … Then…" title and the conflict in the first frame. Its early pace is about 2× our usual and it converts subscribers strongly. One video is a small sample; the 48 h read comes Dec 26.
 - **Owner approval:** up to $10 for a second batch of new-format Shorts, used only if 2 of the 4 v029–v032 pass about 2K views at 48 h (or keep 50%+ of viewers with Judge-Not-level subscribers). They would replace the queued races on Jan 10–14.
+
+## 2026-12-24 7:45 PM CT: v029 at ~17 h, and subscribers by Short over 28 days (owner screenshots `yt-subs-by-short-28d-2026-12-24.png`, `yt-v029-*-2026-12-24.png`)
+- **v029 "They Laughed at Jesus":**
+  - about 892 views and 148 likes (owner)
+  - 276 engaged views
+  - **31.6% stayed, 68.4% swiped away**
+  - traffic: Shorts feed 96.4%, search 3.6%
+  - subscribers (28 d): **40**, so **40 / 276 ≈ 14.5% of engaged viewers subscribed**, our best ever
+  - The engaged-views curve flattens from about 5 h, like Judge Not's did.
+- **Subscribers by Short (28 d):**
+  - Jesus Shorts: v029 40, Judge Not 30, Leper 27; also Jesus Couldn't Openly Enter (Leper Part 2) 8
+  - others: 969 Years 20, Elijah 7,000 11, Noah's ark 10, David 9, Elijah wind 9, Debt 8, Never Apologize 6
+- **Read:** the content converts strongly, but 2 in 3 feed viewers swipe away, about the same as Judge Not (35.2%). Elijah (56%) and Leper (50%) did better. That swipe rate is what caps the feed test near 1K. The fix to test is the first frame: no top series/reference pill at first, a close-up emotional or action shot, and the conflict spoken immediately.
