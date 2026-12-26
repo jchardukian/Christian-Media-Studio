@@ -28,7 +28,11 @@ HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'
       '29': r"^(twelve-year-old|died|dead|asleep|ridiculed|hand|girl|up|immediately|rose|walked)$",
       '30': r"^(eye|really|bible|jesus|next|tooth|resist|evil|strikes|cheek|other|scholars|limited|court|further)$",
       '31': r"^(money|root|evil|isn’t|bible|paul|actually|love|godliness|contentment|gain)$",
-      '32': r"^(four|hundred|fifty|baal|morning|nothing|mocked|aloud|god|soaked|water|once|fire|fell|consumed)$"}[n]
+      '32': r"^(four|hundred|fifty|baal|morning|nothing|mocked|aloud|god|soaked|water|once|fire|fell|consumed)$",
+      '33': r"^(four|roof|paralyzed|forgiven|scribes|thought|forgive|god|alone|arise|mat|immediately|out)$",
+      '34': r"^(storm|swamping|asleep|woke|care|dying|peace|still|ceased|calm|wind|sea|obey)$",
+      '35': r"^(chief|tax|collector|all|murmured|sinner|zacchaeus|half|poor|seek|save|lost)$",
+      '36': r"^(god|helps|themselves|isn’t|bible|proverb|franklin|sinners|healthy|physician|sick|work|can’t)$"}[n]
 V = f'v{int(n):03d}' + os.environ.get('VSUF', '')
 W = json.load(open(B / f'{V}_words.json'))
 QS = '.,!?:;\'"' + ('‘’“”' if os.environ.get('VSUF') else '')   # _h: captions use curly quotes (2026-12-22)

@@ -49,7 +49,11 @@ MOVE_EP = {('16', 'j2'): ('gentle', 1.75, 1.85, .5, .62, .5, .58),
            # v032_f opens on ca2 (Elijah shouting, hand cupped to his mouth) as a face close-up; its later segment keeps CLIPMOVE
            ('32_f', 'ca2', 0.0): ('gentle', 1.88, 1.95, .53, .47, .53, .47),
            # v031_f: mo1 (coins spilling) framed on the man's face and hands rather than the whole table
-           ('31_f', 'mo1', 0.0): ('gentle', 1.45, 1.50, .5, .40, .5, .40)}
+           ('31_f', 'mo1', 0.0): ('gentle', 1.45, 1.50, .5, .40, .5, .40),
+           # v033-v036 (2026-12-26): the dedicated close-up openers framed a little tighter and lower in the clip, so the face
+           # sits above the hook title (y 1250) instead of behind it (rf1 eyes ~0.43 -> ~0.37 of the frame; zc1 ~0.55 -> ~0.44)
+           ('33', 'rf1'): ('gentle', 1.12, 1.15, .5, .56, .5, .56),
+           ('35', 'zc1'): ('gentle', 1.25, 1.28, .5, .62, .5, .62)}
 MOVE = {'c4': ('gentle', 1.07, 1.10, .5, .47, .5, .47), 'g4': ('gentle', 1.25, 1.28, .5, .42, .5, .42),
         'x2': ('gentle', 1.10, 1.13, .56, .5, .56, .5),
         't7': ('gentle', 1.50, 1.53, .35, .62, .35, .62),   # v013 t7: Elisha's staff grows an ax head from ~1.8 s (top right); the push-in on the young prophet keeps it out   # x2: framed right, keeps a brief glow at the left edge (the bush off frame) out   # g4: keeps the legs (trousers at the clip's end) out of frame            # c4: QC, painted paper wash on the bottom 2.6% of the frame

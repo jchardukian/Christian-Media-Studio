@@ -1,0 +1,156 @@
+{
+ "episode": "verse-v036",
+ "working_title": "'God Helps Those Who Help Themselves' Isn't in the Bible. Here's What Jesus Said (Mark 2)",
+ "status": "BUILT 2026-12-26 (owner approved the Jesus batch v033-v036, hard cap $10.00 incl. retakes). NOT uploaded, NOT scheduled. Build notes: publish.md '2026-12-26: Jesus batch v033–v036'.",
+ "format": "JESUS BATCH (2026-12-26): 16-25 s incl. the end card, one single moment, frame 0 a TRUE close-up of the doubter / person in trouble (a dedicated close-up picture and clip, not a punch-in), series tag hidden for 2.5 s (tagIn), short 2-line hook title clear of the face. Built as v029-v032: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'), ENDCARD_NUM_NUNITO=1.",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Mark 2:15–17",
+ "hook_title": {
+  "lines": [
+   "Not in",
+   "the Bible"
+  ],
+  "note": "The saying is not in the WEB (tools/scripture.py search: 0 hits for 'help themselves' / 'helps those'). Frame 0: a TRUE close-up of a scowling Pharisee, Jesus at a meal with tax collectors behind him (gh1; Mark 2:15-16)."
+ },
+ "beats": [
+  {
+   "id": "g1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "‘God helps those who help themselves’ isn’t in the Bible.",
+   "source_note": "Searched the WEB (data/bible/engwebp_vpl.txt) for 'help themselves', 'helps those', 'helps them that', 'help yourselves': 0 hits."
+  },
+  {
+   "id": "g2",
+   "scene": "proverb",
+   "kind": "commentary",
+   "text": "It’s an old proverb, made famous by Benjamin Franklin.",
+   "source_note": "Franklin printed 'God helps them that help themselves' in Poor Richard's Almanack (1736 edition); the saying is older: Algernon Sidney, Discourses Concerning Government (1698), 'God helps those who help themselves', and ancient Greek forms (Aesop's 'Hercules and the Waggoner'; Sophocles, Euripides). So 'old proverb, made famous by' Franklin, not 'coined by'."
+  },
+  {
+   "id": "g3",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "When Jesus ate with sinners, he said, [[MAR 2:17|Those who are healthy have no need for a physician, but those who are sick.]]",
+   "cards": [
+    {
+     "ref": "MAR 2:17",
+     "main": true,
+     "text": "Those who are healthy have no need for a physician, but those who are sick.",
+     "display_text": "Those who are healthy have no need for a physician, but those who are sick…"
+    }
+   ],
+   "source_note": "THE VERSE (main card). Mark 2:15-16: he reclined with 'many tax collectors and sinners'; the scribes and Pharisees objected; 2:17 is his answer."
+  },
+  {
+   "id": "g4",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "The Bible values hard work, but the good news starts with God helping people who can’t help themselves.",
+   "source_note": "Contextual, not a rejection of effort (reviewer note): hard work, e.g. Proverbs 6:6-11, 2 Thessalonians 3:10; grace first, e.g. Romans 5:6 'while we were yet weak, at the right time Christ died for the ungodly', Mark 2:17 'I came not to call the righteous, but sinners'. Last spoken line."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Jesus": "Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) (refs ja2/m5).",
+  "the Pharisee": "a Pharisee (a stern man in his fifties with a long dark beard streaked with grey, a plain cream wool mantle over his head with small white fringes, a small black leather phylactery box on his forehead)",
+  "Benjamin Franklin": "Benjamin Franklin as a printer in his fifties (balding crown, long grey-brown hair to the shoulders, small round spectacles, a plain brown 18th-century coat)"
+ },
+ "period": "First-century Capernaum (Mark 2:15: 'in his house'): a lamp-lit courtyard of a stone house. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture. One shot (gh2) is an 18th-century Philadelphia print shop.",
+ "shots": [
+  {
+   "id": "gh1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png"
+   ],
+   "ref_note": "The man reclining at the table in the background is Jesus and looks like the man in the reference picture (cream robe, terracotta-red mantle, long dark hair, short beard). ",
+   "covers": "0-~2.5 s HOOK (big title 'Not in / the Bible')",
+   "picture_prompt": "TRUE CLOSE-UP portrait, tall vertical frame: the head and shoulders fill the width of the frame; the face is large and sharp, placed in the upper-middle of the frame (eyes about one third from the top, chin a little above the middle), the chest below; shallow depth of field, the background behind softly out of focus but readable. Evening in the lamp-lit courtyard of a first-century stone house in Capernaum: a Pharisee (a stern man in his fifties with a long dark beard streaked with grey, a plain cream wool mantle over his head with small white fringes, a small black leather phylactery box on his forehead); his face scowls with disapproval, eyes narrowed, mouth closed, glancing sideways back toward the meal behind him. Behind him, out of focus but readable, Jesus (cream robe, terracotta-red mantle) reclines at a low table, laughing and sharing bread with a group of tax collectors and ordinary people, oil lamps glowing. Exactly one person in focus. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The Pharisee glares sideways with cold disapproval and shakes his head very slightly, his lips pressed shut; behind him, out of focus, the people at the table laugh and pass bread. Very slow push-in. No new people appear."
+  },
+  {
+   "id": "gh2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "'It’s an old proverb, made famous by Benjamin Franklin.'",
+   "picture_prompt": "Photorealistic period drama: a small 18th-century Philadelphia print shop in warm window light: Benjamin Franklin as a printer in his fifties (balding crown, long grey-brown hair to the shoulders, small round spectacles, a plain brown 18th-century coat over a white shirt) holds up a freshly printed small almanac sheet and inspects it; a wooden hand printing press, ink balls and stacked paper behind him. The sheet shows only soft, illegible grey marks, no readable words. Medium close-up, exactly one person, two hands. No text, letters, numbers or signs anywhere in the picture; no modern objects.",
+   "clip_prompt": "He lifts the freshly printed sheet a little closer, reads it and gives a small satisfied nod; the window light shifts softly. Slow push-in. No new people appear."
+  },
+  {
+   "id": "gh3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'When Jesus ate with sinners,'",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Evening in the lamp-lit courtyard of a first-century stone house in Capernaum: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) reclines at a low table, laughing warmly and handing a piece of bread to a tax collector beside him (a man in a richer dyed robe with a leather money pouch at his belt); around the table a rough fisherman, a woman in a dark head-covering and a young man smile and eat; cups, bread and figs on the table. Medium-wide, Jesus' face clearly visible. Exactly five people, everyone with two arms and two hands. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus laughs warmly and passes the piece of bread to the tax collector, who takes it with a grateful smile; the others smile and eat. Slow push-in. No new people appear."
+  },
+  {
+   "id": "gh4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'he said, Those who are healthy have no need for a physician, but those who are sick.' (THE VERSE card)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Evening in the same lamp-lit courtyard: a medium close-up from the chest up of Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder), turned from the table toward the camera, calm, gentle and confident, speaking, one hand open; the guests at the table softly out of focus behind him, oil lamps glowing. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks calmly with a gentle open-hand gesture; behind him the guests listen. Slow push-in. No new people appear."
+  },
+  {
+   "id": "gh5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'The Bible values hard work, but the good news starts with God helping people who can’t help themselves.' + silent end card",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Daylight on a dusty village street in first-century Galilee: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) bends down and takes the hand of a weak, sick man in a ragged tunic who sits on the ground against a stone wall, helping him up; Jesus' face is kind and clearly visible; the man looks up at him with surprise and hope. Medium shot, both fully inside the frame, exactly two people, each with two arms and two hands. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus gently pulls the man up by the hand and the man rises to his feet, steadying himself, looking at Jesus with gratitude. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "'God Helps Those Who Help Themselves' Isn't in the Bible. Here's What Jesus Said | Mark 2",
+  "youtube_description": "The saying is an old proverb, made famous by Benjamin Franklin's Poor Richard's Almanack, but it isn't in the Bible. When Jesus ate with tax collectors and sinners, he said, \"Those who are healthy have no need for a physician, but those who are sick\" (Mark 2:17).\nThe Bible values hard work, but the good news starts with God's help for people who can't help themselves. Read Mark 2:13-17.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark2 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#Mark2",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "'God helps those who help themselves' isn't in the Bible. Here's what Jesus said (Mark 2:15-17). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "5 pictures + 5 clips = $1.45",
+  "batch_cap": "v033-v036 together: hard cap $10.00 incl. retakes (fal.py CAP 64.95 -> 74.95, lowered to the spend total after the build)"
+ },
+ "shot_id_note": "Shot id prefixes rf/sk/zc/gh: no files with these names existed in ai/img or ai/clip.",
+ "build": {
+  "edit": "gh1 0-3.75 (hook, TRUE close-up of the scowling Pharisee, the meal behind; used to 3.38 s < USABLE 4.10) | gh2 3.75-7.65 (Franklin) | gh3 7.65-9.95 (the meal) | gh4 9.95-14.25 (THE VERSE 2:17 card ~10.1-14.4) | gh5 14.25-20.95 at 0.75x | hold 20.95-23.44 under the silent end card (from 20.89)",
+  "spend": 1.53,
+  "qc": "episodes/verse/qc_v036.json",
+  "weak_spots": "gh2 is an AI likeness of Benjamin Franklin (an 18th-century shot inside a first-century Short); the almanac sheet shows only illegible marks. gh5 runs at 0.75x and holds 2.5 s under the end card. gh1's out-of-focus meal reads a little like a separate layer below the Pharisee."
+ }
+}

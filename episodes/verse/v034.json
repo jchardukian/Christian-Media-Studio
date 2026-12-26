@@ -1,0 +1,164 @@
+{
+ "episode": "verse-v034",
+ "working_title": "'Don't You Care That We Are Dying?' Then Jesus Woke Up (Mark 4)",
+ "status": "BUILT 2026-12-26 (owner approved the Jesus batch v033-v036, hard cap $10.00 incl. retakes). NOT uploaded, NOT scheduled. Build notes: publish.md '2026-12-26: Jesus batch v033–v036'.",
+ "format": "JESUS BATCH (2026-12-26): 16-25 s incl. the end card, one single moment, frame 0 a TRUE close-up of the doubter / person in trouble (a dedicated close-up picture and clip, not a punch-in), series tag hidden for 2.5 s (tagIn), short 2-line hook title clear of the face. Built as v029-v032: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'), ENDCARD_NUM_NUNITO=1.",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Mark 4:37–41",
+ "hook_title": {
+  "lines": [
+   "“Don’t you care",
+   "that we are dying?”"
+  ],
+  "note": "Mark 4:38 (WEB). Frame 0: a TRUE close-up of a terrified, soaked disciple with a huge wave behind him (sk1)."
+ },
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "A storm was swamping their boat, and Jesus was asleep.",
+   "source_note": "Mark 4:37 'the waves beat into the boat, so much that the boat was already filled'; 4:38 'He himself was in the stern, asleep on the cushion'."
+  },
+  {
+   "id": "s2",
+   "scene": "woke",
+   "kind": "scripture",
+   "text": "They woke him: [[MAR 4:38|Teacher, don’t you care that we are dying?]]",
+   "cards": [],
+   "source_note": "Spoken only (captions); the hook title shows the same words."
+  },
+  {
+   "id": "s3",
+   "scene": "rebuke",
+   "kind": "scripture",
+   "text": "He said to the sea, [[MAR 4:39|Peace! Be still!]]",
+   "cards": [
+    {
+     "ref": "MAR 4:39",
+     "main": true,
+     "text": "Peace! Be still!"
+    }
+   ],
+   "source_note": "THE VERSE (main card). Mark 4:39 'He awoke and rebuked the wind, and said to the sea'. The title's 'Then Jesus Woke Up' follows KJV 'he arose' (Greek diegertheis, 'roused'); the picture shows him standing in the stern."
+  },
+  {
+   "id": "s4",
+   "scene": "calm",
+   "kind": "scripture",
+   "text": "[[MAR 4:39|The wind ceased and there was a great calm.]]",
+   "cards": [],
+   "source_note": "Spoken only; the picture carries the calm."
+  },
+  {
+   "id": "s5",
+   "scene": "awe",
+   "kind": "scripture",
+   "text": "Then they asked, [[MAR 4:41|Who then is this, that even the wind and the sea obey him?]]",
+   "cards": [],
+   "source_note": "Mark 4:41 'They were greatly afraid and said to one another'. Last spoken line; then the silent end card."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Jesus": "Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) (refs ja2/m5).",
+  "the young disciple": "a young disciple (a fisherman in his twenties with a short dark beard and curly dark hair, a rough brown wool tunic)"
+ },
+ "period": "The Sea of Galilee in the first century: a wooden fishing boat about eight metres long with one square sail, historically plausible wool clothing; no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "sk1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "0-~2 s HOOK (big title '“Don’t you care / that we are dying?”') + later 'They woke him: Teacher, don’t you care...' (its rest)",
+   "picture_prompt": "TRUE CLOSE-UP portrait, tall vertical frame: the head and shoulders fill the width of the frame; the face is large and sharp, placed in the upper-middle of the frame (eyes about one third from the top, chin a little above the middle), the chest below; shallow depth of field, the background behind softly out of focus but readable. Night, a violent storm on the Sea of Galilee: a young disciple (a fisherman in his twenties with a short dark beard and curly dark hair, a rough brown wool tunic), drenched with rain and sea spray, wet hair plastered to his forehead, his face terrified, eyes wide, mouth open in a cry, one hand gripping a wet rope at the lower edge of the frame. Behind him a huge dark wave towers over the side of the wooden boat, white foam on its crest, lit by cold blue moonlight breaking through the storm clouds; rain streaks. Exactly one person. The Sea of Galilee in the first century: a wooden fishing boat about eight metres long with one square sail, historically plausible wool clothing; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "He turns his head and shouts desperately toward the back of the boat, terrified; the huge wave behind him rises and breaks; rain and spray lash his face. Shaky handheld camera. No new people appear.",
+   "smoke_ok": true
+  },
+  {
+   "id": "sk2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'and Jesus was asleep.'",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Night storm, inside the wooden fishing boat: in the stern, Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) lies asleep on his side with his head on a plain leather cushion, eyes closed, face calm and peaceful, his robe and mantle wet; seawater sloshes across the boards beside him; behind him, out of focus, two disciples struggle with the flapping sail and bail water as a wave breaks over the side. Medium shot of Jesus, his face clearly visible. The Sea of Galilee in the first century: a wooden fishing boat about eight metres long with one square sail, historically plausible wool clothing; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus sleeps peacefully and does not move, his chest rising slowly; around him the boat pitches, water sloshes over the boards and the disciples behind him struggle with the sail. No new people appear.",
+   "smoke_ok": true
+  },
+  {
+   "id": "sk3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'He said to the sea, Peace! Be still!' (THE VERSE card)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Night storm, the same wooden boat: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands upright in the stern, his face clearly visible, calm and commanding, his right arm stretched out over the raging sea with the palm open; the wind whips his hair and mantle; huge waves all around; two soaked disciples crouch in the boat below him, staring up at him. Low angle, medium-wide shot, everyone with two arms and two hands. The Sea of Galilee in the first century: a wooden fishing boat about eight metres long with one square sail, historically plausible wool clothing; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus stands firm and speaks with authority, his outstretched arm steady; the wind whipping his hair and mantle drops and the waves around the boat begin to settle. No new people appear.",
+   "smoke_ok": true
+  },
+  {
+   "id": "sk4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "'The wind ceased and there was a great calm.'",
+   "picture_prompt": "Night after the storm: the same wooden fishing boat sits perfectly still on a glassy, mirror-calm Sea of Galilee under a clear sky, bright moonlight on the water, the square sail hanging slack; small figures of the disciples and Jesus (cream robe, terracotta-red mantle) stand in the boat, tiny in the frame; the moon's reflection on the still water; dark hills on the far shore. Wide shot. The Sea of Galilee in the first century: a wooden fishing boat about eight metres long with one square sail, historically plausible wool clothing; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Total calm: gentle ripples spread slowly out from the hull across the mirror-smooth water; the slack sail barely stirs; moonlight shimmers. Very slow push-in. No new people appear."
+  },
+  {
+   "id": "sk5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "sk1.png"
+   ],
+   "ref_note": "The young disciple in the middle looks exactly like the man in the reference picture (same face, beard, curly hair, tunic). ",
+   "covers": "'Then they asked, Who then is this, that even the wind and the sea obey him?' + silent end card",
+   "picture_prompt": "Night in the calm boat: three disciples, soaked to the skin, sit huddled close together and stare ahead in awe and fear, wide-eyed, water dripping from their hair and beards: the young disciple in the middle, an older fisherman with a grey beard on the left and a man with a red-brown beard on the right; calm moonlit water behind them. Medium close shot of the three faces. Exactly three people, everyone with two arms and two hands. The Sea of Galilee in the first century: a wooden fishing boat about eight metres long with one square sail, historically plausible wool clothing; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The three disciples stare in awe, then slowly turn to look at one another and back ahead; water drips from their hair; the sea behind them stays calm. Slow push-in. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "'Don't You Care That We Are Dying?' Then Jesus Woke Up | Mark 4",
+  "youtube_description": "A storm was filling the boat, and Jesus was asleep on a cushion in the stern. \"Teacher, don't you care that we are dying?\" He rebuked the wind and said to the sea, \"Peace! Be still!\"\nThe wind ceased and there was a great calm. Read Mark 4:35-41.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark4 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#Mark4",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "\"Don't you care that we are dying?\" Then Jesus stood up (Mark 4:37-41). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "5 pictures + 5 clips = $1.45",
+  "batch_cap": "v033-v036 together: hard cap $10.00 incl. retakes (fal.py CAP 64.95 -> 74.95, lowered to the spend total after the build)"
+ },
+ "shot_id_note": "Shot id prefixes rf/sk/zc/gh: no files with these names existed in ai/img or ai/clip.",
+ "build": {
+  "edit": "sk1 0-1.55 (hook, clip 3.70-5.02: TRUE close-up, the wave breaking over him) | sk2 1.55-3.80 (Jesus asleep) | sk1 3.80-5.20 (clip 0-1.19, shouting toward the stern) | sk2 5.20-7.35 (clip 2.10-4.04) | sk3 7.35-10.30 (THE VERSE 4:39 card ~8.3-10.4; used to 2.66 s < USABLE 3.30) | sk4 10.30-13.15 (the calm) | sk5 13.15-20.32 at 0.70x (end card from 17.77)",
+  "spend": 1.45,
+  "qc": "episodes/verse/qc_v034.json",
+  "weak_spots": "sk1 turns his back to the camera ~1.2-3.6 s of its clip, so its footage is split (3.70-5.02 s as the hook, 0-1.19 s later); the hook is handheld and motion-blurred around 0.5 s. Hook title set lower (y 1330, size 76) than the batch's 1250 so it stays below his chin. sk5 runs at 0.70x. The title's 'Then Jesus Woke Up' follows KJV 'he arose' (WEB: 'He awoke')."
+ }
+}

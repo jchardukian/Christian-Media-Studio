@@ -1,0 +1,86 @@
+{
+ "video": "deliverables/review/videos/verse_v034_v1.mp4",
+ "sha256": "94847910f67ad38189b6518713059b7fddd467d746b02eb3f6dc24e817276a0e",
+ "tiktok_video": "deliverables/review/videos/verse_v034_v1_tt.mp4",
+ "tiktok_sha256": "4516d1c5295834fe7c857e005ac9324655f0496e8d375171199e9bac08c7fbe0",
+ "date": "2026-12-26",
+ "duration": {
+  "youtube": 20.316,
+  "tiktok": 20.316
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "edit": "sk1 0-1.55 (hook, clip 3.70-5.02: TRUE close-up, the wave breaking over him) | sk2 1.55-3.80 (Jesus asleep) | sk1 3.80-5.20 (clip 0-1.19, shouting toward the stern) | sk2 5.20-7.35 (clip 2.10-4.04) | sk3 7.35-10.30 (THE VERSE 4:39 card ~8.3-10.4; used to 2.66 s < USABLE 3.30) | sk4 10.30-13.15 (the calm) | sk5 13.15-20.32 at 0.70x (end card from 17.77)",
+  "audit_motion": "VIOLATIONS 0 — track frames 609 (20.30 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.32"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.5
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.5
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   7.36
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beats of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 54,
+   "words": 54,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 54,
+   "words": 54,
+   "diffs": []
+  }
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 54,
+   "median_s": 0.01,
+   "max_s": 0.4
+  },
+  "tiktok": {
+   "matched_words": 54,
+   "median_s": 0.01,
+   "max_s": 0.4
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the beat start +0.03 s; first caption on frame 0."
+ },
+ "scripture": "OK: 5 scripture quotations verified verbatim against engwebp_vpl.txt (python3 tools/scripture.py episodes/verse/v034.json)",
+ "hook": "Frame 0: a dedicated TRUE close-up picture and clip of the doubter (not a punch-in of a wide shot), moving from frame 0; big 2-line hook title from frame 0, clear of the face; series tag hidden 0-2.5 s (tagIn 2.5), in by 2.8 s. v034's hook title sits at y 1330 (size 76), below the disciple's chin.",
+ "frames": "Every clip checked at 2 fps (0.25-4.75 s in 0.5 s steps) and the masters on the contact sheet: no extra fingers or limbs, no warped faces, no stray text; God the Father never depicted; no gore. Flaws cut (USABLE): sk3 3.30 s (a wave washes through Jesus), gh1 4.10 s (vapour puff), rf2 2.60 s (clay dust stream).",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "spend": {
+  "total": 1.45,
+  "pictures": "5 ($0.40: sk1-sk5)",
+  "clips": "5 ($1.05)"
+ },
+ "weak_spots": "sk1 turns his back to the camera ~1.2-3.6 s of its clip, so its footage is split (3.70-5.02 s as the hook, 0-1.19 s later); the hook is handheld and motion-blurred around 0.5 s. Hook title set lower (y 1330, size 76) than the batch's 1250 so it stays below his chin. sk5 runs at 0.70x. The title's 'Then Jesus Stood Up' follows KJV 'he arose' (WEB: 'He awoke')."
+}

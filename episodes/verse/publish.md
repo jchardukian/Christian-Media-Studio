@@ -1208,3 +1208,72 @@ The R2 masters' public SHA256 values match the local files. Each post was read b
 | v031 | `6b2c9191cf4001168b4ff8bc` | `6b2c9192f3f624c49fb5a02d` | `verse_v031_f` |
 
 Times are unchanged. The `_v1` masters stay on R2. **Test:** v029's stayed % (31.6%, old first frame) against v030–v032 (face close-up first frame, no tag for 2.5 s), all at matched age.
+
+## 2026-12-26: Jesus batch v033–v036
+
+**Why:** the owner approved four Jesus Shorts with a hard cap of **$10.00 incl. retakes**. The data rules from v029 apply: 68% of feed viewers swiped away from its wide opener, while viral Jesus Shorts open on the doubter's face with the danger behind them. So each Short opens on a **dedicated TRUE close-up picture and clip** of the doubter or person in trouble (not a punch-in of a wide shot), the series tag is hidden for the first 2.5 s (`tagIn: 2.5`), and the 2-line hook title sits clear of the face. `fal.py` CAP went 64.95 → 74.95 for the build, then down to the spend total **70.99**. Only fal.ai was paid for (nano-banana-2 pictures $0.08, Kling 2.5 Turbo Std 5 s clips $0.21); no vidIQ or OpenAI. Nothing was uploaded or scheduled; Buffer and R2 are untouched. Nothing is committed.
+
+| | Moment, hook title | YouTube = TikTok length | Spend | SHA256 YouTube / TikTok |
+|---|---|---|---|---|
+| v033 | Mark 2:5–12, the man let down through the roof, "They thought / he blasphemed" | 21.6 s | $1.45 | `f6212aae4b36…` / `5ed7464f7053…` |
+| v034 | Mark 4:37–41, the storm, "“Don’t you care / that we are dying?”" | 20.3 s | $1.45 | `94847910f67a…` / `4516d1c52958…` |
+| v035 | Luke 19:5–10, Zacchaeus, "They all / grumbled" | 20.0 s | $1.61 | `83cc478d275d…` / `83e88f6c66aa…` |
+| v036 | Mark 2:15–17 (“God helps those who help themselves” is not in the Bible), "Not in / the Bible" | 23.4 s | $1.53 | `d474efc112da…` / `a996f01c7a4b…` |
+
+**Spend: $6.04 of $10.00** = 23 pictures $1.84 (20 planned + 3 retakes/re-frames) + 20 clips $4.20 (no clip retakes). Per Short: v033 $1.45, v034 $1.45, v035 $1.61, v036 $1.53. The unused $3.96 is not carried over.
+
+**First frames:**
+- v033: rf1, a close-up of a scribe (greying beard, plain cream head-covering), silent and suspicious with his mouth shut, the packed house and a shaft of light from the broken roof behind him. Mark 2:6–8 says they reasoned "in their hearts", so no scribe ever speaks on screen.
+- v034: sk1 from 3.70 s, a soaked, terrified young disciple gripping a rope and screaming as a huge wave breaks over the boat behind him.
+- v035: zc1, a close-up of an old Jericho man in a head-cloth, scowling and muttering, with the crowd and palms behind him.
+- v036: gh1, a close-up of a scowling Pharisee (head mantle, phylactery), with Jesus laughing at a lamp-lit meal with tax collectors behind him (Mark 2:15–16).
+
+**Files:**
+- Masters: `deliverables/review/videos/verse_v0NN_v1.mp4` (YouTube, "Subscribe / for more.") and `verse_v0NN_v1_tt.mp4` (TikTok, "Follow / for more."). Silent end card over the blurred live closing clip; every digit in Nunito (`ENDCARD_NUM_NUNITO=1`).
+- Contact sheets (0–3 s in 0.5 s steps, then every 2 s): `deliverables/review/verse_v0NN_contact.png`
+- Scripts with publish blocks (YouTube title, description, hashtags, TikTok caption) and a `build` block: `episodes/verse/v0NN.json`; TikTok card specs: `build/v0NN_tt.json`
+- Overlays: `ai/v0NN_overlay.js` (`tagIn: 2.5`); shots/edits: appended to `ai/shots.py` (`_jb`, `EDIT['33'..'36']`, USABLE); `build_track.py` MOVE_EP framing for rf1 and zc1; `finish.sh` LIVE_END/END_DRIFT/SILENT_END and REFS for 33–36; `words.py` highlights; `contact.py` opt-in `CONTACT_HOOK` / `CONTACT_VIDEO`.
+- QC with SHA256: `episodes/verse/qc_v0NN.json`
+- fal logs: `ai/images_v033_v036.log`, `ai/clips_v033_v036.log`
+
+**QC (all eight files):**
+- audit_motion.py: 0 violations. The first 10 s are all moving clips, there are no stills, the edit is forward only, with 0 frozen runs ≥ 0.3 s and 0 repeated frames. The only held frames are the opt-in end-card holds under the drifting blurred card (v033 2.4 s, v036 2.5 s).
+- Decode errors: 0. freezedetect (1 s): none.
+- Loudness: −14.1 to −14.2 LUFS; true peak −1.2 to −1.5 dBTP.
+- Chimes: 2 (open + THE VERSE card).
+- ASR (faster-whisper small.en, chunked at the beats, final mp4s): v033 56/56, v034 54/54, v035 56/58 ("in to" → "into", a word boundary only), v036 59/59.
+- Captions: median 0.00–0.01 s from the voice, max 0.28–0.40 s.
+- scripture.py: OK (5/5/4/2 quotations as reported, WEB verbatim). The v036 phrase search over the whole WEB for "help themselves", "helps those", "help yourselves" and "god helps" found 0 hits.
+- Frames: every clip was checked at 2 fps and the masters on the contact sheets. No extra limbs, warped faces or stray text. God the Father is never shown, and there is no gore. Clip flaws are cut by USABLE: sk3 3.30 s (a wave washes through Jesus), gh1 4.10 s (a puff of vapour), rf2 2.60 s (a stream of clay dust).
+
+**Accuracy checks and script changes:**
+- v033: "their friend" became "a paralyzed man". Mark 2:3 says "a paralytic" and never says friend. The roof is from 2:4, and the scribes "reasoned in their hearts" (2:6–8).
+- v035: the WEB reads "they all **murmured**" (19:7), so the quotation says murmured. The title and hook keep "grumbled", the wording of many modern translations. Also checked: 19:2 chief tax collector, rich; 19:3 short; 19:5 "today I must stay at your house"; 19:8 "Zacchaeus stood".
+- v034: 4:37 "the boat was already filled"; 4:38 asleep "on the cushion" in the stern (both shown). The title's "Then Jesus Stood Up" follows KJV "he arose"; the WEB reads "He awoke".
+- v036, the Franklin line was checked and kept as "an old proverb, made famous by Benjamin Franklin". Franklin printed "God helps them that help themselves" in Poor Richard's Almanack (1736). The exact modern wording is Algernon Sidney's (*Discourses Concerning Government*, written in the 1680s, printed 1698), and the idea goes back to ancient Greek sources (Aesop, Sophocles, Euripides). The close is contextual ("The Bible values hard work, but…"), not a rejection of effort.
+- All four Shorts were voiced as written otherwise, each 20.0–23.4 s, so no line needed tightening.
+- Mark is cited as `MAR` (the repo's book code), not `MRK`.
+
+**Picture fixes:** zc2 and gh2 take 1 came back as inset bands between blurred bands, even though `_EL_FULL` was in every prompt from take 1. Both were re-framed with `_REFRAME`: gh2 take 2 is clean, but zc2 take 2 copied the bands, so zc2 take 3 is a fresh text-to-picture with the tree drawn tall from the ground to the crown. The takes are in `img/raw/`.
+
+**Rebuild ($0)**, from the repo root, NN = 33..36:
+1. Narrate: `python3 tools/narrate.py episodes/verse --script v0NN.json --out v0NN_narration --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7`.
+2. Pad the narration wav with 2.1 s of silence and set `duration` (+2.1) and `end_card_silence` 2.1 in the timings JSON.
+3. Align: `python3 tools/align_words.py episodes/verse/build/v0NN_narration.wav …_narration_timings.json …_words.json`. Then convert straight quotes to curly, snap each beat's first word to the beat start +0.03 s and capitalise it, and set the first word to 0.0.
+4. Captions: `python3 episodes/verse/ai/words.py NN`.
+5. Music: `python3 tools/music.py episodes/verse --timings v0NN_narration_timings.json --out v0NN_music.wav`.
+6. Mix: `python3 tools/sfx_mix.py episodes/verse --timings v0NN_narration_timings.json --narration v0NN_narration.wav --music v0NN_music.wav --out v0NN_mix.wav --events versen2 --max_chimes 2`.
+7. Track and audit: `cd episodes/verse/ai && python3 build_track.py NN && python3 audit_motion.py NN`.
+8. YouTube: `ENDCARD_NUM_NUNITO=1 bash finish.sh NN`.
+9. TikTok: `KEEP_OVERLAY=1 ENDCARD_NUM_NUNITO=1 ENDCARD_SPEC=$PWD/../build/v0NN_tt.json OUTV=build/v0NN_tt.mp4 bash finish.sh NN`.
+10. Move the files to `deliverables/review/videos/verse_v0NN_v1{,_tt}.mp4`. Contact sheet: `CONTACT_HOOK=1 CONTACT_VIDEO=deliverables/review/videos/verse_v0NN_v1.mp4 python3 episodes/verse/ai/contact.py NN $PWD/deliverables/review/verse_v0NN_contact.png`.
+
+Intermediates (overlays, tracks, renders) were deleted for disk space. Narration, timings, words, music, mix, pictures and clips are kept.
+
+**Weak spots:**
+- v033: The opener rf1 is a head-and-shoulders close-up (framed 1.12-1.15x so the face sits above the hook title); the scribe barely moves (a blink and a slight glance). rf5 (he walks out) runs at 0.62x under the last line, then a 2.4 s hold under the blurred end card.
+- v034: sk1 turns his back to the camera ~1.2-3.6 s of its clip, so its footage is split (3.70-5.02 s as the hook, 0-1.19 s later); the hook is handheld and motion-blurred around 0.5 s. Hook title set lower (y 1330, size 76) than the batch's 1250 so it stays below his chin. sk5 runs at 0.70x. The title's 'Then Jesus Stood Up' follows KJV 'he arose' (WEB: 'He awoke').
+- v035: The quotation says 'murmured' (WEB 19:7) while the title and hook say 'grumbled' (a modern-translation word). zc1 is punched in 1.25x (softer). Zacchaeus' grin in the tree is broad, almost comic. The 19:10 card dims Jesus' smile for the last line; zc5's tail runs at 0.39x under the end card.
+- v036: gh2 is an AI likeness of Benjamin Franklin (an 18th-century shot inside a first-century Short); the almanac sheet shows only illegible marks. gh5 runs at 0.75x and holds 2.5 s under the end card. gh1's out-of-focus meal reads a little like a separate layer below the Pharisee.
+
+- **Title fix (main session):** v034 YouTube title changed from "Then Jesus Stood Up" to "Then Jesus Woke Up". The WEB of Mark 4:39 reads "He awoke".

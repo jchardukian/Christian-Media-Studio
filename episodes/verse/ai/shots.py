@@ -741,3 +741,41 @@ VARIANT[('32', '_f')] = [(0.00, 'ca2', 0.00, 0.90), (1.95, 'ca1', 1.50, 0.85), (
 # v031_f: mo1 (the greedy face over the spilling coins) stays the opener, the edit is unchanged; it is framed on his face and
 # hands (MOVE_EP ('31_f', 'mo1', 0.0), owner 2026-12-25: open on a face close-up where possible).
 VARIANT[('31', '_f')] = list(EDIT['31'])
+# ---- v033-v036 (2026-12-26): Jesus batch. Owner approved the batch, hard cap $10.00 incl. retakes (fal.py CAP 64.95 -> 74.95).
+# Built as v029-v032 (PHOTO, _FULL, LIVE, forward-only EDIT, silent blurred live end card), plus the 2026-12-25 first-frame rule
+# as a dedicated shot: each Short's first shot (rf1 / sk1 / zc1 / gh1) is its own TRUE close-up picture and clip of the doubter
+# or person in trouble (not a punch-in of a wide shot). Every picture carries v028's stronger full-frame clause (_EL_FULL) from
+# take 1 (v029-v032 lost 9 pictures to inset bands). Jesus refs: ja2 (v029's medium close-up) + m5 (the series Jesus).
+# Shot id prefixes rf (v033 Mark 2 roof), sk (v034 Mark 4 storm), zc (v035 Luke 19 Zacchaeus), gh (v036 Mark 2:17): no files
+# with these names existed. Additive only: nothing above changes.
+def _jb(n):
+    return [s[:4] + (s[4].replace(_FULL, _FULL + _EL_FULL, 1),) + s[5:] for s in _nf(n)]
+V33, V34, V35, V36 = (_jb(n) for n in ('033', '034', '035', '036'))
+ALL.update({'33': V33, '34': V34, '35': V35, '36': V36})
+# Picture QC 2026-12-26 (v033-v036): zc2 and gh2 take 1 (img/raw/*_take1_inset.png) came back as a sharp band between blurred
+# bands despite _EL_FULL -> take 2 ($0.08 each) re-frames each take 1 as one full-bleed tall photograph (_REFRAME, as ja4/ey3/mo3).
+V35 = [_rf(s) if s[0] == 'zc2' else s for s in V35]; V36 = [_rf(s) if s[0] == 'gh2' else s for s in V36]
+ALL.update({'35': V35, '36': V36})
+# zc2 take 2 (img/raw/zc2_take2_inset.png) copied take 1's bands -> take 3 ($0.08): a fresh text-to-picture with the tree's whole
+# trunk from the dusty ground to the leafy crown, so the composition is tall by nature.
+V35 = [s if s[0] != 'zc2' else s[:3] + ([], [x for x in _jb('035') if x[0] == 'zc2'][0][4].replace("Medium shot from below, ",
+       "A tall vertical composition: the sycamore-fig's thick trunk rises from the dusty street at the bottom of the frame to the leafy crown at the top, Zacchaeus in its branches in the middle of the frame; ")) + s[5:] for s in V35]
+ALL['35'] = V35
+# Clip QC 2026-12-26 (v033-v036, every clip at 0.5 s steps): sk3 from ~3.5 s a breaking wave washes through Jesus and the boat
+# (he turns half-transparent) -> used to 3.30 s; gh1 from ~4.2 s a puff of vapour rises by the Pharisee's beard (house rule: no
+# vapour) -> used to 4.10 s; rf2 from ~3.2 s a stream of clay dust pours from the roof opening -> used to 2.60 s. sk1 (the
+# terrified disciple) turns his back to the camera ~1.2-3.6 s, so its hook segment starts at 3.70 s (face turning back, the wave
+# breaking over him) and its 0-1.2 s (face, shouting toward the stern) carries "They woke him: Teacher".
+USABLE.update({'sk3': 3.30, 'gh1': 4.10, 'rf2': 2.60})
+# Edits (2026-12-26), cut in the pauses of build/v0NN_words.json; forward only, hard cuts; the opener is the dedicated close-up
+# from frame 0; the last clip runs under the silent blurred end card (speed below 0.85 only after audit_motion's end-card offset,
+# opt-in hold at most 5 s under the drifting blurred card).
+EDIT['33'] = [(0.00, 'rf1', 0.00, 0.90), (1.95, 'rf2', 0.20, 0.90), (3.25, 'rf3', 0.00, 0.90), (6.50, 'rf1', 1.85, 0.90),
+              (7.55, 'rf4', 0.00, 0.90), (10.25, 'rf3', 3.00, 0.90), (12.30, 'rf5', 0.00, 0.90), (14.32, 'rf5', 1.818, 0.62, True),
+              (19.20, 'rf5', None, 0, True)]
+EDIT['34'] = [(0.00, 'sk1', 3.70, 0.85), (1.55, 'sk2', 0.00, 0.90), (3.80, 'sk1', 0.00, 0.85), (5.20, 'sk2', 2.10, 0.90),
+              (7.35, 'sk3', 0.00, 0.90), (10.30, 'sk4', 0.00, 0.90), (13.15, 'sk5', 0.00, 0.70)]
+EDIT['35'] = [(0.00, 'zc1', 0.00, 0.90), (1.80, 'zc2', 0.00, 0.90), (3.00, 'zc3', 0.00, 0.90), (4.15, 'zc1', 1.75, 0.90),
+              (6.20, 'zc2', 1.30, 0.90), (8.65, 'zc4', 0.00, 0.90), (12.70, 'zc5', 0.00, 0.85), (17.45, 'zc5', 4.0375, 0.39, True)]
+EDIT['36'] = [(0.00, 'gh1', 0.00, 0.90), (3.75, 'gh2', 0.00, 0.90), (7.65, 'gh3', 0.00, 0.90), (9.95, 'gh4', 0.00, 0.90),
+              (14.25, 'gh5', 0.00, 0.75), (20.95, 'gh5', 5.025, 0, True)]

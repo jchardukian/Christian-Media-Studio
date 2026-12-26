@@ -1,0 +1,162 @@
+{
+ "episode": "verse-v033",
+ "working_title": "They Thought Jesus Was Blaspheming. Then the Man Walked Out (Mark 2)",
+ "status": "BUILT 2026-12-26 (owner approved the Jesus batch v033-v036, hard cap $10.00 incl. retakes). NOT uploaded, NOT scheduled. Build notes: publish.md '2026-12-26: Jesus batch v033–v036'.",
+ "format": "JESUS BATCH (2026-12-26): 16-25 s incl. the end card, one single moment, frame 0 a TRUE close-up of the doubter / person in trouble (a dedicated close-up picture and clip, not a punch-in), series tag hidden for 2.5 s (tagIn), short 2-line hook title clear of the face. Built as v029-v032: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'), ENDCARD_NUM_NUNITO=1.",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Mark 2:5–12",
+ "hook_title": {
+  "lines": [
+   "They thought",
+   "he blasphemed"
+  ],
+  "note": "Mark 2:6-7: the scribes were 'reasoning in their hearts', 'Why does this man speak blasphemies like that?' Frame 0: a TRUE close-up of a scribe's silent, suspicious face, the crowded house behind (rf1). They never speak aloud on screen."
+ },
+ "beats": [
+  {
+   "id": "p1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Four men lowered a paralyzed man through a roof.",
+   "source_note": "Mark 2:3 'Four people came, carrying a paralytic to him'; 2:4 'they removed the roof... they let down the mat that the paralytic was lying on'. The owner's draft said 'their friend'; Mark does not say friend, so 'a paralyzed man' (2026-12-26 accuracy check)."
+  },
+  {
+   "id": "p2",
+   "scene": "forgiven",
+   "kind": "scripture",
+   "text": "Jesus said, [[MAR 2:5|Son, your sins are forgiven you.]]",
+   "cards": [],
+   "source_note": "Spoken only (captions)."
+  },
+  {
+   "id": "p3",
+   "scene": "scribes",
+   "kind": "scripture",
+   "text": "The scribes thought, [[MAR 2:7|Who can forgive sins but God alone?]]",
+   "cards": [
+    {
+     "ref": "MAR 2:7",
+     "main": true,
+     "text": "Who can forgive sins but God alone?",
+     "display_text": "…Who can forgive sins but God alone?"
+    }
+   ],
+   "source_note": "THE VERSE (main card). Mark 2:6 'reasoning in their hearts' and 2:8 'reason these things in your hearts': thought, not spoken, so the scribes are shown silent."
+  },
+  {
+   "id": "p4",
+   "scene": "arise",
+   "kind": "scripture",
+   "text": "So Jesus said, [[MAR 2:11|arise, take up your mat, and go to your house.]]",
+   "cards": [],
+   "source_note": "Spoken only. Mark 2:8-11 (Jesus answers their thoughts)."
+  },
+  {
+   "id": "p5",
+   "scene": "out",
+   "kind": "scripture",
+   "text": "[[MAR 2:12|He arose, and immediately took up the mat and went out in front of them all]].",
+   "cards": [],
+   "source_note": "Payoff, spoken (captions); the picture carries it. Last spoken line; then the silent end card."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Jesus": "Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) (refs ja2/m5: the series Jesus of v029).",
+  "the scribe": "a scribe (a man in his fifties with a long greying beard, a lined stern face, a plain cream wool head-covering and mantle); silent in every shot (Mark 2:6-8).",
+  "the paralyzed man": "the paralyzed man (a thin man in his thirties with a short dark beard and tousled dark hair, a worn grey-brown tunic)"
+ },
+ "period": "First-century Capernaum (Mark 2:1): a packed stone house with a flat roof of wooden beams, branches and packed clay. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "rf1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "0-~2 s HOOK (big title 'They thought / he blasphemed') + later 'The scribes thought' (its rest)",
+   "picture_prompt": "TRUE CLOSE-UP portrait, tall vertical frame: the head and shoulders fill the width of the frame; the face is large and sharp, placed in the upper-middle of the frame (eyes about one third from the top, chin a little above the middle), the chest below; shallow depth of field, the background behind softly out of focus but readable. Inside a packed, dim room of a first-century stone house in Capernaum: a scribe (a man in his fifties with a long greying beard, a lined stern face, a plain cream wool head-covering and mantle) sits against the wall, his face cold and suspicious, eyes narrowed and glancing sideways at something off-frame, his mouth firmly CLOSED, lips pressed together: he is silent, thinking, not speaking. His mantle is plain undyed cream wool with no stripes and no blue, small white fringes at the corners. Behind him, out of focus: a crowd of villagers packed shoulder to shoulder in the room, and a shaft of daylight falling from a broken opening in the roof. Exactly one person in focus. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "He narrows his eyes and slowly turns his head a little, glancing sideways with cold suspicion; his lips stay pressed shut the whole time, he does not speak; behind him the out-of-focus crowd shifts slightly. Very slow push-in. No new people appear."
+  },
+  {
+   "id": "rf2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "~2-~3.5 s 'lowered a paralyzed man through a roof'",
+   "picture_prompt": "Inside the packed room, looking up from below: in the flat roof of wooden beams, branches and packed clay a large rough opening has been broken open; through it, against bright daylight, four men kneel at the edge of the opening and lower a man lying on a woven straw mat, with ropes tied to its four corners; the mat hangs halfway down into the room, above the heads of the packed crowd, whose upturned faces watch. Exactly four men on the roof; the man on the mat lies on his back, calm, his thin legs still. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The four men slowly let out the ropes and the mat descends gently and level into the room; a few small bits of dry clay crumble from the edge of the opening; the crowd below looks up. Slow tilt down. No new people appear."
+  },
+  {
+   "id": "rf3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'Jesus said, Son, your sins are forgiven you.' + later 'So Jesus said, arise, take up your mat...' (its rest)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Inside the packed room, a medium close-up from the chest up: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) looks down with tender compassion at the paralyzed man (a thin man in his thirties with a short dark beard and tousled dark hair, a worn grey-brown tunic), who lies on his straw mat on the floor in the lower foreground, seen over his shoulder; Jesus' face is clearly visible, gentle and confident, speaking, one hand open toward the man; a shaft of daylight from the broken roof falls on them; the crowd packed behind, out of focus. Everyone with two arms and two hands. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks gently to the man on the mat, a few calm words, with a small open-hand gesture; the man looks up at him. Very slow push-in. No new people appear."
+  },
+  {
+   "id": "rf4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "rf1.png"
+   ],
+   "ref_note": "The scribe in the middle looks exactly like the man in the reference picture (same face, beard, head-covering, mantle). ",
+   "covers": "'The scribes thought, Who can forgive sins but God alone?' (THE VERSE card)",
+   "picture_prompt": "Inside the packed room by the wall: three seated scribes (older bearded men in plain undyed cream wool head-coverings and mantles with no stripes and no blue) sit side by side on a low stone bench, all three silent with their mouths closed, exchanging suspicious, disapproving sideways glances; the one on the left has his arms folded, the one on the right strokes his beard. Villagers stand packed behind them; daylight from above. Medium shot. Exactly three scribes in focus, everyone with two arms and two hands. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The three scribes stay silent with their mouths closed and exchange slow, suspicious glances; one narrows his eyes, one slowly strokes his beard. Nobody speaks. Slow push-in. No new people appear."
+  },
+  {
+   "id": "rf5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "rf3.png"
+   ],
+   "ref_note": "The walking man looks exactly like the man lying on the mat in the reference picture (same face, beard, hair, tunic); Jesus in the background looks exactly like Jesus in the reference picture. ",
+   "covers": "'He arose, and immediately took up the mat and went out in front of them all.' + silent end card",
+   "picture_prompt": "Inside the packed room: the healed man stands upright, holding his rolled-up straw mat under one arm, and walks toward the camera through a narrow path that the amazed crowd opens for him, his face full of joy; the people on both sides stare at him wide-eyed, some with hands raised in amazement; in the background, out of focus, Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) watches with a warm smile. Medium-wide shot, everyone with two arms and two hands. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The man walks steadily forward toward the camera through the crowd, carrying his rolled mat under his arm, joyful; the people on both sides step back and stare in amazement. The camera dollies slowly back. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "They Thought Jesus Was Blaspheming. Then the Man Walked Out | Mark 2",
+  "youtube_description": "Four men lowered a paralyzed man through a roof. Jesus said, \"Son, your sins are forgiven you.\" The scribes reasoned in their hearts, \"Who can forgive sins but God alone?\"\nThen the man took up his mat and went out in front of them all. Read Mark 2:1-12.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark2 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#Mark2",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "They thought Jesus was blaspheming. Then the man walked out (Mark 2:1-12). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "5 pictures + 5 clips = $1.45",
+  "batch_cap": "v033-v036 together: hard cap $10.00 incl. retakes (fal.py CAP 64.95 -> 74.95, lowered to the spend total after the build)"
+ },
+ "shot_id_note": "Shot id prefixes rf/sk/zc/gh: no files with these names existed in ai/img or ai/clip.",
+ "build": {
+  "edit": "rf1 0-1.95 (hook, TRUE close-up of the silent scribe, framed 1.12-1.15x) | rf2 1.95-3.25 (clip 0.20-1.37) | rf3 3.25-6.50 | rf1 6.50-7.55 (clip 1.85-2.80, 'The scribes thought') | rf4 7.55-10.25 (THE VERSE 2:7 card ~7.5-10.4) | rf3 10.25-12.30 (clip 3.00-4.85) | rf5 12.30-19.20 (0.9x, then 0.62x after 14.32) | hold 19.20-21.62 under the silent end card (from 19.07)",
+  "spend": 1.45,
+  "qc": "episodes/verse/qc_v033.json",
+  "weak_spots": "The opener rf1 is a head-and-shoulders close-up (framed 1.12-1.15x so the face sits above the hook title); the scribe barely moves (a blink and a slight glance). rf5 (he walks out) runs at 0.62x under the last line, then a 2.4 s hold under the blurred end card."
+ }
+}
