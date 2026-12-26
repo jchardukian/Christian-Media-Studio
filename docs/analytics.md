@@ -529,3 +529,6 @@ Older TikTok posts barely moved since Dec 21 (race003 93, Sizes 71, Judge Not 26
   - Jesus Shorts: v029 40, Judge Not 30, Leper 27; also Jesus Couldn't Openly Enter (Leper Part 2) 8
   - others: 969 Years 20, Elijah 7,000 11, Noah's ark 10, David 9, Elijah wind 9, Debt 8, Never Apologize 6
 - **Read:** the content converts strongly, but 2 in 3 feed viewers swipe away, about the same as Judge Not (35.2%). Elijah (56%) and Leper (50%) did better. That swipe rate is what caps the feed test near 1K. The fix to test is the first frame: no top series/reference pill at first, a close-up emotional or action shot, and the conflict spoken immediately.
+
+## 2026-12-26 (owner message)
+- **202 subscribers.** Earlier: 187 on Dec 24 at 8:12 PM CT, 184 at 7:12 PM CT, 133 on Dec 22.
