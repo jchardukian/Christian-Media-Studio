@@ -1,0 +1,55 @@
+{
+ "episode": "pillars_p004_og",
+ "note": "Narration for 'King Og's bed to scale' (3D, code-drawn, $0). Scripture in [[...]] is checked against the WEB by tools/scripture.py. The text gives the bed's size (Deut 3:11), not Og's height; the last beat says so.",
+ "beats": [
+  {
+   "id": "o1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "King Og's bed was about thirteen and a half feet long."
+  },
+  {
+   "id": "o2",
+   "scene": "rhook",
+   "kind": "scripture",
+   "text": "[[DEU 3:11|Behold, his bedstead was a bedstead of iron.]] [[DEU 3:11|Nine cubits was its length, and four cubits its width]].",
+   "cards": [
+    {
+     "ref": "DEU 3:11",
+     "text": "Nine cubits was its length, and four cubits its width, after the cubit of a man.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "At about eighteen inches a cubit, that's thirteen and a half feet by six."
+  },
+  {
+   "id": "o4",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Twice as long as a king-size bed."
+  },
+  {
+   "id": "o5",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Two six-foot men could lie on it, head to toe."
+  },
+  {
+   "id": "o6",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Even the tallest man ever recorded, eight foot eleven, has over four feet to spare."
+  },
+  {
+   "id": "o7",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "Og was the last of the Rephaim. The Bible doesn't give his height. Only his bed."
+  }
+ ]
+}

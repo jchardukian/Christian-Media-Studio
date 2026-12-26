@@ -1,0 +1,298 @@
+{
+ "episode": "race008-short-yt",
+ "working_title": "Mount Sinai Leads for 23 Books and Still Loses",
+ "race_start": "GEN 15:1",
+ "opening_note": "Chart and Seir's emblem on screen from frame 0 (after Gen 14:6, 'their Mount Seir'); Gilead pops in and takes first (Gen 31:23), Horeb pops in (Exod 3:1), then Sinai pops in and takes first place on 'leads' (Exod 19:23), all within about 1 s. Every value on screen is a real cumulative count at a real verse (verse-level table, value_snap); movement between verses is animation.",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Mount Sinai leads this race for twenty-three books. And it still doesn't win.",
+   "sync": [
+    [
+     "Sinai",
+     "GEN 31:24"
+    ],
+    [
+     "leads",
+     "pass:Sinai>Gilead"
+    ],
+    [
+     "books.",
+     "LEV 1:1"
+    ],
+    [
+     "win.",
+     "NUM 20:1"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Mount Hor, where Aaron died, climbs to second.",
+   "sync": [
+    [
+     "Hor,",
+     "NUM 20:23"
+    ],
+    [
+     "died,",
+     "NUM 33:39"
+    ],
+    [
+     "second.",
+     "end:DEU"
+    ]
+   ],
+   "highlight": [
+    [
+     "Hor,",
+     "Hor"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Through Joshua, Kings and Chronicles, Sinai stays on top.",
+   "sync": [
+    [
+     "Joshua,",
+     "JOS 1:1"
+    ],
+    [
+     "Kings",
+     "1KI 1:1"
+    ],
+    [
+     "Chronicles,",
+     "1CH 1:1"
+    ],
+    [
+     "top.",
+     "end:JOB"
+    ]
+   ],
+   "highlight": [
+    [
+     "Sinai",
+     "Sinai"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "Then the Psalms and Isaiah keep naming Mount Zion. By Isaiah 37, it's one behind.",
+   "sync": [
+    [
+     "Psalms",
+     "PSA 48:1"
+    ],
+    [
+     "Isaiah",
+     "ISA 1:1"
+    ],
+    [
+     "Zion.",
+     "ISA 25:1"
+    ],
+    [
+     "37,",
+     "ISA 37:1"
+    ],
+    [
+     "behind.",
+     "ISA 37:33"
+    ]
+   ],
+   "highlight": [
+    [
+     "Zion.",
+     "Zion"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "In Lamentations, they're tied, seventeen each.",
+   "sync": [
+    [
+     "Lamentations,",
+     "LAM 5:1"
+    ],
+    [
+     "tied,",
+     "LAM 5:19"
+    ],
+    [
+     "each.",
+     "LAM 5:19"
+    ]
+   ],
+   "highlight": [
+    [
+     "tied,",
+     "Zion"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "Then Joel: “in Mount Zion and in Jerusalem there will be those who escape.” Zion takes first place.",
+   "sync": [
+    [
+     "Joel:",
+     "JOE 1:1"
+    ],
+    [
+     "who",
+     "JOE 2:32"
+    ],
+    [
+     "escape.”",
+     "pass:Zion>Sinai"
+    ],
+    [
+     "place.",
+     "MIC 5:1"
+    ]
+   ],
+   "highlight": [
+    [
+     "Zion",
+     "Zion"
+    ]
+   ],
+   "cards": [
+    {
+     "text": "in Mount Zion and in Jerusalem there will be those who escape",
+     "ref": "JOE 2:32"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "In the Gospels, the Mount of Olives climbs. Its last mention, after Jesus ascends, puts it third.",
+   "sync": [
+    [
+     "Gospels,",
+     "MAT 1:1"
+    ],
+    [
+     "climbs.",
+     "JOH 8:2"
+    ],
+    [
+     "third.",
+     "pass:Olives>Seir"
+    ]
+   ],
+   "highlight": [
+    [
+     "Olives",
+     "Olives"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Sinai fights back in Acts and Galatians, to within one.",
+   "sync": [
+    [
+     "Acts",
+     "ACT 7:30"
+    ],
+    [
+     "Galatians,",
+     "GAL 4:24"
+    ],
+    [
+     "one.",
+     "GAL 4:26"
+    ]
+   ],
+   "highlight": [
+    [
+     "Sinai",
+     "Sinai"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Then Hebrews: “you have come to Mount Zion.”",
+   "sync": [
+    [
+     "Hebrews:",
+     "HEB 12:22"
+    ],
+    [
+     "Zion.”",
+     "HEB 12:23"
+    ]
+   ],
+   "highlight": [
+    [
+     "Hebrews:",
+     "Zion"
+    ]
+   ],
+   "cards": [
+    {
+     "text": "you have come to Mount Zion",
+     "ref": "HEB 12:22"
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Final count: Zion, 24. Sinai, 21. The Mount of Olives, 15.",
+   "sync": [
+    [
+     "count:",
+     "end"
+    ]
+   ],
+   "highlight": [
+    [
+     "Zion,",
+     "Zion"
+    ],
+    [
+     "Sinai,",
+     "Sinai"
+    ],
+    [
+     "Olives,",
+     "Olives"
+    ]
+   ]
+  },
+  {
+   "id": "s11",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "A new Bible race every Sunday and Wednesday. Subscribe to see the next one.",
+   "endcard": true,
+   "note": "YouTube close (race005 method, 2026-12-14): end card follow line 'Subscribe to see the next race'."
+  }
+ ]
+}

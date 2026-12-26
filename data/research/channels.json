@@ -1,0 +1,396 @@
+{
+ "_note": "Channels tracked by tools/channel_tracker.py. Metadata only (public RSS feeds; optional yt-dlp --flat-playlist for subscriber counts; optional public TikTok profile counts). Edit freely: add {name, group, channel_id, youtube_handle, tiktok_handle}. Group \"ours\" is our own channel. Created 2026-12-10.",
+ "channels": [
+  {
+   "name": "The Bible Lived",
+   "group": "ours",
+   "channel_id": "UCnu5p9r-0hmIjZd5Bt_agAA",
+   "youtube_handle": "@thebiblelived",
+   "tiktok_handle": "thebiblelived"
+  },
+  {
+   "name": "Lumiverb",
+   "group": "core",
+   "channel_id": "UCPatjn1eON07x4fBW6nI2qQ",
+   "youtube_handle": "@Lumiverb"
+  },
+  {
+   "name": "BELIEFCLIPS",
+   "group": "core",
+   "channel_id": "UCa4hLREunii5yX3ZVFjtj5w",
+   "youtube_handle": "@Beliefclips",
+   "tiktok_handle": "beliefclips"
+  },
+  {
+   "name": "Rest by Grace",
+   "group": "core",
+   "channel_id": "UCaYRTejx32T-JGDxL8khrYA",
+   "youtube_handle": "@RestbyGrace"
+  },
+  {
+   "name": "Animated Bible Stories",
+   "group": "core",
+   "channel_id": "UCfgtqAZ0dpjkEvjwHSh0Zww",
+   "youtube_handle": "@ladyleopublishing966"
+  },
+  {
+   "name": "Verse And Vibes",
+   "group": "core",
+   "channel_id": "UCSMlZCszwisvS5kBTLDC3WQ",
+   "youtube_handle": "@unusdeus"
+  },
+  {
+   "name": "Bible Animations",
+   "group": "core",
+   "channel_id": "UCRKZqt7rf6_Lo5rFwuPTKmw",
+   "youtube_handle": "@bible.animations"
+  },
+  {
+   "name": "BibleProject",
+   "group": "core",
+   "channel_id": "UCVfwlh9XpX2Y_tQfjeln9QA",
+   "youtube_handle": "@bibleproject",
+   "tiktok_handle": "bibleproject"
+  },
+  {
+   "name": "Superbook",
+   "group": "core",
+   "channel_id": "UCmkgg5el8Fg3IX_baZyfSaQ",
+   "youtube_handle": "@SuperbookTV"
+  },
+  {
+   "name": "Jacob Coyne",
+   "group": "core",
+   "channel_id": "UCUi0D6jqfDPlF11w1OUUNdw",
+   "youtube_handle": "@JacobCoyne"
+  },
+  {
+   "name": "Imperium Populorum",
+   "group": "core",
+   "channel_id": "UCHyVqwKnoOIJAp9nAeX6BXg",
+   "youtube_handle": "@ImperiumPopulorum"
+  },
+  {
+   "name": "WHEN JESUS CAME",
+   "group": "core",
+   "channel_id": "UCtbk3YHtIIifxsoyzkoYGrA",
+   "youtube_handle": "@whenjesuscame-e6h"
+  },
+  {
+   "name": "God's Way Foundation",
+   "group": "core",
+   "channel_id": "UCuZdNAvgfioSjKqbbbj1mhA",
+   "youtube_handle": "@godswayfoundation"
+  },
+  {
+   "name": "BREAD & PROMISE",
+   "group": "small_ai_breakout",
+   "channel_id": "UC7JvvGs1Z_irez3sszBO6wA",
+   "youtube_handle": "@Breadandpromisetv"
+  },
+  {
+   "name": "Holy Cinema",
+   "group": "small_ai_breakout",
+   "channel_id": "UCSdwCW11TH0HI9sNug8UYIA",
+   "youtube_handle": "@holyCinema1"
+  },
+  {
+   "name": "Bible History",
+   "group": "small_ai_breakout",
+   "channel_id": "UCM8pCYjvKrtAsOmCXE0btFA",
+   "youtube_handle": "@BibleHistory-b2j"
+  },
+  {
+   "name": "Chronicles Of The Bible",
+   "group": "small_ai_breakout",
+   "channel_id": "UCrF4IMWfZGGqifZCxxq9lQQ",
+   "youtube_handle": "@ChroniclesOfThe_Bible"
+  },
+  {
+   "name": "3D Bible StoryVerse",
+   "group": "small_ai_breakout",
+   "channel_id": "UCL0d2k1TBggACFWyTciqxKA",
+   "youtube_handle": "@3DBibleStoryVerse"
+  },
+  {
+   "name": "Jesus Story Films",
+   "group": "small_ai_breakout",
+   "channel_id": "UCNBPxQAbXihJ6FPdcOlmbPw",
+   "youtube_handle": "@JesusStoryFilmsUSA"
+  },
+  {
+   "name": "Unraveling the Scriptures",
+   "group": "longform_ai",
+   "channel_id": "UC7lArlQ18UhSjXwO--aykhQ",
+   "youtube_handle": null
+  },
+  {
+   "name": "The Power of the Word",
+   "group": "longform_ai",
+   "channel_id": "UCXmqR3oz1H_dvDc6nerTvgw",
+   "youtube_handle": null
+  },
+  {
+   "name": "Ear to Hear",
+   "group": "longform_ai",
+   "channel_id": "UCTzZ2-byV7kigoeQ1ZQ39ig",
+   "youtube_handle": null
+  },
+  {
+   "name": "Biblical Facts",
+   "group": "longform_ai",
+   "channel_id": "UCa5C84-W0gnwntub2QS10rw",
+   "youtube_handle": null
+  },
+  {
+   "name": "PastInSeconds",
+   "group": "adjacent",
+   "channel_id": "UC8-oYcbBvw60VkYHmdY_VAw",
+   "youtube_handle": "@Pastinseconds-1"
+  },
+  {
+   "name": "Sunday's Coming",
+   "group": "adjacent",
+   "channel_id": "UCdIJxaloIlM-1IJ2TGtCflg",
+   "youtube_handle": "@SundaysComing33"
+  },
+  {
+   "name": "God's Perspective (small, 2026-11)",
+   "group": "longform",
+   "channel_id": "UCGPcE9fCBO9E7i-DnWg3xTg",
+   "youtube_handle": "@GodsPerspective29"
+  },
+  {
+   "name": "God's Perspective (original, 2026-04)",
+   "group": "longform",
+   "channel_id": "UC-V9-gFIrfWdCCNsocDWmRQ",
+   "youtube_handle": "@GodsPerspective10"
+  },
+  {
+   "name": "Ink of Sinai",
+   "group": "longform",
+   "channel_id": "UCfcZ-N_05te_XgBPm0zcYhQ"
+  },
+  {
+   "name": "BibleJourney",
+   "group": "longform",
+   "channel_id": "UCzSPJ4Oa5j4W5pHiiTDmtAw",
+   "youtube_handle": "@biblejourney-v3h"
+  },
+  {
+   "name": "Sober Christian",
+   "group": "longform",
+   "channel_id": "UCm9_Cd_ebqe5oxm31HnNhOQ"
+  },
+  {
+   "name": "Quiet With God",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCzHcHEncRCcVQjG91FSJ4_A",
+   "youtube_handle": "@QuietStoryWithGod",
+   "note": "added 2026-12-14: 'Adam and Eve's Other Children' Short 4.37M within the last month (search, 'this month' filter)"
+  },
+  {
+   "name": "Why Would God",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC150qr0ku5eYUR0nB0WDRBw",
+   "youtube_handle": "@Whywouldgod",
+   "note": "added 2026-12-14: Book of Life question Short 1.37M within the last month"
+  },
+  {
+   "name": "1260 Days",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCqhJDM8FLHAMr1EeUTp83bg",
+   "youtube_handle": "@1260d",
+   "note": "added 2026-12-14: 6.2K subs; animated Short 1.21M in 7 days (posted 2026-12-07)"
+  },
+  {
+   "name": "ThinkBitz",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC5CQMz_6bXy93QvNmRCFTxQ",
+   "youtube_handle": "@ThinkBitzz",
+   "note": "added 2026-12-14: 'number 3 in Jesus' story' Short 1.48M in 12 days (posted 2026-12-03)"
+  },
+  {
+   "name": "Afterhour Theory",
+   "group": "adjacent",
+   "channel_id": "UC8wGV7tnX68rxxXxstp6jhQ",
+   "youtube_handle": "@afterhourtheories",
+   "note": "added 2026-12-14: church-history artifact Short (Codex Gigas) 1.33M within the last month"
+  },
+  {
+   "name": "Thinking Through Theology",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC-vQRPwNli9pH0vs7AZ7sEQ",
+   "youtube_handle": "@ThinkingThroughTheology-k2d",
+   "note": "Added 2026-12-17: 1.8M photoreal AI skit (thief at heaven's gate), then Part X of Y series. See docs/research/thinking-through-theology-2026-12-17.md"
+  },
+  {
+   "name": "Christian Tabernacle Radio",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCKtlgiaWAiVOp3SmbNaXgRA",
+   "youtube_handle": "@christiantabernacleradio",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Ten Second Truth",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCPIuIrZkGWGtan1ZX1U2V6w",
+   "youtube_handle": "@TruthInTenSeconds",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Pocket Bible Stories",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCo8Eaezb1Z5cxQIigcgWyrg",
+   "youtube_handle": "@PocketBibleStories",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Luke 15",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC5vjBnrIoO946sXfM6iVxuA",
+   "youtube_handle": "@biblewithbro",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "F_H_A",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCMISa_xCnelGQDBKEjPx9SQ",
+   "youtube_handle": "@sklkd93",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Aletheia Bible Stories",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCidSE_14O70S0LdiwsXwd3w",
+   "youtube_handle": "@AletheiaBibleStories",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "TheoLogic",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCEZzgMIBXZp8wwewoRFhL_g",
+   "youtube_handle": "@TheoLogic-rcg",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Amen Works",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC4ceMDtT8an-IudbL7A_Pzg",
+   "youtube_handle": "@amenworks",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Off The Kirb Ministries",
+   "group": "adjacent",
+   "channel_id": "UC8p6aqja2so3hfQCwaiutow",
+   "youtube_handle": "@offthekirb",
+   "added": "2026-12-19"
+  },
+  {
+   "name": "Jesus Christ (@JesusChristStoriesTV)",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCLjFAiJbajH9hTf8zt0MeuQ",
+   "youtube_handle": "@JesusChristStoriesTV",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Jesus Responds",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCoXOyNJ_0oiOVMMFjC-d4Sw",
+   "youtube_handle": "@JesusRespondsShorts",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "BIBLE WISDOM",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC4fEfLQrfvAlZirHv4S-ZSw",
+   "youtube_handle": "@biblewisdom0",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "JoltFilms",
+   "group": "adjacent",
+   "channel_id": "UCluRl7sqhkv9q2w1h8d28rg",
+   "youtube_handle": "@joltfilms3d",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "JesusBYS",
+   "group": "adjacent",
+   "channel_id": "UCQEHOBJYRxGsKPAFZFLGZdQ",
+   "youtube_handle": "@JesusBYS",
+   "added": "2026-12-21"
+  },
+  {
+   "name": "Lumen Salvation",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC3QLDOMWD_Y6ERftLAYZhjg",
+   "youtube_handle": "@LumenSalvation",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Faith in 5",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCKKXGptfxXnaSK7XGr3Y20g",
+   "youtube_handle": "@Faith_in_5",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Holy Mind",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UCw0ooj9Snry_bH1x0XJ2O5w",
+   "youtube_handle": "@HooolyMind",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Kingdom Blueprint Daily",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC-GzqUUdowZsYO6S2XI3iaQ",
+   "youtube_handle": "@KingdomBlueprintDaily",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Divine Truths",
+   "group": "small_breakout_2026-12",
+   "channel_id": "UC7w-WUEJUvfLzZeeoTln5Yg",
+   "youtube_handle": "@DivineTruths-h3e",
+   "added": "2026-12-23"
+  },
+  {
+   "name": "Epic Sky Music",
+   "group": "jesus_shorts_2026-12",
+   "channel_id": "UCBS-r7IF4woRE4xx6LoDOWg",
+   "youtube_handle": "@EpicSkyMusic998",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Voice of Jesus",
+   "group": "jesus_shorts_2026-12",
+   "channel_id": "UCT9-8RLiVFv8wm_6ogJ6eJg",
+   "youtube_handle": "@VoiceOfJesusFaith",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "CROWN & SCROLL",
+   "group": "jesus_shorts_2026-12",
+   "channel_id": "UCzNCU7yu6lKtGRHL3iUBTCg",
+   "youtube_handle": "@CrownAndScrollFilms",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "Bible universe media",
+   "group": "jesus_shorts_2026-12",
+   "channel_id": "UC8ZdU9npL3tkD8TJE0Gs3bA",
+   "youtube_handle": "@Bibleuniversemedia",
+   "added": "2026-12-25"
+  },
+  {
+   "name": "TRUTH-UNFOLDED",
+   "group": "jesus_shorts_2026-12",
+   "channel_id": "UC_njBHVI8vIiu1akowy3EIA",
+   "youtube_handle": "@TRUTH_UNFOLDEDD",
+   "added": "2026-12-25"
+  }
+ ]
+}

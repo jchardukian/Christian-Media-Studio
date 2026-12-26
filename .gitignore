@@ -1,0 +1,15 @@
+.cache/
+node_modules/
+episodes/*/build/
+*.parts/
+deliverables/*.mp4
+__pycache__/
+episodes/_lab/ai_test/tmp/
+episodes/*/ai/out/
+episodes/*/ai/img/raw/
+episodes/*/ai/clip/raw/
+episodes/*/ai/*.log
+episodes/*/*/build/
+
+# Psalms for sleep: full video is too big for git (review excerpt is committed)
+deliverables/review/videos/sleep_*_full.mp4

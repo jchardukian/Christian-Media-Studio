@@ -1,0 +1,208 @@
+{
+ "episode": "ep003",
+ "working_title": "What the Bible Says About Unanswered Prayer",
+ "translation": "World English Bible (engwebp edition, public domain)",
+ "voice": "kokoro:bm_george",
+ "status": "DRAFT 2.1 (2026-12-07): independent contextual review applied (2 must-fix, all should-fix, most optional; see docs/editorial-review-ep003.md). ChatGPT wording notes applied (b07, b15). Awaiting owner approval. Not narrated yet.",
+ "beats": [
+  {
+   "id": "b01",
+   "scene": "night",
+   "kind": "commentary",
+   "text": "Every night for six months, Elena has prayed the same prayer. For her son, Daniel. He moved away, stopped calling, stopped answering. And every night, before she turns off the light, she checks her phone one more time. Nothing. Elena isn't a real person. But maybe you've prayed a prayer like hers."
+  },
+  {
+   "id": "b02",
+   "scene": "night",
+   "kind": "commentary",
+   "text": "And somewhere in that silence, a harder question shows up. Is God even listening?"
+  },
+  {
+   "id": "b03",
+   "scene": "title",
+   "kind": "commentary",
+   "text": "If you've asked that, you're in good company. The Bible doesn't hide unanswered prayer. There's a lot of it."
+  },
+  {
+   "id": "b04",
+   "scene": "psalm",
+   "kind": "scripture",
+   "text": "One of the psalms, which tradition links to King David, opens like this. [[PSA 13:1|How long, LORD? Will you forget me forever? How long will you hide your face from me?]]",
+   "cards": [
+    {
+     "ref": "PSA 13:1",
+     "text": "How long, LORD? Will you forget me forever? How long will you hide your face from me?"
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "scene": "psalm",
+   "kind": "commentary",
+   "text": "That's a prayer. It's in the Bible. God's people were given words for exactly this feeling. Telling God he feels far away isn't a lack of faith. It's talking to him honestly."
+  },
+  {
+   "id": "b06",
+   "scene": "psalm",
+   "kind": "scripture",
+   "text": "And notice where the psalm goes. It never tells us what changed. Then it turns to this: [[PSA 13:5|But I trust in your loving kindness.]]",
+   "cards": [
+    {
+     "ref": "PSA 13:5",
+     "text": "But I trust in your loving kindness."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "scene": "garden",
+   "kind": "scripture",
+   "text": "Even Jesus asked for his suffering to pass, while yielding to his Father's will. On the night before he died, he went to a garden called Gethsemane, and Mark says he [[MAR 14:33|began to be greatly troubled and distressed.]]",
+   "cards": [
+    {
+     "ref": "MAR 14:33",
+     "text": "began to be greatly troubled and distressed."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "scene": "garden",
+   "kind": "scripture",
+   "text": "Then he prayed, [[MAR 14:36|Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire.]]",
+   "cards": [
+    {
+     "ref": "MAR 14:36",
+     "text": "Abba, Father, all things are possible to you. Please remove this cup from me. However, not what I desire, but what you desire."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "scene": "garden",
+   "kind": "commentary",
+   "text": "The cup was not taken away. By the next morning, he was on the cross. Christians believe God was doing something there far bigger than anyone in that garden could see. Jesus knows from the inside what it is to pray with everything in you, and to receive an answer different from what you asked."
+  },
+  {
+   "id": "b10",
+   "scene": "paul",
+   "kind": "scripture",
+   "text": "Paul knew it too. He describes [[2CO 12:7|a thorn in the flesh]], and no one knows exactly what it was. He writes, [[2CO 12:8|I begged the Lord three times that it might depart from me.]]",
+   "cards": [
+    {
+     "ref": "2CO 12:8",
+     "text": "I begged the Lord three times that it might depart from me."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "scene": "paul",
+   "kind": "scripture",
+   "text": "As far as Paul tells us, the thorn stayed. But the Lord told him, [[2CO 12:9|My grace is sufficient for you, for my power is made perfect in weakness.]]",
+   "cards": [
+    {
+     "ref": "2CO 12:9",
+     "text": "My grace is sufficient for you, for my power is made perfect in weakness."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "scene": "meaning",
+   "kind": "commentary",
+   "text": "So what do these stories tell us? Not that God ignores prayer. And not that if you pray hard enough, you'll always get what you asked for. Sometimes the situation doesn't change. For Paul, God's grace met him inside it."
+  },
+  {
+   "id": "b13",
+   "scene": "notlist",
+   "kind": "commentary",
+   "text": "Here's what unanswered prayer doesn't have to mean. The Bible does name some reasons prayers go unanswered. But a prayer that seems unanswered doesn't automatically mean you did something wrong. It doesn't prove your faith was too small. And it doesn't mean God has stopped caring."
+  },
+  {
+   "id": "b14",
+   "scene": "father",
+   "kind": "scripture",
+   "text": "Jesus did say, [[MAT 7:7|Ask, and it will be given you.]] And he went on, [[MAT 7:9|who is there among you who, if his son asks him for bread, will give him a stone?]] [[MAT 7:11|how much more will your Father who is in heaven give good things to those who ask him!]]",
+   "cards": [
+    {
+     "ref": "MAT 7:7",
+     "text": "Ask, and it will be given you."
+    },
+    {
+     "ref": "MAT 7:11",
+     "text": "how much more will your Father who is in heaven give good things to those who ask him!"
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "scene": "father",
+   "kind": "commentary",
+   "text": "Christians have long wrestled with how that fits with prayers like Elena's. A common Christian way to understand it is this. Jesus promises a good Father who gives good things, though not every request exactly as we asked it. Even Jesus prayed, [[MAR 14:36|not what I desire, but what you desire.]]"
+  },
+  {
+   "id": "b16",
+   "scene": "widow",
+   "kind": "scripture",
+   "text": "Jesus also told a story about a widow who kept coming back to an unjust judge until he finally helped her. Luke says Jesus told it to show [[LUK 18:1|that they must always pray and not give up,]] and Jesus contrasts God with that judge.",
+   "cards": [
+    {
+     "ref": "LUK 18:1",
+     "text": "they must always pray and not give up"
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "scene": "spirit",
+   "kind": "scripture",
+   "text": "And when you don't even have words left, Paul writes, [[ROM 8:26|the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.]]",
+   "cards": [
+    {
+     "ref": "ROM 8:26",
+     "text": "the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "scene": "steps",
+   "kind": "commentary",
+   "text": "So what can you do while you wait? Here are three things to try."
+  },
+  {
+   "id": "b19",
+   "scene": "step1",
+   "kind": "commentary",
+   "text": "One. Pray honestly. Borrow the psalm's words if you need to. [[PSA 13:1|How long, LORD?]] God can handle your honesty."
+  },
+  {
+   "id": "b20",
+   "scene": "step2",
+   "kind": "commentary",
+   "text": "Two. Keep praying, and keep a record. Write down what you asked, and when. Many people find that, looking back, they can see things they missed at the time. Not always the answer they wanted."
+  },
+  {
+   "id": "b21",
+   "scene": "step3",
+   "kind": "commentary",
+   "text": "Three. Don't wait alone. Tell a friend, a pastor or a priest what you've been praying for, and let them pray with you. And if the silence has turned into hopelessness, please talk to a doctor or a licensed counselor too, alongside a pastor or priest. If you are in crisis, in the U.S. call or text nine eight eight, or contact your local emergency services. There are more helplines in the description."
+  },
+  {
+   "id": "b22",
+   "scene": "resolution",
+   "kind": "commentary",
+   "text": "Elena still prays for Daniel every night. One night she prayed the psalm instead of her own words. [[PSA 13:1|How long, LORD?]] And she found she could pray the end of it too. [[PSA 13:5|I trust in your loving kindness.]] Her phone is still quiet. But she isn't praying alone anymore. Two friends from church pray with her now, every Thursday."
+  },
+  {
+   "id": "b23",
+   "scene": "ending",
+   "kind": "commentary",
+   "text": "In the Bible, unanswered prayer isn't the end of the conversation. Sometimes it's where the most honest part begins. If there's a prayer you've stopped praying, maybe pray it one more time today."
+  }
+ ],
+ "review": {
+  "contextual_review": "independent reviewer pass, 2026-12-07; all must-fix and should-fix items applied; optional items applied except Hebrews 5:7 (kept the beat short). Visual note: never show Daniel as cold or Elena repeatedly calling him."
+ }
+}

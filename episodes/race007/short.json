@@ -1,0 +1,212 @@
+{
+ "episode": "race007-short",
+ "working_title": "Seven Finishes 3rd of 12 Bible Number Words",
+ "race_start": "GEN 2:1",
+ "opening_note": "Chart and Two's spotlight on screen from frame 0 (after Gen 1:16, 'two great lights'); the Genesis 5 ages pour in while the question is spoken, so Seven, Eight and Five take first place in turn within the first 2-3 s. Every value on screen is a real cumulative count at a real verse (verse-level table); movement between verses is animation.",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Seven is the Bible's most famous number. But of these twelve number words, it doesn't even finish second.",
+   "sync": [
+    [
+     "is",
+     "GEN 5:6"
+    ],
+    [
+     "Bible's",
+     "GEN 5:12"
+    ],
+    [
+     "famous",
+     "GEN 5:14"
+    ],
+    [
+     "number.",
+     "GEN 5:31"
+    ],
+    [
+     "even",
+     "GEN 7:1"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "In Genesis, seven takes first place at the flood, and again in Pharaoh's dream.",
+   "sync": [
+    [
+     "Genesis,",
+     "GEN 7:3"
+    ],
+    [
+     "flood,",
+     "GEN 7:4"
+    ],
+    [
+     "again",
+     "GEN 30:1"
+    ],
+    [
+     "dream.",
+     "GEN 41:28"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Then Exodus builds the tabernacle: two rings, two cherubim. Two takes first place, and never gives it back.",
+   "sync": [
+    [
+     "Exodus",
+     "EXO 1:1"
+    ],
+    [
+     "cherubim.",
+     "EXO 25:18"
+    ],
+    [
+     "place,",
+     "EXO 25:20"
+    ],
+    [
+     "back.",
+     "end:DEU"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "By First Chronicles, three passes seven for second place.",
+   "sync": [
+    [
+     "First",
+     "1CH 1:1"
+    ],
+    [
+     "passes",
+     "pass:Three>Seven"
+    ],
+    [
+     "place.",
+     "end:1CH"
+    ]
+   ],
+   "highlight": [
+    [
+     "three",
+     "Three"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "Seven falls behind, through the prophets, the Gospels and the letters.",
+   "sync": [
+    [
+     "prophets",
+     "ISA 1:1"
+    ],
+    [
+     "letters.",
+     "end:JUD"
+    ]
+   ],
+   "highlight": [
+    [
+     "Seven",
+     "Seven"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Then Revelation: seven churches, seven seals, seven trumpets, seven bowls.",
+   "sync": [
+    [
+     "Revelation:",
+     "REV 1:1"
+    ],
+    [
+     "churches,",
+     "REV 2:1"
+    ],
+    [
+     "seals,",
+     "REV 6:1"
+    ],
+    [
+     "trumpets,",
+     "REV 9:1"
+    ],
+    [
+     "bowls.",
+     "REV 17:1"
+    ]
+   ],
+   "highlight": [
+    [
+     "Revelation:",
+     "Seven"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Seven gains 55 in one book, and still ends 26 short.",
+   "sync": [
+    [
+     "ends",
+     "end"
+    ]
+   ],
+   "highlight": [
+    [
+     "Seven",
+     "Seven"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Final count: two, 842. Three, 492. Seven, 466.",
+   "highlight": [
+    [
+     "two,",
+     "Two"
+    ],
+    [
+     "Three,",
+     "Three"
+    ],
+    [
+     "Seven,",
+     "Seven"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "A new Bible race every Sunday and Wednesday. Follow so you don't miss the next one.",
+   "endcard": true,
+   "note": "Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md)."
+  }
+ ]
+}

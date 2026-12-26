@@ -1,0 +1,84 @@
+{
+ "video": "deliverables/review/videos/verse_v030_f.mp4",
+ "sha256": "68bee69f2ce8cd6557a2db98a2278a5478d58f1cc3a2967666e94f5eef0b0b1a",
+ "tiktok_video": "deliverables/review/videos/verse_v030_f_tt.mp4",
+ "tiktok_sha256": "f89dcda3af4f1e1e6dc26e94982651bbec0d282cf8d9bf89e9647a76dfea611d",
+ "contact_sheet": "deliverables/review/verse_v030_f_contact.png",
+ "date": "2026-12-25",
+ "replaces_for_review": "verse_v030_v1.mp4 / verse_v030_v1_tt.mp4 (not uploaded; Buffer and R2 untouched)",
+ "first_frame_change": "Series tag (VERSE IN CONTEXT + Matthew 5:38–39 pill) hidden 0-2.5 s, fades in 2.5-2.8 s (overlay tagIn). Opener ey1 is the same clip and timing, punched in from the wide group (1.04x) to 1.60-1.68x on the angry man's face and raised fist (no close-up clip of him exists). Hook title unchanged (y 1250), now on his chest, clear of his face. Cuts unchanged (same narration).",
+ "spend": "$0 (local render only; same pictures, clips, narration and mix)",
+ "duration": {
+  "youtube": 24.942,
+  "tiktok": 24.942
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "audit_motion": "VIOLATIONS 0 — track frames 748 (24.93 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.03; stills in first 10 s: none",
+  "edit": "ey1 0-2.95 (hook, punched in 1.60-1.68x on the angry man's face and raised fist; used to 2.51 s before the fist comes down) | ey2 2.95-7.10 | ey5 7.10-9.85 | ey3 9.85-15.75 (THE VERSE) | ey2 15.75-17.05 | ey4 17.05-20.95 (used to 3.31 s) | ey5 20.95-24.94 (0.66x; end card)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 1.7
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 1.7
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   10.03
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card. Same mix file as v030_v1 (decoded audio of the _f masters is bit-identical to verse_v030_v1.mp4)."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beat gaps of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 70,
+   "words": 70,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 70,
+   "words": 70,
+   "diffs": []
+  },
+  "note": "70/70"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 70,
+   "median_s": 0.01,
+   "max_s": 0.36
+  },
+  "tiktok": {
+   "matched_words": 70,
+   "median_s": 0.01,
+   "max_s": 0.36
+  },
+  "note": "caption word starts vs ASR word starts (same words.json as v1)."
+ },
+ "scripture": "OK: 3 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1; v032 hook title set in Nunito 900).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "weak_spots": "The ey1 punch-in is an upscale (~2.4x of the 716 px clip width): softer than the other shots, but no close-up of the angry man exists without a paid clip. Captions remain on screen from frame 0 (hook title + caption = two text layers). Otherwise as v030_v1 (24.9 s; ey5 at 0.66x before the card; ey3 upscaled crop)."
+}

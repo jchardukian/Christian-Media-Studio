@@ -1,0 +1,146 @@
+{
+ "episode": "pillars_p006_covenant",
+ "note": "Narration for 'What was inside the Ark of the Covenant?' (3D, code-drawn, $0; length test, ~2 min). Scripture in [[...]] is checked against the WEB by tools/scripture.py. Interpretation is said as interpretation: the cubit length, the 'before' vs 'in which was' detail, what became of the jar and the rod, and the ark's later fate. Restructured 2026-12-16 to the why-they-went-viral §4 checklist: number + broken assumption at 0 s, open loops (which two? where?), second loop at the midpoint, reveal (1 Kings 8:9, then Revelation 11:19) in the last third, a line turned to the viewer, then a brief Subscribe. Accuracy fix 2026-12-16 (lead): the hook and payoff keep the documented contents (Hebrews 9:4 'with', 1 Kings 8:9 'only the tablets inside') separate from the unknown fate of the jar and rod. Hook reworked 2026-12-17 (owner: hook too weak): 'The Ark of the Covenant held three things. By King Solomon's day, two of them were gone.' Hebrews 9:4 ('in which was') for the three; 1 Kings 8:9 for 'only the tablets'; what happened to the jar and rod is still left open.",
+ "beats": [
+  {
+   "id": "c1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "The Ark of the Covenant held three things. By King Solomon's day, two of them were gone. So which two? And where did they go?"
+  },
+  {
+   "id": "c2",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "It was smaller than most people picture."
+  },
+  {
+   "id": "c3",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "[[EXO 25:10|Its length shall be two and a half cubits, its width a cubit and a half, and a cubit and a half its height.]]",
+   "cards": [
+    {
+     "ref": "EXO 25:10",
+     "text": "Its length shall be two and a half cubits, its width a cubit and a half, and a cubit and a half its height."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "At about eighteen inches a cubit, that's about three and three quarter feet long, and two and a quarter feet wide and high. Below a six-foot man's waist."
+  },
+  {
+   "id": "c5",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Acacia wood covered with gold, and on the lid, two golden cherubim, wings spread upward."
+  },
+  {
+   "id": "c6",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "So what was kept with it? The book of Hebrews names all three."
+  },
+  {
+   "id": "c7",
+   "scene": "rlaw",
+   "kind": "scripture",
+   "text": "[[HEB 9:4|a golden pot holding the manna, Aaron's rod that budded, and the tablets of the covenant]].",
+   "cards": [
+    {
+     "ref": "HEB 9:4",
+     "text": "the ark of the covenant overlaid on all sides with gold, in which was a golden pot holding the manna, Aaron’s rod that budded, and the tablets of the covenant",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "The manna: the bread from the sky that fed Israel for forty years, kept for the generations to come."
+  },
+  {
+   "id": "c9",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "The rod: Aaron's staff, the one rod of twelve that sprouted, blossomed, and bore ripe almonds overnight."
+  },
+  {
+   "id": "c10",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "And the tablets: the second set, with the Ten Commandments."
+  },
+  {
+   "id": "c11",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Careful readers notice one detail. The Old Testament says the jar and the rod were laid up before the Testimony. Hebrews says in it. Readers explain that in different ways."
+  },
+  {
+   "id": "c12",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "But the strangest part comes about five hundred years later. Solomon's priests carry the ark into his new temple. And look what was in it."
+  },
+  {
+   "id": "c13",
+   "scene": "rkings",
+   "kind": "scripture",
+   "text": "[[1KI 8:9|There was nothing in the ark except the two stone tablets which Moses put there at Horeb]].",
+   "cards": [
+    {
+     "ref": "1KI 8:9",
+     "text": "There was nothing in the ark except the two stone tablets which Moses put there at Horeb",
+     "climax": true
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "The manna and the rod weren't in it. What happened to them? The Bible never says. Every answer you've heard is a guess."
+  },
+  {
+   "id": "c15",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "And the ark itself? Its fate isn't recorded. Traditions say it was hidden, or taken to Babylon, or to Ethiopia. None can be confirmed."
+  },
+  {
+   "id": "c16",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "But the last time the Bible mentions the ark, it isn't on earth at all. In John's vision:"
+  },
+  {
+   "id": "c17",
+   "scene": "rgospel",
+   "kind": "scripture",
+   "text": "[[REV 11:19|God's temple that is in heaven was opened, and the ark of the Lord's covenant was seen in his temple.]]",
+   "cards": [
+    {
+     "ref": "REV 11:19",
+     "text": "God’s temple that is in heaven was opened, and the ark of the Lord’s covenant was seen in his temple."
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Whatever became of the jar and the rod, the words on those tablets survived. You can read them today, in Exodus twenty."
+  },
+  {
+   "id": "c19",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Follow for the next one."
+  }
+ ]
+}

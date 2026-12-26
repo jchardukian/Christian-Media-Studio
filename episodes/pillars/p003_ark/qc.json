@@ -1,0 +1,90 @@
+{
+ "duration": 35.0,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1",
+   "nb_frames": "1050"
+  },
+  {
+   "codec_name": "aac",
+   "r_frame_rate": "0/0",
+   "nb_frames": "1642"
+  }
+ ],
+ "decode_errors": 0,
+ "freezes_over_1s": [],
+ "lufs": -14.2,
+ "true_peak_dbtp": -1.5,
+ "motion_per_second": [
+  0.58,
+  0.44,
+  0.42,
+  1.68,
+  0.64,
+  0.74,
+  0.9,
+  0.96,
+  0.99,
+  0.95,
+  1.48,
+  1.01,
+  0.92,
+  1.05,
+  1.02,
+  1.02,
+  0.94,
+  0.89,
+  1.35,
+  0.62,
+  0.62,
+  1.41,
+  0.59,
+  1.39,
+  1.39,
+  0.92,
+  1.12,
+  2.1,
+  0.74,
+  0.64,
+  0.62,
+  2.04,
+  0.3,
+  0.07,
+  0.07
+ ],
+ "min_motion": 0.07,
+ "longest_still_s": 2.73,
+ "darkest_frame_luma": 49.5,
+ "brightest_frame_luma": 100.4,
+ "file": "deliverables/review/videos/pillars_p003_ark.mp4",
+ "sha256": "70a7cd3bb318105f349ff630be23be07ed7ca5c96dc40bca81ac9e278127cfd1",
+ "tt_variant": {
+  "file": "deliverables/review/videos/pillars_p003_ark_tt.mp4",
+  "sha256": "0502ded85ab1308c2ae2dcef69521651f0a359f534cd1f2924c8bdbd8205f5bf",
+  "duration": 35.0,
+  "decode_errors": 0,
+  "freezes_over_1s": [],
+  "lufs": -14.2,
+  "true_peak_dbtp": -1.5,
+  "longest_still_s": 2.73
+ },
+ "chimes": {
+  "count": 2,
+  "at_s": [
+   14.0,
+   28.3
+  ]
+ },
+ "asr": {
+  "script_words": 81,
+  "matched": 81,
+  "pct": 100.0,
+  "differences": []
+ },
+ "scripture_gate": "tools/scripture.py: OK, 3 quotations verbatim (GEN 6:15, GEN 6:16) against engwebp_vpl.txt",
+ "motion_note": "First 10 s: continuous 3D camera motion (ark drop 0-0.85 s, then glide); no still > 2.73 s (the end card, blurred live frame with slow push-in).",
+ "visual_review": "Contact sheet + full-res frames at 2.5, 20, 23.3, 26.9, 33 s checked: labels readable, no overlaps after fixes, ark overhangs both end zones, 2 x 747 vs ark, 44-ft building level with 45-ft ark, three decks, royal-cubit outline."
+}

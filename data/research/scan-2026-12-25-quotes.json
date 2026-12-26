@@ -1,0 +1,17 @@
+{
+ "_note": "Quotes for topic candidates in docs/research/scan-2026-12-25.md, checked with tools/scripture.py (WEB). Candidates only; not scripts, not approved work.",
+ "beats": [
+  {"text": "K1 Roof: [[MAR 2:5|Son, your sins are forgiven you.]] [[MAR 2:6|there were some of the scribes sitting there and reasoning in their hearts]] [[MAR 2:7|Why does this man speak blasphemies like that? Who can forgive sins but God alone?]] [[MAR 2:11|I tell you, arise, take up your mat, and go to your house.]] [[MAR 2:12|He arose, and immediately took up the mat and went out in front of them all]] [[MAR 2:12|We never saw anything like this!]]"},
+  {"text": "K2 Storm: [[MAR 4:38|Teacher, don’t you care that we are dying?]] [[MAR 4:39|Peace! Be still!]] [[MAR 4:39|The wind ceased and there was a great calm.]] [[MAR 4:40|Why are you so afraid? How is it that you have no faith?]] [[MAR 4:41|Who then is this, that even the wind and the sea obey him?]]"},
+  {"text": "K3 Zacchaeus: [[LUK 19:5|Zacchaeus, hurry and come down, for today I must stay at your house.]] [[LUK 19:7|When they saw it, they all murmured, saying, “He has gone in to lodge with a man who is a sinner.”]] [[LUK 19:8|Behold, Lord, half of my goods I give to the poor. If I have wrongfully exacted anything of anyone, I restore four times as much.]] [[LUK 19:10|For the Son of Man came to seek and to save that which was lost.]]"},
+  {"text": "K4 God helps those (not in the Bible): [[MAR 2:17|Those who are healthy have no need for a physician, but those who are sick. I came not to call the righteous, but sinners to repentance.]] [[ROM 5:6|For while we were yet weak, at the right time Christ died for the ungodly.]]"},
+  {"text": "K5 Cross: [[MAR 15:30|save yourself, and come down from the cross!]] [[MAR 15:31|He saved others. He can’t save himself.]] [[MAR 15:39|Truly this man was the Son of God!]] [[MAR 16:6|He has risen! He is not here.]]"},
+  {"text": "K6 Nathanael: [[JOH 1:46|Can any good thing come out of Nazareth?]] [[JOH 1:46|Come and see.]] [[JOH 1:47|Behold, an Israelite indeed, in whom is no deceit!]] [[JOH 1:48|Before Philip called you, when you were under the fig tree, I saw you.]] [[JOH 1:49|Rabbi, you are the Son of God! You are King of Israel!]]"},
+  {"text": "K7 This too shall pass (not in the Bible): [[MAT 24:35]]"},
+  {"text": "K8 Cleanliness (not in the Bible): [[MAR 7:5|Why don’t your disciples walk according to the tradition of the elders, but eat their bread with unwashed hands?]] [[MAT 15:20|to eat with unwashed hands doesn’t defile the man.]] [[MAR 7:15|the things which proceed out of the man are those that defile the man.]]"},
+  {"text": "R1 Martha: [[JOH 11:21|Lord, if you would have been here, my brother wouldn’t have died.]] [[JOH 11:37|Couldn’t this man, who opened the eyes of him who was blind, have also kept this man from dying?]] [[JOH 11:39|Lord, by this time there is a stench, for he has been dead four days.]] [[JOH 11:43|Lazarus, come out!]]"},
+  {"text": "R2 Canaanite woman: [[MAT 15:23|Send her away; for she cries after us.]] [[MAT 15:27|Yes, Lord, but even the dogs eat the crumbs which fall from their masters’ table.]] [[MAT 15:28|Woman, great is your faith! Be it done to you even as you desire.]]"},
+  {"text": "R3 Spare the rod (idea is in Proverbs; exact saying is not): [[PRO 13:24]]"},
+  {"text": "R4 Woman at the well: [[JOH 4:9|How is it that you, being a Jew, ask for a drink from me, a Samaritan woman?]] [[JOH 4:29|Come, see a man who told me everything that I have done. Can this be the Christ?]]"}
+ ]
+}

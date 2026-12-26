@@ -1,0 +1,39 @@
+{
+ "video": "deliverables/review/videos/verse_v018_v1.mp4",
+ "date": "2026-12-13",
+ "duration": 43.833,
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1315
+ },
+ "decode_errors": 0,
+ "motion": {
+  "audit_motion": "audit_motion.py 18: VIOLATIONS 0 (9 clips, forward only, no stills in first 10 s)",
+  "freezes": []
+ },
+ "loudness": {
+  "lufs": -14.1,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.1
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   20.49
+  ]
+ },
+ "asr": {
+  "match": "120/120 (100%)"
+ },
+ "scripture": "tools/scripture.py episodes/verse/v018.json: OK, 7 quotations verbatim (WEB)",
+ "hook": "'The Bible never puts / the wise men at the manger' big title (78 px) from frame 0 over the moving caravan clip, spoken as the first sentence",
+ "contact_sheet": "deliverables/review/verse_v018_contact.png",
+ "weak_spots": [
+  "n8 (Luke line) still shows an older kneeling shepherd at the trough; it is captioned 'The manger is in Luke ... shepherds'"
+ ],
+ "pass": true,
+ "revision": "2026-12-13 coordinator fixes: hook re-narrated (same voice) and retitled 'The Bible never puts the wise men at the manger'; timing now spoken as inference ('Matthew gives no date. Many readers infer the visit came later, maybe months after the birth.'); 2:11 'the house' / 'young child' stay as text on the THE VERSE card; the later-visit line plays over the scribe studying a scroll (w2), not the shepherds-at-the-trough clip (n8 now only under the Luke line)."
+}

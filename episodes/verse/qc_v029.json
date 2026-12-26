@@ -1,0 +1,97 @@
+{
+ "video": "deliverables/review/videos/verse_v029_v1.mp4",
+ "sha256": "ef63464c8eff37fc94cbd966e2eb05cc173649d62b660ae0b26b0b09fec376ff",
+ "tiktok_video": "deliverables/review/videos/verse_v029_v1_tt.mp4",
+ "tiktok_sha256": "d159a1c4e859844414179e0823aad3fec17e71030bf31cfdaa353872a1def5e4",
+ "date": "2026-12-23",
+ "duration": {
+  "youtube": 16.333,
+  "tiktok": 16.333
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "audit_motion": "VIOLATIONS 0 — track frames 490 (16.33 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.56",
+  "edit": "ja1 0-2.50 (hook) | ja2 2.50-6.15 | ja1 6.15-7.70 (clip 2.40-3.95, 'They ridiculed him') | ja3 7.70-10.95 (THE VERSE 5:41 card ~7.8-10.9) | ja4 10.95-16.33 (end card from 13.77)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.1,
+   "true_peak_dbtp": -1.5,
+   "lra": 3.9
+  },
+  "tiktok": {
+   "lufs": -14.1,
+   "true_peak_dbtp": -1.5,
+   "lra": 3.9
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   7.88
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beat gaps of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 36,
+   "words": 37,
+   "diffs": [
+    [
+     "twelve",
+     "12"
+    ]
+   ]
+  },
+  "tiktok": {
+   "matched": 36,
+   "words": 37,
+   "diffs": [
+    [
+     "twelve",
+     "12"
+    ]
+   ]
+  },
+  "note": "36/37: 'twelve' heard as '12' (number format only)"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 36,
+   "median_s": 0.02,
+   "max_s": 0.55
+  },
+  "tiktok": {
+   "matched_words": 36,
+   "median_s": 0.02,
+   "max_s": 0.55
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the voice onset; first caption on frame 1 (voice at 0.25 s, house lead-in)."
+ },
+ "scripture": "OK: 5 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "hook": "Big hook title on frame 1 over a moving clip; the first spoken line ends by ~2.2-3.6 s.",
+ "frames": "checked at 2 fps (YouTube master) and every clip at 1 s steps: no extra fingers/limbs, no warped faces, no stray text; God is never depicted. Picture fixes listed in shots.py (QC 2026-12-23).",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1; v032 hook title set in Nunito 900).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "spend": {
+  "total": 1.4,
+  "pictures": "7 ($0.56: ja1-ja4 + ja1 full-frame retake, ja4 re-frame and fresh retake)",
+  "clips": "4 ($0.84)"
+ },
+ "weak_spots": "Mourners' laughter softens into smiles by ~2 s; in ja4 the girl is already standing when the shot begins (she rises out of shot) and hugs Jesus rather than walking to her mother; caption max offset 0.55 s is a chunk-edge artefact on 'Immediately' (snapped to the voice onset 11.04 s)."
+}

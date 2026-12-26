@@ -1,0 +1,244 @@
+{
+ "episode": "verse-v026",
+ "working_title": "If Adam Lived 930 Years, Why Do We Only Live to 80?",
+ "status": "DRAFT 1 (viral slate, 2026-12-18): script and build plan only. NOT approved. $0 format: nothing to buy. Pack: docs/viral-slate-2026-12-18.md.",
+ "format": "$0 code-drawn 3D pillar Short (the p000 lifespans look, our best-reach Short: 2.1K views, 19 subs) WITH narration from 0.0 s, as p005/p008. Built with tools/pillars (Blender) + Kokoro bm_george + tools/music.py. Filed under episodes/verse as the slate asked; build folder would be episodes/pillars/p009_adam_to_80.",
+ "proven_source": "BELIEFCLIPS 'if Adam lived 930 years, then why do we only live to 80?' 3.8M [V, case_studies.md #6], its biggest Short. Same question, our own script, visuals and answer; a sequel in look to our own p000 lifespans (research: repeat the format that already won).",
+ "kicker": "THE BIBLE, LIVED",
+ "numFont": true,
+ "reference_pill": "Genesis 5:5 · Psalm 90:10",
+ "hook_title": {
+  "lines": [
+   "Adam lived 930 years.",
+   "Why do we only live to 80?"
+  ],
+  "note": "Frame-1 text. Digits 930 and 80 in Nunito, large. Same promise as the spoken hook and title."
+ },
+ "frame_1": "0.0 s: narration starts on 'If Adam'. The camera is already moving: it tilts up Adam's gold 930 tower (portrait plaque, 'ADAM · GENESIS 5:5') while, at its foot, a tiny glowing 80 pillar labelled 'US?' sits beside it. Hook title on top. No silent title card, no still frame (p000's weak point: it opened on a still-looking '969 YEARS').",
+ "beats": [
+  {
+   "id": "a1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "If Adam lived nine hundred thirty years, why do we only live to eighty?",
+   "source_note": "Gen 5:5 (930); 80 from Ps 90:10, revealed as the source at the end. 13 words; 'why' lands at ~2.8 s, the sentence ends ~4.3 s. Tested a 3-sentence version ('Adam lived 930 years. We get eighty. Why?') at $0: it ran LONGER (4.6 s, sentence pauses), so the question form stays."
+  },
+  {
+   "id": "a2",
+   "scene": "fall",
+   "kind": "commentary",
+   "text": "Noah, nine hundred fifty. Then the Flood. His son Shem, six hundred.",
+   "source_note": "Gen 9:29 (Noah 950). Shem 100 + 500 = 600 (Gen 11:10-11). Shem was born before the Flood (100 at 'two years after the flood'), so the line says 'His son Shem', not 'born after'."
+  },
+  {
+   "id": "a3",
+   "scene": "fall",
+   "kind": "commentary",
+   "text": "Abraham, a hundred seventy-five. Moses, a hundred twenty.",
+   "source_note": "Gen 25:7 (175); Deut 34:7 (120)."
+  },
+  {
+   "id": "a4",
+   "scene": "clue",
+   "kind": "scripture",
+   "text": "Before the Flood, God had said, [[GEN 6:3|his days will be one hundred twenty years.]]",
+   "cards": [
+    {
+     "ref": "GEN 6:3",
+     "style": "label",
+     "text": "so his days will be one hundred twenty years."
+    }
+   ],
+   "source_note": "Midpoint second loop: the number 120 matches Moses."
+  },
+  {
+   "id": "a5",
+   "scene": "clue",
+   "kind": "commentary",
+   "text": "Readers still debate whether that meant a lifespan.",
+   "source_note": "INTERPRETATION label: Gen 6:3 is read either as a lifespan limit or as 120 years until the Flood. We do not pick one."
+  },
+  {
+   "id": "a6",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "Later, Psalm ninety says, [[PSA 90:10|The days of our years are seventy, or even by reason of strength eighty years]].",
+   "cards": [
+    {
+     "ref": "PSA 90:10",
+     "main": true,
+     "text": "The days of our years are seventy, or even by reason of strength eighty years",
+     "display_text": "“The days of our years are seventy, or even by reason of strength eighty years…”"
+    }
+   ],
+   "source_note": "THE VERSE (main card, second chime)."
+  },
+  {
+   "id": "a7",
+   "scene": "twist",
+   "kind": "commentary",
+   "text": "Its heading names who wrote it. Moses. The man who lived to a hundred twenty.",
+   "source_note": "Ps 90:1 heading in the WEB: 'A Prayer by Moses, the man of God.' (headings are ancient titles; 'names' is exact). Deut 34:7 = 120. Last line; loops to the hook (930 vs 80)."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "Bible numbers to scale"
+  ],
+  "note": "Silent card. TikTok: 'Follow for more'."
+ },
+ "pillars_data": {
+  "order": "chronological, left to right (needs a keep-order flag in tools/pillars/pillars.py, which sorts by value at line 36; small $0 code change)",
+  "items": [
+   {
+    "name": "ADAM",
+    "value": 930,
+    "sub": "GENESIS 5:5",
+    "portrait": "episodes/race001/portraits/Adam.png"
+   },
+   {
+    "name": "NOAH",
+    "value": 950,
+    "sub": "GENESIS 9:29",
+    "portrait": "episodes/race001/portraits/Noah.png"
+   },
+   {
+    "name": "THE FLOOD",
+    "value": null,
+    "sub": "",
+    "note": "a band of code-drawn water across the row between Noah and Shem (reuse the p005 sea shader)"
+   },
+   {
+    "name": "SHEM",
+    "value": 600,
+    "sub": "GENESIS 11:10–11",
+    "portrait": null,
+    "note": "no portrait in the library: plain plaque, as p000's modern record. Do NOT buy one without asking (owner rule)."
+   },
+   {
+    "name": "ABRAHAM",
+    "value": 175,
+    "sub": "GENESIS 25:7",
+    "portrait": "episodes/race001/portraits/Abraham.png"
+   },
+   {
+    "name": "MOSES",
+    "value": 120,
+    "sub": "DEUTERONOMY 34:7",
+    "portrait": "episodes/race001/portraits/Moses.png"
+   },
+   {
+    "name": "PSALM 90:10",
+    "value": 80,
+    "sub": "“SEVENTY, OR … EIGHTY”",
+    "portrait": null,
+    "note": "glowing white pillar, the '80' from frame 1"
+   }
+  ],
+  "checks": "All values checked twice against the WEB (Gen 5:5; 9:29; 11:10-11 = 100+500; 25:7; Deut 34:7; Ps 90:10). Hebrew (Masoretic) numbers as in the WEB; the Greek Septuagint differs for some patriarchs (description says so). Heights to scale (height proportional to years)."
+ },
+ "shots": [
+  {
+   "id": "ad1",
+   "seconds": "0-3.6",
+   "covers": "HOOK",
+   "camera": "tilt up Adam's 930 tower from the tiny 80 pillar at its foot; hook title on"
+  },
+  {
+   "id": "ad2",
+   "seconds": "3.6-8.5",
+   "covers": "Noah 950 -> the Flood -> Shem 600",
+   "camera": "glide right along the row; water band rises between Noah and Shem on 'Then the Flood'; Shem's tower visibly lower"
+  },
+  {
+   "id": "ad3",
+   "seconds": "8.5-12.0",
+   "covers": "Abraham 175, Moses 120",
+   "camera": "descend as the towers drop; each number counts up in Nunito as named"
+  },
+  {
+   "id": "ad4",
+   "seconds": "12.0-18.5",
+   "covers": "Gen 6:3 card + label",
+   "camera": "orbit Moses' tower; a thin gold line at height 120 runs back across the whole row to Adam"
+  },
+  {
+   "id": "ad5",
+   "seconds": "18.5-25.0",
+   "covers": "THE VERSE Ps 90:10",
+   "camera": "land on the glowing 80 pillar; main card"
+  },
+  {
+   "id": "ad6",
+   "seconds": "25.0-end",
+   "covers": "'Its heading names who wrote it. Moses...'",
+   "camera": "pull back and up until Adam's 930 tower and the 80 pillar fill the frame together again (loops to frame 1); silent end card"
+  }
+ ],
+ "shot_timing_note": "PLAN ~88 words at ~2.9 words/s = ~30 s + ~2 s end card. Every second is moving 3D (no stills). Chimes: 2 (open; THE VERSE). Cards: GEN 6:3 label, PSA 90:10 main. B-cut ($0, made from the same render): drop a4-a5 for a ~23 s loop-lane version; post A on YouTube and B on TikTok to test the length barbell.",
+ "cost": {
+  "prices": "fal prices as in episodes/verse/ai/fal.py (PRICE): picture (edit with references or text) $0.08; 5 s clip $0.21; 10 s clip $0.42. Narration (Kokoro bm_george, local), music, sound mix, build: $0.",
+  "planned": {
+   "total": 0.0
+  },
+  "retake_reserve": {
+   "total": 0.0
+  },
+  "hard_cap": 0.0,
+  "rule": "$0: code-drawn 3D, existing portraits (Adam, Noah, Abraham, Moses), local Kokoro and music. No new portrait (Shem gets a plain plaque)."
+ },
+ "self_review": [
+  "HOOK (8.5/10): a famous contradiction-question with two big numbers, the exact title formula of BELIEFCLIPS' 3.8M hit; spoken from 0.0 s over motion. Fixes p000's two flaws (silent opening, still-looking first frame).",
+  "WEAK SPOT: the 'why' is not fully answered, because Scripture doesn't fully answer it. We give the two texts that touch it (Gen 6:3, Ps 90:10) and label the debate. The Moses twist is the payoff instead; some viewers will comment 'Genesis 6:3!' - that's fine engagement, and we already show it.",
+  "ACCURACY: Shem 600 = 100 + 500 (Gen 11:10-11), checked twice; Shem was born before the Flood, so the line never says 'after the Flood, Shem'. Ps 90 attribution comes from its heading and is said that way.",
+  "LENGTH: ~32 s A-cut sits in the middle band research warns about; the $0 B-cut (~23 s) tests the short lane at no cost."
+ ],
+ "publish": {
+  "youtube_title": "If Adam Lived 930 Years, Why Do We Only Live to 80? #shorts",
+  "alt_titles": [
+   "Adam 930. Moses 120. Us 80? The Bible's Lifespans Fall #shorts"
+  ],
+  "youtube_description": "Adam lived 930 years (Genesis 5:5) and Noah 950 (9:29). After the Flood the numbers fall: Shem 600 (11:10-11), Abraham 175 (25:7), Moses 120 (Deuteronomy 34:7). Before the Flood God said, \"his days will be one hundred twenty years\" (Genesis 6:3); readers debate whether that sets a lifespan or counts down to the Flood. Psalm 90:10 says, \"The days of our years are seventy, or even by reason of strength eighty years\", and Psalm 90's heading reads \"A Prayer by Moses, the man of God.\"\n\nNumbers are the Hebrew (Masoretic) text as in the WEB; the Greek Septuagint gives different ages for some of these men. Tower heights are to scale. Genesis doesn't explain why lifespans fell; this video shows what the text records.\n\n3D animation drawn in code by us. Portraits are AI-generated illustrations (artistic impressions, not likenesses). The narration is a synthetic (AI) voice. Music: original.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Genesis #Adam #BibleFacts #Christian",
+  "tiktok_caption": "If Adam lived 930 years, why do we only live to 80? (Gen 5:5; 6:3; Ps 90:10) #Bible #Genesis #BibleTok #Christian #BibleFacts (Synthetic voice; AI-generated portraits; Scripture: WEB, public domain.)",
+  "ai_label": "on (AI portraits + synthetic voice)"
+ },
+ "measured_narration": {
+  "note": "Rendered 2026-12-18 at $0 for timing only (local Kokoro bm_george, house settings), to episodes/verse/build/slate_v026_narration.wav (git-ignored). Re-render as v026_narration at build; shot 'covers' times above are plan estimates and get cut on build/v026_words.json.",
+  "words": 90,
+  "speech_plus_tail_s": 35.282,
+  "est_total_with_endcard_s": 37.8,
+  "hook_sentence_ends_s": 4.321,
+  "beats": {
+   "a1": [
+    0.25,
+    4.321
+   ],
+   "a2": [
+    4.771,
+    9.679
+   ],
+   "a3": [
+    10.029,
+    14.134
+   ],
+   "a4": [
+    14.584,
+    18.876
+   ],
+   "a5": [
+    19.226,
+    22.108
+   ],
+   "a6": [
+    22.558,
+    28.824
+   ],
+   "a7": [
+    29.274,
+    34.582
+   ]
+  }
+ },
+ "shot_id_note": "Shot ids use the unique prefix 'ad' because episodes/verse/ai/img and clip already hold files named a-g, j, k, m-o, q, r, t-z + digit (shots.py looks clips up by id)."
+}

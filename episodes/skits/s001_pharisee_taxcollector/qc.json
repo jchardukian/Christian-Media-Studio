@@ -1,0 +1,24 @@
+{
+ "date": "2026-12-17",
+ "files": {
+  "youtube": {"path": "deliverables/review/videos/skit_s001_pharisee_taxcollector.mp4", "bytes": 49054283, "sha256": "d6d4379539470706fb96be5ce6eda550010f7a5cf538623f5a05c286fb78ddba", "duration_s": 57.907},
+  "tiktok": {"path": "deliverables/review/videos/skit_s001_pharisee_taxcollector_tt.mp4", "bytes": 48980584, "sha256": "975f0f9c73a9920239e1385190ef41929a33ac4b3c5b31c7236f4fb6e79bce17", "duration_s": 57.57}
+ },
+ "format": "1080x1920, 30 fps, H.264 + AAC 192k, both masters",
+ "decode_errors": {"youtube": 0, "tiktok": 0},
+ "freezedetect_0.8s": {"youtube": 0, "tiktok": 0},
+ "loudness": {"youtube": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra_lu": 4.1}, "tiktok": {"integrated_lufs": -14.0, "true_peak_dbtp": -1.5, "lra_lu": 4.1}},
+ "line_levels_rms_db": {"p1": -17.3, "g1": -15.2, "p2": -16.9, "g2": -17.4, "t1": -16.8, "g3": -14.0, "p3": -15.5, "g4": -16.8, "n1": -16.8, "n2": -17.0, "n3": -16.2, "music_in_gaps": -34.8},
+ "asr_final_mix": {"youtube": "121/121 script words heard (local speech recognition, chunked at line starts)", "tiktok": "121/121"},
+ "scripture_gate": "tools/scripture.py: OK, 5 quotations verbatim WEB (Luke 18:11, 18:12, 18:13, 18:14 spoken + 18:14 card)",
+ "lipsync_spot_check": "lipsync_check.jpg: 22 frames at word onsets and in pauses; mouths open on words and closed in the pauses (14.9 s, 20.2 s, 31.2 s). Talking shots are cut in sync (in-point = timeline time - line start).",
+ "motion": "23 shots, every one a moving clip (no stills); shot lengths 1.1-4.0 s; first 10 s: 5 shots, all moving; last 0.6 s holds the last frame only under the blurred, drifting end card",
+ "chimes": 2,
+ "chime_times_s": [24.85, 44.05],
+ "other_sfx": "1 slap (0.30 s, hook)",
+ "captions": "Nunito Black capitals, word by word (house Short style); hidden while the Luke 18:14 card is up and on the end card",
+ "digits_on_screen": "all in Nunito (reference pill, card reference, end card pill, cover); opt-in numFont / ENDCARD_NUM_NUNITO",
+ "dramatization_label": "DRAMATIZATION / Luke 18:9-14 tag on screen 0-9 s and on the end card; cover line 'DRAMATIZATION · LUKE 18:9-14'",
+ "size_under_95MB": true,
+ "fixes_applied": ["close-up re-shots of the gatekeeper and tax collector (first stills were too wide for talking shots; $0.16)", "WEB nested quote marks stripped from caption words ($0)", "reference digits moved from the serif to Nunito ($0)", "hook clip trimmed to start just before the second, cleaner slap ($0)"]
+}

@@ -1,0 +1,14 @@
+// ep004 Short 1, "Peter failed Jesus 3 times. Here's what Jesus did next"
+(function () {
+  const { scene, scrim, headline, card, captions } = SN;
+  scene('hook', ({ root }) => { scrim(root, 640, 0.5); const h = S.title(root, { text: 'Peter failed Jesus 3 times in one night', lines: ['Peter failed Jesus', '3 times in one night'], x: 540, y: 300, size: 92, maxW: 960, color: '#fbf3e4' }); return u => h.update(u - 0.2, 99, 0.12); }, 0.0);
+  scene('supper', ({ root, word, D }) => card(root, 'p2', 'Luke 22:32', word(/^prayed/, -0.5), D));
+  scene('courtyard', () => () => {});
+  scene('shore', ({ root, sent }) => { scrim(root, 700); const h = headline(root, 'Your worst failure doesn’t have to be the end.', 330, 80, '#fff2c8'); return u => h.update(u - sent('p4', 2, -0.1), 99, 0.12); });
+  scene('send', ({ root }) => {
+    scrim(root, 900);
+    const cta = S.label(root, { text: '▶  Watch the full video', size: 48, bg: '#fbf3e4' });
+    return u => { cta.update(u - 0.2, 540, 420, 99); };
+  }, 0.3);
+  captions();
+})();

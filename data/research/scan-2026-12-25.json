@@ -1,0 +1,1282 @@
+{
+ "read_at": "2026-12-25 16:45-17:30 UTC",
+ "cost": "$0; no vidIQ, no paid APIs, no videos downloaded; Buffer read-only queries (no mutations)",
+ "sources": [
+  "tools/channel_tracker.py RSS run 2026-12-25 16:45 UTC (55 channels; subscriber counts did not come through)",
+  "yt-dlp --flat-playlist YouTube search (sorted by views, this month): 3 queries, all empty; stopped",
+  "yt-dlp --flat-playlist on 6 hashtag Shorts pages (#jesus #jesusshorts #jesuschrist #biblestory #bibleshorts #jesusmiracles): 361 ids -> oEmbed channel names",
+  "Shorts page metadata (views/date/likes/description start) for 26 English Jesus-story Shorts",
+  "Shorts RSS (UUSH) for 7 new channels",
+  "yt-dlp --skip-download metadata: bot check on the first request; all YouTube page requests stopped, not retried",
+  "8 hashtag-page cover images (i.ytimg) viewed for first-frame study; not first frames by guarantee",
+  "Buffer GraphQL posts (sent + scheduled) for YouTube 6b12b86c8541f09ecb4288c9 and TikTok 6b12ba8e8541f09ecb42c2ca; YouTube metrics 2026-12-25 15:41 UTC, TikTok 15:28 UTC"
+ ],
+ "outlier_page_meta": {
+  "ssOcP0ocf6A": {
+   "date": "Dec 20, 2026",
+   "views": "52,230,406",
+   "likes": "632,608",
+   "comments": null,
+   "chid": "UCBS-r7IF4woRE4xx6LoDOWg",
+   "desc": "Satan cut the bridge and laughed: there was no way across the flood. Jesus took the scarf from His shoulders and cast it on the water, and it became a road. Then He walked across.\n\n\"Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.\" — John 14:6 (KJV)\n\nWhen every bridge is gone, He is still the way.\n\nThis scene is a symbolic illustration, not an event recorded in the Gospels.\n\n",
+   "cover_frame": "mocker mid-action (horned figure with axe at cut rope bridge over flood), medium-full, no text"
+  },
+  "_BMVS82HBgY": {
+   "date": "Dec 18, 2026",
+   "views": "87,058",
+   "likes": "1,254",
+   "comments": null,
+   "chid": "UCT9-8RLiVFv8wm_6ogJ6eJg",
+   "desc": "His Friends Broke the Roof for Him 🙏\n\nThe door was blocked by the crowd, so four friends carried the paralyzed man to the roof, dug through it, and lowered him before Jesus. Jesus saw their faith — and the man walked out carrying his mat.\n\n\"I tell you, get up, take your mat and go home.\" — Mark ",
+   "cover_frame": "friends carrying man on mat, his worried face centred; title top + one caption line"
+  },
+  "xSLdRGC_UqU": {
+   "date": "Dec 19, 2026",
+   "views": "23,750",
+   "likes": "1,439",
+   "comments": null,
+   "chid": "UCT9-8RLiVFv8wm_6ogJ6eJg",
+   "desc": "Jesus Called Him Down From the Tree 🙏\n\nZacchaeus climbed a sycamore tree just to see Jesus. Jesus stopped, called him by name, and went to his house — and his whole life changed.\n\n\"For the Son of Man came to seek and to save the lost.\" — Luke ",
+   "cover_frame": "Zacchaeus in tree, Jesus looking up, crowd; one caption line"
+  },
+  "TCn1NkD155k": {
+   "date": "Dec 19, 2026",
+   "views": "12,247",
+   "likes": "559",
+   "comments": null,
+   "chid": "UC7w-WUEJUvfLzZeeoTln5Yg",
+   "desc": "\"Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live.\" – John ",
+   "cover_frame": "Jesus from behind at tomb; no text"
+  },
+  "_QsPcFE-aSQ": {
+   "date": "Dec 1, 2026",
+   "views": "1,324",
+   "likes": "83",
+   "comments": null,
+   "chid": "UCt3yyehc1SbaDnl5IATO2lA",
+   "desc": "How 3 Words From Jesus Defeated Death! 😱✝️ | Lazarus Bible Miracle\n\nWhat happened when Jesus Christ called Lazarus out of the tomb? A miracle that proved the incredible power of Jesus! ✝️\n\nLazarus had been dead for four days and was buried in a tomb. But when Jesus arrived, He commanded, \"Lazarus, come forth!\" And Lazarus came out of the tomb alive!\n\nThis powerful Bible story reminds us that Jesus Christ is the Resurrection and the Life. Nothing is impossible for Him. His power is greater than death, His love is everlasting, and His words bring hope to the world. ❤️\n\n📖 Bible Story: John 11:1–4",
+   "cover_frame": null
+  },
+  "s6T7NECzcOE": {
+   "date": "Nov 11, 2026",
+   "views": "5,687",
+   "likes": "124",
+   "comments": null,
+   "chid": "UCBS-r7IF4woRE4xx6LoDOWg",
+   "desc": "Four days. That’s how long her brother had been gone, and how long she had knelt at the sealed stone, crying. Then, from the other side, came a knock. Light broke through the cracks, the stone turned to golden dust, and her brother walked out alive, still wrapped in linen, with Jesus standing right behind him.\n\nInspired by the story of Lazarus.\n“And he … came forth, bound hand and foot.” — John ",
+   "cover_frame": null
+  },
+  "0vORWzdItao": {
+   "date": "Nov 14, 2026",
+   "views": "286,735",
+   "likes": "4,129",
+   "comments": null,
+   "chid": "UCMO5rH2niudMbcM4kzD1W-Q",
+   "desc": "Jesus called his name… and the impossible happened.\n\nWith one command, Lazarus walked out of the tomb alive.\n\n",
+   "cover_frame": null
+  },
+  "jPKO9Gg5zcM": {
+   "date": "Dec 18, 2026",
+   "views": "34,183",
+   "likes": "844",
+   "comments": null,
+   "chid": "UCNsh-rS4H0Ll2DBhdBdDTLQ",
+   "desc": "🙏 JESUS CALMS THE STORM – LUKE ",
+   "cover_frame": "Jesus arm out facing storm and waves; reference only 'LUKE 8:24'"
+  },
+  "R2w0OEAqzis": {
+   "date": "Dec 21, 2026",
+   "views": "7,508",
+   "likes": "736",
+   "comments": null,
+   "chid": "UCPqk8j8H-aJJ-QiRt85LX_w",
+   "desc": "Eighteen years she couldn't lift herself up. Then Jesus called her. 🙏\n\n\"And he laid his hands on her: and immediately she was made straight, and glorified God.\" (Luke ",
+   "cover_frame": null
+  },
+  "iAwIVY8STsA": {
+   "date": "Oct 18, 2026",
+   "views": "784,746",
+   "likes": null,
+   "comments": null,
+   "chid": "UC4MFQYGZf2smo5Zk41oKj8A",
+   "desc": "Peter stepped out of the boat in faith and walked toward Jesus on the water. But when the waves frightened him, he began to sink—and Jesus reached out His hand to save him. ✝️❤️\n\nWhen fear takes over, keep your eyes on Jesus. Have faith in Him, even when the waves are against you.\n\n🎵 Music: Start Living — David Dunn\n✝️ Bible Story: Jesus Walks on Water — Matthew ",
+   "cover_frame": null
+  },
+  "dqt2XC776_g": {
+   "date": "Sep 24, 2026",
+   "views": "18,186",
+   "likes": "767",
+   "comments": null,
+   "chid": "UCPatjn1eON07x4fBW6nI2qQ",
+   "desc": "Peter stepped out of the boat with his eyes on Jesus. Then he saw the wind — and went under.\n\"Lord, save me!\" Immediately Jesus caught him.\n\nIf you're going under right now… cry out. His hand is right there.\n\nMatthew ",
+   "cover_frame": null
+  },
+  "DtrTjIZrv8o": {
+   "date": "Oct 4, 2026",
+   "views": "35,079",
+   "likes": "1,018",
+   "comments": null,
+   "chid": "UCPatjn1eON07x4fBW6nI2qQ",
+   "desc": "Everyone tried to walk on water... then there's Jesus. 🌊\n\nPeter really did it for a few steps, until he looked at the waves. \"Immediately Jesus reached out His hand and caught him.\" (Matthew ",
+   "cover_frame": null
+  },
+  "giqIBWhZ-R8": {
+   "date": "Dec 9, 2026",
+   "views": "9,602",
+   "likes": "1,331",
+   "comments": null,
+   "chid": "UCKKXGptfxXnaSK7XGr3Y20g",
+   "desc": "In the middle of a storm, Jesus came to His disciples walking on the Sea of Galilee. Peter stepped out of the boat – but when he saw the wind, he began to sink (Matthew ",
+   "cover_frame": null
+  },
+  "OsRUWARXDss": {
+   "date": "Sep 18, 2026",
+   "views": "1,430,765",
+   "likes": "17,712",
+   "comments": null,
+   "chid": "UCtbk3YHtIIifxsoyzkoYGrA",
+   "desc": "They expected to learn from Him.\n\nThey did not expect Him to kneel.\n\nJesus took a basin, wrapped a towel around Himself, and washed His disciples’ feet.\n\nInspired by John 13:1–17, this cinematic Bible short brings to life a powerful lesson about humility, service, love, leadership, and what it truly means to put others first—told entirely through visuals, without dialogue.\n\nThe Teacher chose to serve.\n\nAnd the room was never the same.\n\nSubscribe to WHEN JESUS CAME for cinematic Bible stories about Jesus, faith, grace, humility, compassion, service, hope, and unforgettable moments from Scriptur",
+   "cover_frame": null
+  },
+  "mI4lK0z2djc": {
+   "date": "Dec 4, 2026",
+   "views": "10,346",
+   "likes": "135",
+   "comments": null,
+   "chid": "UCfa-BXf11kZ3VBJQnpfNi7g",
+   "desc": "One Touch From Jesus… And He Walked Again! 😭🙏 | Jesus Healing Miracle ",
+   "cover_frame": null
+  },
+  "ggGP7xtGmf0": {
+   "date": "Nov 30, 2026",
+   "views": "1,713",
+   "likes": "173",
+   "comments": null,
+   "chid": "UCniDdpnWnaB8PpFzZ1TMg9g",
+   "desc": "#jesus",
+   "cover_frame": null
+  },
+  "8kDOBMUSCzs": {
+   "date": "Nov 30, 2026",
+   "views": "3,326",
+   "likes": "210",
+   "comments": null,
+   "chid": "UCO0EeiOi-HyUBSzTykJUeEQ",
+   "desc": "The Wedding At Cana — John 2:1-11 🙏\n\nJesus was invited to a wedding in Cana.\nAnd in the middle of the celebration, the wine ran out.\n\nThat was shameful in those days. The family would have been embarrassed in front of everyone.\n\nBut Mary said to Jesus, \"They have no more wine.\"\nAnd Jesus did something no one expected...\n\nHe told them to fill 6 stone water jars with water — jars used for washing.\nThen He said, \"Now draw some out and take it to the master of the banquet.\"\n\nWhen they tasted it, it was no longer water. It was the BEST wine.\n\nThis was Jesus' FIRST miracle.\nHe didn't do it in a temp",
+   "cover_frame": null
+  },
+  "Q1094vESXg0": {
+   "date": "Oct 10, 2026",
+   "views": "2,502,705",
+   "likes": "66,599",
+   "comments": null,
+   "chid": "UC8ZdU9npL3tkD8TJE0Gs3bA",
+   "desc": "In a synagogue in Capernaum, a man cried out with a voice that was not his own: \"I know who you are — the Holy One of God!\"\n\nThe spirit knew exactly who Jesus was. Jesus spoke only a few words, \"Be silent, and come out of him,\" and it obeyed.\n\nWhy do you think the demon recognized Jesus before the people did? Tell me in the comments 👇\n\n📖 Read it yourself: Mark ",
+   "cover_frame": "two-shot: tormented man clutching head, Jesus hand raised; title top"
+  },
+  "NMVdJy8HbUw": {
+   "date": "Nov 26, 2026",
+   "views": "1,372",
+   "likes": "97",
+   "comments": null,
+   "chid": "UCjREVP86PxoBDjuodOt0TfA",
+   "desc": "A powerful miracle of Jesus Christ! When the disciples faced a terrifying storm, Jesus walked on water and saved Peter.\n\nThis Bible story reminds us to trust Jesus even during life's hardest storms.\n\nKeep your faith alive. ❤️\n\nSubscribe to Divine Stories AI for more inspiring Bible stories!\n\n",
+   "cover_frame": null
+  },
+  "v0guuLInWfc": {
+   "date": "Dec 22, 2026",
+   "views": "99,521",
+   "likes": "1,982",
+   "comments": null,
+   "chid": "UCzNCU7yu6lKtGRHL3iUBTCg",
+   "desc": "There was no room for Mary. No room for Joseph. No room for the Child who would save the world.\n\nBut heaven made room.\n\n\"God never leaves us.\"\n\nWatch the complete story of Mary on CROWN & SCROLL.\n\n",
+   "cover_frame": "close two-shot of Mary crying with Joseph and baby; one line 'JESUS IS HERE'"
+  },
+  "1D2iEbeyPy4": {
+   "date": "Dec 11, 2026",
+   "views": "58,260",
+   "likes": "1,016",
+   "comments": null,
+   "chid": "UC_njBHVI8vIiu1akowy3EIA",
+   "desc": "#Jesus",
+   "cover_frame": "Jesus mid-motion overturning tables, merchant reacting; no text"
+  },
+  "Kg_HRPTTM04": {
+   "date": "Dec 17, 2026",
+   "views": "11,161",
+   "likes": "272",
+   "comments": null,
+   "chid": "UC6sCl0quqM7YUNZiddvXwkg",
+   "desc": "Jesus Walks On Water 🌊🙏\nBible Story | Matthew ",
+   "cover_frame": null
+  },
+  "tm_jg4h_ByU": {
+   "date": "Nov 25, 2026",
+   "views": "174,123",
+   "likes": "1,593",
+   "comments": null,
+   "chid": "UCfgtqAZ0dpjkEvjwHSh0Zww",
+   "desc": "#JesusChrist",
+   "cover_frame": null
+  },
+  "U3jNYTynoaY": {
+   "date": "Jul 25, 2026",
+   "views": "771,806",
+   "likes": "6,801",
+   "comments": null,
+   "chid": "UCL0d2k1TBggACFWyTciqxKA",
+   "desc": "Jesus Christ carried the heavy cross for the sins of the world. Even after falling under its weight and suffering greatly, He continued His journey out of love for humanity.\nWatch more inspiring 3D Bible Stories on our channel.\nPlease Like 👍, Share ❤️ and Subscribe 🔔 to 3D Bible Story Verse for more powerful Bible stories.\n",
+   "cover_frame": null
+  },
+  "DhyV_V5NoL0": {
+   "date": "Dec 22, 2026",
+   "views": "5,792",
+   "likes": "53",
+   "comments": null,
+   "chid": "UC7JMpsVMDb0NBgfgDpGJRbA",
+   "desc": "In this town, the busier you get, the faster you spin. And my mom is the busiest person in town... 🌪️\n\nWhen Martha was worried about so many things, Jesus told her that only one thing is needed: time with Him. 💛\n\n📖 Luke ",
+   "cover_frame": null
+  },
+  "Vx16ZUzKeCg": {
+   "date": "Dec 21, 2026",
+   "views": "2,745",
+   "likes": "80",
+   "comments": null,
+   "chid": "UC1snIibZDe31MfVewpEU9aw",
+   "desc": "A woman had 10 silver coins and realized one was missing—so she lit a lamp, swept every corner of her house, and refused to stop until it sparkled in the dust (Luke 15:8–10). When she found it, she called her friends to celebrate. Jesus said that is exactly how heaven celebrates when even one lost person comes home. Follow for Part 11! 🙌✝️✨\n\n\n",
+   "cover_frame": null
+  }
+ },
+ "new_channel_rss": {
+  "EpicSky": {
+   "channel_id": "UCBS-r7IF4woRE4xx6LoDOWg",
+   "median_latest15": 20136,
+   "rows": [
+    {
+     "id": "dUhZS0l1YYU",
+     "title": "Bible Story: One Cloud, Dark for Pharaoh, Light for Israel | Exodus 14:20",
+     "pub": "2026-12-25T11:57",
+     "views": 1816
+    },
+    {
+     "id": "jZ04K7ue4Tc",
+     "title": "Bible Story: &quot;Thou Shalt Not Be Afraid… for the Arrow That Flieth by Day&quot; | Psalm 91:4–5",
+     "pub": "2026-12-24T13:49",
+     "views": 36948
+    },
+    {
+     "id": "QnO1YZ27zWk",
+     "title": "Bible Story: The Seven-Headed Red Dragon Lost the War in Heaven | Revelation 12:7",
+     "pub": "2026-12-23T10:46",
+     "views": 6769
+    },
+    {
+     "id": "_RKMH6n6InI",
+     "title": "Bible Story: Pharaoh Asked &quot;Who Is the LORD?&quot; and Aaron's Rod Answered | Exodus 5:2",
+     "pub": "2026-12-22T11:00",
+     "views": 221204
+    },
+    {
+     "id": "9x3jUd4EXiU",
+     "title": "Bible Story: &quot;They Will Not Believe Me&quot; — Moses' Second Sign | Exodus 4:8",
+     "pub": "2026-12-21T11:15",
+     "views": 42995
+    },
+    {
+     "id": "ssOcP0ocf6A",
+     "title": "Satan Laughed: &quot;There Is No Way Across&quot; | John 14:6",
+     "pub": "2026-12-20T11:00",
+     "views": 52230406
+    },
+    {
+     "id": "rrtP9VMWgrY",
+     "title": "Bible Story: Jacob Held On Until the Angel Blessed Him | Genesis 32:26",
+     "pub": "2026-12-19T13:02",
+     "views": 20136
+    },
+    {
+     "id": "522TiWICgis",
+     "title": "Bible Story: Satan Cast Into the Lake of Fire | Revelation 20:10",
+     "pub": "2026-12-18T13:01",
+     "views": 12652
+    },
+    {
+     "id": "Z99avpK4Wlw",
+     "title": "Bible Story: An Angel Chained the Dragon for 1,000 Years | Revelation 20:2",
+     "pub": "2026-12-17T13:54",
+     "views": 24443
+    },
+    {
+     "id": "bj668CU58gE",
+     "title": "The Dragon's Flood in Revelation 12 — The Earth Swallowed It",
+     "pub": "2026-12-14T13:35",
+     "views": 20495
+    },
+    {
+     "id": "5_slxAyWrh8",
+     "title": "Cast Out of Heaven's Palace, Satan Chased Her — But God Gave Her Wings",
+     "pub": "2026-12-13T10:36",
+     "views": 11903
+    },
+    {
+     "id": "sH5UlUKjpfM",
+     "title": "Bible Story: God Turned Moses' Staff Into a Snake | Exodus 4:3",
+     "pub": "2026-12-12T11:46",
+     "views": 383040
+    },
+    {
+     "id": "4yZAo9aPYbo",
+     "title": "He Smiled While the Flood Rocked the Ark",
+     "pub": "2026-12-11T14:12",
+     "views": 14239
+    },
+    {
+     "id": "0u5hJ_TxHK0",
+     "title": "Why does the serpent crawl on its belly? | Genesis 3:14",
+     "pub": "2026-12-10T14:08",
+     "views": 18575
+    },
+    {
+     "id": "uVBSvrZ9BIw",
+     "title": "Jesus Said Good Soil Matters Most",
+     "pub": "2026-12-09T15:14",
+     "views": 9971
+    }
+   ]
+  },
+  "VoiceOfJesus": {
+   "channel_id": "UCT9-8RLiVFv8wm_6ogJ6eJg",
+   "median_latest15": 1364,
+   "rows": [
+    {
+     "id": "507F-ARFFy8",
+     "title": "He Waited a Lifetime to See Jesus 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-25T14:08",
+     "views": 400
+    },
+    {
+     "id": "5BVsDCtdSkI",
+     "title": "They Followed the Star to Jesus ⭐ #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-25T14:07",
+     "views": 604
+    },
+    {
+     "id": "5PQ-OGxoHhE",
+     "title": "The Sky Filled With Angels ✨ #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-24T11:30",
+     "views": 1030
+    },
+    {
+     "id": "kyteDBvJ6_w",
+     "title": "A King Born in a Manger 👑 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-24T09:07",
+     "views": 1364
+    },
+    {
+     "id": "lR-rDahaNhA",
+     "title": "The Father Ran to Him 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-23T14:04",
+     "views": 2155
+    },
+    {
+     "id": "Ndq-VrWuxPM",
+     "title": "'Just Say the Word' 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-23T14:03",
+     "views": 1090
+    },
+    {
+     "id": "n_mRtqIDjkQ",
+     "title": "Born Blind — Then He Saw Jesus 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-22T12:27",
+     "views": 2681
+    },
+    {
+     "id": "0AuCtHEHhgw",
+     "title": "10 Were Healed. Only 1 Came Back 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-22T12:25",
+     "views": 1893
+    },
+    {
+     "id": "wtnCSrhEK_E",
+     "title": "Let The Little Children Come 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-21T13:05",
+     "views": 1250
+    },
+    {
+     "id": "zYeLYM4LIsM",
+     "title": "&quot;She Is Not Dead, Only Sleeping&quot; 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-21T13:03",
+     "views": 2050
+    },
+    {
+     "id": "b9uK9pFL5aM",
+     "title": "They Caught Nothing All Night... Then Jesus Spoke 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-20T11:30",
+     "views": 914
+    },
+    {
+     "id": "0Eu0_RFlDd8",
+     "title": "She Touched His Cloak — And Was Healed 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-20T07:30",
+     "views": 1192
+    },
+    {
+     "id": "xSLdRGC_UqU",
+     "title": "Jesus Called Him Down From the Tree 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-19T11:29",
+     "views": 23755
+    },
+    {
+     "id": "_BMVS82HBgY",
+     "title": "His Friends Broke the Roof for Him 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-19T07:29",
+     "views": 87052
+    },
+    {
+     "id": "WSGoJh6nbOw",
+     "title": "Jesus Stopped a Funeral 🙏 #ShortsFeed #luckygameplay #crazygameplay",
+     "pub": "2026-12-17T11:29",
+     "views": 2394
+    }
+   ]
+  },
+  "CrownScroll": {
+   "channel_id": "UCzNCU7yu6lKtGRHL3iUBTCg",
+   "median_latest15": 2018,
+   "rows": [
+    {
+     "id": "r9xG-DyLwXM",
+     "title": "Wise Men Followed a Star... Then Heaven Led Them Home | #Shorts",
+     "pub": "2026-12-24T11:32",
+     "views": 1316
+    },
+    {
+     "id": "SttS8eRIyIs",
+     "title": "Satan Said, &quot;No Way Across&quot;... Then Jesus Made a Way | #Shorts",
+     "pub": "2026-12-24T05:30",
+     "views": 58608
+    },
+    {
+     "id": "lHDeEqKwzUk",
+     "title": "Before He Was Two... Heaven Protected Him | #Shorts",
+     "pub": "2026-12-23T12:17",
+     "views": 1188
+    },
+    {
+     "id": "FbWmE94lWxM",
+     "title": "Silent Night in Bethlehem... Then Heaven Sang | #Shorts",
+     "pub": "2026-12-23T04:39",
+     "views": 4173
+    },
+    {
+     "id": "v0guuLInWfc",
+     "title": "No Room for Mary... Then Heaven Made Room | #Shorts",
+     "pub": "2026-12-22T11:35",
+     "views": 99640
+    },
+    {
+     "id": "gDnkuS6rxXY",
+     "title": "Joseph Was Ready to Leave Mary… Then Heaven Spoke | #Shorts",
+     "pub": "2026-12-22T04:43",
+     "views": 2018
+    },
+    {
+     "id": "B0ATnT9up70",
+     "title": "Bethlehem Was Still Far Away | Mary and Joseph #Shorts",
+     "pub": "2026-12-20T15:09",
+     "views": 1484
+    }
+   ]
+  },
+  "TruthUnfolded": {
+   "channel_id": "UC_njBHVI8vIiu1akowy3EIA",
+   "median_latest15": 615,
+   "rows": [
+    {
+     "id": "qhbMIqDB5Bs",
+     "title": "King David exposed",
+     "pub": "2026-12-24T23:36",
+     "views": 502
+    },
+    {
+     "id": "TPYLDFKiWtc",
+     "title": "Jesus stands before Pontius Pilate",
+     "pub": "2026-12-24T20:26",
+     "views": 4254
+    },
+    {
+     "id": "91jRxfNTCeI",
+     "title": "David vs Goliath",
+     "pub": "2026-12-19T04:05",
+     "views": 33
+    },
+    {
+     "id": "bLmEtGamOFk",
+     "title": "She laughed at Gods promise???",
+     "pub": "2026-12-19T03:58",
+     "views": 11
+    },
+    {
+     "id": "uo4pSfWZqhE",
+     "title": "Samsons last prayer",
+     "pub": "2026-12-12T01:26",
+     "views": 1846
+    },
+    {
+     "id": "1D2iEbeyPy4",
+     "title": "When Jesus Cleared the Temple",
+     "pub": "2026-12-12T01:17",
+     "views": 58265
+    },
+    {
+     "id": "vvhGZEkXxVw",
+     "title": "Jesus Raises Lazarus From The Dead",
+     "pub": "2026-12-09T23:40",
+     "views": 615
+    },
+    {
+     "id": "BG3bbj2YLXY",
+     "title": "Pharaoh Challenged the God of Israel..",
+     "pub": "2026-12-03T21:34",
+     "views": 589
+    },
+    {
+     "id": "AMSDk5nnhH4",
+     "title": "The Day a Donkey Spoke… and Balaam Was Speechless! 😂 | Numbers 22",
+     "pub": "2026-11-21T03:00",
+     "views": 1388
+    },
+    {
+     "id": "4UvzStAAe5g",
+     "title": "Never stop praying to Jesus",
+     "pub": "2026-11-06T23:49",
+     "views": 37
+    },
+    {
+     "id": "A1tBebwA94s",
+     "title": "The execution of Jan Hus in Constance",
+     "pub": "2026-10-16T23:14",
+     "views": 933
+    },
+    {
+     "id": "qUd3AfzjIDQ",
+     "title": "Martin Luther’s Defining Moment",
+     "pub": "2026-10-15T00:24",
+     "views": 1673
+    },
+    {
+     "id": "7GbVCXE8iqQ",
+     "title": "They defied the King...for The KING OF KINGS",
+     "pub": "2026-10-13T23:30",
+     "views": 93
+    },
+    {
+     "id": "CzW90nz3K4c",
+     "title": "They refused to bow… even if it meant burning alive.",
+     "pub": "2026-10-09T17:05",
+     "views": 273
+    },
+    {
+     "id": "EwfBW_Az04k",
+     "title": "EVEN NATURE OBEYS ITS CREATOR #jesus #bible #peace",
+     "pub": "2026-09-30T23:35",
+     "views": 1329
+    }
+   ]
+  },
+  "BibleUniverse": {
+   "channel_id": "UC8ZdU9npL3tkD8TJE0Gs3bA",
+   "median_latest15": 5559,
+   "rows": [
+    {
+     "id": "R6jfjLi30Nc",
+     "title": "How Heaven Prepared for Jesus' Birth #jesus",
+     "pub": "2026-12-25T00:00",
+     "views": 65423
+    },
+    {
+     "id": "20AUxuqXr2I",
+     "title": "Heaven Waited for Mary's Answer #jesus",
+     "pub": "2026-12-24T13:00",
+     "views": 22488
+    },
+    {
+     "id": "Umoka7WJ88c",
+     "title": "What Did Jesus Say Before He Was Born? | Hebrews 10 #jesus",
+     "pub": "2026-12-24T00:00",
+     "views": 100158
+    },
+    {
+     "id": "3J5YPKlF9CQ",
+     "title": "The Birth of Jesus: They Had No Room for Him #jesus",
+     "pub": "2026-12-22T00:00",
+     "views": 4268
+    },
+    {
+     "id": "w8ZZyXw1M-E",
+     "title": "He Was Just Dust… Until God Breathed | Genesis 2:7 #godcreations  #biblestories",
+     "pub": "2026-12-04T23:00",
+     "views": 4392
+    },
+    {
+     "id": "uinvl61T6JE",
+     "title": "Why Jesus Said &quot;Don't Rejoice&quot; | Luke 10:20 #jesus",
+     "pub": "2026-12-01T23:00",
+     "views": 3565
+    },
+    {
+     "id": "TcHhfOK3NgA",
+     "title": "Why Daniel's Prayer Took 21 Days to Be Answered #biblestories",
+     "pub": "2026-11-28T23:15",
+     "views": 5559
+    },
+    {
+     "id": "ahbG3cYOPhg",
+     "title": "What God Said to the Serpent in Eden | The Fall of Man Genesis 3 #biblestories #gardenofeden",
+     "pub": "2026-11-24T23:00",
+     "views": 788262
+    },
+    {
+     "id": "K_6-pWmbWVs",
+     "title": "The Dragon Waited for Her Child | Revelation 12 #revelation12  #shorts",
+     "pub": "2026-11-23T23:00",
+     "views": 27901
+    },
+    {
+     "id": "vbCK5VbLAjI",
+     "title": "He Was Her Only Son | The Widow of Nain #jesus",
+     "pub": "2026-10-21T23:00",
+     "views": 6473
+    },
+    {
+     "id": "Q1094vESXg0",
+     "title": "The Demon Knew Who Jesus Was #jesus",
+     "pub": "2026-10-10T23:00",
+     "views": 2502705
+    },
+    {
+     "id": "Zqtzwtyu4T4",
+     "title": "King Saul and the Witch of Endor - 1 Samuel 28 #biblestories",
+     "pub": "2026-10-06T23:00",
+     "views": 3988
+    },
+    {
+     "id": "TmLOb47PXXU",
+     "title": "Pharaoh's Dream No One Could Explain #biblestories  #shorts",
+     "pub": "2026-10-03T23:15",
+     "views": 3600
+    },
+    {
+     "id": "Z83wN17E_mg",
+     "title": "The First Miracle of Jesus | Water Into Wine at Cana #miracle  #bible",
+     "pub": "2026-10-01T23:15",
+     "views": 4984
+    },
+    {
+     "id": "mSXZAvJO_0E",
+     "title": "Joseph Had One Night to Save Jesus | Flight to Egypt #biblestories",
+     "pub": "2026-09-30T23:15",
+     "views": 3571
+    }
+   ]
+  },
+  "WhenJesusCame": {
+   "channel_id": "UCtbk3YHtIIifxsoyzkoYGrA",
+   "median_latest15": 845,
+   "rows": [
+    {
+     "id": "COfP6Gl9vg0",
+     "title": "She Was Burning With Fever—Then Jesus Took Her Hand  Bible Story #christianshorts #jesus  #faith",
+     "pub": "2026-10-06T03:00",
+     "views": 5874
+    },
+    {
+     "id": "cGEXB4bGcy8",
+     "title": "Everyone Was Watching Jesus—Then He Healed the Man  Bible Story #christianshorts #jesus  #faith",
+     "pub": "2026-10-06T02:00",
+     "views": 1636
+    },
+    {
+     "id": "s7-wI9Ctbc8",
+     "title": "He Waited 38 Years—Then Jesus Told Him to Stand  Bible Story #christianshorts #jesus #biblestories",
+     "pub": "2026-10-06T01:00",
+     "views": 1801
+    },
+    {
+     "id": "G6vAWsVTreE",
+     "title": "Gideon Asked for a Sign—Then the Fleece Did the Impossible  Bible Story #christianshorts #jesus",
+     "pub": "2026-10-06T00:00",
+     "views": 5028
+    },
+    {
+     "id": "pVQFt0SV4ZM",
+     "title": "Esther Entered the King’s Court Uninvited—Then He Raised the Scepter  Bible Story #christianshorts",
+     "pub": "2026-10-05T23:00",
+     "views": 672
+    },
+    {
+     "id": "YQ9dyneYjrM",
+     "title": "One Dream Changed Paul’s Entire Journey  Bible Story #christianshorts #jesus #biblestories #faith",
+     "pub": "2026-10-05T23:00",
+     "views": 377
+    },
+    {
+     "id": "iOwBNAHIYuE",
+     "title": "He Fell Asleep by the Window—Then Everyone Ran Downstairs  Bible Story #christianshorts #jesus",
+     "pub": "2026-10-05T22:00",
+     "views": 277
+    },
+    {
+     "id": "VpaSMdbZAOg",
+     "title": "Paul Found an Empty Altar—Then He Used It to Start a Powerful Message  Bible Story #christianshorts",
+     "pub": "2026-10-05T21:00",
+     "views": 308
+    },
+    {
+     "id": "rg2oaz18WP8",
+     "title": "Paul Spoke Calmly—Then Governor Felix Became Afraid  Bible Story #christianshorts #jesus #faith",
+     "pub": "2026-10-05T20:00",
+     "views": 326
+    },
+    {
+     "id": "Uxbk3UE0gH4",
+     "title": "One Sentence Split the Entire Council in Two  Bible Story #christianshorts #jesus #biblestories",
+     "pub": "2026-10-05T19:00",
+     "views": 686
+    },
+    {
+     "id": "ZHz139u_QtE",
+     "title": "They Knew This Might Be Their Final Goodbye  Bible Story #christianshorts #jesus #biblestories",
+     "pub": "2026-10-05T18:00",
+     "views": 845
+    },
+    {
+     "id": "qtF1MXwocl8",
+     "title": "Apollos Spoke Boldly—Then Priscilla and Aquila Showed Him More  Bible Story #christianshorts #jesus",
+     "pub": "2026-10-05T17:00",
+     "views": 1400
+    },
+    {
+     "id": "BFtXfiufaa4",
+     "title": "He Took Paul’s Belt—Then Tied His Own Hands  Bible Story #christianshorts #jesus #biblestories",
+     "pub": "2026-10-05T16:00",
+     "views": 819
+    },
+    {
+     "id": "ByOsOV7v95Q",
+     "title": "They Were Ready to Whip Paul—Then One Question Stopped Everything  Bible Story #christianshorts",
+     "pub": "2026-10-05T15:00",
+     "views": 1383
+    },
+    {
+     "id": "tzUU0dmuVf0",
+     "title": "Paul and Barnabas Disagreed—Then Went Separate Ways  Bible Story #christianshorts #jesus  #faith",
+     "pub": "2026-10-05T14:00",
+     "views": 956
+    }
+   ]
+  },
+  "JesusIsMyHope": {
+   "channel_id": "UCNsh-rS4H0Ll2DBhdBdDTLQ",
+   "median_latest15": 306,
+   "rows": [
+    {
+     "id": "iIwPrewwxTU",
+     "title": "You Are the Salt of the Earth &amp; the Light of the World | Matthew 5:13–14 🙏| Christian Message#shorts",
+     "pub": "2026-12-23T01:55",
+     "views": 139
+    },
+    {
+     "id": "pUA7AilHqRk",
+     "title": "1 TIMOTHY 6:15-16 Verse #jesuschrist #love #jesusfreak #bibleverses #truth #jesushope #shorts#viral",
+     "pub": "2026-12-22T01:02",
+     "views": 215
+    },
+    {
+     "id": "vdTCH_G3YZc",
+     "title": "7 Powerful Messages of Jesus to the Churches | Revelation 2 &amp; 3 | Bible Verses #jesuschrist #shorts",
+     "pub": "2026-12-20T04:01",
+     "views": 609
+    },
+    {
+     "id": "6XldVtH6LjY",
+     "title": "Jesus' Message to the Seven Churches | Revelation 2 &amp; 3 | Bible Verses #jesuschrist #love #shorts",
+     "pub": "2026-12-19T16:43",
+     "views": 344
+    },
+    {
+     "id": "5eEGgtTehPM",
+     "title": "JESUS IS OUR FOUNDATIONOUR PEACE &amp; STRENGTHJOHN 15:5 |LUKE 8:24JESUS HOPE #jesuschrist #truth#shorts",
+     "pub": "2026-12-18T17:28",
+     "views": 95
+    },
+    {
+     "id": "jPKO9Gg5zcM",
+     "title": "Jesus Calms the Storm! | Nothing Is Impossible for Jesus | Luke 8:24 | Jesus Hope #jesuschrist",
+     "pub": "2026-12-18T16:55",
+     "views": 34184
+    },
+    {
+     "id": "tqEYUfaxc4I",
+     "title": "Jesus Christ: Our Wisdom, Righteousness, Sanctification &amp; Redemption | 1 Corinthians#shorts# #truth",
+     "pub": "2026-12-17T14:58",
+     "views": 324
+    },
+    {
+     "id": "fAROewTgWT8",
+     "title": "Balaam and His Little Donkey | God's Warning, Wisdom &amp; Protection | Christian Bible Story#shorts",
+     "pub": "2026-12-16T17:10",
+     "views": 306
+    },
+    {
+     "id": "peugL7CQ_GM",
+     "title": "🙌Jesus Christ Is Our Everything | Salvation, Grace &amp; Righteousness | Powerful Bible Message#shorts 🙏",
+     "pub": "2026-12-15T16:58",
+     "views": 78
+    },
+    {
+     "id": "pVV9THluTQE",
+     "title": "JESUS CHRIST–OUR LORD,TEACHER AND TRUE FRIEND 🙏#shorts #viral #jesusfreak #thankjesus #jesusislove",
+     "pub": "2026-12-14T17:07",
+     "views": 625
+    },
+    {
+     "id": "bdZuP6Eg_qY",
+     "title": "True Joy Comes from the Lord | Rejoice in God Always |# Christian Bible Message#shorts #viral #short",
+     "pub": "2026-12-13T16:37",
+     "views": 226
+    },
+    {
+     "id": "x0Mo0qfHv04",
+     "title": "Jesus Christ Is Our Hope! ✝️🙏Hebrews 4:15–16#JesusChrist #Prayer #ChristianShorts #BibleVerse",
+     "pub": "2026-12-11T17:20",
+     "views": 55
+    },
+    {
+     "id": "SD6Pv-H2LVw",
+     "title": "Jesus Christ – Our Peace, Creator &amp; Saviour | Powerful Bible Message#shorts #viral #viralvideo",
+     "pub": "2026-12-11T12:51",
+     "views": 1270
+    },
+    {
+     "id": "wR87EMgkmFo",
+     "title": "Jesus Is the Resurrection and the Life | Powerful Bible Message | Christian Devotional#shorts #viral",
+     "pub": "2026-12-10T17:35",
+     "views": 329
+    },
+    {
+     "id": "lpMYsDW1zLw",
+     "title": "Jesus Is the Resurrection and the Life | Powerful Bible Message | John 11:25–26 #shorts #viral",
+     "pub": "2026-12-10T01:52",
+     "views": 51
+    }
+   ]
+  }
+ },
+ "ours_since_dec21": [
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-24T20:02:11.436Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.692Z",
+   "metrics": {
+    "Reactions": 150,
+    "Comments": 6,
+    "Eng. Rate": 17.39,
+    "Video Views": 897
+   },
+   "text_start": "Jairus' twelve-year-old daughter had died. Jesus said, \"The child is not dead, b",
+   "link": "https://www.youtube.com/shorts/6VRMv0RNpeM"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-23T01:03:18.835Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.692Z",
+   "metrics": {
+    "Reactions": 123,
+    "Comments": 8,
+    "Eng. Rate": 13,
+    "Video Views": 1008
+   },
+   "text_start": "Part 2 of the man with leprosy in Mark 1. In Part 1, Jesus touched him and he wa",
+   "link": "https://www.youtube.com/shorts/QOniTsDigcM"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-21T16:04:58.084Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.693Z",
+   "metrics": {
+    "Reactions": 21,
+    "Comments": 4,
+    "Eng. Rate": 1.89,
+    "Video Views": 1321
+   },
+   "text_start": "Adam lived 930 years (Genesis 5:5) and Noah 950 (9:29). After the Flood the numb",
+   "link": "https://www.youtube.com/shorts/8-zCRbz8z7A"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-21T00:30:58.145Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.693Z",
+   "metrics": {
+    "Reactions": 63,
+    "Comments": 4,
+    "Eng. Rate": 5.87,
+    "Video Views": 1141
+   },
+   "text_start": "Part 2 of Elijah at God's mountain (1 Kings 19). In Part 1, Elijah told God, \"I,",
+   "link": "https://www.youtube.com/shorts/ON73LI-zZjk"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-25T01:03:30.393Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.692Z",
+   "metrics": {
+    "Reactions": 19,
+    "Comments": 1,
+    "Eng. Rate": 1.84,
+    "Video Views": 1089
+   },
+   "text_start": "The Bible's oldest man, Methuselah (969 years), died the year of the Flood, by t",
+   "link": "https://www.youtube.com/shorts/B5wy4tcG_4k"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-22T16:05:55.654Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.692Z",
+   "metrics": {
+    "Reactions": 37,
+    "Comments": 0,
+    "Eng. Rate": 3.51,
+    "Video Views": 1054
+   },
+   "text_start": "It rained forty days (Genesis 7:12). But how long was Noah in the ark? The rain ",
+   "link": "https://www.youtube.com/shorts/_DOwM8OYbn0"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-22T01:04:46.248Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.693Z",
+   "metrics": {
+    "Reactions": 18,
+    "Comments": 2,
+    "Eng. Rate": 2.94,
+    "Video Views": 680
+   },
+   "text_start": "Many Christians see a Christmas scene in Revelation 12, and it has a dragon in i",
+   "link": "https://www.youtube.com/shorts/e8-NjAEuKmM"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-25T16:06:20.031Z",
+   "metricsUpdatedAt": "2026-12-25T16:08:34.648Z",
+   "metrics": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0
+   },
+   "text_start": "On a night shift in the fields near Bethlehem, shepherds were \"keeping watch by ",
+   "link": "https://www.youtube.com/shorts/3tEA6h-DO8A"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-23T16:07:31.369Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.692Z",
+   "metrics": {
+    "Reactions": 12,
+    "Comments": 4,
+    "Eng. Rate": 2.84,
+    "Video Views": 564
+   },
+   "text_start": "Which continent has the most Christians? Not Europe anymore. Europe led in 1900 ",
+   "link": "https://www.youtube.com/shorts/vpUhB47HybA"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-24T01:04:30.536Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.692Z",
+   "metrics": {
+    "Reactions": 16,
+    "Comments": 0,
+    "Eng. Rate": 7.37,
+    "Video Views": 217
+   },
+   "text_start": "Every night, Elena (an illustrative character) prays for her son, and checks her",
+   "link": "https://www.youtube.com/shorts/a3NAjuw7F54"
+  },
+  {
+   "channel": "youtube",
+   "sentAt": "2026-12-24T16:06:56.938Z",
+   "metricsUpdatedAt": "2026-12-25T15:41:05.692Z",
+   "metrics": {
+    "Reactions": 27,
+    "Comments": 0,
+    "Eng. Rate": 7.71,
+    "Video Views": 350
+   },
+   "text_start": "Pray honestly (Psalm 13), keep a record, and don't wait alone. If the silence ha",
+   "link": "https://www.youtube.com/shorts/xpX81B2Km_I"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-24T21:02:59.734Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.825Z",
+   "metrics": {
+    "Reactions": 2,
+    "Comments": 0,
+    "Eng. Rate": 3.08,
+    "Video Views": 65,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 3.53,
+    "Avg. Watch Time (sec)": 3.17
+   },
+   "text_start": "They laughed at Jesus. Then a dead girl stood up: \"Girl, I tell you, get up!\" (M",
+   "link": "https://tiktok.com/@thebiblelived/video/7722978753688653070"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-23T01:32:30.231Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.826Z",
+   "metrics": {
+    "Reactions": 2,
+    "Comments": 0,
+    "Eng. Rate": 3.45,
+    "Video Views": 58,
+    "Shares": 0,
+    "Reach": 58,
+    "Watch Time (min)": 5.28,
+    "Avg. Watch Time (sec)": 5.2
+   },
+   "text_start": "Part 2: after one healing, Jesus couldn't openly enter a town (Mark 1:43-45). #B",
+   "link": "https://www.tiktok.com/@thebiblelived/video/7722305864312294670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-21T19:05:29.470Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.826Z",
+   "metrics": {
+    "Reactions": 6,
+    "Comments": 0,
+    "Eng. Rate": 5,
+    "Video Views": 120,
+    "Shares": 0,
+    "Reach": 112,
+    "Watch Time (min)": 29.38,
+    "Avg. Watch Time (sec)": 14
+   },
+   "text_start": "If Adam lived 930 years, why do we only live to 80? (Gen 5:5; 6:3; Ps 90:10) #Bi",
+   "link": "https://www.tiktok.com/@thebiblelived/video/7721835151021444366?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-21T01:32:15.250Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.826Z",
+   "metrics": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 0,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0,
+    "Avg. Watch Time (sec)": 0
+   },
+   "text_start": "Part 2: a wind tore the mountains. God wasn't in it. (1 Kings 19:11-13) Part 1 i",
+   "link": "https://www.tiktok.com/@thebiblelived/video/7721563590712511758?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-24T23:05:01.012Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.825Z",
+   "metrics": {
+    "Reactions": 3,
+    "Comments": 0,
+    "Eng. Rate": 1.92,
+    "Video Views": 156,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 23.67,
+    "Avg. Watch Time (sec)": 8.41
+   },
+   "text_start": "The Bible's oldest man died the year of the Flood. Did he drown? Methuselah, by ",
+   "link": "https://tiktok.com/@thebiblelived/video/7723010099945491726"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-22T23:04:52.297Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.826Z",
+   "metrics": {
+    "Reactions": 15,
+    "Comments": 0,
+    "Eng. Rate": 7.25,
+    "Video Views": 207,
+    "Shares": 0,
+    "Reach": 206,
+    "Watch Time (min)": 36.65,
+    "Avg. Watch Time (sec)": 9.57
+   },
+   "text_start": "It rained 40 days (Gen 7:12). But how long was Noah in the ark? The waters flood",
+   "link": "https://www.tiktok.com/@thebiblelived/video/7722267951373634830?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-21T18:09:57.922Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.826Z",
+   "metrics": {
+    "Reactions": 3,
+    "Comments": 1,
+    "Eng. Rate": 3.81,
+    "Video Views": 105,
+    "Shares": 0,
+    "Reach": 104,
+    "Watch Time (min)": 10.87,
+    "Avg. Watch Time (sec)": 6.1
+   },
+   "text_start": "Many Christians see a Christmas scene in Revelation, and it has a dragon in it. ",
+   "link": "https://www.tiktok.com/@thebiblelived/video/7721820956661992717?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-23T19:07:58.030Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.826Z",
+   "metrics": {
+    "Reactions": 2,
+    "Comments": 1,
+    "Eng. Rate": 3.03,
+    "Video Views": 99,
+    "Shares": 0,
+    "Reach": 35,
+    "Watch Time (min)": 13.63,
+    "Avg. Watch Time (sec)": 8.19
+   },
+   "text_start": "Which continent has the most Christians? Not Europe anymore. In 1900 Africa had ",
+   "link": "https://www.tiktok.com/@thebiblelived/video/7722577787919371534?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-23T22:04:51.515Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.825Z",
+   "metrics": {
+    "Reactions": 3,
+    "Comments": 0,
+    "Eng. Rate": 4.35,
+    "Video Views": 69,
+    "Shares": 0,
+    "Reach": 21,
+    "Watch Time (min)": 4.4,
+    "Avg. Watch Time (sec)": 3.73
+   },
+   "text_start": "The same prayer, every night, for six months. Then she prayed the psalm. #bible ",
+   "link": "https://www.tiktok.com/@thebiblelived/video/7722623577652055309?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+  },
+  {
+   "channel": "tiktok",
+   "sentAt": "2026-12-25T01:04:42.094Z",
+   "metricsUpdatedAt": "2026-12-25T15:28:11.825Z",
+   "metrics": {
+    "Reactions": 0,
+    "Comments": 0,
+    "Eng. Rate": 0,
+    "Video Views": 20,
+    "Shares": 0,
+    "Reach": 0,
+    "Watch Time (min)": 0.88,
+    "Avg. Watch Time (sec)": 2.66
+   },
+   "text_start": "3 things to do when God seems silent. #bible #prayer #faith #unansweredprayer #c",
+   "link": "https://tiktok.com/@thebiblelived/video/7723041081947950349"
+  }
+ ],
+ "ours_notes": {
+  "v029_owner_reported": {
+   "views": "~900",
+   "likes": 148,
+   "subs": 40,
+   "stayed_pct": 31.6,
+   "swiped_pct": 68.4,
+   "shorts_feed_pct": 96
+  },
+  "v030": "scheduled 2026-12-25T20:00Z (2 PM CT), not live at read"
+ },
+ "candidates": [
+  {
+   "id": "K1",
+   "lane": "A",
+   "title": "They Thought Jesus Was Blaspheming. Then the Man Walked Out (Mark 2)",
+   "ref": "Mark 2:5-12",
+   "first_frame": "scribe's narrowed eyes, dust falling from roof hole",
+   "doubt_in_text": "yes, silent: 'reasoning in their hearts' (2:6-7)",
+   "proof": "Voice of Jesus 87,052, 64x median",
+   "rank": 1
+  },
+  {
+   "id": "K2",
+   "lane": "A",
+   "title": "\"Don't You Care That We Are Dying?\" Then Jesus Stood Up (Mark 4)",
+   "ref": "Mark 4:38-41",
+   "first_frame": "soaked disciple shouting, wave behind",
+   "doubt_in_text": "yes: 4:38 and 4:40 'no faith'",
+   "proof": "Jesus Is My Hope 34,183, 112x median",
+   "rank": 2
+  },
+  {
+   "id": "K3",
+   "lane": "A",
+   "title": "They All Grumbled at Jesus. Then the Tax Collector Gave Half Away (Luke 19)",
+   "ref": "Luke 19:5-10",
+   "first_frame": "crowd's sneering faces, Zacchaeus in tree behind",
+   "doubt_in_text": "yes: 'they all murmured' (19:7)",
+   "proof": "Voice of Jesus 23,755, 17x median",
+   "rank": 3
+  },
+  {
+   "id": "K4",
+   "lane": "B",
+   "title": "\"God Helps Those Who Help Themselves\" Isn't in the Bible. What Jesus Said Instead",
+   "ref": "Mark 2:17; Romans 5:6",
+   "first_frame": "exhausted man straining at a rope alone",
+   "accuracy": "0 WEB hits; proverb (Sidney 1698 / Franklin 1736, general reference)",
+   "rank": 4
+  },
+  {
+   "id": "K5",
+   "lane": "A",
+   "title": "\"He Can't Save Himself.\" Then a Roman Soldier Said This (Mark 15)",
+   "ref": "Mark 15:29-32, 39",
+   "first_frame": "chief priest's mocking face looking up",
+   "doubt_in_text": "yes, mocked (15:30-31)",
+   "note": "hold for Holy Week (Easter 2027-03-28)"
+  },
+  {
+   "id": "K6",
+   "lane": "A",
+   "title": "\"Can Anything Good Come From Nazareth?\" Then Jesus Told Him Where He'd Been Sitting (John 1)",
+   "ref": "John 1:45-50",
+   "first_frame": "Nathanael's raised eyebrow",
+   "doubt_in_text": "doubted, not mocked (1:46)"
+  },
+  {
+   "id": "K7",
+   "lane": "B",
+   "title": "\"This Too Shall Pass\" Isn't in the Bible. Jesus Named What Won't Pass",
+   "ref": "Matthew 24:35",
+   "accuracy": "0 WEB hits; only WEB checked; 'it came to pass' is not the source"
+  },
+  {
+   "id": "K8",
+   "lane": "B",
+   "title": "\"Cleanliness Is Next to Godliness\" Isn't in the Bible. Jesus Was Asked About Unwashed Hands",
+   "ref": "Mark 7:5, 7:15; Matthew 15:20",
+   "accuracy": "0 WEB hits; ritual handwashing, not hygiene"
+  },
+  {
+   "id": "R3",
+   "lane": "B",
+   "title": null,
+   "ref": "Proverbs 13:24",
+   "accuracy": "exact saying from Hudibras (1663) but the idea IS in Prov 13:24; do not call it 'not in the Bible'; not recommended"
+  }
+ ],
+ "quote_check": "python3 tools/scripture.py data/research/scan-2026-12-25-quotes.json -> OK: 40"
+}

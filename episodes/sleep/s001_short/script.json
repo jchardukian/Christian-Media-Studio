@@ -1,0 +1,61 @@
+{
+ "title": "Psalm 23 for sleep (Short teaser for Psalms for Sleep s001)",
+ "related_video": "episodes/sleep/s001 (Psalms for Sleep, 58:56)",
+ "beats": [
+  {
+   "id": "p23v1",
+   "psalm": 23,
+   "verse": 1,
+   "scene": "psa23",
+   "kind": "verse",
+   "text": "[[PSA 23:1|The LORD is my shepherd; I shall lack nothing.]]"
+  },
+  {
+   "id": "p23v2",
+   "psalm": 23,
+   "verse": 2,
+   "scene": "psa23",
+   "kind": "verse",
+   "text": "[[PSA 23:2]]"
+  },
+  {
+   "id": "p23v3",
+   "psalm": 23,
+   "verse": 3,
+   "scene": "psa23",
+   "kind": "verse",
+   "text": "[[PSA 23:3]]"
+  },
+  {
+   "id": "p23v4",
+   "psalm": 23,
+   "verse": 4,
+   "scene": "psa23",
+   "kind": "verse",
+   "text": "[[PSA 23:4]]"
+  },
+  {
+   "id": "p23v5",
+   "psalm": 23,
+   "verse": 5,
+   "scene": "psa23",
+   "kind": "verse",
+   "text": "[[PSA 23:5]]"
+  },
+  {
+   "id": "p23v6",
+   "psalm": 23,
+   "verse": 6,
+   "scene": "psa23",
+   "kind": "verse",
+   "text": "[[PSA 23:6]]"
+  },
+  {
+   "id": "cta",
+   "psalm": null,
+   "scene": "cta",
+   "kind": "cta",
+   "text": "For the full hour of Psalms for sleep, tap the video below."
+  }
+ ]
+}

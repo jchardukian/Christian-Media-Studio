@@ -1,0 +1,76 @@
+{
+ "episode": "ep004-short4",
+ "working_title": "He Promised: 'No More Yelling.' By January 9th, He'd Failed",
+ "extra": true,
+ "note": "Extra Short re-cut at $0 from existing narration and clips (tools/recut_narration.py). Draft, not approved.",
+ "beats": [
+  {
+   "id": "m1",
+   "scene": "hook",
+   "text": "It's the first of January. A man we'll call Marcus writes a promise on a sticky note and puts it on the fridge. No more yelling. By the ninth, he has already snapped at his kids twice.",
+   "kind": "commentary",
+   "src": [
+    "long:b01.0",
+    "long:b01.1",
+    "long:b01.2",
+    "long:b01.3"
+   ]
+  },
+  {
+   "id": "m2",
+   "scene": "fail",
+   "text": "Same promise. Same failure. Again. Is God getting tired of me?",
+   "kind": "commentary",
+   "src": [
+    "long:b01.5",
+    "long:b01.6",
+    "long:b01.7",
+    "long:b02.1"
+   ]
+  },
+  {
+   "id": "m3",
+   "scene": "resolution",
+   "text": "Marcus snapped again in February. But this time, he went back that same night and told his kids he was sorry. And he added a second line to the note on the fridge. Start again tomorrow.",
+   "kind": "commentary",
+   "src": [
+    "long:b19.0",
+    "long:b19.1",
+    "long:b19.3",
+    "long:b19.4"
+   ]
+  },
+  {
+   "id": "m4",
+   "scene": "ending",
+   "text": "Because in the book of Lamentations, a writer surrounded by ruin still says of God, [[LAM 3:22|his mercies don’t fail.]] [[LAM 3:23|They are new every morning.]] Not new every year. New every morning. If you failed again yesterday, today is a new morning.",
+   "kind": "scripture",
+   "src": [
+    "long:b20.0",
+    "long:b20.1",
+    "long:b20.3",
+    "long:b20.4",
+    "long:b20.5"
+   ],
+   "cards": [
+    {
+     "ref": "LAM 3:22",
+     "text": "his mercies don’t fail."
+    },
+    {
+     "ref": "LAM 3:23",
+     "text": "They are new every morning."
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "scene": "send",
+   "text": "More in our full video.",
+   "kind": "commentary",
+   "src": [
+    "short2:r5.0"
+   ]
+  }
+ ]
+}
