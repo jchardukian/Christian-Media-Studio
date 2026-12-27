@@ -1,0 +1,377 @@
+{
+ "read_at": "2026-12-27 16:45-17:10 UTC",
+ "cost": "$0; no vidIQ, no paid APIs, no videos downloaded; Buffer read-only queries (no mutations)",
+ "sources": [
+  "Buffer GraphQL posts (sent + scheduled), YouTube 6b12b86c8541f09ecb4288c9 and TikTok 6b12ba8e8541f09ecb42c2ca; Buffer's YouTube metrics last refreshed 2026-12-26 20:24 UTC (TikTok 2026-12-27 13:29 UTC)",
+  "Our own YouTube Shorts RSS feed (UUSH playlist of UCnu5p9r-0hmIjZd5Bt_agAA) read 2026-12-27 16:52 UTC: exact views and like counts for the latest 15 Shorts",
+  "tools/channel_tracker.py RSS run 2026-12-27 16:45 UTC (60 channels; subscriber counts did not come through)",
+  "No YouTube search, hashtag pages or yt-dlp video metadata this scan (kept light; no bot check seen)"
+ ],
+ "matched_age_youtube": [
+  {
+   "post": "v029 They Laughed at Jesus (Jairus)",
+   "buffer_id": "6b2c918ef4651c6202d06559",
+   "yt": "6VRMv0RNpeM",
+   "first_frame": "old opening",
+   "sent": "2026-12-24T20:02Z",
+   "reads": [
+    {
+     "age_h": 19.6,
+     "views": 897,
+     "likes": 150,
+     "src": "scan 2026-12-25 (Buffer)"
+    },
+    {
+     "age_h": 48.4,
+     "views": 1003,
+     "likes": 166,
+     "src": "Buffer"
+    },
+    {
+     "age_h": 68.8,
+     "views": 1009,
+     "likes": 166,
+     "src": "RSS"
+    }
+   ]
+  },
+  {
+   "post": "v030 'An Eye for an Eye': What Jesus Said Next",
+   "buffer_id": "6b2c918fa67e7d5caa6a7a07",
+   "yt": "w4g5I6tgZfw",
+   "first_frame": "punched-in",
+   "sent": "2026-12-25T20:02Z",
+   "reads": [
+    {
+     "age_h": 24.4,
+     "views": 901,
+     "likes": 48,
+     "src": "Buffer"
+    },
+    {
+     "age_h": 44.8,
+     "views": 1007,
+     "likes": 61,
+     "src": "RSS"
+    }
+   ]
+  },
+  {
+   "post": "v032 Elijah Mocked 450 Prophets of Baal",
+   "buffer_id": "6b2c9190f3f624c49fb5a02b",
+   "yt": "R-NVZHulGHc",
+   "first_frame": "face close-up",
+   "sent": "2026-12-26T20:02Z",
+   "reads": [
+    {
+     "age_h": 0.4,
+     "views": 70,
+     "likes": 8,
+     "src": "Buffer"
+    },
+    {
+     "age_h": 20.8,
+     "views": 948,
+     "likes": 123,
+     "src": "RSS"
+    }
+   ]
+  },
+  {
+   "post": "v012_s Elijah Asked to Die (20 s cut)",
+   "buffer_id": "6b1aadad10743a008f03e1cc",
+   "yt": "2l0dTCpnmNk",
+   "sent": "2026-12-26T16:06Z",
+   "reads": [
+    {
+     "age_h": 4.3,
+     "views": 726,
+     "likes": 98,
+     "src": "Buffer"
+    },
+    {
+     "age_h": 24.8,
+     "views": 973,
+     "likes": 99,
+     "src": "RSS"
+    }
+   ]
+  },
+  {
+   "post": "v005_h Romans 8:28 hook re-edit",
+   "buffer_id": "6b18132eb560f0d30db7c84e",
+   "yt": "TA2qfZTGMBM",
+   "sent": "2026-12-27T16:06Z",
+   "reads": [
+    {
+     "age_h": 0.8,
+     "views": 29,
+     "likes": 2,
+     "src": "RSS"
+    }
+   ]
+  },
+  {
+   "post": "v031 Money",
+   "buffer_id": "6b2c9191cf4001168b4ff8bc",
+   "status": "scheduled 2026-12-27T20:00Z; not live at read time",
+   "reads": []
+  }
+ ],
+ "tiktok_latest": {
+  "v029": 67,
+  "v030": 66,
+  "v032": 67,
+  "v012_s": 61,
+  "read": "Buffer 2026-12-27 13:29 UTC"
+ },
+ "owner_reported_subscribers": {
+  "2026-12-22": 133,
+  "2026-12-24": 187,
+  "2026-12-25": 202,
+  "2026-12-26": [
+   235,
+   248
+  ],
+  "2026-12-27T00:30Z": 258
+ },
+ "own_shorts_rss": {
+  "fetched": "2026-12-27T16:52:25.474590+00:00",
+  "rows": [
+   {
+    "id": "TA2qfZTGMBM",
+    "title": "Romans 8:28 Was Written Next to Suffering",
+    "pub": "2026-12-27T16:06:49+00:00",
+    "age_h": 0.8,
+    "views": 29,
+    "likes": 2
+   },
+   {
+    "id": "R-NVZHulGHc",
+    "title": "Elijah Mocked 450 Prophets of Baal. Then Fire Fell | 1 Kings 18",
+    "pub": "2026-12-26T20:02:52+00:00",
+    "age_h": 20.8,
+    "views": 948,
+    "likes": 123
+   },
+   {
+    "id": "2l0dTCpnmNk",
+    "title": "Elijah Asked to Die. God Sent Bread First | 1 Kings 19",
+    "pub": "2026-12-26T16:06:30+00:00",
+    "age_h": 24.8,
+    "views": 973,
+    "likes": 99
+   },
+   {
+    "id": "bBH9Wc_l-oQ",
+    "title": "The Wise Men Asked for Directions. Who Went With Them? | Matthew 2",
+    "pub": "2026-12-26T01:04:04+00:00",
+    "age_h": 39.8,
+    "views": 424,
+    "likes": 31
+   },
+   {
+    "id": "w4g5I6tgZfw",
+    "title": "'An Eye for an Eye': What Jesus Said Next | Matthew 5",
+    "pub": "2026-12-25T20:02:41+00:00",
+    "age_h": 44.8,
+    "views": 1007,
+    "likes": 61
+   },
+   {
+    "id": "3tEA6h-DO8A",
+    "title": "Jesus' Birth Was Announced First to Shepherds | Luke 2",
+    "pub": "2026-12-25T16:06:38+00:00",
+    "age_h": 48.8,
+    "views": 531,
+    "likes": 55
+   },
+   {
+    "id": "B5wy4tcG_4k",
+    "title": "The Bible's Oldest Man Died the Year of the Flood. Did He Drown?",
+    "pub": "2026-12-25T01:03:55+00:00",
+    "age_h": 63.8,
+    "views": 1313,
+    "likes": 25
+   },
+   {
+    "id": "6VRMv0RNpeM",
+    "title": "They Laughed at Jesus. Then a Dead Girl Stood Up | Mark 5",
+    "pub": "2026-12-24T20:02:35+00:00",
+    "age_h": 68.8,
+    "views": 1009,
+    "likes": 166
+   },
+   {
+    "id": "xpX81B2Km_I",
+    "title": "3 Things to Do When God Seems Silent",
+    "pub": "2026-12-24T16:07:15+00:00",
+    "age_h": 72.8,
+    "views": 489,
+    "likes": 46
+   },
+   {
+    "id": "a3NAjuw7F54",
+    "title": "She Prayed the Same Prayer Every Night for 6 Months",
+    "pub": "2026-12-24T01:04:59+00:00",
+    "age_h": 87.8,
+    "views": 228,
+    "likes": 16
+   },
+   {
+    "id": "vpUhB47HybA",
+    "title": "Which Continent Has the Most Christians?",
+    "pub": "2026-12-23T16:07:56+00:00",
+    "age_h": 96.7,
+    "views": 576,
+    "likes": 12
+   },
+   {
+    "id": "QOniTsDigcM",
+    "title": "After One Healing, Jesus Couldn't Openly Enter a Town | Part 2",
+    "pub": "2026-12-23T01:03:40+00:00",
+    "age_h": 111.8,
+    "views": 1043,
+    "likes": 132
+   },
+   {
+    "id": "_DOwM8OYbn0",
+    "title": "It Rained 40 Days. How Long Was Noah in the Ark?",
+    "pub": "2026-12-22T16:06:22+00:00",
+    "age_h": 120.8,
+    "views": 1079,
+    "likes": 38
+   },
+   {
+    "id": "e8-NjAEuKmM",
+    "title": "Revelation 12 Has a Birth and a Dragon | William Blake",
+    "pub": "2026-12-22T01:05:05+00:00",
+    "age_h": 135.8,
+    "views": 685,
+    "likes": 18
+   },
+   {
+    "id": "8-zCRbz8z7A",
+    "title": "If Adam Lived 930 Years, Why Do We Only Live to 80?",
+    "pub": "2026-12-21T16:05:24+00:00",
+    "age_h": 144.8,
+    "views": 1339,
+    "likes": 21
+   }
+  ]
+ },
+ "tracker_outliers_new": [
+  {
+   "channel": "1260 Days",
+   "title": "You Can't Earn Your Way Into Heaven #faith #grace",
+   "published": "2026-12-25",
+   "views": 6464008,
+   "x_median": 121,
+   "per_day": 3228596
+  },
+  {
+   "channel": "Why Would God",
+   "title": "If God Loves You, Why Does Hell Exist?",
+   "published": "2026-12-26",
+   "views": 915517,
+   "x_median": 265
+  },
+  {
+   "channel": "Lumiverb",
+   "title": "Why Can't the Devil Get Back Into Heaven? #shorts",
+   "published": "2026-12-26",
+   "views": 730871,
+   "x_median": 16
+  },
+  {
+   "channel": "BELIEFCLIPS",
+   "title": "if Mary was a virgin… why was Jesus a boy?",
+   "published": "2026-12-25",
+   "views": 446875,
+   "x_median": 8
+  },
+  {
+   "channel": "Epic Sky Music",
+   "title": "Bible Story: Pharaoh Asked \"Who Is the LORD?\" and Aaron's Rod Answered | Exodus 5:2",
+   "published": "2026-12-22",
+   "views": 348425,
+   "x_median": 16
+  },
+  {
+   "channel": "Lumen Salvation",
+   "title": "The Whole World Laughed at His Boat, Who Was Laughing When It Rained?",
+   "published": "2026-12-21",
+   "views": 473644,
+   "x_median": 527,
+   "gain_48h": 128977
+  },
+  {
+   "channel": "CROWN & SCROLL",
+   "title": "Satan Said, \"No Way Across\"... Then Jesus Made a Way",
+   "published": "2026-12-24",
+   "views": 255102,
+   "x_median": 118
+  },
+  {
+   "channel": "Rest by Grace",
+   "title": "They Tried to Keep the Children Away From Jesus",
+   "published": "2026-12-20",
+   "views": 139907,
+   "x_median": 66
+  },
+  {
+   "channel": "BIBLE WISDOM",
+   "title": "If Jesus is God... Why Did He Cry \"My God, why have You forsaken Me?\"",
+   "published": "2026-12-22",
+   "views": 117483,
+   "x_median": 29
+  },
+  {
+   "channel": "Aletheia Bible Stories",
+   "title": "He Was Twelve  His Parents Lost Him for Three Days",
+   "published": "2026-12-25",
+   "views": 112983,
+   "x_median": 29
+  },
+  {
+   "channel": "Epic Sky Music",
+   "title": "Satan Laughed: \"There Is No Way Across\" | John 14:6",
+   "published": "2026-12-20",
+   "views": 61806401,
+   "x_median": 2753
+  }
+ ],
+ "topic_flat_checks": [
+  {
+   "channel": "Voice of Jesus (median ~1.3K)",
+   "title": "Let The Little Children Come",
+   "views": 1253
+  },
+  {
+   "channel": "Voice of Jesus",
+   "title": "They Caught Nothing All Night... Then Jesus Spoke",
+   "views": 914
+  },
+  {
+   "channel": "Voice of Jesus",
+   "title": "He Walked on the Sea at Night",
+   "views": 1278
+  },
+  {
+   "channel": "Faith in 5",
+   "title": "Jesus Walks on Water | Cinematic Bible Scene",
+   "views": 9612
+  }
+ ],
+ "new_channels_added": [],
+ "candidates": [
+  "N1 children (Mark 10:13-16)",
+  "N2 loaves (John 6:5-13)",
+  "N3 Peter sinking (Matt 14:28-33)",
+  "N4 empty nets (Luke 5:4-10, reserve)",
+  "N5 'more than you can handle' (not in the Bible; 1 Cor 10:13, 2 Cor 1:8, Matt 11:28)",
+  "N6 'where two or three are gathered' (Matt 18:15-20)",
+  "R5 'hate the sin, love the sinner' (not in the Bible; John 8, manuscript note)"
+ ],
+ "quote_check": "python3 tools/scripture.py data/research/scan-2026-12-27-quotes.json -> OK: 27 scripture quotations verified verbatim (WEB)"
+}
