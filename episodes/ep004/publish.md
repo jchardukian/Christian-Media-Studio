@@ -129,3 +129,4 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration se
 | TikTok | `…c58e` | Dec 28 9:30 PM CT |
 | TikTok | `…1973` | Jan 2 7:30 PM CT |
 | TikTok | `…ec0d` | Jan 1 4 PM CT |
+- **YouTube long-form sent** at 01:04Z Dec 27 (7:04 PM CT Dec 26): https://www.youtube.com/watch?v=olL3zdcfkkk. The owner has been sent the Studio steps.
