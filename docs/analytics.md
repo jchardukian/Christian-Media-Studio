@@ -534,3 +534,4 @@ Older TikTok posts barely moved since Dec 21 (race003 93, Sizes 71, Judge Not 26
 - **202 subscribers.** Earlier: 187 on Dec 24 at 8:12 PM CT, 184 at 7:12 PM CT, 133 on Dec 22.
 - 2026-12-26T20:58Z: **235 subscribers** (owner, who expects about 245 by the end of the day).
 - 2026-12-27 ~00:30Z: **258 subscribers** (owner).
+- 2026-12-27 ep003 (Buffer): YouTube long-form 4 views at 9 d. Shorts: God Seems Silent 486 views / 46 reactions at 3 d; Elena 225 / 16. TikTok 27–70 views.

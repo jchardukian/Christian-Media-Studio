@@ -144,3 +144,21 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration se
 - **Flag:** this post went out with `isAiGenerated: false` (and notifySubscribers false). The description discloses AI illustrations, but the owner should set Studio → Content → video → "Altered or synthetic content" = Yes (same fix as ep002).
 - Still scheduled (verified): TikTok long-form 6b1711d7ba6b7cd97f678692 (Dec 19 01:00 UTC = Dec 18 7 PM CT); YT Shorts 6b16d11347b9bc0d1dd322ed (Dec 20), 6b16d13b61e966098b09f8b8 (Dec 22), 6b16d13fd4e0b52ed9977b98 (Dec 24); TikTok 6b16d145d4e0b52ed9977f30 (Dec 20 7 PM CT), 6b16d14b35ee36147d1af448 (Dec 22), 6b16d14f1aabade460dad89c (Dec 24).
 - Owner Studio steps pending: AI label → Yes; pick best auto thumbnail; pin the poll comment; upload publish/ep003_longform.en.srt; add tags; later set each ep003 Short's Related video to iAZN4azCpwk.
+
+### 2026-12-27 15:13Z post check (scheduled task)
+**6 sent, 4 still scheduled** (moved later, to Jan 7–10), so **no R2 files were deleted**. The scheduled posts still need their files, and every R2 deletion also needs fresh owner approval.
+
+| Post | Platform | Status | Time (UTC) | Views | Reactions | Avg watch |
+|---|---|---|---|---|---|---|
+| `…974833` long-form | YouTube | sent | Dec 18 22:03 | 4 | 1 | |
+| `…678692` long-form | TikTok | sent | Dec 19 01:05 | 66 | 2 | 7.3 s |
+| `…977b98` Short (God Seems Silent) | YouTube | sent | Dec 24 16:06 | 486 | 46 | |
+| `…dad89c` Short | TikTok | sent | Dec 25 01:04 | 27 | 0 | 2.5 s |
+| `…6cf1cc` Short 4 (Elena) | YouTube | sent | Dec 24 01:04 | 225 | 16 | |
+| `…b82feb` Short 4 | TikTok | sent | Dec 23 22:04 | 70 | 3 | 3.7 s |
+| `…d322ed` Short | YouTube | scheduled | Jan 10 00:30 | | | |
+| `…09f8b8` Short | YouTube | scheduled | Jan 8 00:30 | | | |
+| `…977f30` Short | TikTok | scheduled | Jan 9 18:00 | | | |
+| `…1af448` Short | TikTok | scheduled | Jan 7 22:00 | | | |
+
+There are 9 `ep003_*` objects on R2 (590 MB). Once every post has gone out, they can be deleted on the owner's approval.
