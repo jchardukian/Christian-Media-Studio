@@ -1289,3 +1289,10 @@ The R2 masters' public SHA256 values match the local files, and each post was re
 | Dec 31 | v036, "God helps…" | `6b305ba708ffecf39eb2b0f4` | `6b305ba8e8ca6160c707829b` |
 
 The v034 TikTok caption was also changed to "woke up".
+
+### Authorization record for v033–v036 (in reply to the Dec 27 ChatGPT review)
+- **Gate result:** the gated plan (2 of v029–v032 at ~2K views by 48 h) was **not met**. v029 had 1,003 views at 48 h, and v030 had 901 at 24 h.
+- **Waiver:** on 2026-12-26 I told the owner the gate would not be met, and proposed judging the format by subscribers instead (133 → 248 subscribers in 4 days). I then asked: "Want me to start the next 4 Jesus Shorts now, capped at $10?" The owner answered **"Ok"**. That is an explicit owner waiver of the views gate, approving a new $10 cap.
+- **Billing:** fal ledger spend for the batch is $6.04, and CAP was lowered to 70.99, the spend total.
+- **Scheduling:** approved separately with "Sure" on Dec 27.
+- **ep004 long-form:** approved by the owner on 2026-12-07 ("Yes for all"), before the Dec 22 pause on new long-forms. It went out public as planned (https://www.youtube.com/watch?v=olL3zdcfkkk). The 48 h and 7 d long-form metrics in Studio need the owner's screenshots.
