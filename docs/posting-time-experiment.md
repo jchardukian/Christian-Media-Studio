@@ -137,3 +137,5 @@ _Revised 2026-12-07 after review: the long-form test is narrowed to Sun vs Wed, 
 - From Dec 20 the YouTube queue posts at **10 AM and 7 PM CT** (plus 2 PM for v029–v032 from Dec 24). This week's 48 h reads: 10 AM n=2 (Adam 1,247, Noah 1,022); 7 PM n=2 (Blake ~650, Leper Pt 2 ~990 est.); 6:30 PM Elijah Pt 2 1,096; 3 PM race003 122. Again content explains the spread (the two weak ones are a painting and a race), so **no slot conclusion**.
 - All posts from Dec 21 are flagged holiday. The mid-January read compares 10 AM, 2 PM and 7 PM, weighting holiday posts lower.
 - TikTok: 0–207 whatever the slot. Noah's ark (5 PM) at 207 is the high point, and Elijah Pt 2 at 0 is likely a posting problem, not a slot result.
+
+- 2026-12-26: ep004 long-form TikTok sent at 12:09 PM CT. The YouTube long-form is due at 7 PM CT (see episodes/ep004/publish.md).

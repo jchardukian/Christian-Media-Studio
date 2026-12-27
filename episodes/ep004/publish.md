@@ -115,3 +115,17 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration se
 - **Short 4:** 55.33 s (49.5 s story + end card), −14.1 LUFS, 1080×1920; master `build/v1/short4_poll.mp4` SHA256 `07b7b27954f6…`; review copy `deliverables/review/videos/ep004_short4_v1_review.mp4` (re-encoded at 2 Mbps) SHA256 `e7412e76f0df…`; animated 79% of the story; ASR 124/130 words (95.4%): "first"/"ninth" heard as 1st/9th, "ruin" as "ruins"; "start again tomorrow" was skipped by the whole-file pass but is heard clearly when 28–31 s is checked alone. Shot e5 (Marcus steps out into the sunrise) plays only 1.3–3.2 s, framed right, then holds: after that he walks out of the 9:16 frame. The friend line (b19.2) was dropped to keep the story under 50 s. Over the 50 s target by about 5 s with the end card. Marcus apologises to his children together (two children on the bed), as in the long-form.
 
 **Extra Shorts true-peak fix (2026-12-08, $0, audio only):** the extra Short masters measured −0.8/−0.9 dBTP. Their audio was run through a gentle limiter (oversampled, ceiling about −1.9 dBTP) and re-encoded; the video stream is copied unchanged. Result: −14.1 to −14.2 LUFS, −1.9 dBTP, 0 decode errors. The SHAs above are the new masters and review copies. Approved and scheduled (see the table above).
+
+### 2026-12-27 00:53Z check (scheduled task)
+- **TikTok long-form copy** `6b1711e1fc17b7cf80cbc3b4`: sent Dec 26 18:09Z (12:09 PM CT), https://tiktok.com/@thebiblelived/video/7723676075984702734. Buffer metrics show 0 so far.
+- **YouTube long-form** `6b1711debd1ba5eea6f3b49f`: still scheduled. It was moved earlier and is now due **7 PM CT, Dec 26 (01:00Z)**, not the 6:30 PM in the task. Title: "3 Things to Try When You Keep Failing at the Same Thing". It will be checked again after it posts.
+- **Shorts:** all 6 are still scheduled. Some were moved earlier, so these are the current times:
+
+| Platform | Post | Due |
+|---|---|---|
+| YouTube | `…c1ec` | Dec 28 10 AM CT |
+| YouTube | `…d2f1` | Jan 2 6:30 PM CT |
+| YouTube | `…e31d` | Jan 1 8:30 PM CT |
+| TikTok | `…c58e` | Dec 28 9:30 PM CT |
+| TikTok | `…1973` | Jan 2 7:30 PM CT |
+| TikTok | `…ec0d` | Jan 1 4 PM CT |
