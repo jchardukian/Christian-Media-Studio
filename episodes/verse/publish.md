@@ -1277,3 +1277,15 @@ Intermediates (overlays, tracks, renders) were deleted for disk space. Narration
 - v036: gh2 is an AI likeness of Benjamin Franklin (an 18th-century shot inside a first-century Short); the almanac sheet shows only illegible marks. gh5 runs at 0.75x and holds 2.5 s under the end card. gh1's out-of-focus meal reads a little like a separate layer below the Pharisee.
 
 - **Title fix (main session):** v034 YouTube title changed from "Then Jesus Stood Up" to "Then Jesus Woke Up". The WEB of Mark 4:39 reads "He awoke".
+
+### 2026-12-27: scheduled v033–v036 (owner: "Sure")
+The R2 masters' public SHA256 values match the local files, and each post was read back. YouTube posts go out at 2 PM CT (20:00Z) and TikTok at 3 PM CT (21:00Z).
+
+| Day | Short | YouTube post | TikTok post |
+|---|---|---|---|
+| Dec 28 | v034, storm | `6b305ba33c62c36970dc604b` | `6b305ba4e8ca6160c707821a` |
+| Dec 29 | v033, roof | `6b305ba5eecc05c0d3bd2e58` | `6b305ba53b7750b7ea3ad0dd` |
+| Dec 30 | v035, Zacchaeus | `6b305ba66a8dfd2bf7756eb6` | `6b305ba7e8ca6160c7078297` |
+| Dec 31 | v036, "God helps…" | `6b305ba708ffecf39eb2b0f4` | `6b305ba8e8ca6160c707829b` |
+
+The v034 TikTok caption was also changed to "woke up".
