@@ -535,3 +535,4 @@ Older TikTok posts barely moved since Dec 21 (race003 93, Sizes 71, Judge Not 26
 - 2026-12-26T20:58Z: **235 subscribers** (owner, who expects about 245 by the end of the day).
 - 2026-12-27 ~00:30Z: **258 subscribers** (owner).
 - 2026-12-27 ep003 (Buffer): YouTube long-form 4 views at 9 d. Shorts: God Seems Silent 486 views / 46 reactions at 3 d; Elena 225 / 16. TikTok 27–70 views.
+- 2026-12-27 21:56Z (owner screenshot): **256 subscribers**. Last 28 days: 25.1K views, 106 watch hours. v031 Money 33 views at 1 h 53 m; Romans 8:28 70 views at 5 h 50 m; ep004 long-form 1 view at 21 h.

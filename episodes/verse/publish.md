@@ -1296,3 +1296,10 @@ The v034 TikTok caption was also changed to "woke up".
 - **Billing:** fal ledger spend for the batch is $6.04, and CAP was lowered to 70.99, the spend total.
 - **Scheduling:** approved separately with "Sure" on Dec 27.
 - **ep004 long-form:** approved by the owner on 2026-12-07 ("Yes for all"), before the Dec 22 pause on new long-forms. It went out public as planned (https://www.youtube.com/watch?v=olL3zdcfkkk). The 48 h and 7 d long-form metrics in Studio need the owner's screenshots.
+
+### 2026-12-27: long-forms kept; second Short added on Jan 3 (owner: "don't delete the long forms just make sure that 2 other shorts are posted that day")
+- **Dec 30** (ep006 long-form at 10 AM CT) already has 2 Shorts: 2 PM v035 and 7 PM v013.
+- **Jan 3** (ep005 long-form at 4 PM CT) had only 1 Short, at 12 PM.
+  - Moved "Twelve Men Saw the Same Giants" (`6b19a24a56bc144a83dfbfa7`) from Dec 31 10 AM CT to **Jan 3 7 PM CT** (2027-01-04T01:00Z). Dec 31 had 3 Shorts and now has 2.
+  - A Buffer `dueAt` edit needs `mode: customScheduled` and `schedulingType: automatic`. Without them the call reports success but the time doesn't change.
+- **Read back:** the post shows the new time. The largest YouTube gap is now 19.5 h, under 22 h.
