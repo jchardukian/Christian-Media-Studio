@@ -139,3 +139,31 @@ _Revised 2026-12-07 after review: the long-form test is narrowed to Sun vs Wed, 
 - TikTok: 0–207 whatever the slot. Noah's ark (5 PM) at 207 is the high point, and Elijah Pt 2 at 0 is likely a posting problem, not a slot result.
 
 - 2026-12-26: ep004 long-form TikTok sent at 12:09 PM CT. The YouTube long-form is due at 7 PM CT (see episodes/ep004/publish.md).
+
+### Log rows added 2026-12-28 (weekly review; YouTube views from RSS, TikTok from Buffer)
+| Post | Platform | Episode / Short # | Slot | Day | Posted (CT) | Raw views 48 h / 7 d | Rolling median (n) | Ratio | Avg watch / retention | Subs gained | Eng./100 | Holiday? | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| race004 continents | YT | race | 10 AM | Wed | Dec 23 10:07 AM | 564 | 1,022 (6) | 0.55 | | | 2.1 | yes | final for the Dec 24 pending row |
+| Elena (ep003 Short) | YT | ep003 Short | 7 PM | Wed | Dec 23 7:04 PM | ~225 | 1,059 (6) | 0.21 | | | 7.0 | yes | |
+| God Seems Silent (ep003 Short) | YT | ep003 Short | 10 AM | Thu | Dec 24 10:06 AM | ~430 | 1,022 (6) | 0.42 | | | 9.4 | yes | |
+| v029 They Laughed at Jesus | YT | Verse v029 | 2 PM | Thu | Dec 24 2:02 PM | 1,003 | ~1,000 (6) | 1.0 | 31.6% stayed (Studio) | 40 (28 d) | 16.5 | yes | |
+| Methuselah | YT | 3D p008 | 7 PM | Thu | Dec 24 7:03 PM | ~1,250 | ~1,000 (6) | 1.25 | | | 1.9 | yes | |
+| Shepherds | YT | Verse v015 | 10 AM | Fri | Dec 25 10:06 AM | 525 | ~1,000 (6) | 0.53 | | | 10.5 | yes | Christmas Day |
+| An Eye for an Eye | YT | Verse v030 | 2 PM | Fri | Dec 25 2:02 PM | ~1,010 | ~1,000 (6) | 1.0 | | | 6.0 | yes | |
+| Wise Men | YT | Verse | 7 PM | Fri | Dec 25 7:04 PM | ~430 | ~1,000 (6) | 0.43 | | | 7.1 | yes | |
+| Elijah Asked to Die (20 s) | YT | Verse v012_s | 10 AM | Sat | Dec 26 10:06 AM | ~1,025 | ~1,000 (6) | 1.0 | | | 10.0 | yes | |
+| Elijah Mocked 450 | YT | Verse v032 | 2 PM | Sat | Dec 26 2:02 PM | 1,005 | ~1,000 (6) | 1.0 | | | 12.6 | yes | last Short before the stall |
+| ep004 long-form | YT | ep004 | 7 PM | Sat | Dec 26 7:04 PM | 1 (42 h) | — | — | | | | yes | |
+| Romans 8:28 (hook re-edit) | YT | Verse v005_h | 10 AM | Sun | Dec 27 10:06 AM | pending (111 at 27 h) | 1,008 (6) | — | | | 8.1 | yes | stall |
+| Money | YT | Verse v031 | 2 PM | Sun | Dec 27 2:03 PM | pending (154 at 23 h) | 1,008 (6) | — | | | 9.1 | yes | stall |
+| race "37,100" | YT | race | 7 PM | Sun | Dec 27 7:04 PM | pending (50 at 18 h) | 1,008 (6) | — | | | 0 | yes | stall |
+| Peter Failed Jesus 3 Times | YT | ep004 Short | 10 AM | Mon | Dec 28 10:08 AM | pending (0 at 3.3 h) | ~1,000 (6) | — | | | 0 | yes | stall; Studio check |
+| race 37,100 | TT | race | 3 PM | Sun | Dec 27 3:04 PM | 82 at 15.5 h | — | — | 3.5 s | — | 0 | yes | |
+| Money | TT | Verse v031 | 4 PM | Sun | Dec 27 4:03 PM | 66 at 14.5 h | — | — | 4.8 s | — | 4.5 | yes | |
+| Romans 8:28 | TT | Verse v005_h | 9:30 PM | Sun | Dec 27 9:31 PM | 23 at 9 h | — | — | 2.2 s | — | 8.7 | yes | |
+| Keep Failing (ep004 Short) | TT | ep004 Short | 12 PM | Sat | Dec 26 12:09 PM | 100 at 1.8 d | — | — | 11.5 s | — | 3.0 | yes | |
+| Elijah Mocked | TT | Verse v032 | 3 PM | Sat | Dec 26 3:03 PM | 72 at 1.6 d | — | — | 3.9 s | — | 6.9 | yes | |
+
+### Interim note (2026-12-28 weekly review)
+- All Shorts from Dec 27 stalled in every slot (10 AM, 2 PM, 7 PM), so the drop isn't a slot effect. These rows are flagged and should be excluded from the slot read-out if the stall turns out to be a channel state.
+- Before the stall, 2 PM carried the story-twist tests (all ~1,000), 10 AM and 7 PM mixed lanes. Content still explains the spread; no slot conclusion.

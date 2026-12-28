@@ -536,3 +536,61 @@ Older TikTok posts barely moved since Dec 21 (race003 93, Sizes 71, Judge Not 26
 - 2026-12-27 ~00:30Z: **258 subscribers** (owner).
 - 2026-12-27 ep003 (Buffer): YouTube long-form 4 views at 9 d. Shorts: God Seems Silent 486 views / 46 reactions at 3 d; Elena 225 / 16. TikTok 27–70 views.
 - 2026-12-27 21:56Z (owner screenshot): **256 subscribers**. Last 28 days: 25.1K views, 106 watch hours. v031 Money 33 views at 1 h 53 m; Romans 8:28 70 views at 5 h 50 m; ep004 long-form 1 view at 21 h.
+
+## Weekly review read, 2026-12-28 (RSS 19:24 UTC; Buffer YouTube metrics 01:31 UTC, TikTok 12:31 UTC)
+Source for views/likes: our public RSS feed unless marked (B) = Buffer. Ages are hours since upload.
+
+### YouTube Shorts, Dec 23–28 (all RSS reads available)
+| Short | Lane | Posted (UTC) | Reads (age h: views) | 48 h (interp.) | Likes (RSS, latest) |
+|---|---|---|---|---|---|
+| Which Continent Has the Most Christians? (race004) | race | Dec 23 16:07 | 0.6: 62 · 27.3: 540 · 48.6: 564 · 123: 576 | 564 | 12 |
+| She Prayed the Same Prayer (Elena, ep003) | episode | Dec 24 01:04 | 18.3: 198 · 39.7: 219 · 114: 228 | ~225 | 16 |
+| 3 Things to Do When God Seems Silent (ep003) | episode | Dec 24 16:07 | 3.3: 36 · 24.6: 373 · 72.6: 489 · 99.3: 489 | ~430 | 46 |
+| v029 They Laughed at Jesus | story twist | Dec 24 20:02 | 20.7: 897 · 68.7: 1,009 · 95.4: 1,007 | 1,003 | 166 |
+| Methuselah (p008) | number 3D | Dec 25 01:03 | 15.7: 1,116 · 63.7: 1,313 · 90.3: 1,347 | ~1,250 | 25 |
+| v015 Shepherds | plain verse | Dec 25 16:06 | 0.7: 51 · 48.7: 525 · 75.3: 543 | 525 | 57 |
+| v030 An Eye for an Eye | misquote (B) | Dec 25 20:02 | 24.4: 901 · 44.7: 1,010 · 71.4: 1,022 | ~1,010 | 61 |
+| Wise Men Asked for Directions | plain verse | Dec 26 01:04 | 39.7: 425 · 66.3: 435 | ~430 | 31 |
+| v012_s Elijah Asked to Die (20 s) | story | Dec 26 16:06 | 4.3: 726 · 24.7: 974 · 51.3: 1,031 | ~1,025 | 103 |
+| v032 Elijah Mocked 450 | story twist | Dec 26 20:02 | 20.7: 948 · 47.4: 1,005 | 1,005 | 127 |
+| v005_h Romans 8:28 (hook re-edit) | plain verse | Dec 27 16:06 | 0.7: 28 · 5.8: 70 (owner) · 27.3: 111 | pending | 9 |
+| v031 Money Is the Root… | misquote (B) | Dec 27 20:04 | 1.9: 33 (owner) · 23.3: 154 | pending | 14 |
+| race "One Tribe Lost 37,100" | race | Dec 28 01:04 | 0.5: 8 (B) · 18.3: 50 | pending | 0 |
+| Peter Failed Jesus 3 Times (ep004) | episode | Dec 28 16:08 | 0.05: 0 (B) · 3.3: 0 · 4.6: 0 | pending | 0 |
+| v034 'Don't You Care That We Are Dying?' (storm) | story twist | Dec 28 20:04 (kl89ux72l8o) | 0.69: 106 | pending | 10 |
+
+Long-form ep004 "3 Things to Try When You Keep Failing…" (Dec 27 01:04 UTC): 1 view at 15.7 h and at 42.3 h.
+
+### Public metadata checks on the Dec 27–28 videos (2026-12-28)
+- oEmbed: HTTP 200 for 4ggSfeRu1U8 (Peter), r0KxsDXpo-k (Money), TA2qfZTGMBM (Romans), dP-hCmo0gmw (race) and 6VRMv0RNpeM (v029 control): public and embeddable.
+- Thumbnails (i.ytimg.com hqdefault): 200 for all, Peter's shows the correct frame (processed).
+- Buffer metadata for every sent YouTube post: Education, madeForKids false, public, standard licence. (Sent posts show the AI label and notify flag as false; queued posts show both true. The same split was in the Dec 21 read, so it's display, not a change.)
+- One watch-page request returned a Google "sorry" (bot check) page; stopped, nothing used from it.
+
+### TikTok (Buffer, 12:31 UTC)
+| Post | Posted (UTC) | Views | Reach | Avg watch |
+|---|---|---|---|---|
+| v029 Jairus | Dec 24 21:02 | 67 | 62 | 3.3 s |
+| Methuselah | Dec 24 23:05 | 165 | 162 | 8.6 s |
+| God Seems Silent | Dec 25 01:04 | 27 | 26 | 2.5 s |
+| Shepherds | Dec 25 17:09 | 57 | 54 | 7.9 s |
+| Eye for an Eye | Dec 25 21:03 | 66 | 66 | 5.3 s |
+| Wise Men | Dec 26 01:32 | 61 | 57 | 6.7 s |
+| Elijah Asked to Die | Dec 26 12:33 | 64 | 54 | 9.7 s |
+| Keep Failing (ep004 Short) | Dec 26 18:09 | 100 | 84 | 11.5 s |
+| Elijah Mocked | Dec 26 21:03 | 72 | 21 | 3.9 s |
+| race 37,100 | Dec 27 21:04 | 82 | 0 (not yet computed) | 3.5 s |
+| Money | Dec 27 22:03 | 66 | 0 | 4.8 s |
+| Romans 8:28 | Dec 28 03:31 | 23 (9 h) | 0 | 2.2 s |
+
+TikTok did not stall: Dec 27 posts are in the usual 60–100 range.
+
+### Competitor check (no re-scan; tracker snapshot 2026-12-27 16:45 UTC)
+53 Shorts uploaded Dec 26 by tracked channels with a median under 20K, read at 12–40 h: median 0.78× their channel's median. No niche-wide collapse.
+
+### Subscribers (owner)
+133 (Dec 22) → 187 (Dec 24) → 202 (Dec 25) → 248 (Dec 26) → 258 (Dec 27 00:30 UTC) → 256 (Dec 27 22:00 UTC). +125 in ~4.5 days (~28 a day), then −2. Needed from 256: 744 in 35 days, ~21 a day. Last 28 days (owner, Dec 27): 25.1K views, 106 watch hours.
+
+### Queue (Buffer, 2026-12-28 ~19:30 UTC)
+- YouTube: 38 scheduled through Jan 14 12 PM CT. Longest gap 19.5 h (Jan 8 12 PM → Jan 9 7:30 AM CT). No gap ≥ 22 h; no edits made.
+- TikTok: 37 scheduled through Jan 14 1 PM CT. Gaps ≥ 22 h: Dec 29 3 PM → Dec 30 3 PM (24.0 h); Jan 6 2 PM → Jan 7 4 PM (26.0 h). Reported only.
