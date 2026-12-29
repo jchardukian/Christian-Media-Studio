@@ -130,3 +130,9 @@ Made 2026-12-08 at $0: no new pictures, clips or voice. Re-cut from narration se
 | TikTok | `…1973` | Jan 2 7:30 PM CT |
 | TikTok | `…ec0d` | Jan 1 4 PM CT |
 - **YouTube long-form sent** at 01:04Z Dec 27 (7:04 PM CT Dec 26): https://www.youtube.com/watch?v=olL3zdcfkkk. The owner has been sent the Studio steps.
+
+## 2026-12-29: Peter Short re-upload
+- Original (https://www.youtube.com/shorts/4ggSfeRu1U8, sent Dec 28 10 AM CT) had 0 views at 8 h; owner found no restrictions and said "re-upload it".
+- Re-encoded (libx264 crf 17, audio copied) so the file hash differs: ep004_short1_reup_908c20cb.mp4 (R2 SHA256 verified).
+- Buffer YouTube post 6b32fad4f01cea63a0bd68f3, Dec 31 10 AM CT (16:00Z), same title, isAiGenerated now true (the original was false), notifySubscribers true, hashtags added.
+- The original video is left up; the owner can set it to private or delete it in Studio once the re-upload is live.
