@@ -594,3 +594,9 @@ TikTok did not stall: Dec 27 posts are in the usual 60–100 range.
 ### Queue (Buffer, 2026-12-28 ~19:30 UTC)
 - YouTube: 38 scheduled through Jan 14 12 PM CT. Longest gap 19.5 h (Jan 8 12 PM → Jan 9 7:30 AM CT). No gap ≥ 22 h; no edits made.
 - TikTok: 37 scheduled through Jan 14 1 PM CT. Gaps ≥ 22 h: Dec 29 3 PM → Dec 30 3 PM (24.0 h); Jan 6 2 PM → Jan 7 4 PM (26.0 h). Reported only.
+
+## 2026-12-29 ~00:08Z owner Studio dashboard (screenshot: analytics-screens/yt-dashboard-2026-12-29.png)
+- Subscribers 273 (256 on Dec 27 22:00Z, +17). 28 d: 25.7K views, 107 watch hours.
+- v034 storm "Don't You Care That We Are Dying?": 730 views, 95 likes (13%), 1 comment at 4 h 5 min. Strongest early start since v029. Supports the story-lane hypothesis (one sample, not proof).
+- "Peter Failed Jesus 3 Times": 0 views at 8 h. Single-video problem; owner asked to check its restrictions/Checks in Studio.
+- Race "37,100": 60 views at 23 h.
