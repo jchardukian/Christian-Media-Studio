@@ -1303,3 +1303,8 @@ The v034 TikTok caption was also changed to "woke up".
   - Moved "Twelve Men Saw the Same Giants" (`6b19a24a56bc144a83dfbfa7`) from Dec 31 10 AM CT to **Jan 3 7 PM CT** (2027-01-04T01:00Z). Dec 31 had 3 Shorts and now has 2.
   - A Buffer `dueAt` edit needs `mode: customScheduled` and `schedulingType: automatic`. Without them the call reports success but the time doesn't change.
 - **Read back:** the post shows the new time. The largest YouTube gap is now 19.5 h, under 22 h.
+
+## 2026-12-31: v011–v014 check-in
+- All 8 Buffer posts (YouTube and TikTok, v011–v014) are status "sent" with no error.
+- The scheduled check-in asked to delete 11 old R2 files (verse_v011–v014 base, _c3 and _c4; 473 MB). Not deleted: R2 deletions need fresh owner approval, and a scheduled task does not count. Asked the owner.
+- Reminder sent to the owner to pin the v012 crisis-line comment if not done.
