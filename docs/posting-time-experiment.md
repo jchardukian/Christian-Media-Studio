@@ -167,3 +167,35 @@ _Revised 2026-12-07 after review: the long-form test is narrowed to Sun vs Wed, 
 ### Interim note (2026-12-28 weekly review)
 - All Shorts from Dec 27 stalled in every slot (10 AM, 2 PM, 7 PM), so the drop isn't a slot effect. These rows are flagged and should be excluded from the slot read-out if the stall turns out to be a channel state.
 - Before the stall, 2 PM carried the story-twist tests (all ~1,000), 10 AM and 7 PM mixed lanes. Content still explains the spread; no slot conclusion.
+
+### Log rows added 2026-12-31 (weekly review; YouTube views from RSS, TikTok from Buffer)
+Rolling median = the previous 6 YouTube Shorts with a 48 h value (it now includes the stall posts and Peter's 0, so ratios above 1 mean "above a depressed baseline", not "above normal").
+
+| Post | Platform | Episode / Short # | Slot | Day | Posted (CT) | Raw views 48 h / 7 d | Rolling median (n) | Ratio | Avg watch / retention | Subs gained | Eng./100 | Holiday? | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Romans 8:28 (hook re-edit) | YT | Verse v005_h | 10 AM | Sun | Dec 27 10:06 AM | ~130 | 1,008 (6) | 0.13 | | | 6.9 | yes | final for the Dec 28 pending row |
+| Money | YT | Verse v031 | 2 PM | Sun | Dec 27 2:03 PM | ~204 | 1,008 (6) | 0.20 | | | 8.1 | yes | final |
+| race "37,100" | YT | race | 7 PM | Sun | Dec 27 7:04 PM | ~63 | 1,008 (6) | 0.06 | | | 3.1 | yes | final |
+| Peter Failed Jesus 3 Times | YT | ep004 Short | 10 AM | Mon | Dec 28 10:08 AM | 0 | ~1,000 (6) | 0 | | | 0 | yes | final; never served (0 at 75 h) |
+| v034 storm | YT | Verse v034 | 2 PM | Mon | Dec 28 2:04 PM | ~1,024 | 167 (6) | 6.1 | | | 14.3 | yes | |
+| Naaman (Elijah & Elisha 2/3) | YT | Verse v014 | 7 PM | Mon | Dec 28 7:04 PM | ~237 | 167 (6) | 1.4 | | | 3.7 | yes | 45 s |
+| Evil king | YT | 3D p002 | 10 AM | Tue | Dec 29 10:09 AM | ~41 | 167 (6) | 0.25 | | | 0 | yes | |
+| v033 roof | YT | Verse v033 | 2 PM | Tue | Dec 29 2:04 PM | ~370 | 134 (6) | 2.8 | | | 13.2 | yes | |
+| Jeremiah 29:11 (re-edit) | YT | Verse v001_h | 7 PM | Tue | Dec 29 7:05 PM | ~250 (42 h) | 150 (6) | 1.7 | | | 21.1 | yes | |
+| ep006 long-form | YT | ep006 | 10 AM | Wed | Dec 30 10:12 AM | 0 at 27 h (7 d due Jan 6) | — | — | | | | yes | |
+| v035 Zacchaeus | YT | Verse v035 | 2 PM | Wed | Dec 30 2:05 PM | pending (207 at 23 h) | 242 (6) | — | | | 20.8 | yes | |
+| Axe head (question title) | YT | Verse v013_s | 7 PM | Wed | Dec 30 7:05 PM | pending (1,098 at 18 h) | — | — | | | 4.0 | yes | |
+| Peter re-upload | YT | ep004 Short | 10 AM | Thu | Dec 31 10:06 AM | pending (1 at 3.3 h) | — | — | | | | yes | |
+| Naaman | TT | Verse v014 | 12 PM | Mon | Dec 28 12:10 PM | 33 at 63 h | — | — | 4.4 s | — | 0 | yes | |
+| v034 storm | TT | Verse v034 | 3 PM | Mon | Dec 28 3:04 PM | 52 at 61 h | — | — | 2.8 s | — | 5.8 | yes | |
+| Peter | TT | ep004 Short | 9:30 PM | Mon | Dec 28 9:31 PM | 60 at 54 h | — | — | 2.6 s | — | 5.0 | yes | normal on TikTok |
+| Jeremiah 29:11 | TT | Verse v001_h | 6:30 AM | Tue | Dec 29 6:34 AM | 49 at 45 h | — | — | 5.2 s | — | 8.2 | yes | |
+| Evil king | TT | 3D p002 | 12 PM | Tue | Dec 29 12:13 PM | 101 at 40 h | — | — | 6.7 s | — | 4.0 | yes | |
+| v033 roof | TT | Verse v033 | 3 PM | Tue | Dec 29 3:06 PM | 60 at 37 h | — | — | 4.5 s | — | 3.3 | yes | |
+| v035 Zacchaeus | TT | Verse v035 | 3 PM | Wed | Dec 30 3:06 PM | 44 at 13 h | — | — | 2.7 s | — | 4.5 | yes | |
+| Axe head | TT | Verse v013_s | 7 PM | Wed | Dec 30 7:05 PM | 16 at 9 h | — | — | 2.0 s | — | 0 | yes | |
+
+### Interim note (2026-12-31 weekly review)
+- YouTube by slot since Dec 27 (48 h or latest): **10 AM** Romans ~130, Peter 0, evil king ~41, ep006 0, Peter re-upload pending; **2 PM** Money ~204, storm ~1,024, roof ~370, Zacchaeus 207 (23 h); **7 PM** race ~63, Naaman ~237, Jer 29:11 ~250, axe 1,098 (18 h). 10 AM looks worst, but it carried the weakest content (plain verse, episode Short, number, long-form), and v012_s reached ~1,025 at 10 AM on Dec 26. Still content, not slot. No conclusion.
+- From Dec 31 the queue runs 12 PM and an evening slot (6:30–9 PM CT), so the mid-January read compares those two.
+- TikTok: 16–101 whatever the slot. No signal.

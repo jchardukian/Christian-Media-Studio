@@ -600,3 +600,70 @@ TikTok did not stall: Dec 27 posts are in the usual 60–100 range.
 - v034 storm "Don't You Care That We Are Dying?": 730 views, 95 likes (13%), 1 comment at 4 h 5 min. Strongest early start since v029. Supports the story-lane hypothesis (one sample, not proof).
 - "Peter Failed Jesus 3 Times": 0 views at 8 h. Single-video problem; owner asked to check its restrictions/Checks in Studio.
 - Race "37,100": 60 views at 23 h.
+
+## Weekly review read, 2026-12-31 (RSS 19:24 UTC; Buffer YouTube metrics Dec 30 13:06 UTC, TikTok Dec 31 09:40 UTC)
+Source for views/likes: our public RSS feed unless marked (B) = Buffer. Ages are hours since upload. Earlier RSS reads: Dec 28 19:24/20:45, Dec 29 16:51, Dec 31 16:50 UTC. "~" = linear interpolation between the two nearest reads.
+
+### YouTube, Dec 26 – Dec 31 (all reads; age h: views/likes)
+| Video | Lane | Posted (UTC) | Length | Reads | 24 h | 48 h |
+|---|---|---|---|---|---|---|
+| v012_s Elijah Asked to Die | story (Elijah & Elisha 1/3) | Dec 26 16:06 | 22.3 s | 51.3: 1,031 · 93.0: 1,034 (B) | 974 (24.7 h, earlier read) | ~1,025 |
+| v032 Elijah Mocked 450 | story twist | Dec 26 20:02 | 18.7 s | 47.4: 1,005 · 119.4: 1,019 | 948 (20.7 h) | 1,005 |
+| ep004 long-form | long-form | Dec 27 01:05 | 5:40 | 42.3: 1 · 114.3: 1 | — | 1 (7 d ≈ 1) |
+| v005_h Romans 8:28 | plain verse | Dec 27 16:06 | 39.0 s | 27.3: 111 · 48.7: 131 · 99.3: 131 | ~108 | ~130 |
+| v031 Money | misquote (B) | Dec 27 20:04 | 19.0 s | 23.3: 154 · 44.8: 203 · 95.3: 209 | ~156 | ~204 |
+| race "37,100" | race | Dec 28 01:04 | 58.3 s | 18.3: 50 · 39.8: 63 · 90.3: 65 | ~54 | ~63 |
+| Peter Failed Jesus 3 Times (4ggSfeRu1U8) | episode Short (ep004) | Dec 28 16:08 | 40.0 s | 3.3: 0 · 24.7: 0 · 75.3: 0 | 0 | 0 |
+| v034 storm | story twist | Dec 28 20:04 | 20.3 s | 0.7: 106 · 20.8: 1,007 · 41.0: 1,023 (B) · 71.3: 1,027/147 | ~1,010 | ~1,024 |
+| v014 Naaman | story (Elijah & Elisha 2/3) | Dec 29 01:04 | 45.3 s | 15.8: 204 · 36.0: 232 (B) · 66.3: 243/9 | ~215 | ~237 |
+| p002 evil king | number | Dec 29 16:09 | 25.1 s | 0.7: 6 · 20.9: 40 (B) · 51.3: 40/0 | ~40 | ~41 |
+| v033 roof | story twist | Dec 29 20:04 | 21.6 s | 17.0: 316 (B) · 44.8: 368 · 47.3: 370/49 | ~329 | ~370 |
+| v001_h Jeremiah 29:11 | plain verse | Dec 30 01:05 | 38.2 s | 12.0: 211 (B) · 39.7: 249 · 42.3: 247/52 | ~227 | ~250 (42 h) |
+| ep006 long-form "3 Men… NEVER Died?" (-v2hFaQenDQ) | long-form | Dec 30 16:12 | 11:05 | 0.0: 0 (B) · 24.6: 0 · 27.2: 0 | 0 | pending |
+| v035 Zacchaeus | story twist | Dec 30 20:05 | 20.0 s | 1.0: 12 (B) · 20.7: 206 · 23.3: 207/43 | ~207 | pending |
+| v013_s Axe head (question title) | story (Elijah & Elisha 3/3) | Dec 31 01:05 | 20.2 s | 15.7: 1,098 · 18.3: 1,098/44 | pending (1,098 at 18.3 h) | pending |
+| Peter re-upload (tjri9UpJ05U) | episode Short (ep004) | Dec 31 16:06 | 40.0 s | 0.7: 0 · 3.3: 1/1 | pending | pending |
+
+v036 "God helps those…" was due 20:00 UTC, after this read.
+
+**Ceiling:** every Short that reached ~1K since Dec 24 (v029, v030, v012_s, v032, v034, v013_s) got there within ~24 h and then added 0–3% (storm 1,007 → 1,027 from 21 h to 71 h; axe 1,098 → 1,098 from 15.7 h to 18.3 h).
+
+### Buffer metadata of the zero-view posts vs normal posts (read 2026-12-31 ~19:26 UTC)
+| Field | Peter original | Peter re-upload | ep006 long-form | Normal posts (v034 storm, v013_s axe, v035, v001_h, ep003 Shorts) |
+|---|---|---|---|---|
+| type | short | short | regularVideo | short (ep004 long-form: regularVideo) |
+| privacy / embeddable / licence | public / true / youtube | same | same | same |
+| madeForKids | false | false | false | false |
+| categoryId | 27 Education | 27 | 27 | 27 |
+| isAiGenerated (as read after sending) | false | false (was set true before sending, per ep004/publish.md) | false (set Yes, per ep006/publish.md) | false on every sent post; true on every queued post |
+| notifySubscribers (as read after sending) | false | false (was set true) | false (set on) | false on every sent post |
+| shareMode / schedulingType / error | customScheduled / automatic / none | same | same | same |
+| Text | 436 chars, no links, mentions addiction, anger hurting family, emergency services | 517 chars, same + hashtags + AI note | 2,451 chars, chapters, no links | 439–1,355 chars, no links; v012_s has a 988 suicide-line note and got ~1,025 |
+| Title | Peter Failed Jesus 3 Times. Here's What Jesus Did Next | same | 3 Men in the Bible Who NEVER Died? The Third Doesn't Hold Up | — |
+| File (ffprobe of R2) | H.264 High 1080×1920 30 fps yuv420p, AAC 48 kHz stereo, 39.97 s, 5.0 Mb/s | same, 5.0 Mb/s, re-encoded, `comment=reupload 2026-12-29` tag, identical duration | H.264 High 1920×1080 30 fps, AAC 48 kHz, 665.2 s, 3.6 Mb/s | same codecs/profile/pix_fmt; Shorts 4.5–9.7 Mb/s (ep003 Short 4.5 Mb/s worked) |
+| End card | "Watch the full video" pill + "You pick the next story, comment 1 or 2" | same | — | ep003 Short 3 had the same end card and got 489 |
+| Same video on TikTok | 60 views (normal) | — | — | — |
+
+No metadata or encoding field separates the zero-view posts from the normal ones. Peter's audio: mean −17.0 dB, peak −1.3 dB (normal).
+
+### Long-forms at 7 days (all)
+ep001 ~1 · ep002 3 · ep003 3 (5.9 d) · ep004 1 · ep006 0 at 27 h. Five of five under 4 views.
+
+### TikTok (Buffer, 09:40 UTC; age at that read)
+| Post | Posted (UTC) | Age | Views | Reach | Likes | Avg watch |
+|---|---|---|---|---|---|---|
+| Naaman | Dec 28 18:10 | 63.5 h | 33 | 30 | 0 | 4.4 s |
+| v034 storm | Dec 28 21:04 | 60.6 h | 52 | 51 | 3 | 2.8 s |
+| Peter | Dec 29 03:31 | 54.2 h | 60 | 59 | 3 | 2.6 s |
+| Jeremiah 29:11 | Dec 29 12:34 | 45.1 h | 49 | 28 | 4 | 5.2 s |
+| Evil king | Dec 29 18:13 | 39.5 h | 101 | 64 | 4 | 6.7 s |
+| v033 roof | Dec 29 21:06 | 36.6 h | 60 | 12 | 2 | 4.5 s |
+| v035 Zacchaeus | Dec 30 21:06 | 12.6 h | 44 | 0 | 2 | 2.7 s |
+| Axe head | Dec 31 01:05 | 8.6 h | 16 | 0 | 0 | 2.0 s |
+| v009 giants | Dec 31 18:12 | — | not yet read | | | |
+
+### Subscribers
+273 (owner, Dec 29 00:08Z) → 295 (public page, Dec 31 16:51Z) → 295 (public page, Dec 31 19:29Z). +22 in 67.4 h ≈ 7.8 a day. 7-day ≈ 15.4 a day (187 on Dec 24). Needed: 705 in ~31.2 days ≈ 22.6 a day. Watch hours: 107 over 28 days (Dec 29); long-forms added ~0 since.
+
+### Queue (Buffer, 2026-12-31 ~19:27 UTC)
+YouTube: 30 scheduled from v036 (Dec 31 20:00Z) to Jan 14 18:00Z, 2 a day (1 long-form: ep005, Jan 3). Longest gap 19.5 h (Jan 8 18:00Z → Jan 9 13:30Z). No gap ≥ 22 h; no edits made. 10 of the 30 are episode Shorts (ep004 ×3 on Jan 1–2, ep005 ×5, ep003 ×2); 4 are races.
