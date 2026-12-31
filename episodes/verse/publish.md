@@ -1308,3 +1308,14 @@ The v034 TikTok caption was also changed to "woke up".
 - All 8 Buffer posts (YouTube and TikTok, v011–v014) are status "sent" with no error.
 - The scheduled check-in asked to delete 11 old R2 files (verse_v011–v014 base, _c3 and _c4; 473 MB). Not deleted: R2 deletions need fresh owner approval, and a scheduled task does not count. Asked the owner.
 - Reminder sent to the owner to pin the v012 crisis-line comment if not done.
+
+## 2026-12-31: queue swap for views (owner: "Whatever is best for views")
+No built Short is 22 s or shorter, so a length swap wasn't possible. Instead the three long ep004 Shorts traded time slots with three stronger-lane Shorts. The slot times are unchanged, so the gaps are unchanged (largest is still 19.5 h). TikTok was not touched.
+
+| Slot (UTC) | Now posts | Moved to |
+|---|---|---|
+| Jan 2 02:30 | v021 Hometown cliff, Luke 4 (6b22aeed60070559a15b5e4e) | ep004 short3 → Jan 14 03:00 (6b1712059a556b6460c2e31d) |
+| Jan 2 18:00 | v020 Pharaoh's magicians (6b22aeb6c0caded622e2c364) | ep004 short4 → Jan 11 03:00 (6b1813f879d666e69a6d16ed) |
+| Jan 3 00:30 | v022 Cry from the cross, Mark 15 (6b22aed280b9cf0bac0ea371) | ep004 short2 → Jan 13 03:00 (6b1711f19a556b6460c2d2f1) |
+
+All six were read back from Buffer.
