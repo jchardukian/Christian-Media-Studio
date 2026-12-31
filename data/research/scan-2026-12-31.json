@@ -1,0 +1,38 @@
+{
+ "read_at": "2026-12-31 16:45-17:20 UTC",
+ "cost": "5 vidIQ credits (one vidiq_outliers Shorts search, keyword 'Bible story why did God', this week, >=300K views, <=200K subs; balance 45 after); $0 otherwise; no videos downloaded; no bot check hit; Buffer read-only queries (no mutations)",
+ "sources": [
+  "tools/channel_tracker.py RSS run 2026-12-31 16:45 UTC (64 channels)",
+  "Our channel RSS feed 2026-12-31 16:50 and 16:53 UTC (+ recheck before commit)",
+  "Buffer sent-post metrics (YouTube refreshed 2026-12-30 13:06 UTC, TikTok 2026-12-31 09:40 UTC); post 6b32fad4f01cea63a0bd68f3",
+  "Public channel page, one request 16:51 UTC: '295 subscribers, 48 videos'",
+  "Shorts RSS of Grace and Light, Be Blessed Daily, Christ First Way, Holy Stories; cover thumbnails (hqdefault) of 11 Shorts",
+  "Free web search (1 query; no December 2026 Shorts data)"
+ ],
+ "ours_youtube_rss": [
+  {"post": "v034 storm", "yt": "kl89ux72l8o", "sent": "2026-12-28T20:04Z", "reads": [{"age_h": 20.8, "views": 1007, "likes": 142, "src": "RSS 12-29"}, {"age_h": 68.8, "views": 1027, "likes": 147}]},
+  {"post": "v033 roof (Mark 2)", "yt": "tuYD1OQ1dF0", "sent": "2026-12-29T20:04Z", "reads": [{"age_h": 17.0, "views": 316, "likes": 40, "src": "Buffer"}, {"age_h": 44.8, "views": 368, "likes": 48}], "interp_24h": 329},
+  {"post": "v035 Zacchaeus (Luke 19)", "yt": "SFelZjgQeJQ", "sent": "2026-12-30T20:05Z", "reads": [{"age_h": 1.0, "views": 12, "likes": 3, "src": "Buffer"}, {"age_h": 20.7, "views": 206, "likes": 42}]},
+  {"post": "v013_s axe head (Elijah & Elisha Pt 3, 20 s, 'Why Does the Bible Record a Miracle for a Borrowed Axe?')", "yt": "cBF5Hdngpyo", "sent": "2026-12-31T01:05Z", "reads": [{"age_h": 15.8, "views": 1098, "likes": 44}]},
+  {"post": "Naaman (Pt 2)", "yt": "btx4nhfbGnE", "sent": "2026-12-29T01:04Z", "reads": [{"age_h": 63.8, "views": 243, "likes": 9}]},
+  {"post": "Jeremiah 29:11 re-edit", "yt": "vzA0XX9kiRs", "sent": "2026-12-30T01:05Z", "reads": [{"age_h": 12.0, "views": 211, "likes": 43, "src": "Buffer"}, {"age_h": 39.8, "views": 249, "likes": 48}]},
+  {"post": "Evil king (number)", "yt": "63Sglj2R9z8", "sent": "2026-12-29T16:09Z", "reads": [{"age_h": 48.7, "views": 41, "likes": 0}]},
+  {"post": "ep006 long-form '3 Men in the Bible Who NEVER Died?'", "yt": "-v2hFaQenDQ", "sent": "2026-12-30T16:12Z", "reads": [{"age_h": 24.6, "views": 0, "likes": 0}]},
+  {"post": "Peter original", "yt": "4ggSfeRu1U8", "sent": "2026-12-28T16:08Z", "reads": [{"age_h": 72.7, "views": 0, "likes": 0}]},
+  {"post": "Peter re-upload (Buffer 6b32fad4f01cea63a0bd68f3)", "yt": "tjri9UpJ05U", "sent": "2026-12-31T16:06Z", "reads": [{"age_h": 0.7, "views": 0, "likes": 0}, {"age_h": 0.8, "views": 0, "likes": 0}], "oembed": 200, "thumbnail": 200}
+ ],
+ "tiktok_buffer_0940Z": {"storm": 52, "roof": 60, "zacchaeus": 44, "peter": 60, "jer29_11": 49, "evil_king": 101, "axe_at_8.6h": 16},
+ "subscribers": [{"at": "2026-12-29T00:08Z", "subs": 273, "src": "owner"}, {"at": "2026-12-31T16:51Z", "subs": 295, "src": "public channel page"}],
+ "subs_per_day": {"since_dec29": 8.2, "since_dec27_0030Z_258": 7.9, "seven_day_from_dec24_187": 15.4, "needed_to_jan31": 22.5},
+ "niche_health": {"uploads_under_60h": 113, "median_x_channel_median": 0.52, "previous": 0.76},
+ "outliers": [
+  {"channel": "Grace and Light", "id": "-oV98IKtNUU", "title": "The Angel Who Wanted God's Throne", "views": 1500000, "x": "344x (vidIQ) / ~73x feed median", "length": "1:20", "engagement": 0.072, "cover": "HE WAS PERFECT, split angel/demon face"},
+  {"channel": "Be Blessed Daily", "id": "mY-nJQzkt6k", "views": 993500, "x": "498x (vidIQ) / ~400x feed median", "length": "0:45", "cover": "\"Where were You today?\" cartoon child in a car"},
+  {"channel": "Christ First Way", "id": "vif7F7S4ALs", "views": 747296, "age_h": 41, "x": "4.8x feed median (157K)", "cover": "IT'S ALL WRITTEN, 3D person at heaven's gate with a book of wrongs", "also": {"id": "kiOpYqZEHvU", "views": 902095, "x": "34x vidIQ", "length": "1:07", "engagement": 0.073}},
+  {"channel": "Still Waters Daily", "id": "M8nHZ924rwM", "views": 100698, "age_h": 28.8, "x": 35.1, "cover": "70 x 7 on black, kinetic type"},
+  {"channel": "Why Would God", "id": "uvk0EVq3T1I", "views": 136501, "age_h": 52.9, "x": 27.3, "cover": "TOO LITTLE FOR HEAVEN? crying cartoon baby"},
+  {"channel": "Quiet With God", "id": "dyrOmYLXpy8", "views": 62411, "age_h": 48.8, "x": 11.1, "cover": "gold numeral 5 over a classical painting"}
+ ],
+ "channels_added": ["Grace and Light", "Be Blessed Daily", "Christ First Way", "Holy Stories"],
+ "candidates": ["Q1 'Who touched me?' Mark 5:25-34 (+Luke 8:47)", "Q2 fig tree Mark 11:12-14, 20-22 (+Matt 21:19)"]
+}
