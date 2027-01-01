@@ -1381,3 +1381,4 @@ All four R2 masters (YouTube and TikTok) were uploaded; each public file's SHA25
 - YouTube metadata: Short, category 27, public, YouTube licence, not made for kids, notify subscribers, embeddable, AI-generated on. Text: description, the AI/WEB disclosure line, hashtags (v035 format). TikTok: caption with the disclosure, AI-generated on, not branded.
 - The largest YouTube gap through Jan 14 is 18.5 h (Jan 4 23:30 → Jan 5 18:00Z), under 22 h.
 - Note: on Jan 7 TikTok now has two posts at 22:00Z (the existing "prayer for when God feels silent" and v039).
+- 2027-01-01: v039 TikTok (6b37d9394ded4d9c910ad4d8) moved to Jan 7 23:30Z to avoid two TikTok posts at 22:00Z (read back).
