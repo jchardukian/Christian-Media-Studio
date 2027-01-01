@@ -1,0 +1,158 @@
+{
+ "episode": "verse-v038",
+ "working_title": "Why Did Jesus Ask \"Who Touched Me?\" in a Crowd? (Mark 5)",
+ "status": "BUILT 2027-01-01 (owner: \"Ok build them, $7 cap\"), uploaded to R2 and scheduled in Buffer. Build notes: publish.md '2027-01-01: Jesus question-title batch v037–v040'.",
+ "format": "JESUS QUESTION-TITLE BATCH (2027-01-01): 18-22 s incl. the end card, question title, one single moment, frame 0 a TRUE close-up of the doubter / person in trouble (a dedicated close-up picture and clip, not a punch-in), series tag hidden for 2.5 s (tagIn), short 2-line hook title clear of the face. Built as v029-v032: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'), ENDCARD_NUM_NUNITO=1.",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Mark 5:25–34",
+ "hook_title": {
+  "lines": [
+   "Who touched",
+   "me?"
+  ],
+  "note": "Mark 5:30 (WEB 'Who touched my clothes?'; the disciples repeat it as 'Who touched me?', 5:31). Frame 0: a TRUE close-up of the desperate woman squeezed in the pressing crowd (wt1)."
+ },
+ "beats": [
+  {
+   "id": "w1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Bleeding for twelve years, she touched his clothes in the crowd and was healed.",
+   "source_note": "Mark 5:25 'a discharge of blood for twelve years'; 5:27 'came up behind him in the crowd and touched his clothes'; 5:29 'she felt in her body that she was healed'."
+  },
+  {
+   "id": "w2",
+   "scene": "ask",
+   "kind": "scripture",
+   "text": "He turned around: [[MAR 5:30|Who touched my clothes?]]",
+   "source_note": "Mark 5:30 'turned around in the crowd and asked, Who touched my clothes?'"
+  },
+  {
+   "id": "w3",
+   "scene": "crowd",
+   "kind": "scripture",
+   "text": "His disciples said, [[MAR 5:31|You see the multitude pressing against you]].",
+   "source_note": "Mark 5:31."
+  },
+  {
+   "id": "w4",
+   "scene": "truth",
+   "kind": "commentary",
+   "text": "Trembling, she fell down before him and told him everything.",
+   "source_note": "Mark 5:33 'the woman, fearing and trembling, ... came and fell down before him, and told him all the truth'."
+  },
+  {
+   "id": "w5",
+   "scene": "daughter",
+   "kind": "scripture",
+   "text": "Perhaps he asked so she’d hear this: [[MAR 5:34|Daughter, your faith has made you well.]]",
+   "cards": [
+    {
+     "ref": "MAR 5:34",
+     "main": true,
+     "text": "Daughter, your faith has made you well.",
+     "display_text": "Daughter, your faith has made you well."
+    }
+   ],
+   "source_note": "THE VERSE (main card). INTERPRETATION labelled ('Perhaps'). The Short makes no claim about what Jesus did or didn't know."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Jesus": "Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) (refs ja2/m5).",
+  "the woman": "a thin, pale woman in her forties with tired dark eyes and a worn dark-brown wool head-covering",
+  "the disciple": "a young disciple (a man in his twenties with a short dark beard and curly dark hair, a plain brown wool tunic)"
+ },
+ "period": "First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "wt1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "0-~2 s HOOK (big title 'Who touched / me?') + later its rest",
+   "picture_prompt": "TRUE CLOSE-UP portrait, tall vertical frame: the head and shoulders fill the width of the frame; the face is large and sharp, placed in the upper-middle of the frame (eyes about one third from the top, chin a little above the middle), the chest below; shallow depth of field, the background behind softly out of focus but readable. A narrow sunlit street in a first-century Galilean town, packed with a pushing crowd: a thin, pale woman in her forties with tired dark eyes and a worn dark-brown wool head-covering, squeezed between the shoulders of the people pressing around her, her face desperate and determined, straining forward, one thin hand reaching out ahead of her at the lower edge of the frame. Behind her, out of focus but readable, the dense jostling crowd. Exactly one person in focus. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "She is jostled by the pushing crowd and strains forward between the shoulders, reaching out desperately ahead of her. Handheld camera. No new people appear."
+  },
+  {
+   "id": "wt2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "'she touched his clothes in the crowd and was healed.'",
+   "picture_prompt": "A close-up at waist height in a dense pushing crowd on a sunlit street: a thin woman's trembling hand reaches between the people and her fingertips touch the edge of a man's terracotta-red wool mantle draped over a cream linen robe as he walks past; only hands, arms, robes and mantles are in the frame, no faces. Exactly one reaching hand with five fingers. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Her trembling fingertips touch the edge of the terracotta mantle as he walks on; the crowd's robes brush past. No new people appear."
+  },
+  {
+   "id": "wt3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'Jesus turned around: Who touched my clothes?' + 'His disciples said...'",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. A narrow sunlit street packed with a pushing crowd: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) has stopped and turns around, looking back over his shoulder searchingly into the crowd, his face clearly visible and earnest; people press in on every side; beside him a young disciple (a man in his twenties with a short dark beard and curly dark hair, a plain brown wool tunic) spreads his hands toward the crowd. Medium close-up. Everyone with two arms and two hands. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus stops and turns around, searching the faces in the crowd; the young disciple beside him spreads his hands toward the pushing people. No new people appear."
+  },
+  {
+   "id": "wt4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "wt1.png"
+   ],
+   "ref_note": "The woman looks exactly like the woman in the reference picture (same face, eyes, worn dark-brown head-covering). ",
+   "covers": "'Trembling, she fell down before him and told him everything.'",
+   "picture_prompt": "The same sunlit street, the crowd drawn back into a circle: a thin, pale woman in her forties with tired dark eyes and a worn dark-brown wool head-covering kneels on the dusty ground, trembling, her hands pressed together, looking up with tears and fear, speaking; the out-of-focus hem of a cream robe and terracotta mantle stands in front of her at the edge of the frame; the crowd watches behind her. Medium close-up, exactly one person in focus, two arms and two hands. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The kneeling woman trembles and speaks through tears, looking up; the crowd behind her watches in silence. Slow push-in. No new people appear."
+  },
+  {
+   "id": "wt5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'Perhaps he asked so she’d hear this: Daughter, your faith has made you well.' (THE VERSE card) + silent end card",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. The same sunlit street: a medium close-up from the chest up of Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder), looking down with great warmth and tenderness toward someone kneeling just below the frame, smiling gently, one hand reaching down; his face clearly visible; the crowd softly out of focus behind him. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus looks down tenderly, smiles and speaks a few kind words, reaching his hand down gently. Slow push-in. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Why Did Jesus Ask \"Who Touched Me?\" in a Crowd? | Mark 5",
+  "youtube_description": "For twelve years she had been bleeding. In a pressing crowd she touched his clothes and was healed. Jesus turned around: \"Who touched my clothes?\" His disciples said, \"You see the multitude pressing against you.\" Trembling, she told him the whole truth, and he said, \"Daughter, your faith has made you well.\" Read Mark 5:25-34.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark5 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#Mark5",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "Why did Jesus ask \"Who touched me?\" in a crowd? (Mark 5:25-34) #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "5 pictures + 5 clips = $1.45",
+  "batch_cap": "v037-v040 together: hard cap $7.00 incl. retakes (fal.py CAP 70.99 -> 77.99, lowered to the spend total after the build)"
+ },
+ "build": {
+  "spend": 1.53,
+  "qc": "episodes/verse/qc_v038.json",
+  "weak_spots": "23 s with the end card (the payoff line needs it); 'Who touched me?' in the title and hook is the disciples' wording (5:31), the narration quotes 5:30 'Who touched my clothes?'. wt5 is punched in 1.33x (softer); its tail runs at 0.35x under the end card."
+ }
+}

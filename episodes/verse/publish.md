@@ -1320,7 +1320,7 @@ No built Short is 22 s or shorter, so a length swap wasn't possible. Instead the
 
 All six were read back from Buffer.
 
-## 2027-01-01: quote for ~20 s Jesus question-title batch (v037–v040), awaiting owner OK
+## 2027-01-01: quote for ~20 s Jesus question-title batch (v037–v040), approved ("Ok build them, $7 cap")
 Owner said "Sure" to pricing it. Nothing is spent yet. The verses were checked in the local WEB text.
 
 | # | Working title | Text |
@@ -1335,3 +1335,49 @@ Owner said "Sure" to pricing it. Nothing is spent yet. The verses were checked i
 - **Slots:** new Jesus-lane posts at 2 PM CT from about Jan 5. Existing posts stay where they are.
 
 2027-01-01 owner: 305 subscribers.
+
+## 2027-01-01: Jesus question-title batch v037–v040
+The owner approved with **"Ok build them, $7 cap"**: a hard cap of $7.00 on new fal spend, retakes included. `fal.py` CAP went 70.99 → 77.99 for the build, then down to the spend total **76.37**. Only fal.ai was paid (nano-banana-2 pictures at $0.08, Kling 2.5 Turbo Std 5 s clips at $0.21). No vidIQ, no OpenAI.
+
+**Spend: $5.38 of $7.00.** That's 20 pictures ($1.60: 18 planned + 2 re-takes, wt2 and ch2, both inset/panel pictures) and 18 clips ($3.78, no clip retakes). Per Short: v037 $1.45, v038 $1.53, v039 $1.16, v040 $1.24. The unused $1.62 is not carried over.
+
+| | Title (YouTube) | Length | SHA256 YouTube / TikTok |
+|---|---|---|---|
+| v037 | Why Did Soldiers Fall Down When They Came to Arrest Jesus? \| John 18 | 21.5 s | `fd7b70228bde…` / `1669ce845359…` |
+| v038 | Why Did Jesus Ask "Who Touched Me?" in a Crowd? \| Mark 5 | 22.7 s | `b4b6567c5b8a…` / `942ee67947f8…` |
+| v039 | Why Did They Pick Up Stones After Jesus Said This? \| John 8 | 20.4 s | `a43c0e636d59…` / `3b6ecc0bcd81…` |
+| v040 | Why Was Jesus Angry at His Own Disciples? \| Mark 10 | 21.5 s | `d19c4f749c5d…` / `a0790a14590f…` |
+
+**Scripts (WEB, word for word; `tools/scripture.py` OK on all four):**
+- v037: John 18:3–8. "I am he" / "they went backward and fell to the ground" / payoff 18:8 "If therefore you seek me, let these go their way" (THE VERSE). Interpretation labelled: "John doesn’t say why. Many see a glimpse of who he is." No force is shown or claimed (ar3: nobody touches the men).
+- v038: Mark 5:25–34. 5:30 "Who touched my clothes?", 5:31 "You see the multitude pressing against you", payoff 5:34 "Daughter, your faith has made you well." (THE VERSE). Interpretation labelled "Perhaps he asked so she’d hear this"; no claim about what Jesus knew. The title/hook "Who touched me?" is the disciples' wording of his question (5:31).
+- v039: John 8:57–59. 8:58 "before Abraham came into existence, I AM." (THE VERSE), 8:59 stones. The Exodus 3:14 link is labelled: "Many scholars hear God’s name, given to Moses: I AM WHO I AM."
+- v040: Mark 10:13–16. 10:13 rebuke, 10:14 "moved with indignation" and "Allow the little children…" (THE VERSE), 10:16 "He took them in his arms and blessed them".
+
+**First frames (danger/tension, moving from frame 0):** v037 ar1, a torch-lit Roman soldier marching in with the armed crowd (punched in 1.45x); v038 wt1, the desperate woman squeezed in the pressing crowd; v039 st1, an enraged man raising a stone in the temple court; v040 ch1, a stern disciple pushing a mother and her little child away. The question hook title ('Why did they / fall down?', 'Who touched / me?', 'Why the / stones?', 'Why was Jesus / angry?') is on from frame 0; the series tag waits 2.5 s.
+
+**QC (all eight files; `episodes/verse/qc_v037.json`–`qc_v040.json`):**
+- audit_motion.py: 0 violations. The first 10 s are all moving clips, no stills anywhere, forward-only edit. The only held frame is v039's 1.0 s end-card hold under the drifting blurred card.
+- Decode errors 0; freezedetect (1 s) none. Loudness −14.1 to −14.3 LUFS, true peak −1.5 dBTP. Chimes: 2 per Short (the open + THE VERSE card).
+- ASR (faster-whisper small.en on the final mp4s): v037 56/56, v038 54/55 ("twelve" as "12"), v039 45/46 ("fifty" as "50"), v040 55/55. Captions: median 0.01 s from the voice, max 0.23–0.33 s.
+- End cards checked on the last frame: YouTube "Subscribe / for more.", TikTok "Follow / for more.". All digits in Nunito.
+- Frames: every clip at 2 fps, masters on the contact sheets. Cut by USABLE: ar3 at 2.60 s (the falling soldier smears, dust rises), st1 at 3.15 s (he throws the stone, camera whips).
+- Cheap fixes ($0): ar1 re-framed so the hook title no longer covers the soldier's chin; wt5 framed high so a stray dark-haired head at the bottom is out; the v038 and v040 verse cards moved down (y 1290) so they don't cover Jesus' face.
+
+**Files:** masters `deliverables/review/videos/verse_v037_v1.mp4` … `verse_v040_v1.mp4` (+ `_tt`); contact sheets `deliverables/review/verse_v0NN_contact.png`; scripts `v037.json`–`v040.json`; overlays `ai/v0NN_overlay.js`; `ai/shots.py` (V37–V40, picture fixes, USABLE, EDIT['37'..'40']); `build_track.py` MOVE_EP for ar1 and wt5; `finish.sh` lists and REFS; `words.py` highlights; fal logs `ai/images_v037_v040.log`, `ai/clips_v037_v040.log`. Rebuild exactly as the v033–v036 steps (NN = 37..40).
+
+**Weak spots:** v037 ar1 is a medium shot punched in (softer); ar3's falls are a bit chaotic. v038 runs 22.7 s (the payoff needs it); wt5 is punched in 1.33x. v039 has only four clips, so st2 is split around st1's tail. v040's ch2 reads more pained than indignant.
+
+### 2027-01-01: scheduled v037–v040 (as quoted: one a day from Jan 5, Jesus lane)
+All four R2 masters (YouTube and TikTok) were uploaded; each public file's SHA256 matches the local file. Every post was read back (time, video URL, title, metadata, text). YouTube: 21:00Z (3 PM CT), because each day already had a YouTube post at 18:00Z, so 20:00Z would have been only 2 h away; 21:00Z is the nearest time ≥3 h from both neighbours. TikTok: one hour later, 22:00Z. No existing post was moved.
+
+| Day | Short | YouTube post (21:00Z) | TikTok post (22:00Z) |
+|---|---|---|---|
+| Jan 5 | v037, soldiers fall | `6b37d93657624d7ef7d7622b` | `6b37d93785d68a419c4c3099` |
+| Jan 6 | v038, "Who touched me?" | `6b37dc1e392b2fb2d3cc1d01` | `6b37dc2457624d7ef7d8cd0f` |
+| Jan 7 | v039, stones | `6b37d938bb0f54f22d874fb7` | `6b37d9394ded4d9c910ad4d8` |
+| Jan 8 | v040, children | `6b37da2e4ded4d9c910b4fe3` | `6b37da2f4ded4d9c910b4fee` |
+
+- YouTube metadata: Short, category 27, public, YouTube licence, not made for kids, notify subscribers, embeddable, AI-generated on. Text: description, the AI/WEB disclosure line, hashtags (v035 format). TikTok: caption with the disclosure, AI-generated on, not branded.
+- The largest YouTube gap through Jan 14 is 18.5 h (Jan 4 23:30 → Jan 5 18:00Z), under 22 h.
+- Note: on Jan 7 TikTok now has two posts at 22:00Z (the existing "prayer for when God feels silent" and v039).

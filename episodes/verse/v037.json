@@ -1,0 +1,155 @@
+{
+ "episode": "verse-v037",
+ "working_title": "Why Did Soldiers Fall Down When They Came to Arrest Jesus? (John 18)",
+ "status": "BUILT 2027-01-01 (owner: \"Ok build them, $7 cap\"), uploaded to R2 and scheduled in Buffer. Build notes: publish.md '2027-01-01: Jesus question-title batch v037–v040'.",
+ "format": "JESUS QUESTION-TITLE BATCH (2027-01-01): 18-22 s incl. the end card, question title, one single moment, frame 0 a TRUE close-up of the doubter / person in trouble (a dedicated close-up picture and clip, not a punch-in), series tag hidden for 2.5 s (tagIn), short 2-line hook title clear of the face. Built as v029-v032: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'), ENDCARD_NUM_NUNITO=1.",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "John 18:3–8",
+ "hook_title": {
+  "lines": [
+   "Why did they",
+   "fall down?"
+  ],
+  "note": "John 18:6 'they went backward and fell to the ground'. Frame 0: a TRUE close-up of a torch-lit soldier marching in with the armed crowd behind (ar1)."
+ },
+ "beats": [
+  {
+   "id": "a1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Soldiers came at night, with torches and weapons, to arrest Jesus.",
+   "source_note": "John 18:3 'a detachment of soldiers and officers from the chief priests and the Pharisees, came there with lanterns, torches, and weapons'."
+  },
+  {
+   "id": "a2",
+   "scene": "iamhe",
+   "kind": "scripture",
+   "text": "He went out to them and said, [[JOH 18:5|I am he.]]",
+   "source_note": "John 18:4 'went out and said to them, Who are you looking for?'; 18:5 'Jesus said to them, I am he.'"
+  },
+  {
+   "id": "a3",
+   "scene": "fell",
+   "kind": "scripture",
+   "text": "[[JOH 18:6|they went backward and fell to the ground.]]",
+   "source_note": "John 18:6 'When therefore he said to them, I am he, they went backward and fell to the ground.' No claim that Jesus used force."
+  },
+  {
+   "id": "a4",
+   "scene": "why",
+   "kind": "commentary",
+   "text": "John doesn’t say why. Many see a glimpse of who he is.",
+   "source_note": "INTERPRETATION, labelled in the narration ('John doesn’t say why. Many see...'). The text gives no cause."
+  },
+  {
+   "id": "a5",
+   "scene": "surrender",
+   "kind": "scripture",
+   "text": "Yet he gave himself up: [[JOH 18:8|If therefore you seek me, let these go their way]].",
+   "cards": [
+    {
+     "ref": "JOH 18:8",
+     "main": true,
+     "text": "If therefore you seek me, let these go their way",
+     "display_text": "If therefore you seek me, let these go their way…"
+    }
+   ],
+   "source_note": "THE VERSE (main card). John 18:8; 18:11 'Put the sword into its sheath. The cup which the Father has given me, shall I not surely drink it?'; 18:12 they seized and bound him. Voluntary surrender."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Jesus": "Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) (refs ja2/m5).",
+  "the soldier": "a Roman soldier (a hard-faced man in his thirties with dark stubble, a bronze helmet with cheek guards, a red wool tunic and a leather belt)"
+ },
+ "period": "Night in the olive grove across the Kidron valley outside first-century Jerusalem (John 18:1), lit only by flaming torches and small clay lanterns; gnarled olive trees; historically plausible clothing and armour (Roman soldiers in bronze helmets and red wool tunics, temple officers in plain tunics with wooden clubs); no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "ar1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "0-~2 s HOOK (big title 'Why did they / fall down?') + later its rest",
+   "picture_prompt": "TRUE CLOSE-UP portrait, tall vertical frame: the head and shoulders fill the width of the frame; the face is large and sharp, placed in the upper-middle of the frame (eyes about one third from the top, chin a little above the middle), the chest below; shallow depth of field, the background behind softly out of focus but readable. Night in a dark olive grove: a Roman soldier (a hard-faced man in his thirties with dark stubble, a bronze helmet with cheek guards, a red wool tunic and a leather belt) marches forward grimly, his face hard and tense, lit orange by a flaming torch held just beside him, a spear over his shoulder. Behind him, out of focus but readable, a crowd of armed men with torches, clubs and spears moving through the olive trees. Exactly one person in focus. Night in the olive grove across the Kidron valley outside first-century Jerusalem (John 18:1), lit only by flaming torches and small clay lanterns; gnarled olive trees; historically plausible clothing and armour (Roman soldiers in bronze helmets and red wool tunics, temple officers in plain tunics with wooden clubs); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The soldier strides forward grimly, breathing hard, his eyes searching ahead; the torches behind him flicker and the armed crowd moves forward through the trees. Slow push-in. No new people appear."
+  },
+  {
+   "id": "ar2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'He went out to them and said, I am he.'",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Night in the olive grove, lit by torches: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands calmly in front of the olive trees and faces the armed crowd, his face serene, steady and clearly visible in the warm torchlight, speaking; at the edges of the frame the out-of-focus shoulders, helmets and torches of the soldiers facing him. Medium close-up from the chest up. Night in the olive grove across the Kidron valley outside first-century Jerusalem (John 18:1), lit only by flaming torches and small clay lanterns; gnarled olive trees; historically plausible clothing and armour (Roman soldiers in bronze helmets and red wool tunics, temple officers in plain tunics with wooden clubs); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus steps forward calmly and speaks a few steady words, looking straight at the soldiers; the torchlight flickers on his face. Slow push-in. No new people appear."
+  },
+  {
+   "id": "ar3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "'they went backward and fell to the ground.'",
+   "picture_prompt": "Night in the olive grove, lit by torches: a group of Roman soldiers in bronze helmets and temple officers with clubs and torches stumble backward and fall to the ground, their faces shocked, one falling onto his back, others dropping to their knees, a torch tipping; nobody touches them and nobody strikes anyone. Medium-wide shot from the side at eye level, six men, everyone with two arms and two hands, all fully inside the frame. Night in the olive grove across the Kidron valley outside first-century Jerusalem (John 18:1), lit only by flaming torches and small clay lanterns; gnarled olive trees; historically plausible clothing and armour (Roman soldiers in bronze helmets and red wool tunics, temple officers in plain tunics with wooden clubs); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The men stagger backward in shock and fall to the ground, one after another, landing on their backs and knees; the torches sway. Nobody touches them. No new people appear."
+  },
+  {
+   "id": "ar4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "'John doesn’t say why. Many see a glimpse of who he is.'",
+   "picture_prompt": "Night in the olive grove: a Roman soldier (a hard-faced man in his thirties with dark stubble, a bronze helmet with cheek guards, a red wool tunic and a leather belt) lies on the ground on his back, propped on one elbow, his helmet askew, staring upward in awe and fear, lit orange by a fallen torch beside him on the ground; olive trees and other torches softly out of focus behind. Medium close-up, exactly one person in focus, two arms and two hands. Night in the olive grove across the Kidron valley outside first-century Jerusalem (John 18:1), lit only by flaming torches and small clay lanterns; gnarled olive trees; historically plausible clothing and armour (Roman soldiers in bronze helmets and red wool tunics, temple officers in plain tunics with wooden clubs); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The fallen soldier stares upward in awe, breathing hard, slowly raising himself on his elbow; the fallen torch flickers beside him. Slow push-in. No new people appear."
+  },
+  {
+   "id": "ar5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja2.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle standing in the doorway in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "'Yet he gave himself up: If therefore you seek me, let these go their way.' (THE VERSE card) + silent end card",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Night in the olive grove, lit by torches: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) calmly holds out both of his wrists toward two Roman soldiers who step up to bind them with a rope, his face peaceful and clearly visible; behind him, out of focus, a few frightened disciples back away into the dark trees. Medium shot, everyone with two arms and two hands. Night in the olive grove across the Kidron valley outside first-century Jerusalem (John 18:1), lit only by flaming torches and small clay lanterns; gnarled olive trees; historically plausible clothing and armour (Roman soldiers in bronze helmets and red wool tunics, temple officers in plain tunics with wooden clubs); no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus calmly holds out his wrists as a soldier begins to loop the rope around them; Jesus stays peaceful and still; the torches flicker. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Why Did Soldiers Fall Down When They Came to Arrest Jesus? | John 18",
+  "youtube_description": "Soldiers came at night with torches and weapons to arrest Jesus. He said, \"I am he,\" and \"they went backward and fell to the ground.\" John doesn't say why; many see a glimpse of who he is. Yet he gave himself up: \"If therefore you seek me, let these go their way.\" Read John 18:1-12.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #John18 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#John18",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "Why did soldiers fall down when they came to arrest Jesus? (John 18:3-8) #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "5 pictures + 5 clips = $1.45",
+  "batch_cap": "v037-v040 together: hard cap $7.00 incl. retakes (fal.py CAP 70.99 -> 77.99, lowered to the spend total after the build)"
+ },
+ "build": {
+  "spend": 1.45,
+  "qc": "episodes/verse/qc_v037.json",
+  "weak_spots": "ar1 is a medium shot punched in 1.45x (softer than a true close-up). ar3's falling men are a little chaotic; used only to 2.60 s. ar5's tail runs at 0.40x under the end card."
+ }
+}

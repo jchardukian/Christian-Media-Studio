@@ -779,3 +779,33 @@ EDIT['35'] = [(0.00, 'zc1', 0.00, 0.90), (1.80, 'zc2', 0.00, 0.90), (3.00, 'zc3'
               (6.20, 'zc2', 1.30, 0.90), (8.65, 'zc4', 0.00, 0.90), (12.70, 'zc5', 0.00, 0.85), (17.45, 'zc5', 4.0375, 0.39, True)]
 EDIT['36'] = [(0.00, 'gh1', 0.00, 0.90), (3.75, 'gh2', 0.00, 0.90), (7.65, 'gh3', 0.00, 0.90), (9.95, 'gh4', 0.00, 0.90),
               (14.25, 'gh5', 0.00, 0.75), (20.95, 'gh5', 5.025, 0, True)]
+# ---- v037-v040 (2027-01-01): ~20 s Jesus question-title batch. Owner: "Ok build them, $7 cap" (hard cap $7.00 incl. retakes;
+# fal.py CAP 70.99 -> 77.99). Built exactly as v033-v036 (_jb: PHOTO, _FULL + _EL_FULL from take 1, LIVE, forward-only EDIT,
+# silent blurred live end card); frame 0 is a dedicated close-up of the danger or tension (ar1 the arresting soldier, wt1 the
+# woman in the pressing crowd, st1 the raised stone, ch1 the disciple pushing the mother and child away). Shot id prefixes ar
+# (v037 John 18), wt (v038 Mark 5), st (v039 John 8), ch (v040 Mark 10): no files with these names existed. Additive only.
+V37, V38, V39, V40 = (_jb(n) for n in ('037', '038', '039', '040'))
+ALL.update({'37': V37, '38': V38, '39': V39, '40': V40})
+# Picture QC 2027-01-01 (v037-v040): wt2 take 1 (img/raw/wt2_take1_panels.png) came back as three stacked panels and ch2 take 1
+# (img/raw/ch2_take1_inset.png) as an inset band with a seam -> take 2 ($0.08 each): a fresh picture with a composition that is
+# tall by nature (wt2: from the shoulders of the crowd down to the dusty ground; ch2: Jesus from the waist up, sky above).
+V38 = [s if s[0] != 'wt2' else s[:4] + (s[4].replace("A close-up at waist height in a dense pushing crowd on a sunlit street:",
+       "A tall vertical composition, one single continuous photograph from the crowd's shoulders at the top of the frame down to the dusty street at the bottom: in a dense pushing crowd on a sunlit street,", 1),) + s[5:] for s in V38]
+V40 = [s if s[0] != 'ch2' else s[:4] + (s[4].replace("a medium close-up from the chest up of",
+       "a tall vertical composition, one single continuous photograph with the blue sky and rooftops at the top of the frame and the street at the bottom: a medium shot from the waist up of", 1),) + s[5:] for s in V40]
+ALL.update({'38': V38, '40': V40})
+# Clip QC 2027-01-01 (v037-v040, every clip at 0.5 s steps, ar3/st1 at 0.25 s): ar3 from ~2.7 s the falling soldier in front
+# smears into a blurred mass and a puff of dust rises (house rule: no vapour) -> used to 2.60 s; st1 from ~3.25 s the man throws
+# the stone and the camera whips (John 8:59 says they took up stones to throw; no throw is shown) -> used to 3.15 s.
+USABLE.update({'ar3': 2.60, 'st1': 3.15})
+# Edits (2027-01-01), cut in the pauses of build/v0NN_words.json; forward only, hard cuts; the opener is the danger/tension shot
+# from frame 0; the last clip runs under the silent blurred end card (speed below 0.85 only after audit_motion's end-card offset;
+# v039's opt-in hold is 1.0 s under the drifting blurred card).
+EDIT['37'] = [(0.00, 'ar1', 0.00, 0.90), (4.45, 'ar2', 0.00, 0.90), (7.40, 'ar3', 0.00, 0.90), (10.20, 'ar4', 0.00, 0.90),
+              (14.35, 'ar5', 0.00, 0.85), (18.95, 'ar5', 3.91, 0.40, True)]
+EDIT['38'] = [(0.00, 'wt1', 0.00, 0.90), (2.55, 'wt2', 0.00, 0.90), (4.70, 'wt3', 0.00, 0.90), (7.55, 'wt1', 2.35, 0.90),
+              (9.50, 'wt3', 2.60, 0.90), (11.55, 'wt4', 0.00, 0.90), (15.40, 'wt5', 0.00, 0.85), (20.15, 'wt5', 4.0375, 0.35, True)]
+EDIT['39'] = [(0.00, 'st1', 0.00, 0.90), (2.40, 'st2', 0.00, 0.90), (3.50, 'st1', 2.16, 0.90), (4.50, 'st2', 1.00, 0.90),
+              (8.99, 'st3', 0.00, 0.90), (12.90, 'st4', 0.00, 0.90), (17.85, 'st4', 4.455, 0.38, True), (19.35, 'st4', None, 0, True)]
+EDIT['40'] = [(0.00, 'ch1', 0.00, 0.90), (5.55, 'ch2', 0.00, 0.90), (9.30, 'ch3', 0.00, 0.90), (14.85, 'ch2', 3.40, 0.90),
+              (16.40, 'ch4', 0.00, 0.90), (18.98, 'ch4', 2.322, 0.80, True)]

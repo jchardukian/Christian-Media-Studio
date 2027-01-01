@@ -32,7 +32,11 @@ HL = {'1': r'^(exiles|babylon|seventy|plural|people|hope|future|heart)', '2': r'
       '33': r"^(four|roof|paralyzed|forgiven|scribes|thought|forgive|god|alone|arise|mat|immediately|out)$",
       '34': r"^(storm|swamping|asleep|woke|care|dying|peace|still|ceased|calm|wind|sea|obey)$",
       '35': r"^(chief|tax|collector|all|murmured|sinner|zacchaeus|half|poor|seek|save|lost)$",
-      '36': r"^(god|helps|themselves|isn’t|bible|proverb|franklin|sinners|healthy|physician|sick|work|can’t)$"}[n]
+      '36': r"^(god|helps|themselves|isn’t|bible|proverb|franklin|sinners|healthy|physician|sick|work|can’t)$",
+      '37': r"^(soldiers|night|torches|weapons|arrest|backward|fell|ground|why|glimpse|himself|seek|go)$",
+      '38': r"^(twelve|years|clothes|crowd|healed|touched|multitude|pressing|trembling|everything|daughter|faith|well)$",
+      '39': r"^(fifty|abraham|before|existence|am|stones|throw|why|god’s|name|moses)$",
+      '40': r"^(little|children|rebuked|indignation|allow|forbid|kingdom|such|arms|blessed)$"}[n]
 V = f'v{int(n):03d}' + os.environ.get('VSUF', '')
 W = json.load(open(B / f'{V}_words.json'))
 QS = '.,!?:;\'"' + ('‘’“”' if os.environ.get('VSUF') else '')   # _h: captions use curly quotes (2026-12-22)
