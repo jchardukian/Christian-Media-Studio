@@ -9,6 +9,8 @@ Reuses tools/pillars/ark_finish.py (grade, cards, chips, pinned labels, Short-st
 - captions keep running over the end card until the narration ends.
 
 usage: python3 tools/pillars/noahyear_finish.py EPDIR FRAMES_DIR OUT.mp4 [--variant yt|tt] [--frames_only 1,300 --png DIR]
+       [--mix build/mix_tt.wav --words build/short_words_tt.json]   (p010/p011: per-variant spoken close; defaults unchanged)
+A missing frame (a --step 2 render) is a 50/50 blend of its neighbours.
 """
 import argparse, json, math, pathlib, subprocess, sys
 import numpy as np
@@ -136,11 +138,12 @@ def rain(t, R):
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("ep"); ap.add_argument("frames"); ap.add_argument("out")
     ap.add_argument("--variant", default="yt"); ap.add_argument("--frames_only"); ap.add_argument("--png")
+    ap.add_argument("--mix", default="build/mix.wav"); ap.add_argument("--words", default="build/short_words.json")
     a = ap.parse_args()
     ep = pathlib.Path(a.ep); D = json.load(open(ep / "data.json")); O = json.load(open(ep / "overlay.json"))
     AF.GAMMA = O.get("gamma", 1.0)
     fr = pathlib.Path(a.frames); A = json.load(open(fr / "anchors.json"))
-    words = json.load(open(ep / "build/short_words.json"))
+    words = json.load(open(ep / a.words))
     NF = int(round(D["duration"] * FPS))
     HOOK, TAG = hook_layer(O), AF.tag_layer(O)
     assert not any(ch.isdigit() for c in O["cards"] for ch in c["text"]), "card text is set in Fraunces: no digits"
@@ -151,7 +154,10 @@ def main():
 
     def frame(f):
         t = (f - 1) / FPS
-        src = Image.open(fr / f"f_{f:04d}.jpg")
+        fp = fr / f"f_{f:04d}.jpg"
+        if fp.exists(): src = Image.open(fp)
+        elif (fr / f"f_{f + 1:04d}.jpg").exists(): src = Image.blend(Image.open(fr / f"f_{f - 1:04d}.jpg"), Image.open(fr / f"f_{f + 1:04d}.jpg"), 0.5)
+        else: src = Image.open(fr / f"f_{f - 1:04d}.jpg")
         if src.size != (W, H): src = src.resize((W, H), Image.LANCZOS)
         im = AF.grade(src).convert("RGBA")
         if "rain" in O:
@@ -193,7 +199,7 @@ def main():
         for f in map(int, a.frames_only.split(",")): frame(f).convert("RGB").save(f"{a.png}/o_{f:04d}.jpg", quality=90)
         return
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                          "-i", str(ep / "build/mix.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", "18",
+                          "-i", str(ep / a.mix), "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", "18",
                           "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{D['duration']:.3f}",
                           "-movflags", "+faststart", a.out], stdin=subprocess.PIPE)
     for f in range(1, NF + 1):

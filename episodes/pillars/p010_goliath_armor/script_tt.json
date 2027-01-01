@@ -1,0 +1,120 @@
+{
+ "episode": "pillars_p010_goliath_armor",
+ "note": "LONG CUT (coordinator 2027-01-01, Ark retention data: 90-130 s, answer held to the last third). Weights 1 Samuel 17:5-7 (WEB); shekel ~11.4-11.5 g (estimates vary): coat ~57 kg / ~125 lb, spear head ~6.8 kg / ~15 lb. 'Coat of scales' = Hebrew shiryon qasqassim (qasqeset, fish scales, Lev 11:9). Goliath's height not stated. Hook reworked 2027-01-01 (Ark-study rules): 'Goliath's coat: five thousand shekels. How heavy is that?'",
+ "beats": [
+  {
+   "id": "g1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Goliath's coat: five thousand shekels. How heavy is that?"
+  },
+  {
+   "id": "g2",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "First Samuel seventeen gives the weight of almost everything he carried. But not in pounds."
+  },
+  {
+   "id": "g3",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "[[1SA 17:5|He had a helmet of bronze on his head, and he wore a coat of mail; and the weight of the coat was five thousand shekels of bronze.]]"
+  },
+  {
+   "id": "g4",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "In Hebrew, a coat of scales. The same word used for the scales of a fish. Hundreds of small bronze plates, overlapping like a fish's skin."
+  },
+  {
+   "id": "g5",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "[[1SA 17:6|He had bronze shin armor on his legs and a bronze javelin between his shoulders.]]"
+  },
+  {
+   "id": "g6",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "[[1SA 17:7|The staff of his spear was like a weaver’s beam; and his spear’s head weighed six hundred shekels of iron.]]"
+  },
+  {
+   "id": "g7",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "So what is a shekel? Not a coin yet. A weight. Stone shekel weights found in Judah, from later centuries, come out around eleven and a half grams. Estimates vary."
+  },
+  {
+   "id": "g8",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Start with the spear. Six hundred shekels of iron. About fifteen pounds."
+  },
+  {
+   "id": "g9",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "That's a heavy bowling ball, on the tip of a spear."
+  },
+  {
+   "id": "g10",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "Now the coat. Five thousand shekels of bronze. And he didn't wear it just once."
+  },
+  {
+   "id": "g11",
+   "scene": "rkings",
+   "kind": "scripture",
+   "text": "[[1SA 17:16|The Philistine came near morning and evening, and presented himself forty days.]]"
+  },
+  {
+   "id": "g12",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "The helmet and shin armor add more, but the Bible gives no weight for them. So, the coat alone. Before the scale settles, take a guess."
+  },
+  {
+   "id": "g13",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "About a hundred twenty-five pounds. More than eight bowling balls."
+  },
+  {
+   "id": "g14",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "And David? Saul dressed him in his own armor. David tried to walk."
+  },
+  {
+   "id": "g15",
+   "scene": "rquiet",
+   "kind": "scripture",
+   "text": "[[1SA 17:39|“I can’t go with these, for I have not tested them.” Then David took them off.]]"
+  },
+  {
+   "id": "g16",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "He chose five smooth stones from the brook, and took his sling."
+  },
+  {
+   "id": "g17",
+   "scene": "rquiet",
+   "kind": "scripture",
+   "text": "[[1SA 17:45|You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies]]."
+  },
+  {
+   "id": "g18",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "One man carried a hundred twenty-five pounds of bronze. The other carried a name."
+  },
+  {
+   "id": "g19",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Follow for the next Bible mystery."
+  }
+ ]
+}
