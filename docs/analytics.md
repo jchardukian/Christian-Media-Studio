@@ -667,3 +667,9 @@ ep001 ~1 · ep002 3 · ep003 3 (5.9 d) · ep004 1 · ep006 0 at 27 h. Five of fi
 
 ### Queue (Buffer, 2026-12-31 ~19:27 UTC)
 YouTube: 30 scheduled from v036 (Dec 31 20:00Z) to Jan 14 18:00Z, 2 a day (1 long-form: ep005, Jan 3). Longest gap 19.5 h (Jan 8 18:00Z → Jan 9 13:30Z). No gap ≥ 22 h; no edits made. 10 of the 30 are episode Shorts (ep004 ×3 on Jan 1–2, ep005 ×5, ep003 ×2); 4 are races.
+
+## 2027-01-01 ~04:30Z (owner + public RSS)
+- Subscribers 310 (owner); 305 earlier on Jan 1.
+- The Ark of the Covenant Held 3 Things. Where Did 2 Go? (3D $0 pillar, question title): 2.1K (owner), RSS 1,870 / 87 likes at ~3.4 h. Fastest start yet.
+- Axe (question title, 20 s): 1,114 / 46 at ~27 h. v036 "God helps…": 487 / 64 at ~8 h. Zacchaeus 230 at ~32 h. Peter re-upload: 2 views at ~12 h. ep006 long-form: 0 at ~36 h.
+- Pattern (2 samples, directional only): question titles with the answer held back are starting fastest.
