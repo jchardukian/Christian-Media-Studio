@@ -673,3 +673,10 @@ YouTube: 30 scheduled from v036 (Dec 31 20:00Z) to Jan 14 18:00Z, 2 a day (1 lon
 - The Ark of the Covenant Held 3 Things. Where Did 2 Go? (3D $0 pillar, question title): 2.1K (owner), RSS 1,870 / 87 likes at ~3.4 h. Fastest start yet.
 - Axe (question title, 20 s): 1,114 / 46 at ~27 h. v036 "God helps…": 487 / 64 at ~8 h. Zacchaeus 230 at ~32 h. Peter re-upload: 2 views at ~12 h. ep006 long-form: 0 at ~36 h.
 - Pattern (2 samples, directional only): question titles with the answer held back are starting fastest.
+
+## 2027-01-01 ~19:00Z owner Studio (screenshots: yt-dashboard-2027-01-01.png, yt-stayed-to-watch-28d-2027-01-01.png)
+- Subscribers 313. 28 d: 31.1K views, 144 watch hours.
+- Ark of the Covenant (3D, $0, question title): 2.4K views, 95 likes, 3 comments at ~18 h. **Stayed to watch 77.5%**, the channel's best (v029 was 31.6%).
+- Channel 28 d stayed-to-watch 45.0% (swiped 55.0%).
+- Stayed top 5: Ark 77.5%, Oldest Man Died the Year of the Flood 58.4%, Adam 930 question 57.5%, Elijah wind 56.9%, Elijah alone 56.6%. Three of the five are $0 3D/number Shorts with a question or mystery hook.
+- v036 "God helps…": 555 / 70 at ~23 h. Enoch (ep006 Short1): 69 / 6 at 48 min.
