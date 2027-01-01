@@ -1319,3 +1319,19 @@ No built Short is 22 s or shorter, so a length swap wasn't possible. Instead the
 | Jan 3 00:30 | v022 Cry from the cross, Mark 15 (6b22aed280b9cf0bac0ea371) | ep004 short2 → Jan 13 03:00 (6b1711f19a556b6460c2d2f1) |
 
 All six were read back from Buffer.
+
+## 2027-01-01: quote for ~20 s Jesus question-title batch (v037–v040), awaiting owner OK
+Owner said "Sure" to pricing it. Nothing is spent yet. The verses were checked in the local WEB text.
+
+| # | Working title | Text |
+|---|---|---|
+| v037 | Why Did Soldiers Fall Down When They Came to Arrest Jesus? \| John 18 | John 18:3–6 ("I am he" … they went backward and fell to the ground). The payoff is his voluntary surrender in 18:8–11, with no claim of force. |
+| v038 | Why Did Jesus Ask "Who Touched Me?" in a Crowd? \| Mark 5 | Mark 5:30–34 ("Daughter, your faith has made you well") |
+| v039 | Why Did They Pick Up Stones After Jesus Said This? \| John 8 | John 8:58–59 ("before Abraham came into existence, I AM") |
+| v040 | Why Was Jesus Angry at His Own Disciples? \| Mark 10 | Mark 10:13–14 ("moved with indignation … Allow the little children to come to me") |
+
+- **Format:** 18–22 s, one moment per Short. The hook lands in 1–2 s and the first 10 s are all animated. Narration is Kokoro bm_george. YouTube ends with "Subscribe…" and TikTok with "Follow…".
+- **Cost estimate** (from the v033–v036 ledger rates): 4 images at $0.08 plus 4 clips at $0.21 come to about $1.16 per Short, or about $1.50 with retakes. That's about $5–6 for 4. Proposed cap: **$7**.
+- **Slots:** new Jesus-lane posts at 2 PM CT from about Jan 5. Existing posts stay where they are.
+
+2027-01-01 owner: 305 subscribers.
