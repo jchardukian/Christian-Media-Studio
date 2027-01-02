@@ -35,3 +35,6 @@
 
 ## Build ($0, all local)
 As p010: `tools/narrate.py` (bm_george 1.12, yt + tt scripts) → `tools/pillars/objm_place.py EP 120.0` → `tools/align_words.py` → `build/short_timings_sfx(_tt).json` (chimes 87.75 s at the answer, 98.2 s) → `tools/music.py` → `tools/sfx_mix.py --events ark` → `blender -b -P tools/pillars/objmystery.py -- episodes/pillars/p011_bronze_sea/data.json FRAMES --scale 0.6 --samples 6` → `tools/pillars/noahyear_finish.py` (yt; tt with `--mix build/mix_tt.wav --words build/short_words_tt.json`) → `tools/pillars/qc.py` + `tools/pillars/asr_short.py`.
+
+
+Oxen rework 2027-01-02: `data.json` `"ox_model": "cast"` → `tools/pillars/ox_model.py` (modelled cast-bronze ox). Render as above; finish with `noahyear_finish.py`, then copy the audio stream from the previous master (`ffmpeg -i new.mp4 -i old.mp4 -map 0:v -map 1:a -c copy`). Caption word timings in `build/short_words(_tt).json` were recovered from the previous masters' frames (see publish.md).

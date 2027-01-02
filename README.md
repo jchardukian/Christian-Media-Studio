@@ -20,6 +20,12 @@ Start with **[docs/pilot-report.md](docs/pilot-report.md)**: deliverables, QC, c
 Requirements: Python 3.11+, Node 18+, Playwright Chromium, ffmpeg, fluidsynth + `fluid-soundfont-gm`.
 ```bash
 pip install kokoro-onnx soundfile mido librosa faster-whisper scipy
+# 3D pillar Shorts (tools/pillars/*.py) render in Blender 4.0.2 (Eevee, headless, no GPU). On Ubuntu 24.04:
+#   apt-get install -y blender libegl1 libegl-mesa0 libgl1-mesa-dri libglx-mesa0 libgles2
+#   (without the EGL/Mesa libs Blender exits with "Couldn't open libEGL.so.1"; "EGL_NOT_INITIALIZED" lines are harmless,
+#   it falls back to surfaceless EGL). Check: blender --version -> 4.0.2. A 120 s Short at --scale 0.6 --samples 6 takes
+#   ~2.5 h on 4 cores (two processes, each on half the frames). episodes/*/*/build/ is not in git: keep or rebuild it.
+#   tools/align_words.py wants a mono 16 kHz wav (a 48 kHz stereo input blows up memory in librosa).
 # Kokoro model files (Apache-2.0) into .cache/:
 #   kokoro-v1.0.onnx, voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx/releases (model-files-v1.0)
 tools/build_episode.sh episodes/ep001

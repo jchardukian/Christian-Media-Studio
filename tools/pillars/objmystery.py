@@ -499,6 +499,12 @@ elif SCENE == "sea":
                 parts.append(cyl(nm + "_hoof", M2, (lx + 0.02, sy * 0.2, 0.12), (lx + 0.02, sy * 0.2, 0.0), 0.085, verts=10))
         parts.append(cyl(nm + "_tail", M1, (-0.9, 0, 1.15), (-0.98, 0, 0.5), 0.03, verts=6))
         group(parts, root); return root
+    if D.get("ox_model") == "cast":                    # 2027-01-02: modelled cast-bronze ox (tools/pillars/ox_model.py)
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import ox_model
+        OX_ME = ox_model.build_ox_mesh(); OX_ME.materials.append(ox_model.cast_bronze("ox_bronze", add_fog))
+        def ox(nm, at, ang):
+            o = add(bpy.data.objects.new(nm, OX_ME)); o.location = at; o.rotation_euler = (0, 0, ang); return o
     OXEN = []; GR = D.get("ox_r", 1.95); SPC = D.get("ox_spc", 0.66)
     for gi, ang in enumerate((math.pi / 2, 0.0, -math.pi / 2, math.pi)):       # north, east, south, west
         dvec = Vector((math.cos(ang), math.sin(ang), 0)); side = Vector((-dvec.y, dvec.x, 0))
