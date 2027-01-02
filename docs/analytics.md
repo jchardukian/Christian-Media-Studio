@@ -680,3 +680,6 @@ YouTube: 30 scheduled from v036 (Dec 31 20:00Z) to Jan 14 18:00Z, 2 a day (1 lon
 - Channel 28 d stayed-to-watch 45.0% (swiped 55.0%).
 - Stayed top 5: Ark 77.5%, Oldest Man Died the Year of the Flood 58.4%, Adam 930 question 57.5%, Elijah wind 56.9%, Elijah alone 56.6%. Three of the five are $0 3D/number Shorts with a question or mystery hook.
 - v036 "God helps…": 555 / 70 at ~23 h. Enoch (ep006 Short1): 69 / 6 at 48 min.
+
+## 2027-01-02 ~02:20Z (owner message)
+- 330 YouTube subscribers (313 at ~19:00Z Jan 1).
