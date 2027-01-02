@@ -1,0 +1,32 @@
+{
+ "episode": "verse-v016",
+ "working_title": "40 Days of Fear Cost Israel 40 Years",
+ "status": "v1 built 2026-12-13 as a $0 re-cut of v009's clips (j1-j7); new angle: Numbers 14:34 (a year for each day) and Caleb at 85 (Joshua 14). Not approved, not scheduled.",
+ "format": "story Short (Verse in Context frame), $0 re-cut; number hook (owner analytics 2026-12-13: number and twist hooks hold best)",
+ "reference_pill": "Numbers 13–14 · Joshua 14",
+ "hook_title": {"lines": ["40 days of fear", "cost them 40 years"], "note": "Spoken hook line, not scripture, so no quotation marks. Big title over the moving j1 clip from frame 0 (no white label, no text card)."},
+ "beats": [
+  {"id": "h1", "scene": "hook", "kind": "commentary", "text": "Forty days of fear cost Israel forty years."},
+  {"id": "h2", "scene": "report", "kind": "commentary", "text": "Twelve scouts explored the promised land for forty days. Ten came back afraid of the giants.",
+   "source_note": "Num 13:25 (forty days), 13:31-33 (the ten's report: the Nephilim, 'as grasshoppers')."},
+  {"id": "h3", "scene": "report", "kind": "scripture", "text": "That night the people wept, and said, [[NUM 14:4|Let’s choose a leader, and let’s return into Egypt.]]",
+   "cards": [{"ref": "NUM 14:4", "text": "Let’s choose a leader, and let’s return into Egypt."}]},
+  {"id": "h4", "scene": "verse", "kind": "scripture", "text": "God answered, [[NUM 14:34|even forty days, for every day a year, you will bear your iniquities, even forty years]].",
+   "cards": [{"ref": "NUM 14:34", "main": true, "text": "even forty days, for every day a year, you will bear your iniquities, even forty years", "display_text": "…even forty days, for every day a year, you will bear your iniquities, even forty years …"}]},
+  {"id": "h5", "scene": "two", "kind": "commentary", "text": "Every man twenty and older would die in the wilderness. Except two: Caleb and Joshua.",
+   "source_note": "Paraphrase of Num 14:29-30 (all counted from twenty years old and upward, except Caleb and Joshua); not on a card."},
+  {"id": "h6", "scene": "point", "kind": "scripture", "text": "Forty-five years later, Caleb is eighty-five. And he asks for the hill country where the giants lived: [[JOS 14:12|give me this hill country]].",
+   "source_note": "Josh 14:10 ('these forty-five years', 'eighty-five years old, today'), 14:12 ('how the Anakim were there'; the Anakim are the giants of Num 13:33).",
+   "cards": [{"ref": "JOS 14:12", "text": "give me this hill country", "display_text": "…give me this hill country …"}]},
+  {"id": "h7", "scene": "point", "kind": "commentary", "text": "Forty days of fear. Forty-five years of faith."},
+  {"id": "h8", "scene": "send", "kind": "commentary", "text": "Follow for more verses in context."}
+ ],
+ "publish": {
+  "youtube_title": "40 Days of Fear Cost Israel 40 Years #shorts",
+  "alt_titles": ["At 85, Caleb Asked for the Giants' Mountain #shorts", "Why Israel Wandered 40 Years | Numbers 14 #shorts"],
+  "youtube_description": "Twelve scouts spent forty days in the promised land (Numbers 13:25). Ten came back afraid of the giants, the people wanted to go back to Egypt (14:4), and God turned the forty days into forty years: \"for every day a year\" (14:34). Every man twenty and older would die in the wilderness, except Caleb and Joshua (14:29-30). Forty-five years later, at eighty-five, Caleb asked for the very hill country where the Anakim (the giants) lived (Joshua 14:10-12).\n\nRead the context: Numbers 13-14; Numbers 26:63-65; Joshua 14:6-15.\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Caleb #Numbers14 #VerseInContext #Christian",
+  "hashtags": ["#Bible", "#Caleb", "#Numbers14", "#VerseInContext", "#Christian"],
+  "tiktok_caption": "40 days of fear cost Israel 40 years. Then Caleb, at 85, asked for the giants' mountain. Numbers 14 & Joshua 14 in context. #Bible #Caleb #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ },
+ "sensitivity_note": "Accuracy: every quote is WEB, checked with tools/scripture.py. 'Forty-five years later' is Caleb's own count (Josh 14:10), from the day of the promise to his request. The narration says the LORD's sentence as 'God answered' (14:26-35 is the LORD speaking). 'Twenty and older' follows 14:29. Clips: v009's j1-j7 re-cut forward only; the young and old Caleb/Joshua already match v009."
+}

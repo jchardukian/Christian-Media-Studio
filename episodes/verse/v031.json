@@ -1,0 +1,157 @@
+{
+ "episode": "verse-v031",
+ "working_title": "'Money Is the Root of All Evil' Isn't in the Bible (1 Timothy 6)",
+ "status": "BUILT 2026-12-23 (owner approved the batch v029-v032, hard cap $10.00 incl. retakes). NOT uploaded, NOT scheduled. Build notes: publish.md '2026-12-23: new-format batch v029–v032'.",
+ "format": "NEW FORMAT TEST (2026-12-23): 15-25 s incl. the end card, one single moment, opening on the conflict. Built as v023/v028: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, big hook title from frame 0, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.').",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "1 Timothy 6:6–10",
+ "hook_title": {
+  "lines": [
+   "Not in",
+   "the Bible"
+  ],
+  "note": "The popular saying vs 1 Timothy 6:10 'the love of money'."
+ },
+ "beats": [
+  {
+   "id": "c1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "‘Money is the root of all evil’ isn’t in the Bible.",
+   "source_note": "The WEB (and KJV) read 'the love of money' (1 Timothy 6:10); the short saying drops 'the love of'."
+  },
+  {
+   "id": "c2",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "Here’s what Paul actually wrote: [[1TI 6:10|For the love of money is a root of all kinds of evil.]]",
+   "cards": [
+    {
+     "ref": "1TI 6:10",
+     "main": true,
+     "text": "For the love of money is a root of all kinds of evil.",
+     "display_text": "For the love of money is a root of all kinds of evil…"
+    }
+   ],
+   "source_note": "THE VERSE (main card). The letter names Paul as its writer (1 Timothy 1:1)."
+  },
+  {
+   "id": "c3",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "Not money. The love of it."
+  },
+  {
+   "id": "c4",
+   "scene": "before",
+   "kind": "scripture",
+   "text": "Just before, he says, [[1TI 6:6|But godliness with contentment is great gain.]]",
+   "cards": [
+    {
+     "ref": "1TI 6:6",
+     "style": "label",
+     "text": "But godliness with contentment is great gain."
+    }
+   ],
+   "source_note": "1 Timothy 6:6, four verses before 6:10 (6:6-10 is one paragraph). Last spoken line."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Paul": "Paul (a weathered man in his sixties, bald on top with short dark-grey hair at the sides, a long full grey-streaked dark beard, a plain dark wool tunic and a brown wool travelling cloak) (ref: episodes/race001/portraits/Paul.png, our photoreal Paul).",
+  "the merchant": "the merchant (a heavy-set first-century man in his forties, short black beard, oiled black hair, a rich deep-green dyed wool robe with a gold-embroidered edge, a gold ring on one finger)"
+ },
+ "period": "First-century Roman world (Asia Minor / Macedonia): historically plausible clothing, oil lamps, clay and bronze vessels; no modern objects. No text, letters, numbers or readable writing anywhere in the picture; coins show no legible inscriptions.",
+ "shots": [
+  {
+   "id": "mo1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [],
+   "ref_note": "",
+   "covers": "0-~3.3 s HOOK (big title \"Not in / the Bible\") over coins spilling",
+   "picture_prompt": "Dramatic close shot in a dim first-century room lit by an oil lamp: a heavy leather money pouch has burst open on a rough wooden table and silver and bronze coins spill and bounce across it; behind the table the merchant (a heavy-set first-century man in his forties, short black beard, oiled black hair, a rich deep-green dyed wool robe with a gold-embroidered edge, a gold ring on one finger) lunges forward with both hands to grab the coins, eyes wide with greed. Exactly one person. His face clearly visible. Two arms, two hands, five fingers each. 9:16 vertical. First-century Roman world (Asia Minor / Macedonia): historically plausible clothing, oil lamps, clay and bronze vessels; no modern objects. No text, letters, numbers or readable writing anywhere in the picture; coins show no legible inscriptions.",
+   "clip_prompt": "Coins pour out of the burst pouch, clinking and rolling across the table; the merchant scrambles to scoop them up with both hands, greedy and frantic. Slow push-in. No new people appear."
+  },
+  {
+   "id": "mo2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "../../../race001/portraits/Paul.png"
+   ],
+   "ref_note": "Paul looks exactly like the balding older man with the long grey-streaked beard in the first reference picture (same face, bald crown, dark-grey hair at the sides, beard); take only his face and head, not the street behind him. ",
+   "covers": "~3.3-~5.5 s \"Here’s what Paul actually wrote:\"",
+   "picture_prompt": "Evening in a plain stone room: Paul (a weathered man in his sixties, bald on top with short dark-grey hair at the sides, a long full grey-streaked dark beard, a plain dark wool tunic and a brown wool travelling cloak) sits at a low wooden table by a small clay oil lamp, writing a letter on a sheet of papyrus with a reed pen, his face clearly visible in three-quarter view, thoughtful and focused. A small clay ink pot and a rolled scroll on the table. The papyrus is seen at a low angle: only faint illegible ink marks, no readable letters. Exactly one person. 9:16 vertical. First-century Roman world (Asia Minor / Macedonia): historically plausible clothing, oil lamps, clay and bronze vessels; no modern objects. No text, letters, numbers or readable writing anywhere in the picture; coins show no legible inscriptions.",
+   "clip_prompt": "Paul writes steadily with the reed pen, pauses to think, then dips the pen in the ink pot and keeps writing; the lamp flame flickers softly. Slow push-in. No new people appear."
+  },
+  {
+   "id": "mo3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "mo1.png"
+   ],
+   "ref_note": "Keep his face exactly as in the reference picture. ",
+   "covers": "~5.5-~10 s THE VERSE card (6:10)",
+   "picture_prompt": "The same merchant as in the reference picture (same face, beard, green robe, gold ring), alone at night in a dark storeroom lit by one oil lamp, sitting on a wooden chest, clutching a full leather money bag tightly against his chest with both arms, looking anxiously over his shoulder toward the door. Medium shot. Exactly one person. Two arms, two hands. 9:16 vertical. First-century Roman world (Asia Minor / Macedonia): historically plausible clothing, oil lamps, clay and bronze vessels; no modern objects. No text, letters, numbers or readable writing anywhere in the picture; coins show no legible inscriptions.",
+   "clip_prompt": "He hugs the money bag tighter, glances nervously toward the door and back, breathing fast. Slow push-in. No new people appear."
+  },
+  {
+   "id": "mo4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "mo1.png"
+   ],
+   "ref_note": "Keep his face exactly as in the reference picture. ",
+   "covers": "~10-~12 s \"Not money. The love of it.\"",
+   "picture_prompt": "The same merchant as in the reference picture (same face, beard, green robe, gold ring), close-up from the chest up by lamp light, staring down at a handful of silver coins in his cupped open palm with a fixed, hungry, possessive look; his other hand hovers over them protectively. Exactly one person. Two hands, five fingers each. 9:16 vertical. First-century Roman world (Asia Minor / Macedonia): historically plausible clothing, oil lamps, clay and bronze vessels; no modern objects. No text, letters, numbers or readable writing anywhere in the picture; coins show no legible inscriptions.",
+   "clip_prompt": "He slowly closes his fingers over the coins into a tight fist and pulls them to his chest, never taking his eyes off them. Slow push-in. No new people appear."
+  },
+  {
+   "id": "mo5",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "../../../race001/portraits/Paul.png"
+   ],
+   "ref_note": "Paul looks exactly like the balding older man with the long grey-streaked beard in the first reference picture (same face, bald crown, dark-grey hair at the sides, beard); take only his face and head, not the street behind him. ",
+   "covers": "~12 s-end \"Just before, he says, But godliness with contentment is great gain.\" + end card",
+   "picture_prompt": "Warm evening light in a plain stone room: Paul (a weathered man in his sixties, bald on top with short dark-grey hair at the sides, a long full grey-streaked dark beard, a plain dark wool tunic and a brown wool travelling cloak) sits back at a low wooden table, his letter finished beside him, a simple meal in front of him (a round flat loaf of bread and a clay cup), his face clearly visible, peaceful and content, a soft smile. Exactly one person. Two hands. 9:16 vertical. First-century Roman world (Asia Minor / Macedonia): historically plausible clothing, oil lamps, clay and bronze vessels; no modern objects. No text, letters, numbers or readable writing anywhere in the picture; coins show no legible inscriptions.",
+   "clip_prompt": "Paul breaks the bread with a calm, grateful smile and looks up, at peace; the lamp flame flickers softly. Slow push-in. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "'Money Is the Root of All Evil' Isn't in the Bible. Here's What It Says | 1 Timothy 6",
+  "youtube_description": "The saying drops two words. Paul wrote, \"For the love of money is a root of all kinds of evil\" (1 Timothy 6:10), right after \"But godliness with contentment is great gain\" (6:6). Read 1 Timothy 6:6-10.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #1Timothy6 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#1Timothy6",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "'Money is the root of all evil' isn't in the Bible. Here's what it says (1 Timothy 6:6-10). #Bible #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "5 pictures + 5 clips = $1.45",
+  "batch_cap": "v029-v032 together: hard cap $10.00 incl. retakes (fal.py CAP 58.72 -> 68.72, lowered to the spend total after the build)"
+ },
+ "shot_id_note": "Shot id prefixes ja/ey/mo/ca: no files with these names existed in ai/img or ai/clip.",
+ "build": {
+  "edit": "mo1 0-3.75 (hook) | mo2 3.75-5.95 | mo3 5.95-9.35 (THE VERSE 6:10 card ~5.8-9.5) | mo4 9.35-11.75 (used to 2.28 s; hands distort from ~2.6 s) | mo2 11.75-13.30 (clip 2.15-3.62) | mo5 13.30-18.97 (6:6 label 13.3-16.2; end card from 16.42)",
+  "spend": 1.77,
+  "qc": "episodes/verse/qc_v031.json",
+  "weak_spots": "Paul's face is close to, not identical with, the race001 portrait between mo2 and mo5; papyrus shows illegible scribble marks; mo3 is upscaled ~1.27x from a crop (under the dimmed card)."
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "short": "v004_h",
+ "date": "2026-12-22",
+ "reference": "Matthew 18:20",
+ "script": "episodes/verse/v004_h.json",
+ "first_spoken_line": "‘where two or three are gathered’ is usually quoted about small prayer meetings. But look at what comes right before.",
+ "hook_title": [
+  "Look at what comes",
+  "right before"
+ ],
+ "hook_timing": "hook title on screen from frame 0, shrinks into the tag at 3.0-3.6 s; voice starts 0.25 s; first clip moving from frame 0; no scripture card before the first context card",
+ "shots": "d1 (kitchen prayer) 0-7.35 s, d2 from 6.95 s, d3 from 17.98 s (THE VERSE; one gentle reversal as approved 2026-12-08), d4 from 25.48 s",
+ "audit_motion": "0 violations (no stills in the first 10 s, no picture run > 5 s)",
+ "chimes": "2: 0.30 s open, 18.25 s THE VERSE (MAT 18:20)",
+ "scripture": "scripture.py OK, 5 verbatim WEB",
+ "digits_in_nunito": "numFont overlay + ENDCARD_NUM_NUNITO=1",
+ "cost_usd": 0,
+ "masters": {
+  "youtube": {
+   "file": "deliverables/review/videos/verse_v004_h_yt.mp4",
+   "sha256": "79e685e2dfc4a6a346e2080aea375988bbe8a2ffda79260db6e38ff13183a696",
+   "duration_s": 36.539,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra_lu": 1.2,
+   "captions": {
+    "words": 111,
+    "matched": 110,
+    "median_offset_s": 0.0,
+    "max_abs_offset_s": 0.34,
+    "within_0.4s": 110,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25
+   },
+   "asr_faster_whisper_small_en_chunked": "110/111",
+   "asr_differences": [
+    "g5: 'verses' -> 'versus'"
+   ]
+  },
+  "tiktok": {
+   "file": "deliverables/review/videos/verse_v004_h_tt.mp4",
+   "sha256": "efcb051209f074c4109c9a7ef8ff4c6800de262e975de27328897c4ac760a927",
+   "duration_s": 36.234,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra_lu": 1.2,
+   "captions": {
+    "words": 111,
+    "matched": 110,
+    "median_offset_s": 0.0,
+    "max_abs_offset_s": 0.36,
+    "within_0.4s": 110,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25
+   },
+   "asr_faster_whisper_small_en_chunked": "110/111",
+   "asr_differences": [
+    "g5: 'verses' -> 'versus'"
+   ]
+  }
+ },
+ "asr_note": "Only \"verses\"->\"versus\" in the close (homophone). Every word heard; differences are number formatting or homophones.",
+ "captions_note": "Captions are the script words (align_words.py); straight quotes made curly. Caption offsets > 0.4 s only on the close beat (hidden under the end card) and one word at a card hand-over (captions hidden under the card)."
+}

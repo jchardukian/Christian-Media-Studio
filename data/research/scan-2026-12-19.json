@@ -1,0 +1,685 @@
+{
+ "read_at": "2026-12-19 ~16:45-17:00 UTC",
+ "cost": "$0; no vidIQ credits, no paid APIs, no videos downloaded; public thumbnails viewed for style notes only",
+ "sources": [
+  "tools/channel_tracker.py RSS run 16:45 UTC",
+  "yt-dlp --flat-playlist YouTube search, Shorts type, sorted by views, this-month filter, 18 queries (this-week filter returned nothing)",
+  "public youtube.com/shorts/<id> pages (date, views, likes, channel)",
+  "channel RSS UUSH feeds (latest 15 Shorts) and public channel pages (subscriber counts)",
+  "Buffer list_posts includeMetrics (our YouTube + TikTok, 31 sent posts, metrics read 2026-12-18 17:15-22:20 UTC)",
+  "watch pages hit a bot check and were not retried"
+ ],
+ "channel_subs_2026_12_19": {
+  "Christian Tabernacle Radio": "23.9K",
+  "Ten Second Truth": "18.5K",
+  "F_H_A": "3.01K (2 Shorts total)",
+  "Aletheia Bible Stories": "17K",
+  "TheoLogic": "15.7K",
+  "Amen Works": "719",
+  "Off The Kirb Ministries": "209K"
+ },
+ "search_hits_300k_shorts_this_month": [
+  {
+   "id": "g8VVqP8xQvI",
+   "t": "#animatedcarto",
+   "v": 26288314,
+   "d": 47,
+   "ch": "RUDRA GAMING",
+   "chid": "UCFPa1OE1HHa4CwM704uf48g"
+  },
+  {
+   "id": "Fry2XiPtgac",
+   "t": "#animation",
+   "v": 15447313,
+   "d": 109,
+   "ch": "Hacrrr gaming ",
+   "chid": "UCtfxSjEWmxiv3rjBKiqiing"
+  },
+  {
+   "id": "BmYuVYywgjo",
+   "t": "#sheru #viral #core #tranding #animatedcarto #video #facts",
+   "v": 12723600,
+   "d": 59,
+   "ch": "vinit Gamer Yt and 4 more",
+   "chid": null
+  },
+  {
+   "id": "eHP7Y_RPTk0",
+   "t": "HOW TO DRAW JESUS",
+   "v": 11691028,
+   "d": 97,
+   "ch": "Sol Amarelinho",
+   "chid": "UC3NeF9Iob23M1j8cXr573wA"
+  },
+  {
+   "id": "uS4sGmSg_Ew",
+   "t": "Adam and Eve's Other Children (the part everybody skims) #faith #history #adam #eve #christianity",
+   "v": 6947440,
+   "d": 180,
+   "ch": "Quiet With God",
+   "chid": "UCzHcHEncRCcVQjG91FSJ4_A"
+  },
+  {
+   "id": "1LhK7IufDfM",
+   "t": "#animation",
+   "v": 6398389,
+   "d": 105,
+   "ch": "ModoNox",
+   "chid": "UCUMm0Tmeqr6j15wBPaKACBg"
+  },
+  {
+   "id": "IIR7NsDiNVU",
+   "t": "#animatedcartoon",
+   "v": 3746608,
+   "d": 99,
+   "ch": "ASMR PA",
+   "chid": "UC5uvrKm1oPEn2O-9TCf1OZg"
+  },
+  {
+   "id": "OuQUMpIP6Rw",
+   "t": "#animatedcartoons",
+   "v": 2817715,
+   "d": 153,
+   "ch": "Ajay-Babu- Hi-Teck",
+   "chid": "UC3YGHJhCx_ZDRerGlIUsw1w"
+  },
+  {
+   "id": "Py-KX7etqPk",
+   "t": "#animation",
+   "v": 2448535,
+   "d": 127,
+   "ch": "ICE CREAM WORLD ",
+   "chid": "UCarRVhQPegmHddg-bqNjpLw"
+  },
+  {
+   "id": "sO1cSuf6_T8",
+   "t": "Worst day ever? Or the day He kept you 🤍 #shorts #jesus #faith",
+   "v": 2225704,
+   "d": 25,
+   "ch": "HILA Stories",
+   "chid": "UCBRRq73kIUEfUtsKtaZwRzQ"
+  },
+  {
+   "id": "jSxpVDKF-mM",
+   "t": "Jonah was inside the biggest fish for 3 days #biblestory #jonah #bible #jesus #movie #god",
+   "v": 1962392,
+   "d": 69,
+   "ch": "Chris and Jasmin",
+   "chid": "UC3SETrEGyeBPHBLSXRVkE3w"
+  },
+  {
+   "id": "krZbEYXITM4",
+   "t": "#animation",
+   "v": 1916204,
+   "d": 121,
+   "ch": "ModoNox",
+   "chid": "UCUMm0Tmeqr6j15wBPaKACBg"
+  },
+  {
+   "id": "OH0v_dKrafs",
+   "t": "The number 3 is written all over Jesus' story ✝️ #shorts",
+   "v": 1782241,
+   "d": 91,
+   "ch": "ThinkBitz",
+   "chid": "UC5CQMz_6bXy93QvNmRCFTxQ"
+  },
+  {
+   "id": "sSpU8B2uLuk",
+   "t": "#sherubhai",
+   "v": 1712946,
+   "d": 101,
+   "ch": "TOXI CRAZES",
+   "chid": "UCddlOcVgEIzkb_yOZaythtw"
+  },
+  {
+   "id": "x6sy6wTd-MM",
+   "t": "If You Were God, Would You Let Him Say No?  #animation",
+   "v": 1619309,
+   "d": 87,
+   "ch": "1260 Days",
+   "chid": "UCqhJDM8FLHAMr1EeUTp83bg"
+  },
+  {
+   "id": "eOBg_KP3Wh0",
+   "t": "The Devil Keeps Trying to Sneak Into Heaven",
+   "v": 1418751,
+   "d": 42,
+   "ch": "Christian Tabernacle Radio",
+   "chid": "UCKtlgiaWAiVOp3SmbNaXgRA"
+  },
+  {
+   "id": "SDsmWoc14fo",
+   "t": "Codex Gigas: Did the Devil Write This Bible?",
+   "v": 1391621,
+   "d": 160,
+   "ch": "Afterhour Theory",
+   "chid": "UC8wGV7tnX68rxxXxstp6jhQ"
+  },
+  {
+   "id": "laLRWrdhbUs",
+   "t": "#sapawa",
+   "v": 1295371,
+   "d": 16,
+   "ch": "TOXI CRAZES",
+   "chid": "UCddlOcVgEIzkb_yOZaythtw"
+  },
+  {
+   "id": "TW2S5aqFkiY",
+   "t": "Could This Be the *SECRET* Identity of the \"Rich Man\" in Bible?",
+   "v": 1074806,
+   "d": 175,
+   "ch": "Lakepointe Church and Carlos Erazo",
+   "chid": null
+  },
+  {
+   "id": "cNwSEIoKUo8",
+   "t": "#animatedstory",
+   "v": 1065204,
+   "d": 19,
+   "ch": "FFLEGENDZ006",
+   "chid": "UCronwYKNq7H6HlwZhKjsW6A"
+  },
+  {
+   "id": "CY--om4nph8",
+   "t": "Only Two Men in Scripture Never Died",
+   "v": 1052890,
+   "d": 79,
+   "ch": "Pocket Bible Stories",
+   "chid": "UCo8Eaezb1Z5cxQIigcgWyrg"
+  },
+  {
+   "id": "WzmYLDY-ziM",
+   "t": "#animation",
+   "v": 995677,
+   "d": 93,
+   "ch": "Real Prince",
+   "chid": "UC_25rj4iGsMVwXM3O2W9Hiw"
+  },
+  {
+   "id": "TLBOzU_ingo",
+   "t": "This is why God cannot be alone  #animation #trinity",
+   "v": 983255,
+   "d": 76,
+   "ch": "1260 Days",
+   "chid": "UCqhJDM8FLHAMr1EeUTp83bg"
+  },
+  {
+   "id": "2AV056YN5-c",
+   "t": "They threw him to Lions | Biblical Movie #biblestories #bible",
+   "v": 972461,
+   "d": 45,
+   "ch": "F_H_A",
+   "chid": "UCMISa_xCnelGQDBKEjPx9SQ"
+  },
+  {
+   "id": "W-hGvMAneks",
+   "t": "God Never Asked You to Carry It Alone ❤️#shorts #faith #animation",
+   "v": 907742,
+   "d": 31,
+   "ch": "Ten Second Truth",
+   "chid": "UCPIuIrZkGWGtan1ZX1U2V6w"
+  },
+  {
+   "id": "oSxk8KJ6cCg",
+   "t": "ஆற்றில் மூழ்கிய இரும்புக் கோடாரி மிதந்தது எப்படி? | Elisha Floating Axehead Tamil Bible Story",
+   "v": 876977,
+   "d": 89,
+   "ch": "Kutty Bible Stories | Tamil",
+   "chid": "UChrR0VS1kfv2mnPQ2zFp1TA"
+  },
+  {
+   "id": "Fm54UmVz7cg",
+   "t": "#animatedcarto",
+   "v": 867394,
+   "d": 91,
+   "ch": "ADNAN VAI YT.99 and ADNAN VAI 99.0",
+   "chid": null
+  },
+  {
+   "id": "5nTrKe8dKTc",
+   "t": "The most *MIND-BLOWING* Christmas Nativity fact I've ever learned",
+   "v": 758398,
+   "d": 146,
+   "ch": "Off The Kirb Ministries",
+   "chid": "UC8p6aqja2so3hfQCwaiutow"
+  },
+  {
+   "id": "B-xm5dZXbZg",
+   "t": "#animation",
+   "v": 756424,
+   "d": 131,
+   "ch": "Pdx Rayan",
+   "chid": "UCazae4YFx_1cVC7pk4dLOXQ"
+  },
+  {
+   "id": "g_bCodCfARI",
+   "t": "If 666 is the mark of the beast… whose name is it? #bible #666 #markofthebeast #revelation",
+   "v": 751468,
+   "d": 177,
+   "ch": "BELIEFCLIPS ",
+   "chid": "UCa4hLREunii5yX3ZVFjtj5w"
+  },
+  {
+   "id": "2yMzOirFai4",
+   "t": "#animation",
+   "v": 700801,
+   "d": 103,
+   "ch": "Pdx Rayan",
+   "chid": "UCazae4YFx_1cVC7pk4dLOXQ"
+  },
+  {
+   "id": "NTC-YtsPcfw",
+   "t": "#animation",
+   "v": 694859,
+   "d": 108,
+   "ch": "ModoNox",
+   "chid": "UCUMm0Tmeqr6j15wBPaKACBg"
+  },
+  {
+   "id": "Sr1FB4SiWUU",
+   "t": "Adam to Jesus: Every Generation in One Line #Shorts #faith #bible #christian",
+   "v": 693999,
+   "d": 78,
+   "ch": "Luke 15",
+   "chid": "UC5vjBnrIoO946sXfM6iVxuA"
+  },
+  {
+   "id": "xnKd9EWEYqM",
+   "t": "యిర్మీయా ప్రాణాలను కాపాడిన ధైర్యవంతుడు ఎబెద్‌మెలెక్! 😱 | Bible Story Telugu",
+   "v": 637125,
+   "d": 121,
+   "ch": "Bible Chronicles Telugu",
+   "chid": "UCUG9nJWrO1i4T-zQ3ojKNDg"
+  },
+  {
+   "id": "pXPzGwq8QbQ",
+   "t": "#Sheru",
+   "v": 635281,
+   "d": 101,
+   "ch": "Yash Shorts",
+   "chid": "UC6u1cBl6q4OL5MxdOdBYohg"
+  },
+  {
+   "id": "qaQ_ASgtQrw",
+   "t": "#animation",
+   "v": 600927,
+   "d": 126,
+   "ch": "ICE CREAM WORLD ",
+   "chid": "UCarRVhQPegmHddg-bqNjpLw"
+  },
+  {
+   "id": "cMAp7Z-cnFk",
+   "t": "if drinking is a sin, then why did Jesus make 150 gallons of wine? #wine #jesus #bible",
+   "v": 596557,
+   "d": 176,
+   "ch": "Grace Remains",
+   "chid": "UCAq70Q4omh-RZZaaMTPHDUw"
+  },
+  {
+   "id": "huzMeCtZYWA",
+   "t": "#banaraslitfest #cartoon",
+   "v": 561596,
+   "d": 44,
+   "ch": "MAISHA",
+   "chid": "UCkT-0YZBUtGcgNkJL_SBqgg"
+  },
+  {
+   "id": "E14FAil4lzw",
+   "t": "God always wins #shorts",
+   "v": 557570,
+   "d": 107,
+   "ch": "DailyprayerBuget tips",
+   "chid": "UCQT1woN6492MFPdAYotl9ZQ"
+  },
+  {
+   "id": "dTmDCQyfwcY",
+   "t": "Why You WON'T Stay in Heaven Forever🤯🙏 #shorts #faith #animated",
+   "v": 541284,
+   "d": 21,
+   "ch": "Ten Second Truth",
+   "chid": "UCPIuIrZkGWGtan1ZX1U2V6w"
+  },
+  {
+   "id": "E6ox6BSE94c",
+   "t": "Story Of The12 Apostles #12apostles #history",
+   "v": 534529,
+   "d": 132,
+   "ch": "Saga Routes",
+   "chid": "UCp9DILzCDDC2AydCyS6BczA"
+  },
+  {
+   "id": "97uZMlaDJLI",
+   "t": "#animation",
+   "v": 530709,
+   "d": 96,
+   "ch": "Mr. Karan Aly",
+   "chid": "UCIyRoI_vdAmjwO_J9Y26Jjg"
+  },
+  {
+   "id": "ohJtX4pbibo",
+   "t": "If Noah's Flood Covered Everest..Where Did all the Water Go? #noahsark #bible #flood #genesis #jesus",
+   "v": 515295,
+   "d": 174,
+   "ch": "BELIEFCLIPS ",
+   "chid": "UCa4hLREunii5yX3ZVFjtj5w"
+  },
+  {
+   "id": "wJBNU3jgOSc",
+   "t": "Daniel Chapter 3 THEY REFUSED TO BOW AND WERE THROWN INTO FIRE! The Fiery Furnace #viral",
+   "v": 511915,
+   "d": 179,
+   "ch": "NASmedia",
+   "chid": "UC6myJeQhTMq-3LpFH-YlCjg"
+  },
+  {
+   "id": "HW6xDfg5u9g",
+   "t": "#animation",
+   "v": 508387,
+   "d": 106,
+   "ch": "DEEPAK MEENA",
+   "chid": "UCkC0sSQQl9508_8hvh_KCRQ"
+  },
+  {
+   "id": "r9yEF_BzcLk",
+   "t": "Jesus Is Crowned With Thorns | The Soldiers Mock the King of Kings | Bible Story",
+   "v": 490687,
+   "d": 61,
+   "ch": "Gods Clips",
+   "chid": "UCr3pHwNwptVcwh0fJI2PL_A"
+  },
+  {
+   "id": "X9-Xb2P1iVQ",
+   "t": "#animation",
+   "v": 478593,
+   "d": 120,
+   "ch": "Pdx Rayan",
+   "chid": "UCazae4YFx_1cVC7pk4dLOXQ"
+  },
+  {
+   "id": "J9a1YONHD6o",
+   "t": "JESUS ANIMATION✝️@myjesus_1052 #jesus #edit #god #loveyoujesus #animation #bible",
+   "v": 453168,
+   "d": 55,
+   "ch": "MK1Minty",
+   "chid": "UCvlqM6T8rncS7IuxvrlioZg"
+  },
+  {
+   "id": "q5RE1fMgvvY",
+   "t": "What If Jesus Was a Public School Teacher? 🍱🙏",
+   "v": 451124,
+   "d": 52,
+   "ch": "TheoLogic",
+   "chid": "UCEZzgMIBXZp8wwewoRFhL_g"
+  },
+  {
+   "id": "xyDJt0bL1BY",
+   "t": "What Happened to Mary After Jesus Died? The Bible Never Says",
+   "v": 427013,
+   "d": 133,
+   "ch": "The Marian Light",
+   "chid": "UCnID70bnA8CEptEdei-xQSw"
+  },
+  {
+   "id": "mHBNf14powY",
+   "t": "A Raven Brought Him Bread #bible #short #miracle",
+   "v": 421478,
+   "d": 23,
+   "ch": "Animated Bible Stories",
+   "chid": "UCfgtqAZ0dpjkEvjwHSh0Zww"
+  },
+  {
+   "id": "uqYQK_NPjjg",
+   "t": "Why Did a Mob Try to Burn Noah's Ark? #shorts",
+   "v": 405198,
+   "d": 106,
+   "ch": "Lumiverb",
+   "chid": "UCPatjn1eON07x4fBW6nI2qQ"
+  },
+  {
+   "id": "JzClhdZVEns",
+   "t": "JONATHAN: TWO MEN AGAINST AN ENTIRE ARMY! | Powerful Bible Story",
+   "v": 392203,
+   "d": 171,
+   "ch": "Tossy Biblical Mysteries",
+   "chid": "UCmfAsUD7APU0qWteMkf5OsA"
+  },
+  {
+   "id": "5dR6qnUeZgA",
+   "t": "What Stopped God's Answer for 21 Days? #shorts",
+   "v": 391250,
+   "d": 106,
+   "ch": "Lumiverb",
+   "chid": "UCPatjn1eON07x4fBW6nI2qQ"
+  },
+  {
+   "id": "YP6Iewo9gq0",
+   "t": "If God hardened Pharaoh's heart... how could He punish him for it? #bible #exodus #christianity",
+   "v": 384025,
+   "d": 180,
+   "ch": "BELIEFCLIPS ",
+   "chid": "UCa4hLREunii5yX3ZVFjtj5w"
+  },
+  {
+   "id": "HgF3taXg08E",
+   "t": "Daniel in the lions’den || bible story #biblestories #shorts #danielinthelionsden # #biblestory",
+   "v": 368141,
+   "d": 30,
+   "ch": "BREAD & PROMISE",
+   "chid": "UC7JvvGs1Z_irez3sszBO6wA"
+  },
+  {
+   "id": "VtIhaVi8MvY",
+   "t": "He Asked God to Let Him Die. God Sent Breakfast. (Elijah, 1 Kings 19)",
+   "v": 357192,
+   "d": 178,
+   "ch": "Aletheia Bible Stories",
+   "chid": "UCidSE_14O70S0LdiwsXwd3w"
+  },
+  {
+   "id": "sH5UlUKjpfM",
+   "t": "Bible Story: God Turned Moses' Staff Into a Snake | Exodus 4:3",
+   "v": 352078,
+   "d": 23,
+   "ch": "Epic Sky Music",
+   "chid": "UCBS-r7IF4woRE4xx6LoDOWg"
+  },
+  {
+   "id": "cf_NsrXHRts",
+   "t": "why did God let the Ark of the Covenant disappear?#arkofthecovenant #bible #jesus",
+   "v": 342868,
+   "d": 176,
+   "ch": "BELIEFCLIPS ",
+   "chid": "UCa4hLREunii5yX3ZVFjtj5w"
+  },
+  {
+   "id": "vTSV2Rpq418",
+   "t": "Why the Nails Didn't Go Through Jesus's Palms (3D) ✝️",
+   "v": 304014,
+   "d": 21,
+   "ch": "Amen Works",
+   "chid": "UC4ceMDtT8an-IudbL7A_Pzg"
+  }
+ ],
+ "shorts_pages": [
+  {
+   "id": "2AV056YN5-c",
+   "date": "Dec 14, 2026",
+   "views": "974,200 views",
+   "likes": "25,301",
+   "chan": "F_H_A",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "5nTrKe8dKTc",
+   "date": "Nov 29, 2026",
+   "views": "758,398 views",
+   "likes": "26,313",
+   "chan": "Off The Kirb Ministries",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "E14FAil4lzw",
+   "date": "Dec 17, 2026",
+   "views": "559,391 views",
+   "likes": "37,353",
+   "chan": "DailyprayerBuget tips",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "JzClhdZVEns",
+   "date": "Dec 4, 2026",
+   "views": "392,203 views",
+   "likes": null,
+   "chan": "Tossy Biblical Mysteries",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "SDsmWoc14fo",
+   "date": "Nov 22, 2026",
+   "views": "1,391,621 views",
+   "likes": "45,381",
+   "chan": "Afterhour Theory",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "TW2S5aqFkiY",
+   "date": "Dec 1, 2026",
+   "views": "1,074,806 views",
+   "likes": "54,707",
+   "chan": "Lakepointe Church",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "VtIhaVi8MvY",
+   "date": "Nov 24, 2026",
+   "views": "357,226 views",
+   "likes": "25,518",
+   "chan": "Aletheia Bible Stories",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "W-hGvMAneks",
+   "date": "Dec 15, 2026",
+   "views": "907,742 views",
+   "likes": "16,761",
+   "chan": "Ten Second Truth",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "dTmDCQyfwcY",
+   "date": "Dec 12, 2026",
+   "views": "541,284 views",
+   "likes": "11,629",
+   "chan": "Ten Second Truth",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "eOBg_KP3Wh0",
+   "date": "Dec 18, 2026",
+   "views": "1,420,070 views",
+   "likes": "53,875",
+   "chan": "Christian Tabernacle Radio",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "g_bCodCfARI",
+   "date": "Nov 19, 2026",
+   "views": "751,488 views",
+   "likes": "33,116",
+   "chan": "BELIEFCLIPS ",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "q5RE1fMgvvY",
+   "date": "Dec 15, 2026",
+   "views": "451,124 views",
+   "likes": "19,714",
+   "chan": "TheoLogic",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "r9yEF_BzcLk",
+   "date": "Dec 7, 2026",
+   "views": "490,687 views",
+   "likes": "8,100",
+   "chan": "Gods Clips",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "sH5UlUKjpfM",
+   "date": "Dec 12, 2026",
+   "views": "352,078 views",
+   "likes": "5,050",
+   "chan": "Epic Sky Music",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "uS4sGmSg_Ew",
+   "date": "Nov 26, 2026",
+   "views": "6,947,440 views",
+   "likes": "32,651",
+   "chan": "Quiet With God",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "vTSV2Rpq418",
+   "date": "Dec 12, 2026",
+   "views": "304,014 views",
+   "likes": "2,490",
+   "chan": "Amen Works",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "wJBNU3jgOSc",
+   "date": "Dec 4, 2026",
+   "views": "511,915 views",
+   "likes": "11,132",
+   "chan": "NASmedia",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  },
+  {
+   "id": "xyDJt0bL1BY",
+   "date": "Nov 25, 2026",
+   "views": "427,003 views",
+   "likes": "14,190",
+   "chan": "The Marian Light",
+   "handle": null,
+   "title": null,
+   "desc": ""
+  }
+ ]
+}

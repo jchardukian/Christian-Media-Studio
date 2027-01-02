@@ -1,0 +1,42 @@
+{
+ "episode": "ep005-short3",
+ "working_title": "3 Things to Do When You Doubt Your Faith",
+ "beats": [
+  {
+   "id": "d1",
+   "scene": "hook",
+   "text": "Doubting your faith? Here are three things to try.",
+   "kind": "commentary"
+  },
+  {
+   "id": "d2",
+   "scene": "step1",
+   "text": "One. Bring it to God honestly. Even a prayer like this one from Mark's Gospel: [[MAR 9:24|I believe. Help my unbelief!]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "MAR 9:24",
+     "text": "I believe. Help my unbelief!"
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": "step2",
+   "text": "Two. Don't doubt alone. Talk to a pastor, a priest or a friend you trust. If it comes with depression or hopelessness, see a doctor or counselor too. In a crisis, call 988 in the US or your local emergency number.",
+   "kind": "commentary"
+  },
+  {
+   "id": "d4",
+   "scene": "step3",
+   "text": "Three. Keep looking, and keep showing up. Read a Gospel slowly, with your questions.",
+   "kind": "commentary"
+  },
+  {
+   "id": "d5",
+   "scene": "send",
+   "text": "The full video is on our channel.",
+   "kind": "commentary"
+  }
+ ]
+}

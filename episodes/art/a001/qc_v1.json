@@ -1,0 +1,37 @@
+{
+ "format": {
+  "duration_s": 46.03,
+  "size_mb": 35.9,
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1080,
+    "height": 1920,
+    "r_frame_rate": "30/1"
+   },
+   {
+    "codec_name": "aac",
+    "r_frame_rate": "0/0",
+    "sample_rate": "48000"
+   }
+  ]
+ },
+ "loudness": {
+  "integrated_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "lra_lu": 1.4
+ },
+ "decode_errors": 0,
+ "freezes_1s": 0,
+ "asr": {
+  "matched": 130,
+  "words": 130,
+  "differences": [],
+  "transcript": "Why does this painting hide the son's face?  This is Rembrandt's return of the prodigal son,  one of the last paintings he made.  The son kneels with his back to us,  shaved head, torn clothes, one sandal off.  His face is pressed against his father, half in shadow.  The hermitage, where it hangs,  says the old man is blinded by tears as he forgives.  Now look at his hands.  They don't match.  Some writers see a father's hand and a mother's.  In Luke's story, while he was still far off,  his father saw him and was moved with compassion  and ran, fell on his neck, and kissed him.  Rembrandt paints the moment after the running  and the hidden face, one reading, it could be anyone's.  Follow for more paintings explained."
+ },
+ "scripture": {
+  "verified": 2,
+  "problems": []
+ },
+ "chimes": "chimes: 2 -> 2 at 0.30, 28.19"
+}

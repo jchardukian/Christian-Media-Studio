@@ -1,0 +1,70 @@
+{
+ "episode": "verse-v005",
+ "working_title": "Romans 8:28 Was Written Next to Suffering",
+ "beats": [
+  {
+   "id": "r1",
+   "scene": "hook",
+   "text": "[[ROM 8:28|all things work together for good]]. It's on mugs and sympathy cards. But Paul wrote it in a passage about suffering.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:28",
+     "text": "all things work together for good"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "groaning",
+   "text": "Just before, he says, [[ROM 8:23|even we ourselves groan within ourselves]], and [[ROM 8:26|the Spirit also helps our weaknesses]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:23",
+     "text": "even we ourselves groan within ourselves"
+    },
+    {
+     "ref": "ROM 8:26",
+     "text": "the Spirit also helps our weaknesses"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "verse",
+   "text": "Then Paul writes, [[ROM 8:28|We know that all things work together for good for those who love God, for those who are called according to his purpose.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:28",
+     "text": "We know that all things work together for good for those who love God, for those who are called according to his purpose."
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "scene": "good",
+   "text": "Many find the 'good' in verse 29: [[ROM 8:29|to be conformed to the image of his Son]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:29",
+     "text": "to be conformed to the image of his Son"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "scene": "point",
+   "text": "Not 'it's all fine', and not 'stop grieving'. Many Christians read it as God at work even in suffering, making his people like Christ.",
+   "kind": "commentary"
+  },
+  {
+   "id": "r6",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ]
+}

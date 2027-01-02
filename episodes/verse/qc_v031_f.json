@@ -1,0 +1,84 @@
+{
+ "video": "deliverables/review/videos/verse_v031_f.mp4",
+ "sha256": "7f55b90056d94147514c76b9d8f548f0a8d6d0ef82647c21c8d89f0c7b0bd90d",
+ "tiktok_video": "deliverables/review/videos/verse_v031_f_tt.mp4",
+ "tiktok_sha256": "1d106117428347b0c7525494653fbb5cbfc93303fbfa29562f447d474d6935e0",
+ "contact_sheet": "deliverables/review/verse_v031_f_contact.png",
+ "date": "2026-12-25",
+ "replaces_for_review": "verse_v031_v1.mp4 / verse_v031_v1_tt.mp4 (not uploaded; Buffer and R2 untouched)",
+ "first_frame_change": "Series tag (VERSE IN CONTEXT + 1 Timothy 6:6–10 pill) hidden 0-2.5 s, fades in 2.5-2.8 s. Opener mo1 kept (the coin spill is the strongest shot) but punched in from the whole table (1.04x) to 1.45-1.50x, framed on his face and hands (owner 2026-12-25: face close-up where possible). Edit and cut times unchanged. Hook title unchanged at y 1250 (over his hands and the coins, clear of his face); y 1420 was tried and collided with the captions.",
+ "spend": "$0 (local render only; same pictures, clips, narration and mix)",
+ "duration": {
+  "youtube": 18.968,
+  "tiktok": 18.968
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "audit_motion": "VIOLATIONS 0 — track frames 569 (18.97 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.42; stills in first 10 s: none",
+  "edit": "mo1 0-3.75 (opener, the same clip and timing; framed 1.45-1.50x on the man's face and hands over the spilling coins) | mo2 3.75-5.95 | mo3 5.95-9.35 (THE VERSE 6:10) | mo4 9.35-11.75 (used to 2.28 s < 2.50) | mo2 11.75-13.30 | mo5 13.30-18.97 (6:6 label; end card)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.4,
+   "lra": 3.1
+  },
+  "tiktok": {
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.4,
+   "lra": 3.1
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   3.88
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card. Same mix file as v031_v1 (decoded audio of the _f masters is bit-identical to verse_v031_v1.mp4)."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beat gaps of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 46,
+   "words": 46,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 46,
+   "words": 46,
+   "diffs": []
+  },
+  "note": "46/46"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 46,
+   "median_s": 0.01,
+   "max_s": 0.25
+  },
+  "tiktok": {
+   "matched_words": 46,
+   "median_s": 0.01,
+   "max_s": 0.25
+  },
+  "note": "caption word starts vs ASR word starts (same words.json as v1)."
+ },
+ "scripture": "OK: 4 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1; v032 hook title set in Nunito 900).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "weak_spots": "The punch-in is a ~2.2x upscale of the clip (softer). The hook title sits over his hands/coins for the first ~3.2 s. mo1's hands show slight frame-blend ghosting at 0.9x (as in v1). Otherwise as v031_v1."
+}

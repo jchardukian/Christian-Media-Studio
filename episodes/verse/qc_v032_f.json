@@ -1,0 +1,94 @@
+{
+ "video": "deliverables/review/videos/verse_v032_f.mp4",
+ "sha256": "f54fe5ee8f58b9bc89b8d4d834daea8169ed26cbb2ca94c83523ea1459534a05",
+ "tiktok_video": "deliverables/review/videos/verse_v032_f_tt.mp4",
+ "tiktok_sha256": "b47f55dae64cd4d7bdb554dd483967819126bfd1301e867d85e63b0bd4cb485e",
+ "contact_sheet": "deliverables/review/verse_v032_f_contact.png",
+ "date": "2026-12-25",
+ "replaces_for_review": "verse_v032_v1.mp4 / verse_v032_v1_tt.mp4 (not uploaded; Buffer and R2 untouched)",
+ "first_frame_change": "Series tag (VERSE IN CONTEXT + 1 Kings 18:22–38 pill) hidden 0-2.5 s, fades in 2.5-2.8 s. Opener changed from the wide standing shot (ca1, Elijah arms crossed, prophets far behind) to a face close-up of Elijah shouting/mocking with his hand cupped to his mouth (ca2 0-1.75 s, punched in ~1.9x) under 'Four hundred fifty prophets of Baal'; cut on 'cried' (1.95 s) to the frantic prophets (ca1 from 1.5 s), then back to ca2's rest (arm raised) on 'Elijah mocked them' at 5.15 s as before. Hook title unchanged (Nunito 900, y 1250), on his chest, clear of his face.",
+ "spend": "$0 (local render only; same pictures, clips, narration and mix)",
+ "duration": {
+  "youtube": 18.704,
+  "tiktok": 18.704
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "audit_motion": "VIOLATIONS 0 — track frames 561 (18.70 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.67; stills in first 10 s: none; ca2's two segments do not overlap",
+  "edit": "ca2 0-1.95 (opener: Elijah shouting, hand cupped to his mouth; face close-up, punched in 1.88-1.95x; clip 0-1.75 s) | ca1 1.95-5.15 (the frantic prophets, clip 1.50-4.22 s < USABLE 4.40) | ca2 5.15-8.65 (clip 1.80-4.95 s, arm raised; THE VERSE 18:27) | ca3 8.65-10.75 | ca4 10.75-12.50 | ca5 12.50-18.70 (0.79x; end card)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.7,
+   "lra": 2.8
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.7,
+   "lra": 2.8
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   5.23
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card. Same mix file as v032_v1 (decoded audio of the _f masters is bit-identical to verse_v032_v1.mp4)."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beat gaps of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 40,
+   "words": 43,
+   "diffs": [
+    [
+     "four hundred fifty",
+     "450"
+    ]
+   ]
+  },
+  "tiktok": {
+   "matched": 40,
+   "words": 43,
+   "diffs": [
+    [
+     "four hundred fifty",
+     "450"
+    ]
+   ]
+  },
+  "note": "40/43"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 40,
+   "median_s": 0.01,
+   "max_s": 0.4
+  },
+  "tiktok": {
+   "matched_words": 40,
+   "median_s": 0.01,
+   "max_s": 0.4
+  },
+  "note": "caption word starts vs ASR word starts (same words.json as v1)."
+ },
+ "scripture": "OK: 3 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1; v032 hook title set in Nunito 900).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "weak_spots": "The ca2 close-up is a ~3x upscale of the clip (softer). For ~1.9 s the picture shows Elijah shouting while the voice says the prophets cried out (the hook title names his mocking); the cut to the prophets lands on 'cried'. ASR hears 'four hundred fifty' as the digits 450 (formatting only), as in v1. Otherwise as v032_v1 (fire seen as a column; ca5 at 0.79x)."
+}

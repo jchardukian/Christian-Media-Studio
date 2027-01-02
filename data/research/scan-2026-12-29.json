@@ -1,0 +1,213 @@
+{
+ "read_at": "2026-12-29 16:45-17:05 UTC",
+ "cost": "5 vidIQ credits (one vidiq_outliers Shorts search; balance 45 -> 40); $0 otherwise; no videos downloaded; Buffer read-only queries (no mutations)",
+ "sources": [
+  "tools/channel_tracker.py RSS run 2026-12-29 16:45 UTC (61 channels)",
+  "Our Shorts RSS feed (UUSH) 2026-12-29 16:51 UTC",
+  "Buffer sent-post metrics (YouTube refreshed 2026-12-29 07:06 UTC, TikTok 11:31 UTC)",
+  "vidIQ outliers: keyword 'Jesus Bible story', Shorts, this month, >=500K views, <=100K subs",
+  "Shorts RSS of Stories in Glass, Hijabi in Christ, Gods Clips, Daily Bread; cover thumbnails (hqdefault) of 4 outliers",
+  "Free web search (2 queries; no useful results)"
+ ],
+ "ours_youtube_rss": [
+  {
+   "post": "v034 storm",
+   "yt": "kl89ux72l8o",
+   "sent": "2026-12-28T20:04Z",
+   "age_h": 20.8,
+   "views": 1007,
+   "likes": 142,
+   "buffer": {
+    "age_h": 11.0,
+    "views": 897,
+    "likes": 114
+   },
+   "owner": {
+    "age_h": 4.1,
+    "views": 730,
+    "likes": 95
+   }
+  },
+  {
+   "post": "Naaman (Elijah & Elisha Pt 2)",
+   "yt": "btx4nhfbGnE",
+   "sent": "2026-12-29T01:04Z",
+   "age_h": 15.8,
+   "views": 204,
+   "likes": 7
+  },
+  {
+   "post": "Peter Failed Jesus 3 Times",
+   "yt": "4ggSfeRu1U8",
+   "sent": "2026-12-28T16:08Z",
+   "age_h": 24.7,
+   "views": 0,
+   "likes": 0
+  },
+  {
+   "post": "Money (v031)",
+   "yt": "r0KxsDXpo-k",
+   "sent": "2026-12-27T20:04Z",
+   "age_h": 44.8,
+   "views": 203,
+   "likes": 16
+  },
+  {
+   "post": "Romans 8:28",
+   "yt": "TA2qfZTGMBM",
+   "sent": "2026-12-27T16:06Z",
+   "age_h": 48.7,
+   "views": 131,
+   "likes": 9
+  },
+  {
+   "post": "Race 37,100",
+   "yt": "dP-hCmo0gmw",
+   "sent": "2026-12-28T01:04Z",
+   "age_h": 39.8,
+   "views": 63,
+   "likes": 2
+  },
+  {
+   "post": "Evil king",
+   "yt": "63Sglj2R9z8",
+   "sent": "2026-12-29T16:09Z",
+   "age_h": 0.7,
+   "views": 6,
+   "likes": 1
+  }
+ ],
+ "tiktok_buffer": {
+  "storm": 32,
+  "naaman": 28,
+  "peter": 42
+ },
+ "subscribers_owner": [
+  [
+   "2026-12-22",
+   133
+  ],
+  [
+   "2026-12-27T00:30Z",
+   258
+  ],
+  [
+   "2026-12-27T22:00Z",
+   256
+  ],
+  [
+   "2026-12-29T00:08Z",
+   273
+  ]
+ ],
+ "subs_per_day": {
+  "since_258": 7.6,
+  "since_256": 15.6,
+  "7_day": 20,
+  "needed_to_jan31": 22
+ },
+ "outliers": [
+  {
+   "channel": "Stories in Glass",
+   "channel_id": "UCRjYS2_Cd6nAaOC7zjAWjvg",
+   "subs_vidiq": "69.8K",
+   "video": "n1Rd5OwvU6U",
+   "published": "2026-12-23",
+   "views": 1604950,
+   "likes": 96178,
+   "recent_median": 27394.5,
+   "x": 59,
+   "length": "1:47",
+   "cover_text": "HE COULD BE KILLED FOR SAYING THIS."
+  },
+  {
+   "channel": "Stories in Glass",
+   "video": "uZdX3Oyju4M",
+   "published": "2026-12-27T17:50Z",
+   "views": 1045394,
+   "likes": 66538,
+   "x": 38,
+   "length": "0:53",
+   "cover_text": "HE COULD HAVE RUN"
+  },
+  {
+   "channel": "Stories in Glass",
+   "video": "wMUTqHWAgRY",
+   "published": "2026-12-25",
+   "views": 1105560,
+   "likes": 49369,
+   "x": 40
+  },
+  {
+   "channel": "Stories in Glass",
+   "video": "j9guAjSzPMQ",
+   "published": "2026-12-15",
+   "views": 1048606,
+   "likes": 53675,
+   "x": 38
+  },
+  {
+   "channel": "Gods Clips",
+   "channel_id": "UCr3pHwNwptVcwh0fJI2PL_A",
+   "subs_vidiq": "6.1K",
+   "video": "CeDAewEm8_Y",
+   "published": "2026-12-20",
+   "views": 695738,
+   "likes": 9688,
+   "recent_median": 10399,
+   "x": 67,
+   "length": "1:01",
+   "ai_label": true
+  },
+  {
+   "channel": "Hijabi in Christ",
+   "channel_id": "UC8nlXqBUKm5Sf-px0GcH0HA",
+   "subs_vidiq": "7.3K",
+   "video": "PL7-p0J92Vc",
+   "published": "2026-12-21",
+   "views": 515147,
+   "likes": 5410,
+   "recent_median": 45523,
+   "x": 11,
+   "length": "0:31"
+  },
+  {
+   "channel": "Hijabi in Christ",
+   "video": "t7xk2hRYHfk",
+   "topic": "roof (Mark 2)",
+   "age_h": 17.1,
+   "views": 3097,
+   "x": 0.07
+  },
+  {
+   "channel": "Hijabi in Christ",
+   "video": "vUE8ez5C84U",
+   "topic": "adulteress (John 8)",
+   "age_h": 40.7,
+   "views": 97738,
+   "x": 2.1
+  },
+  {
+   "channel": "Christian Tabernacle Radio",
+   "video": "r1bW_MMTsQI",
+   "published": "2026-12-27",
+   "views": 133291,
+   "x": 328
+  }
+ ],
+ "niche_health": {
+  "uploads_under_60h": 108,
+  "median_x_channel_median": 0.76
+ },
+ "channels_added": [
+  "Stories in Glass",
+  "Hijabi in Christ",
+  "Gods Clips"
+ ],
+ "candidates": [
+  "P2 arrest John 18:3-6 (+Luke 22:51, Matt 26:53)",
+  "P1 I AM John 8:58-59 (Exod 3:14 link = interpretation)",
+  "P3 reserve Lazarus John 11:39,43-44",
+  "R5 reserve adulteress John 8 (manuscript note)"
+ ]
+}

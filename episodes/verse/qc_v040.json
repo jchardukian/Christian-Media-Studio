@@ -1,0 +1,93 @@
+{
+ "video": "deliverables/review/videos/verse_v040_v1.mp4",
+ "sha256": "d19c4f749c5d456a11e9809c706e1cbbddcc0277dd8fca573b9bb3e7cfbb8d63",
+ "tiktok_video": "deliverables/review/videos/verse_v040_v1_tt.mp4",
+ "tiktok_sha256": "a0790a14590f334ac1f7b937c2f399935500c1001cd42c63456077dba3e998cf",
+ "contact_sheet": "deliverables/review/verse_v040_contact.png",
+ "date": "2027-01-01",
+ "title": "Why Was Jesus Angry at His Own Disciples? | Mark 10",
+ "duration": {
+  "youtube": 21.51,
+  "tiktok": 21.51
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "edit": "0.00-  5.55 anim  ch1 clip 0.00-5.00 of 5.04 s at 0.9x | 5.55-  9.30 anim  ch2 clip 0.00-3.38 of 5.04 s at 0.9x | 9.30- 14.85 anim  ch3 clip 0.00-4.99 of 5.04 s at 0.9x | 14.85- 16.40 anim  ch2 clip 3.40-4.79 of 5.04 s at 0.9x | 16.40- 18.98 anim  ch4 clip 0.00-2.32 of 5.04 s at 0.9x | 18.98- 21.51 anim  ch4 clip 2.32-4.35 of 5.04 s at 0.8x (same shot, under the end card)",
+  "audit_motion": "VIOLATIONS 0 — track frames 645 (21.50 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.68",
+  "stills": "no still image anywhere; the first 10 s are all moving clips; the only held frame is the opt-in end-card hold under the drifting blurred card (none in this Short)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.3
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.3
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   9.53
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beats of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 55,
+   "words": 55,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 55,
+   "words": 55,
+   "diffs": []
+  },
+  "note": "55/55"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 55,
+   "median_s": 0.01,
+   "max_s": 0.32
+  },
+  "tiktok": {
+   "matched_words": 55,
+   "median_s": 0.01,
+   "max_s": 0.32
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the beat start +0.03 s; first caption on frame 0."
+ },
+ "scripture": "OK: 5 scripture quotations verified verbatim against engwebp_vpl.txt (python3 tools/scripture.py episodes/verse/v040.json); main card text checked against the same WEB verse.",
+ "quotes": [
+  "People were bringing little children to Jesus. But [[MAR 10:13|the disciples rebuked those who were bringing them]].",
+  "[[MAR 10:14|when Jesus saw it, he was moved with indignation]].",
+  "He said, [[MAR 10:14|Allow the little children to come to me! Don’t forbid them, for God’s Kingdom belongs to such as these.]]",
+  "[[MAR 10:16|He took them in his arms and blessed them]]."
+ ],
+ "hook": "Frame 0: ch1, a TRUE close-up of a stern disciple pushing a mother and her little child away, moving from frame 0; 'Why was Jesus / angry?' from frame 0; series tag hidden 0-2.5 s.",
+ "frames": "Every clip checked at 2 fps (0.25-4.75 s in 0.5 s steps; ar3 and st1 at 4 fps) and the master on the contact sheet: no extra fingers or limbs, no warped faces, no stray text; God the Father never depicted; no gore; no strike or force shown.",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1); spoken numbers are captioned as words.",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.' (checked on the last frame of each file)",
+ "interpretation_labels": "No interpretation: 'moved with indignation' is quoted (WEB 10:14); the title's 'angry' is a plain-English gloss.",
+ "cheap_fixes": "The 10:14 card moved down to y 1290 ($0): at y 900 it covered Jesus' face while the children run to him (ch3).",
+ "weak_spots": "ch2 reads more pained than indignant. ch3 to ch2's rest cuts back to Jesus' face under the card's last words."
+}

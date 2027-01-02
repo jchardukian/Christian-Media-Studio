@@ -1,0 +1,109 @@
+{
+ "episode": "art-a002",
+ "series": "Paintings Explained (pilot)",
+ "working_title": "The Christmas Scene in Revelation Has a Dragon in It",
+ "status": "v1 pilot (2026-12-12): built and QC'd for the owner's review. Suggested post window Dec 21-22. Not scheduled, not uploaded.",
+ "painting": {
+  "title": "The Great Red Dragon and the Woman Clothed with the Sun",
+  "artist": "William Blake",
+  "date": "c. 1805",
+  "medium": "pen and gray ink with watercolor over graphite, 40.8 × 33.7 cm",
+  "holder": "National Gallery of Art, Washington, Rosenwald Collection, 1943.3.8999",
+  "image": "NGA open access (CC0); see sources.md"
+ },
+ "reference_pill": "Revelation 12",
+ "kicker": "PAINTINGS EXPLAINED",
+ "hook_title": {
+  "lines": [
+   "Revelation 12: a birth and a dragon"
+  ],
+  "note": "White hook label 0-3 s. Points to the text, not to the painting (the Blake sheet shows Rev 12:12-14, after the birth): independent review 2026-12-12."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Many Christians see a Christmas scene in Revelation, and it has a dragon in it.",
+   "source_note": "Hedged hook (independent review 2026-12-12, MUST-FIX): the Christmas reading is attributed to 'many Christians', not asserted. Revelation 12:1-5: a woman gives birth to a son."
+  },
+  {
+   "id": "h2",
+   "scene": "hook",
+   "kind": "scripture",
+   "text": "Chapter twelve: [[REV 12:1|a woman clothed with the sun, and the moon under her feet]].",
+   "cards": [
+    {
+     "ref": "REV 12:1",
+     "text": "a woman clothed with the sun, and the moon under her feet",
+     "display_text": "…a woman clothed with the sun, and the moon under her feet…",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": "smath",
+   "kind": "scripture",
+   "text": "[[REV 12:4|The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.]]",
+   "cards": [
+    {
+     "ref": "REV 12:4",
+     "text": "The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.",
+     "display_text": "…The dragon stood before the woman who was about to give birth, so that when she gave birth he might devour her child.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "smath",
+   "kind": "scripture",
+   "text": "[[REV 12:5|She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.]]",
+   "cards": [
+    {
+     "ref": "REV 12:5",
+     "text": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.",
+     "display_text": "She gave birth to a son, a male child, who is to rule all the nations with a rod of iron.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "scontrast",
+   "kind": "scripture",
+   "text": "Why read this child as Jesus? It's an interpretation, but rod of iron echoes Psalm 2. [[PSA 2:9|You shall break them with a rod of iron.]]",
+   "cards": [
+    {
+     "ref": "PSA 2:9",
+     "text": "You shall break them with a rod of iron.",
+     "display_text": "You shall break them with a rod of iron.",
+     "style": "label"
+    }
+   ],
+   "source_note": "Interpretation, labelled in speech and on screen ('INTERPRETATION'). The verbal link is observable: 'rod of iron' in Rev 12:5 and Ps 2:9 (Psalm 2:7 is applied to Jesus in Acts 13:33 and Hebrews 1:5). No date-setting, no end-times predictions."
+  },
+  {
+   "id": "h6",
+   "scene": "sfree",
+   "kind": "commentary",
+   "text": "William Blake painted this around 1805: the sun in her hair, the moon under her feet, and wings, which the chapter gives her later.",
+   "source_note": "Date: NGA 'c. 1805'. The NGA's own description: 'Her long blond hair flies up around her upturned face like stylized rays of sunlight'; 'She rests on a crescent moon'; 'her pale, apricot-colored wings'. Wings: Rev 12:14 'Two wings of the great eagle were given to the woman, that she might fly into the wilderness to her place'. So this watercolour shows the dragon descending on the winged woman (Rev 12:12-14), not the birth itself; the script never says the painting shows the birth.",
+   "tts_note": "TTS reads '1805' as 'one thousand eight hundred and five'; narration uses --say 1805=eighteen-oh-five (episodes/art/a002/narrate.args). Captions keep 1805."
+  },
+  {
+   "id": "h7",
+   "scene": "sfree",
+   "kind": "commentary",
+   "text": "In the chapter, the child is caught up to God, and the dragon is thrown down.",
+   "source_note": "Rev 12:5 'Her child was caught up to God and to his throne.' Rev 12:9 'The great dragon was thrown down'. Paraphrase, not a quotation."
+  },
+  {
+   "id": "h8",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Follow for more paintings explained."
+  }
+ ]
+}

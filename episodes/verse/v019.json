@@ -1,0 +1,203 @@
+{
+ "episode": "verse-v019",
+ "working_title": "Why Did Jonah Pray Like He Was Already Rescued?",
+ "status": "v1 BUILT and QC'd (2026-12-14), $2.32 of the owner's ~$2.40 approval (2026-12-14); awaiting the owner's review. Not scheduled (proposed slot Tue Jan 12, 12 PM CT).",
+ "format": "story Short (Verse in Context frame), proven topic (viral scan 2026-12-14 #A: Jonah in the great fish); twist hook, packaging per weekly review 2026-12-14 §6 (question title + verse reference, claim on screen from frame 0, no scripture card in the first 2 s)",
+ "reference_pill": "Jonah 1:17–2:10",
+ "hook_title": {
+  "lines": [
+   "Inside the fish, Jonah prayed",
+   "like he was already rescued"
+  ],
+  "note": "Big hook title from frame 0, matching the spoken first line. Commentary (the angle), not scripture, so no quotation marks."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Jonah prayed from inside the fish like he'd already been rescued.",
+   "source_note": "Jonah 2:1 places the prayer 'out of the fish's belly'; the prayer speaks of rescue in the past tense ('He answered me', 2:2; 'you have brought my life up from the pit', 2:6) before the fish lets him go (2:10). 'Like' marks this as how the prayer reads, not a claim about Jonah's mind."
+  },
+  {
+   "id": "h2",
+   "scene": "storm",
+   "kind": "scripture",
+   "text": "Jonah ran from God. Sailors threw him into a raging sea. [[JON 1:17|The LORD prepared a huge fish to swallow up Jonah]].",
+   "cards": [
+    {
+     "ref": "JON 1:17",
+     "text": "The LORD prepared a huge fish to swallow up Jonah",
+     "display_text": "The LORD prepared a huge fish to swallow up Jonah …"
+    }
+   ],
+   "source_note": "Jonah 1:3 ('to flee ... from the presence of the LORD'); 1:15 ('threw him into the sea; and the sea ceased its raging'). 1:12: Jonah himself told them to."
+  },
+  {
+   "id": "h3",
+   "scene": "prayer",
+   "kind": "scripture",
+   "text": "[[JON 2:1|Then Jonah prayed to the LORD, his God, out of the fish’s belly.]]",
+   "cards": [
+    {
+     "ref": "JON 2:1",
+     "text": "Then Jonah prayed to the LORD, his God, out of the fish’s belly.",
+     "display_text": "Then Jonah prayed to the LORD, his God, out of the fish’s belly.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "Listen to how it starts: [[JON 2:2|I called because of my affliction to the LORD. He answered me.]]",
+   "cards": [
+    {
+     "ref": "JON 2:2",
+     "main": true,
+     "text": "I called because of my affliction to the LORD. He answered me.",
+     "display_text": "I called because of my affliction to the LORD. He answered me. …"
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "verse",
+   "kind": "commentary",
+   "text": "Answered. Past tense. And he's still inside the fish.",
+   "source_note": "The order of the text: the prayer (2:1-9) comes before 2:10 ('Then the LORD spoke to the fish'). The Hebrew verbs in 2:2 and 2:6 are also past (perfect) forms."
+  },
+  {
+   "id": "h6",
+   "scene": "rise",
+   "kind": "scripture",
+   "text": "He even says, [[JON 2:6|you have brought my life up from the pit]].",
+   "cards": [
+    {
+     "ref": "JON 2:6",
+     "text": "you have brought my life up from the pit",
+     "display_text": "…yet you have brought my life up from the pit, LORD my God.",
+     "style": "label"
+    }
+   ],
+   "source_note": "On screen the label shows the rest of the clause ('yet ... LORD my God.'), all of it verbatim WEB 2:6."
+  },
+  {
+   "id": "h7",
+   "scene": "rise",
+   "kind": "scripture",
+   "text": "And he ends, [[JON 2:9|Salvation belongs to the LORD.]]",
+   "cards": [
+    {
+     "ref": "JON 2:9",
+     "text": "Salvation belongs to the LORD.",
+     "display_text": "…Salvation belongs to the LORD.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h8",
+   "scene": "shore",
+   "kind": "scripture",
+   "text": "Only then, [[JON 2:10|the LORD spoke to the fish, and it vomited out Jonah on the dry land.]]",
+   "cards": [
+    {
+     "ref": "JON 2:10",
+     "text": "the LORD spoke to the fish, and it vomited out Jonah on the dry land.",
+     "display_text": "…the LORD spoke to the fish, and it vomited out Jonah on the dry land.",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "h9",
+   "scene": "shore",
+   "kind": "commentary",
+   "text": "Many readers see the fish as God's rescue, not a punishment: Jonah was sinking, and God caught him.",
+   "source_note": "Interpretation, hedged ('Many readers'). Basis in the text: 2:3-6 (the depths, the weeds around his head, 'I went down to the bottoms of the mountains'), then 'yet you have brought my life up from the pit' (2:6); 1:17 'The LORD prepared a huge fish'. Other readers stress the fish as a place of discipline; the description says so."
+  },
+  {
+   "id": "h10",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Follow for more verses in context."
+  }
+ ],
+ "characters": {
+  "Jonah": "about forty-five, a lean, weathered olive face, deep-set dark eyes, long untidy dark hair streaked with grey, a full dark beard streaked with grey, a coarse dark-brown wool cloak over a plain dark tunic (the face of the race005 Jonah portrait, copied to ai/img/R_jonah.png and passed as the reference)",
+  "the sailors": "ancient Mediterranean merchant sailors (no armour), bare-armed, short tunics, head-cloths",
+  "the fish": "a huge dark fish (the Hebrew says 'great fish', not 'whale'): seen only as a vast dark shape in deep water or from inside; never gory, no teeth shown close up"
+ },
+ "period": "The eastern Mediterranean, about the 8th century BC (2 Kings 14:25): an ancient wooden merchant ship with a square sail; historically plausible clothing; no modern objects.",
+ "shots": [
+  {
+   "id": "y1",
+   "kind": "clip",
+   "covers": "HOOK (0 s): 'Jonah prayed from inside the fish ...' under the big hook title; Jonah inside the fish, praying",
+   "picture_prompt": "Inside the belly of a huge fish: a dark, wet, cavern-like space with curved, ribbed, glistening dark walls arching overhead, lit only by a faint cool blue-green light from above. Jonah kneels in knee-deep dark seawater in the middle of the frame, seen from the front at waist height, his face lifted upward with eyes closed and his open hands raised to shoulder height in prayer; wet hair and beard, strands of dark-green seaweed draped over his shoulders. Reverent and quiet, not gory: no blood, no flesh close-ups. Exactly one person, fully inside the frame. The eastern Mediterranean, about the 8th century BC: plain dark wool clothing; no modern objects.",
+   "clip_prompt": "Jonah, kneeling in the dark water, slowly lifts his open hands a little higher and raises his face, his lips moving in quiet prayer; drops of water fall from his beard; the water around his knees ripples softly; the faint blue-green light above him shimmers; the camera pushes in slowly."
+  },
+  {
+   "id": "y2",
+   "kind": "clip",
+   "covers": "'Jonah ran from God. Sailors threw him into a raging sea.'",
+   "picture_prompt": "Night storm on the open sea: an ancient wooden merchant ship with a torn square sail pitches on huge dark waves; on its rain-lashed deck, three sailors in short tunics and head-cloths grip ropes and the side rail, and Jonah stands at the rail between them, soaked, looking down at the black waves; white spray, heavy rain, dim stormy light. Exactly four people, all fully inside the frame, seen from a little above and to the side. The eastern Mediterranean, about the 8th century BC; no modern objects.",
+   "clip_prompt": "A huge wave lifts the ship and spray bursts over the deck; the sailors cling to the ropes and the rail; Jonah grips the rail and stares down at the waves; rain streaks across the frame; the torn sail flaps."
+  },
+  {
+   "id": "y3",
+   "kind": "clip",
+   "covers": "JON 1:17 card: 'The LORD prepared a huge fish to swallow up Jonah'; tail reused under the closing interpretation",
+   "picture_prompt": "Underwater, deep in the dark blue sea: Jonah sinks slowly in the upper middle of the frame, seen from the side, his cloak and hair floating around him, a trail of small bubbles rising from him toward the faint light of the stormy surface far above; far below him, in the dark depths, the vast dim shape of a huge fish rises toward him. Quiet and awe-filled, not horror: no teeth, no gore. Exactly one person, fully inside the frame.",
+   "clip_prompt": "Jonah drifts slowly downward through the dark water, his cloak billowing, bubbles rising from him; far below, the huge dark fish glides slowly upward toward him; faint light ripples down from the surface."
+  },
+  {
+   "id": "y4",
+   "kind": "clip",
+   "covers": "JON 2:1 label: 'Then Jonah prayed to the LORD, his God, out of the fish's belly.'",
+   "picture_prompt": "Inside the belly of the huge fish, in near darkness: a close-up of Jonah's face and shoulders, eyes closed, praying quietly, his wet hair plastered to his forehead, nothing on his head, his hands pressed together under his chin; a faint cool blue-green light from above catches his wet face; behind him, out of focus, the dark curved ribbed wall. Exactly one person.",
+   "clip_prompt": "Jonah prays with his eyes closed, his lips moving slowly; he bows his head a little lower over his pressed hands, then breathes out; a drop of water runs down his cheek; the faint light shimmers on his face."
+  },
+  {
+   "id": "y5",
+   "kind": "clip",
+   "covers": "JON 2:2 (THE VERSE, full card) and 'Answered. Past tense. And he's still inside the fish.'",
+   "picture_prompt": "A wide view inside the belly of the huge fish: a long, dark, cavern-like space with curved, ribbed, glistening walls; Jonah is small in the lower middle of the frame, kneeling in shallow dark water with his head bowed and his hands resting open on his knees; a single faint, soft shaft of pale light falls on him from above, the only light in the dark. Quiet, reverent, not gory. Exactly one person, fully inside the frame.",
+   "clip_prompt": "The faint shaft of pale light on Jonah slowly grows a little brighter; Jonah slowly lifts his bowed head toward it; small ripples spread across the dark water around him; the camera pushes in very slowly."
+  },
+  {
+   "id": "y6",
+   "kind": "clip",
+   "covers": "JON 2:6 label 'you have brought my life up from the pit' and JON 2:9 label 'Salvation belongs to the LORD.'",
+   "picture_prompt": "Underwater in the open sea: the vast dark shape of a huge fish swims upward from the deep blue darkness at the bottom of the frame toward the bright, sunlit surface at the top, where sunbeams slant down through clear blue water. Seen from below and to the side, the fish's body large but simply shaped, no teeth. No people visible.",
+   "clip_prompt": "The huge fish glides steadily upward through the water toward the bright surface; sunbeams flicker and slant through the blue water; small bubbles stream past."
+  },
+  {
+   "id": "y7",
+   "kind": "clip10",
+   "covers": "JON 2:10 label ('the LORD spoke to the fish, and it vomited out Jonah on the dry land.'), the interpretation line and the end card (10 s)",
+   "picture_prompt": "Early morning on a quiet, empty Mediterranean beach under a soft golden dawn sky: Jonah, soaking wet, kneels on hands and knees on the wet sand at the edge of the gentle surf in the middle of the frame, seen from the side and a little in front, dark-green seaweed hanging from his shoulders, his cloak dark with water; small calm waves wash around his hands; the open sea behind him is calm and silver. Exactly one person, fully inside the frame. The eastern Mediterranean, about the 8th century BC; no modern objects.",
+   "clip_prompt": "Jonah, on his hands and knees in the shallow surf, breathes heavily, then slowly pushes himself up to kneel upright and lifts his face toward the warm morning light, breathing deeply; gentle waves wash around his knees and pull back; the calm sea glitters behind him."
+  }
+ ],
+ "publish": {
+  "youtube_title": "Why Did Jonah Pray Like He Was Already Rescued? | Jonah 2 #shorts",
+  "alt_titles": [
+   "Jonah Said 'He Answered Me' From Inside the Fish | Jonah 2:2 #shorts",
+   "Jonah's Prayer Inside the Fish Ends in Thanks | Jonah 2 #shorts"
+  ],
+  "youtube_description": "Jonah 2 opens with Jonah praying \"out of the fish's belly\" (2:1). But his prayer talks about the rescue as if it has already happened: \"I called because of my affliction to the LORD. He answered me\" (2:2), \"yet you have brought my life up from the pit, LORD my God\" (2:6). It ends \"with the voice of thanksgiving\" and \"Salvation belongs to the LORD\" (2:9). Only after that does the LORD speak to the fish, which puts Jonah on dry land (2:10).\n\nWhy past tense? Many readers take the fish itself as God's rescue: Jonah was sinking into the deep (2:3-6), and the fish caught him (1:17), so he gives thanks before he reaches the shore. Others read the fish as a place of discipline, and some scholars think the psalm was written down after the event; the text itself places the prayer inside the fish (2:1). The Hebrew says \"great fish\", not \"whale\". Jesus later called this \"the sign of Jonah\" (Matthew 12:39-40).\n\nRead the context: Jonah 1-2 (and the rest of the book, chapters 3-4).\n\nVerse in Context explains one well-known Bible passage at a time. Follow for more.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jonah #Jonah2 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jonah",
+   "#Jonah2",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "Inside the fish, Jonah prayed like he was already rescued: \"He answered me.\" (Jonah 2:2) #Bible #Jonah #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)"
+ },
+ "sensitivity_note": "Explicit text vs interpretation: the hook ('like he'd already been rescued') and 'Answered. Past tense.' describe how the prayer reads (2:1 places it inside the fish; 2:2 and 2:6 are past tense; 2:10 comes after). The one interpretive claim, that the fish was God's rescue, is hedged ('Many readers') and the description names the other reading and the view that the psalm was written down later. No species is named (not 'whale'); no survival mechanism is claimed. Visuals: the inside of the fish is a dark, wet, ribbed space with no gore; the fish is a vast dark shape with no teeth; the storm shows no one hurt.",
+ "shot_timing_note": "AS BUILT: EDIT['19'] in episodes/verse/ai/shots.py, on build/v019_words.json. 7 clips (y1-y6 5 s, y7 10 s), forward only, 10 shots: y1 0.87x (hook), y2 1.0x (used to 4.40 s; USABLE 4.60, an extra sailor slides in at the right edge from ~4.7 s), y3 0.87x, y4 0.87x, y5 0.87x (under THE VERSE card), y4's tail ('Answered. Past tense.'), y1's tail ('still inside the fish'), y6 0.87x (the fish rising to the light, 2:6), y3's tail (2:9 'Salvation belongs to the LORD' over Jonah sinking and the fish rising under him), y7 0.87x from 'Only then' (2:10) to the end card, 0.5x for 0.3 s under it, then a 2.96 s hold under the blurred live end card with the END_DRIFT push-in. Picture fixes: y2 and y5 take 1 were sharp bands between blurred bands ($0 crops to 9:16, upscaled); y4 take 1 had a seaweed ring round Jonah's head in front of a halo-like glow (read as a crown on a stock Jesus figure), retaken as an edit ($0.08). Actual cost $2.32: 8 pictures (7 + the y4 retake) $0.64, six 5 s clips $1.26, one 10 s clip $0.42. No clip retakes."
+}

@@ -1,0 +1,505 @@
+{
+ "hook": {
+  "lines": [
+   [
+    "ADAM WAS STILL ALIVE",
+    126,
+    "gold"
+   ],
+   [
+    "WHEN NOAH'S FATHER",
+    112,
+    "cream"
+   ],
+   [
+    "WAS BORN. HOW?",
+    112,
+    "cream"
+   ],
+   [
+    "BY GENESIS' HEBREW NUMBERS",
+    54,
+    "gold"
+   ]
+  ],
+  "y": 300,
+  "veil": 760
+ },
+ "header_out": 4.9,
+ "tag": "ADAM TO ABRAHAM · GENESIS 5 & 11",
+ "cards": [
+  {
+   "ref": "GENESIS 9:28 (WEB)",
+   "text": "Noah lived three hundred fifty years after the flood.",
+   "t0": 46.85,
+   "t1": 49.6,
+   "y": 280,
+   "size": 56
+  },
+  {
+   "ref": "GENESIS 11:26 (WEB)",
+   "text": "Terah lived seventy years, and became the father of Abram, Nahor, and Haran.",
+   "t0": 62.2,
+   "t1": 66.6,
+   "y": 280,
+   "size": 54
+  },
+  {
+   "ref": "GENESIS 5:5 (WEB)",
+   "text": "All the days that Adam lived were nine hundred thirty years, then he died.",
+   "t0": 91.8,
+   "t1": 96.3,
+   "y": 280,
+   "size": 56
+  }
+ ],
+ "chips": [
+  {
+   "text": "HEBREW (MASORETIC) NUMBERS",
+   "t0": 12.0,
+   "t1": 14.9,
+   "y": 330
+  },
+  {
+   "text": "YEAR 0 = ADAM'S CREATION",
+   "t0": 15.0,
+   "t1": 17.8,
+   "y": 330
+  },
+  {
+   "text": "THE FLOOD · YEAR 1656",
+   "t0": 40.3,
+   "t1": 44.3,
+   "y": 330
+  },
+  {
+   "text": "READING 1: ABRAM BORN, TERAH 70",
+   "t0": 67.0,
+   "t1": 71.9,
+   "y": 330,
+   "size": 42
+  },
+  {
+   "text": "READING 2: TERAH 130 · ACTS 7:4",
+   "t0": 72.2,
+   "t1": 83.8,
+   "y": 330,
+   "size": 42
+  },
+  {
+   "text": "IF THE LISTS HAVE NO GAPS",
+   "t0": 111.0,
+   "t1": 114.6,
+   "y": 330
+  },
+  {
+   "text": "GREEK SEPTUAGINT: DIFFERENT NUMBERS",
+   "t0": 114.7,
+   "t1": 117.4,
+   "y": 330,
+   "size": 40
+  }
+ ],
+ "labels": [
+  {
+   "anchor": "Seth_s",
+   "t0": 19.7,
+   "t1": 22.3,
+   "small": "SETH BORN",
+   "big": "YEAR 130",
+   "scale": 0.85
+  },
+  {
+   "anchor": "mk0",
+   "t0": 28.3,
+   "t1": 31.4,
+   "small": "LAMECH BORN",
+   "big": "YEAR 874",
+   "scale": 0.85,
+   "dy": -10
+  },
+  {
+   "anchor": "Methuselah_m",
+   "t0": 37.4,
+   "t1": 44.2,
+   "small": "METHUSELAH",
+   "big": "969 YEARS",
+   "scale": 0.85
+  },
+  {
+   "anchor": "mk2",
+   "t0": 40.6,
+   "t1": 44.2,
+   "small": "THE FLOOD",
+   "big": "YEAR 1656",
+   "scale": 0.85,
+   "dy": -10,
+   "dx": -40
+  },
+  {
+   "anchor": "Noah_e",
+   "t0": 47.7,
+   "t1": 50.0,
+   "small": "NOAH DIES",
+   "big": "YEAR 2006",
+   "scale": 0.85
+  },
+  {
+   "anchor": "Shem_s",
+   "t0": 52.6,
+   "t1": 55.1,
+   "small": "SHEM BORN",
+   "big": "YEAR 1558",
+   "scale": 0.85
+  },
+  {
+   "anchor": "ov2",
+   "t0": 55.2,
+   "t1": 57.2,
+   "small": "SHEM + METHUSELAH",
+   "big": "98 YEARS",
+   "scale": 0.85
+  },
+  {
+   "anchor": "Shem_m",
+   "t0": 57.3,
+   "t1": 58.9,
+   "small": "SHEM",
+   "big": "600 YEARS",
+   "scale": 0.85
+  },
+  {
+   "anchor": "Abram70_s",
+   "t0": 67.2,
+   "t1": 71.9,
+   "small": "ABRAM, READING 1",
+   "big": "YEAR 1948",
+   "scale": 0.85
+  },
+  {
+   "anchor": "ov4",
+   "t0": 69.0,
+   "t1": 71.9,
+   "small": "NOAH + ABRAM",
+   "big": "58 YEARS",
+   "scale": 0.85,
+   "dy": 120
+  },
+  {
+   "anchor": "Abram130_s",
+   "t0": 79.2,
+   "t1": 83.8,
+   "small": "ABRAM, READING 2",
+   "big": "YEAR 2008",
+   "scale": 0.85
+  },
+  {
+   "anchor": "mk3",
+   "t0": 82.2,
+   "t1": 83.9,
+   "small": "NOAH DIES",
+   "big": "2 YEARS EARLIER",
+   "scale": 0.85,
+   "dy": -10
+  },
+  {
+   "anchor": "ov3",
+   "t0": 85.0,
+   "t1": 89.8,
+   "small": "SHEM + ABRAHAM",
+   "big": "150+ YEARS",
+   "scale": 0.85
+  },
+  {
+   "anchor": "mk1",
+   "t0": 97.6,
+   "t1": 101.6,
+   "small": "ADAM DIES",
+   "big": "YEAR 930",
+   "scale": 0.85,
+   "dy": -10,
+   "dx": 90
+  },
+  {
+   "anchor": "mk0",
+   "t0": 99.6,
+   "t1": 101.6,
+   "small": "LAMECH BORN",
+   "big": "YEAR 874",
+   "scale": 0.85,
+   "dy": 110,
+   "dx": -90
+  },
+  {
+   "anchor": "ov0",
+   "t0": 101.8,
+   "t1": 104.4,
+   "small": "AT THE SAME TIME",
+   "big": "56 YEARS",
+   "scale": 1.0
+  },
+  {
+   "anchor": "ov1",
+   "t0": 107.0,
+   "t1": 111.0,
+   "small": "ADAM + METHUSELAH",
+   "big": "243 YEARS",
+   "scale": 0.85
+  }
+ ],
+ "tags": [
+  {
+   "anchor": "Adam_e",
+   "t0": 0.0,
+   "t1": 4.9,
+   "text": "ADAM",
+   "dx": -110,
+   "dy": 120,
+   "gold": true,
+   "size": 40
+  },
+  {
+   "anchor": "Lamech_s",
+   "t0": 0.0,
+   "t1": 4.9,
+   "text": "LAMECH, NOAH'S FATHER",
+   "dx": -60,
+   "dy": 60,
+   "size": 36
+  },
+  {
+   "anchor": "Adam_s",
+   "t0": 18.1,
+   "t1": 31.4,
+   "text": "ADAM",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": true
+  },
+  {
+   "anchor": "Seth_s",
+   "t0": 19.8,
+   "t1": 31.4,
+   "text": "SETH",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": false
+  },
+  {
+   "anchor": "Enosh_s",
+   "t0": 21.6,
+   "t1": 31.4,
+   "text": "ENOSH",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": false
+  },
+  {
+   "anchor": "Kenan_s",
+   "t0": 22.5,
+   "t1": 31.4,
+   "text": "KENAN",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": false
+  },
+  {
+   "anchor": "Mahalalel_s",
+   "t0": 23.0,
+   "t1": 31.4,
+   "text": "MAHALALEL",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": false
+  },
+  {
+   "anchor": "Jared_s",
+   "t0": 23.6,
+   "t1": 31.4,
+   "text": "JARED",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": false
+  },
+  {
+   "anchor": "Enoch_s",
+   "t0": 24.1,
+   "t1": 31.4,
+   "text": "ENOCH",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": false
+  },
+  {
+   "anchor": "Methuselah_s",
+   "t0": 24.6,
+   "t1": 31.4,
+   "text": "METHUSELAH",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": true
+  },
+  {
+   "anchor": "Lamech_s",
+   "t0": 25.700000000000003,
+   "t1": 31.4,
+   "text": "LAMECH",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": true
+  },
+  {
+   "anchor": "Noah_s",
+   "t0": 26.5,
+   "t1": 31.4,
+   "text": "NOAH",
+   "dx": -10,
+   "dy": -26,
+   "size": 30,
+   "gold": false
+  },
+  {
+   "anchor": "Shem_s",
+   "t0": 50.6,
+   "t1": 63.4,
+   "text": "SHEM",
+   "dy": -26,
+   "size": 32,
+   "gold": true
+  },
+  {
+   "anchor": "Terah_s",
+   "t0": 62.4,
+   "t1": 66.4,
+   "text": "TERAH",
+   "dy": -26,
+   "size": 32
+  },
+  {
+   "anchor": "Methuselah_s",
+   "t0": 31.6,
+   "t1": 44.2,
+   "text": "METHUSELAH",
+   "dy": -26,
+   "size": 32,
+   "gold": true
+  },
+  {
+   "anchor": "Noah_s",
+   "t0": 44.4,
+   "t1": 50.0,
+   "text": "NOAH",
+   "dy": -26,
+   "size": 32
+  },
+  {
+   "anchor": "Adam_m",
+   "t0": 106.9,
+   "t1": 117.4,
+   "text": "ADAM",
+   "dy": -28,
+   "size": 38,
+   "gold": true
+  },
+  {
+   "anchor": "Methuselah_m",
+   "t0": 109.2,
+   "t1": 117.4,
+   "text": "METHUSELAH",
+   "dy": -28,
+   "size": 38,
+   "gold": true
+  },
+  {
+   "anchor": "Shem_m",
+   "t0": 110.1,
+   "t1": 117.4,
+   "text": "SHEM",
+   "dy": -28,
+   "size": 38,
+   "gold": true
+  },
+  {
+   "anchor": "Abram130_m",
+   "t0": 110.5,
+   "t1": 117.4,
+   "text": "ABRAHAM",
+   "dy": -28,
+   "size": 38,
+   "gold": true
+  },
+  {
+   "anchor": "Adam_s",
+   "t0": 90.6,
+   "t1": 104.4,
+   "text": "ADAM",
+   "dy": -26,
+   "size": 34,
+   "gold": true
+  },
+  {
+   "anchor": "Lamech_s",
+   "t0": 90.6,
+   "t1": 104.4,
+   "text": "LAMECH",
+   "dy": -26,
+   "size": 34,
+   "gold": true
+  },
+  {
+   "anchor": "Noah_m",
+   "t0": 13.4,
+   "t1": 17.2,
+   "text": "NOAH",
+   "dy": -28,
+   "size": 36
+  },
+  {
+   "anchor": "Abram130_m",
+   "t0": 15.0,
+   "t1": 17.2,
+   "text": "ABRAHAM",
+   "dy": -28,
+   "size": 38,
+   "gold": true
+  }
+ ],
+ "captions_hide": [
+  [
+   46.85,
+   49.6
+  ],
+  [
+   62.2,
+   66.6
+  ],
+  [
+   91.8,
+   96.3
+  ]
+ ],
+ "highlight": "^(adam|noah's|father|alive|flood|hebrew|lamech|methuselah|shem|abraham|abram|terah|seventy|nine|eight|seventy-four|sixty-nine|ninety-eight|six|fifty-eight|one|thirty|fifty-six|four|hundred|fifty|two|gaps|septuagint|generations)$",
+ "end_t": 124.75,
+ "endcard": {
+  "kicker": "ADAM TO ABRAHAM",
+  "ref": "Genesis 5 · Genesis 11",
+  "lines_yt": [
+   "Subscribe for",
+   "the next timeline"
+  ],
+  "lines_tt": [
+   "Follow for",
+   "the next timeline"
+  ]
+ },
+ "gamma": 1.0
+}

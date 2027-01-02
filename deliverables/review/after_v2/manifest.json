@@ -1,0 +1,74 @@
+[
+ {
+  "path": "deliverables/longform.mp4",
+  "bytes": 194813140,
+  "sha256": "d334b9d7727d4e7b56e6ec42753cd6a725a913f068a7ed692dd8c299a7e9c676",
+  "duration_s": 598.76,
+  "resolution": "1920x1080",
+  "in_git": false
+ },
+ {
+  "path": "deliverables/short.mp4",
+  "bytes": 22975183,
+  "sha256": "8690357aa7fdf18631d6fc1c51424096b240663f2e867054b0b8e7c81bc0fcd4",
+  "duration_s": 53.59,
+  "resolution": "1080x1920",
+  "in_git": false
+ },
+ {
+  "path": "deliverables/thumbnails/thumb_A2_still_hurting.jpg",
+  "bytes": 81078,
+  "sha256": "602d549a38458026eb6ced4c852a13e300309f807a0debf24b808b01e6ba1b56",
+  "duration_s": 0.04,
+  "resolution": "1280x720",
+  "in_git": true
+ },
+ {
+  "path": "deliverables/thumbnails/thumb_A_never_said_sorry.jpg",
+  "bytes": 101174,
+  "sha256": "c22e890ea64962923cfab99f89305d33d8fe1bd5bd96012a8d224126ea7b1cb4",
+  "duration_s": 0.04,
+  "resolution": "1280x720",
+  "in_git": true
+ },
+ {
+  "path": "deliverables/thumbnails/thumb_B_10000_vs_100.jpg",
+  "bytes": 132690,
+  "sha256": "28824c347552ccd7053d895bb6dcbe67dc26c0f8bd4991310553f94cc7bdd28d",
+  "duration_s": 0.04,
+  "resolution": "1280x720",
+  "in_git": true
+ },
+ {
+  "path": "deliverables/thumbnails/thumb_C_forgiven_first.jpg",
+  "bytes": 123842,
+  "sha256": "7515b3305c0a6d630ae14a9c61e97b8c28cc6774f875320969f74323582682fe",
+  "duration_s": 0.04,
+  "resolution": "1280x720",
+  "in_git": true
+ },
+ {
+  "path": "deliverables/voice-samples/A_elevenlabs_george.mp3",
+  "bytes": 355308,
+  "sha256": "314cce877592cbc93a6e50ff1bcea75bfa1a4ef5ca2e20969cca554157e9f535",
+  "duration_s": 22.18,
+  "resolution": null,
+  "in_git": true
+ },
+ {
+  "path": "deliverables/voice-samples/B_kokoro_bm_george.mp3",
+  "bytes": 362925,
+  "sha256": "17c068bfc42009b8b79057e2befb4785f7e6a2ad25f1b2249eeb096be96506bf",
+  "duration_s": 22.66,
+  "resolution": null,
+  "in_git": true
+ },
+ {
+  "path": "deliverables/voice-samples/C_kokoro_bm_lewis.mp3",
+  "bytes": 368685,
+  "sha256": "d69fa8b45157d059742641188cd2b622ebbc62b69d634cd97753818e591f38c2",
+  "duration_s": 23.02,
+  "resolution": null,
+  "in_git": true
+ }
+]

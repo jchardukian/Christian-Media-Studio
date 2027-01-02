@@ -1,0 +1,48 @@
+{
+ "episode": "ep001-short3",
+ "working_title": "What If They Never Apologize?",
+ "beats": [
+  {
+   "id": "c1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "What if the person who hurt you never apologizes?"
+  },
+  {
+   "id": "c2",
+   "scene": "cross",
+   "kind": "scripture",
+   "text": "Luke records that as Jesus was being crucified, he prayed, [[LUK 23:34|Father, forgive them, for they don’t know what they are doing.]] Nothing suggests anyone had asked.",
+   "cards": [
+    {
+     "ref": "LUK 23:34",
+     "text": "Father, forgive them, for they don’t know what they are doing."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "scene": "mark",
+   "kind": "scripture",
+   "text": "Some early manuscripts leave that prayer out. But in Mark's gospel, Jesus also says, [[MAR 11:25|Whenever you stand praying, forgive, if you have anything against anyone]]. No condition about an apology first.",
+   "cards": [
+    {
+     "ref": "MAR 11:25",
+     "text": "Whenever you stand praying, forgive, if you have anything against anyone"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "scene": "apart",
+   "kind": "commentary",
+   "text": "Christians differ on how this fits with repentance. But most agree: revenge isn't ours to take, and releasing the debt isn't the same as trusting them again."
+  },
+  {
+   "id": "c5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "You can let go of the debt, even if they never say sorry. The full story is in our long video."
+  }
+ ]
+}

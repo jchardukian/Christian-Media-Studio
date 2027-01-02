@@ -1,0 +1,5 @@
+# Sources (s001_short, teaser Short for Psalms for Sleep s001)
+
+- Scripture: Psalm 23:1-6, World English Bible, eBible.org `engwebp` edition (public domain), local copy `data/bible/engwebp_vpl.txt`. Inserted from it by `tools/scripture.py` and checked verbatim (`python3 tools/scripture.py episodes/sleep/s001_short/script.json`). The heading printed inside verse 1 ("A Psalm by David.") is not read, as in s001.
+- Original line (not Scripture): "For the full hour of Psalms for sleep, tap the video below." On-screen original text: the hook "Can't sleep? Let Psalm 23 calm you." and the end card ("The full hour of Psalms for sleep", "Tap the video below", "The Bible, Lived").
+- Voice: Kokoro TTS (Apache-2.0), voice bm_george, the channel's narrator and s001's voice (speed 0.95 here against s001's 0.82, so the whole psalm fits a Short). Music: original, composed in code (`tools/sleep/music_sleep.py`, the same generator and seed as s001), rendered with FluidSynth + FluidR3_GM (MIT soundfont). Picture: drawn in code (`tools/sleep/night.py` via `tools/sleep/night_short.py`). Fonts: Nunito, Fraunces (OFL, `assets/fonts`). No AI pictures, no paid services: cost $0.

@@ -1,0 +1,183 @@
+{
+ "episode": "verse-v022",
+ "working_title": "Jesus' Cry From the Cross Is the First Line of a Psalm",
+ "status": "v1 built and QC'd (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 incl. retries; batch spent $7.83). Masters: deliverables/review/videos/verse_v022_v1.mp4 and deliverables/review/videos/verse_v022_v1_tt.mp4; QC qc_v022.json. NOT uploaded, NOT scheduled (proposed slot Fri Jan 15, YT 12 PM / TT 1 PM CT). Publish pack: publish.md.",
+ "format": "story Short (Verse in Context frame), built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, blurred live end card). Reverent: no gore, no blood, no wounds shown.",
+ "reference_pill": "Mark 15:33–36 · Psalm 22",
+ "hook_title": {
+  "lines": [
+   "Jesus’ cry from the cross is",
+   "the first line of a psalm"
+  ],
+  "note": "Spoken hook, not scripture, so no quotation marks. Mark 15:34 'My God, my God, why have you forsaken me?' = the opening words of Psalm 22:1 (after its heading) in the WEB."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Jesus' cry from the cross is the first line of a psalm.",
+   "source_note": "Mark 15:34 and Psalm 22:1 (WEB: both 'My God, my God, why have you forsaken me?'; in Psalm 22:1 the words follow the heading 'For the Chief Musician ... A Psalm by David.'). Matthew 27:46 has the same cry ('Eli, Eli, lima sabachthani?'). 'A cry', not 'his last words': Mark 15:37 records a second, wordless loud cry."
+  },
+  {
+   "id": "h2",
+   "scene": "dark",
+   "kind": "scripture",
+   "text": "[[MAR 15:33|When the sixth hour had come, there was darkness over the whole land until the ninth hour.]]",
+   "cards": [
+    {
+     "ref": "MAR 15:33",
+     "text": "When the sixth hour had come, there was darkness over the whole land until the ninth hour.",
+     "display_text": "When the sixth hour had come, there was darkness over the whole land until the ninth hour.",
+     "style": "label"
+    }
+   ],
+   "source_note": "Hours counted from sunrise: the sixth hour is about noon, the ninth about 3 PM (the description says 'about'; the Short itself keeps the WEB wording)."
+  },
+  {
+   "id": "h3",
+   "scene": "cry",
+   "kind": "scripture",
+   "text": "[[MAR 15:34]]",
+   "cards": [
+    {
+     "ref": "MAR 15:34",
+     "main": true,
+     "text": "At the ninth hour Jesus cried with a loud voice, saying, “Eloi, Eloi, lama sabachthani?” which is, being interpreted, “My God, my God, why have you forsaken me?”",
+     "display_text": "At the ninth hour Jesus cried with a loud voice, saying, ‘Eloi, Eloi, lama sabachthani?’ which is, being interpreted, ‘My God, my God, why have you forsaken me?’",
+     "chime_shift": -0.28,
+     "chime_duck": 0.4
+    }
+   ],
+   "source_note": "Whole verse, verbatim WEB. On screen the inner quotations take single marks inside the card's own quotation marks (display only). The narration speaks the Aramaic through a TTS-only respelling (narrate.py --say), so speech recognition cannot score those three words."
+  },
+  {
+   "id": "h4",
+   "scene": "cry",
+   "kind": "scripture",
+   "text": "Some who stood by said, [[MAR 15:35|Behold, he is calling Elijah.]] One gave him vinegar on a sponge.",
+   "cards": [
+    {
+     "ref": "MAR 15:35",
+     "text": "Behold, he is calling Elijah.",
+     "display_text": "…said, ‘Behold, he is calling Elijah.’",
+     "style": "label"
+    }
+   ],
+   "source_note": "Mark 15:35 ('Some of those who stood by, when they heard it, said, Behold, he is calling Elijah.'); 15:36 ('One ran, and filling a sponge full of vinegar, put it on a reed and gave it to him to drink'). 'Eloi' sounds like 'Elijah' (Eliyahu), which is why some heard a call to Elijah."
+  },
+  {
+   "id": "h5",
+   "scene": "psalm",
+   "kind": "commentary",
+   "text": "But those are the opening words of Psalm 22, a psalm of David.",
+   "cards": [
+    {
+     "ref": "PSA 22:1",
+     "text": "My God, my God, why have you forsaken me?",
+     "display_text": "My God, my God, why have you forsaken me? …",
+     "style": "label"
+    }
+   ],
+   "source_note": "Psalm 22:1 (WEB): heading 'For the Chief Musician; set to The Doe of the Morning. A Psalm by David.', then 'My God, my God, why have you forsaken me?'. The label shows the line (verbatim WEB) while the narration names the psalm."
+  },
+  {
+   "id": "h6",
+   "scene": "psalm",
+   "kind": "scripture",
+   "text": "Later, that same psalm says, [[PSA 22:24|when he cried to him, he heard]]. And it ends in praise.",
+   "cards": [
+    {
+     "ref": "PSA 22:24",
+     "text": "but when he cried to him, he heard.",
+     "display_text": "…neither has he hidden his face from him; but when he cried to him, he heard.",
+     "style": "label"
+    }
+   ],
+   "source_note": "Psalm 22:22-31 is praise ('Among the assembly, I will praise you', 22:22; 'You who fear the LORD, praise him!', 22:23; '... for he has done it', 22:31). The label adds the clause before (verbatim WEB 22:24)."
+  },
+  {
+   "id": "h7",
+   "scene": "psalm",
+   "kind": "commentary",
+   "text": "Many readers believe Jesus was pointing to the whole psalm, not just its cry.",
+   "source_note": "Interpretation, hedged ('Many readers believe'); the common reading that quoting a psalm's first line called the whole psalm to mind. Other readers stress the real anguish of the cry; the description names both, and says the cry is not softened by the psalm's ending."
+  },
+  {
+   "id": "h8",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Subscribe for more verses in context.",
+   "tiktok_text": "Follow for more verses in context."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "YouTube master. The TikTok variant (verse_v022_v1_tt.mp4) uses beat h8's tiktok_text and the default card."
+ },
+ "characters": {
+  "Jesus": "the Jesus of v008 (ai/img/m1.png, passed as the reference for his face and hair): a Middle-Eastern man of about thirty, warm brown eyes, shoulder-length dark brown hair, short dark beard. On the cross his garments have been taken (Mark 15:24): only a plain white linen cloth around his waist; reverent, no blood, no wounds shown",
+  "the bystanders": "first-century Judean onlookers in plain wool tunics and head-cloths, and one Roman soldier in a plain red tunic and simple helmet; no weapons raised",
+  "David": "King David as an older man (the psalm's heading: 'A Psalm by David'): grey-streaked dark beard, a plain dark-red wool mantle, a thin gold circlet; shown praying, not as a portrait of the psalm's events"
+ },
+ "period": "Jerusalem, about AD 30: a rocky hill outside the city walls with three wooden crosses (Mark 15:27); historically plausible clothing; no modern objects; no writing or signs anywhere (no readable inscription).",
+ "shots": [
+  {
+   "id": "o1",
+   "kind": "clip",
+   "covers": "HOOK (0 s): 'Jesus' cry from the cross is the first line of a psalm.' under the big hook title",
+   "picture_prompt": "A rocky hill outside ancient Jerusalem under a heavy, unnaturally dark midday sky: three wooden crosses stand on the hilltop, seen from below and at a distance; Jesus is on the central cross, his head lifted toward the dark sky, mouth open in a cry; he wears only a plain white linen cloth around his waist; no blood, no wounds visible; a few small onlookers in dark cloaks stand at a distance below. The two men on the other crosses are dim silhouettes. Reverent and solemn. No signs, no writing anywhere.",
+   "clip_prompt": "Dark clouds roll slowly across the sky above the crosses; Jesus lifts his head higher toward the sky and cries out; the small onlookers below look up; a cold wind moves their cloaks."
+  },
+  {
+   "id": "o2",
+   "kind": "clip",
+   "covers": "MAR 15:33 label: 'When the sixth hour had come, there was darkness over the whole land until the ninth hour.'",
+   "picture_prompt": "A wide view of the walls and towers of ancient Jerusalem and the rocky hill outside them under a strange darkness at midday: the sun is hidden behind heavy black clouds, the land is dim and grey-blue; on the road below the wall, a few small figures in cloaks stop and look up at the sky. The three crosses are tiny distant silhouettes on the hill. No signs, no writing.",
+   "clip_prompt": "Heavy black clouds slide slowly across the hidden sun and the land grows darker; the small figures on the road pull their cloaks tighter and look up; the camera slowly pushes in."
+  },
+  {
+   "id": "o3",
+   "kind": "clip",
+   "covers": "MAR 15:34 (THE VERSE, full card): 'At the ninth hour Jesus cried with a loud voice ...'",
+   "picture_prompt": "Jesus on the cross, seen from below at chest height against the dark sky: his face lifted upward in anguish, eyes toward heaven, mouth open crying out; his arms stretched out along the wooden crossbeam, his hands outside the frame; dark brown shoulder-length hair, short beard, the same face as in the reference picture; no robe; no blood, no wounds visible, no crown. Reverent, solemn, dim stormy light. Exactly one person.",
+   "clip_prompt": "Jesus draws a deep breath and cries out with a loud voice toward the dark sky, his chest rising; then he lowers his head slightly; dark clouds move behind him."
+  },
+  {
+   "id": "o4",
+   "kind": "clip",
+   "covers": "'Some who stood by said, Behold, he is calling Elijah. One gave him vinegar on a sponge.' (MAR 15:35 label)",
+   "picture_prompt": "At the foot of the cross on the dim rocky hill, seen from the side: a small group of Judean onlookers in plain wool tunics and head-cloths look up toward the cross (only the bottom of its wooden upright is visible at the edge of the frame); one bearded man points upward, speaking to the man beside him; another man raises a long thin reed with a sponge on its end upward out of the top of the frame; a Roman soldier in a plain red tunic stands behind them. About five people, all fully inside the frame. No blood. No writing.",
+   "clip_prompt": "The man lifts the reed with the sponge slowly upward; the bearded man points up and speaks to his neighbour, who shrugs; the others watch, looking up; the wind moves their cloaks."
+  },
+  {
+   "id": "o5",
+   "kind": "clip",
+   "covers": "'But those are the opening words of Psalm 22, a psalm of David.' (PSA 22:1 label)",
+   "picture_prompt": "Night in a plain stone room in ancient Israel lit by one small clay oil lamp: King David, an older man with a grey-streaked dark beard, a plain dark-red wool mantle and a thin gold circlet, kneels on the floor, his head bowed and his hands open in anguished prayer, his face lined with grief; a harp leans against the wall in the shadows. Exactly one person, fully inside the frame. No writing.",
+   "clip_prompt": "David lifts his face in anguish, his lips moving in prayer, then closes his eyes; the lamp flame flickers and its warm light moves across his face."
+  },
+  {
+   "id": "o6",
+   "kind": "clip",
+   "covers": "'Later, that same psalm says, when he cried to him, he heard. And it ends in praise.' (PSA 22:24 label)",
+   "picture_prompt": "Dawn on a flat rooftop in ancient Jerusalem: King David (the same older man with a grey-streaked dark beard, plain dark-red wool mantle and thin gold circlet) stands facing the rising sun, his arms lifted in praise and his face full of joy and relief; golden morning light spreads over the stone houses and hills behind him. Exactly one person, fully inside the frame, seen from the side and a little in front. No writing.",
+   "clip_prompt": "David slowly raises his hands higher in praise and smiles with his eyes closed; the golden sunlight grows warmer across his face; a light breeze moves his mantle."
+  },
+  {
+   "id": "o7",
+   "kind": "clip10",
+   "covers": "'Many readers believe Jesus was pointing to the whole psalm, not just its cry.' and the end card (10 s)",
+   "picture_prompt": "The rocky hill outside ancient Jerusalem seen from a distance in the late afternoon: the three wooden crosses stand small against the sky as the dark clouds begin to break and shafts of pale light fall through; in the foreground, a few women in plain dark cloaks and head-coverings stand watching quietly from afar, seen from behind. Reverent and still. No blood. No signs, no writing.",
+   "clip_prompt": "The clouds slowly part and shafts of pale light spread over the hill; the women stand still, one lowers her head; the wind moves their cloaks; the camera slowly pushes in."
+  }
+ ],
+ "publish": {
+  "proposed_slot": "Fri Jan 15 2027, YouTube 12 PM / TikTok 1 PM America/Chicago",
+  "scheduled": false,
+  "pack": "episodes/verse/publish.md"
+ }
+}

@@ -1,0 +1,17 @@
+// Verse in Context v004, Matthew 18:20 (card texts = the narration's WEB quotes; the hook title's leading "…" is styling:
+// the quote starts mid-verse). Safety note per the independent review (must-fix), code-drawn during g2.
+VERSE_SHORT({
+  ref: 'Matthew 18:20',
+  hook: { lines: ['“…where two or three', 'are gathered together', 'in my name”'], size: 90, y: 760, shrink: 3.1 },
+  cards: [
+    { ref: 'Matthew 18:16', text: 'at the mouth of two or three witnesses every word may be established.',
+      t0: (w, b) => w(/^at$/, b('g2').start) - 0.3, t1: (w, b) => b('g2').end + 0.3 },
+    { ref: 'Matthew 18:20', main: true, text: 'For where two or three are gathered together in my name, there I am in the middle of them.',
+      t0: (w, b) => w(/^For$/, b('g3').start) - 0.3, t1: (w, b) => b('g3').end + 0.35 },
+  ],
+  notes: [
+    { text: 'If someone has harmed you, this isn’t a rule to face them alone. Get safe, and get help.',
+      lines: ['If someone has harmed you,', 'this isn’t a rule to face them alone.', 'Get safe, and get help.'],
+      t0: (w, b) => b('g2').start + 0.2, t1: (w, b) => b('g2').end + 0.6 },
+  ],
+});

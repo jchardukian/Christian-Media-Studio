@@ -1,0 +1,74 @@
+{
+ "episode": "ep006-short1",
+ "status": "v1 built 2026-12-14 at $0 (Kokoro bm_george, owned clips, p000 pillars, code-drawn Genesis 5 list). Not approved, not scheduled. From ep006 section 2 (Enoch).",
+ "working_title": "8 Lives in Genesis 5 End With 'Then He Died.' Enoch's Doesn't",
+ "target_length": "about 30 s",
+ "visual_plan": "0 s: g5 (old man walking the hills) moving from frame 0 under the hook title; the Genesis 5 list (code-drawn, 9:16) with 'THEN HE DIED' stamps landing on each name; Enoch's row turns gold ('GOD TOOK HIM'); the p000 pillar glide to Enoch's 365 under the GEN 5:24 card (THE VERSE); w2 (scribe with a scroll) under HEB 11:5; Methuselah's pillar rising to 969 with a stamp; r8 (a man walking into the sunrise) under the last line and the end card. Chimes: 2 (open + GEN 5:24).",
+ "accuracy_note": "Genesis 5 has ten names; nine lives are recorded in full (Noah's ends in Genesis 9:29). Eight of the nine end 'then he died'; Enoch's does not (5:24). So the hook says 'eight lives end with the same three words. One doesn't.', not 'every name'. The list on screen shows all ten names; only the eight stamped rows carry 'THEN HE DIED'; Noah's row reads 'story continues (Gen 9:29)'.",
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Eight lives in Genesis chapter five end the same way. One doesn't."
+  },
+  {
+   "id": "h2",
+   "scene": "ngen5",
+   "kind": "scripture",
+   "text": "Adam, nine hundred thirty years, [[GEN 5:5|then he died]]. Seth, [[GEN 5:8|then he died]]. Jared, [[GEN 5:20|then he died]]."
+  },
+  {
+   "id": "h3",
+   "scene": "nenoch",
+   "kind": "scripture",
+   "text": "Then Enoch. [[GEN 5:24|Enoch walked with God, and he was not found, for God took him.]]",
+   "cards": [
+    {
+     "ref": "GEN 5:24",
+     "text": "Enoch walked with God, and he was not found, for God took him.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "nenoch",
+   "kind": "scripture",
+   "text": "Hebrews says he [[HEB 11:5|was taken away, so that he wouldn’t see death]].",
+   "cards": [
+    {
+     "ref": "HEB 11:5",
+     "text": "was taken away, so that he wouldn’t see death",
+     "display_text": "…was taken away, so that he wouldn’t see death…"
+    }
+   ]
+  },
+  {
+   "id": "h5",
+   "scene": "nenoch",
+   "kind": "scripture",
+   "text": "Even his son Methuselah, the longest life in the Bible: [[GEN 5:27|nine hundred sixty-nine years, then he died]]."
+  },
+  {
+   "id": "h6",
+   "scene": "nenoch",
+   "kind": "commentary",
+   "text": "Enoch's record ends with a walk, not a death."
+  },
+  {
+   "id": "h7",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Follow for the full story."
+  }
+ ],
+ "endcard": {
+  "kicker": "WHO NEVER DIED?",
+  "lines": [
+   "Follow for",
+   "the full story"
+  ],
+  "size": 104
+ }
+}

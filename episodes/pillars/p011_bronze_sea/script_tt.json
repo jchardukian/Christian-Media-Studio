@@ -1,0 +1,120 @@
+{
+ "episode": "pillars_p011_bronze_sea",
+ "note": "LONG CUT (coordinator 2027-01-01: 90-130 s, answer held to the last third). 1 Kings 7:23-26, 39, 46; 2 Chronicles 4:6 (the reveal); Exodus 30:19; 2 Kings 25:13. Cubit ~18 in, bath ~22 L (estimates vary). The 30-cubit line is not read (the verse is cut before it). Hook reworked 2027-01-01 (Ark-study rules): 'Solomon's bronze sea held two thousand baths. Why?'",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Solomon's bronze sea held two thousand baths. Why?"
+  },
+  {
+   "id": "s2",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "It stood in the courtyard of Solomon's temple in Jerusalem."
+  },
+  {
+   "id": "s3",
+   "scene": "rhook",
+   "kind": "scripture",
+   "text": "[[1KI 7:39|He set the sea on the right side of the house eastward and toward the south.]]"
+  },
+  {
+   "id": "s4",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "[[1KI 7:23|He made the molten sea ten cubits from brim to brim, round in shape. Its height was five cubits]]."
+  },
+  {
+   "id": "s5",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "At about eighteen inches a cubit, that's about fifteen feet across, and seven and a half feet high. Taller than a man."
+  },
+  {
+   "id": "s6",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Molten means cast. Bronze, poured into a mold in the ground."
+  },
+  {
+   "id": "s7",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "[[1KI 7:46|The king cast them in the plain of the Jordan, in the clay ground between Succoth and Zarethan.]]"
+  },
+  {
+   "id": "s8",
+   "scene": "rgen",
+   "kind": "scripture",
+   "text": "[[1KI 7:26|It was a hand width thick. Its brim was worked like the brim of a cup, like the flower of a lily.]]"
+  },
+  {
+   "id": "s9",
+   "scene": "rlaw",
+   "kind": "scripture",
+   "text": "[[1KI 7:25|It stood on twelve oxen, three looking toward the north, and three looking toward the west, and three looking toward the south, and three looking toward the east]]."
+  },
+  {
+   "id": "s10",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "And it held two thousand baths. So how much water is that? And why would a temple need it?"
+  },
+  {
+   "id": "s11",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "A bath was a liquid measure, the same size as an ephah of grain. It's often put at about twenty-two liters. Estimates vary."
+  },
+  {
+   "id": "s12",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "So two thousand baths is about forty-four thousand liters. Over eleven thousand gallons of water."
+  },
+  {
+   "id": "s13",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "So what was all that water for? Second Chronicles gives the answer."
+  },
+  {
+   "id": "s14",
+   "scene": "rkings",
+   "kind": "scripture",
+   "text": "[[2CH 4:6|He also made ten basins, and put five on the right hand and five on the left, to wash in them. The things that belonged to the burnt offering were washed in them, but the sea was for the priests to wash in.]]"
+  },
+  {
+   "id": "s15",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "The basins were for the offerings. The sea was for the priests. In the law of Moses, priests washed before they served."
+  },
+  {
+   "id": "s16",
+   "scene": "rkings",
+   "kind": "scripture",
+   "text": "[[EXO 30:19|Aaron and his sons shall wash their hands and their feet in it.]]"
+  },
+  {
+   "id": "s17",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "And the sea itself? Centuries later, the Babylonians broke it up."
+  },
+  {
+   "id": "s18",
+   "scene": "rquiet",
+   "kind": "scripture",
+   "text": "[[2KI 25:13|The Chaldeans broke up the pillars of bronze that were in the LORD’s house and the bases and the bronze sea that were in the LORD’s house, and carried the bronze pieces to Babylon.]]"
+  },
+  {
+   "id": "s19",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "Follow for the next Bible mystery."
+  }
+ ]
+}

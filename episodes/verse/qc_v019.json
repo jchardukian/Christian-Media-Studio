@@ -1,0 +1,34 @@
+{
+ "video": "deliverables/review/videos/verse_v019_v1.mp4",
+ "sha256": "462e1e59cfce1de0feeb9a0c9f27351f0dec3a058829ae8a88736e78dd2e7159",
+ "date": "2026-12-14",
+ "duration": 47.667,
+ "video_info": {"width": 1080, "height": 1920, "fps": 30, "frames": 1430, "audio": "AAC 48 kHz"},
+ "decode_errors": 0,
+ "motion": {
+  "audit_motion": "audit_motion.py 19: VIOLATIONS 0 (7 clips, 10 shots, forward only, no stills in first 10 s; 1430 frames: 0 frozen runs >= 0.3 s, 0 repeated frames; end-card hold 2.96 s, allowed, under the blurred live end card with the END_DRIFT push-in)",
+  "freezes": []
+ },
+ "loudness": {"lufs": -14.2, "true_peak_dbtp": -1.5, "lra": 0.9},
+ "chimes": {"count": 2, "at": [0.3, 16.67], "note": "tools/sfx_mix.py --events versen2, Shorts chime cap (7 -> 2): the open and the THE VERSE beat (Jonah 2:2)"},
+ "asr": {"match": "132/132 (100%)", "method": "local speech recognition (tools/align_words.py setup) on the final mp4 (16 kHz mono); also 132/132 on the narration wav (align_words.py)"},
+ "scripture": "tools/scripture.py episodes/verse/v019.json: OK, 12 (6 spoken quotations and 6 on-screen cards, all verbatim WEB)",
+ "hook": "'Inside the fish, Jonah prayed / like he was already rescued' big title (72 px, y 1180 so his lifted face stays clear) from frame 0 over the moving y1 clip (Jonah praying inside the fish, hands rising), spoken as the first sentence (0.25-4.18 s); first scripture card at 8.72 s",
+ "contact_sheet": "deliverables/review/verse_v019_contact.png",
+ "frame_qc": [
+  "All 8 pictures viewed before animating; every clip viewed as an 8-12 frame strip, y2 and y7 also at full size.",
+  "y2/y5 take 1: sharp band between blurred bands -> $0 crops to 9:16 (originals in ai/img/raw/, gitignored).",
+  "y4 take 1: seaweed ring round Jonah's forehead in front of a halo-like glow (read as a crown on a stock Jesus figure) -> retaken as an edit ($0.08); take 2 has nothing on his head and a dark background.",
+  "y2 clip: from ~4.7 s an extra sailor slides in at the right edge -> used only to 4.40 s (USABLE 4.60).",
+  "Hook title first sat over Jonah's face (y 760); moved to y 1180 ($0 overlay re-render)."
+ ],
+ "weak_spots": [
+  "y2 (about 7-8 s): the wave's spray briefly blurs the sailors' and Jonah's faces; reads as spray, no lasting distortion.",
+  "y2 is a crop of a 404 px wide band and y5 of a 434 px band, upscaled: softer than the other shots (y5 sits under the dimmed THE VERSE card).",
+  "y6 and y3: the huge fish looks like a whale shark (a fish, spotted); no species is named in the script.",
+  "Jonah's look (long hair, beard, robe, raised hands in light) follows the race005 portrait and could remind some viewers of common Jesus imagery; he is named in the first word and the title.",
+  "The end-card tail holds the last frame for 2.96 s (under the blurred card with drift; the footage budget allowed no more clip)."
+ ],
+ "spend": {"ledger_before": 37.50, "ledger_after": 39.82, "this_short": 2.32, "approved": 2.40, "fal_cap_env": 39.90, "items": "8 pictures $0.64 (7 + y4 retake), six 5 s clips $1.26, one 10 s clip $0.42; no errors"},
+ "pass": true
+}

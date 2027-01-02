@@ -1,0 +1,103 @@
+{
+ "video": "deliverables/review/videos/verse_v039_v1.mp4",
+ "sha256": "a43c0e636d594bdfebbc916b87525d85f57ac5e3cde0e7832756d97f68529db9",
+ "tiktok_video": "deliverables/review/videos/verse_v039_v1_tt.mp4",
+ "tiktok_sha256": "3b6ecc0bcd812c910ea89d4a5c12e55d7f98c37f19a3a64a95b04a6d7529b348",
+ "contact_sheet": "deliverables/review/verse_v039_contact.png",
+ "date": "2027-01-01",
+ "title": "Why Did They Pick Up Stones After Jesus Said This? | John 8",
+ "duration": {
+  "youtube": 20.367,
+  "tiktok": 20.367
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "edit": "0.00-  2.40 anim  st1 clip 0.00-2.16 of 3.15 s at 0.9x | 2.40-  3.50 anim  st2 clip 0.00-0.99 of 5.04 s at 0.9x | 3.50-  4.50 anim  st1 clip 2.16-3.06 of 3.15 s at 0.9x | 4.50-  8.99 anim  st2 clip 1.00-5.04 of 5.04 s at 0.9x | 8.99- 12.90 anim  st3 clip 0.00-3.52 of 5.04 s at 0.9x | 12.90- 17.85 anim  st4 clip 0.00-4.46 of 5.04 s at 0.9x | 17.85- 19.35 anim  st4 clip 4.46-5.03 of 5.04 s at 0.38x (same shot, under the end card) | 19.35- 20.35 hold  st4 last frame, under the blurred end card",
+  "audit_motion": "VIOLATIONS 0 — track frames 611 (20.37 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.00; end-card hold 1.00 s (allowed, under the blurred end card)",
+  "stills": "no still image anywhere; the first 10 s are all moving clips; the only held frame is the opt-in end-card hold under the drifting blurred card (1.0 s)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.5,
+   "lra": 3.0
+  },
+  "tiktok": {
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.5,
+   "lra": 3.0
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   5.68
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beats of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 45,
+   "words": 46,
+   "diffs": [
+    [
+     "fifty",
+     "50"
+    ]
+   ]
+  },
+  "tiktok": {
+   "matched": 45,
+   "words": 46,
+   "diffs": [
+    [
+     "fifty",
+     "50"
+    ]
+   ]
+  },
+  "note": "45/46 ('fifty' transcribed as the numeral '50': same word)"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 45,
+   "median_s": 0.01,
+   "max_s": 0.33
+  },
+  "tiktok": {
+   "matched_words": 45,
+   "median_s": 0.01,
+   "max_s": 0.33
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the beat start +0.03 s; first caption on frame 0."
+ },
+ "scripture": "OK: 5 scripture quotations verified verbatim against engwebp_vpl.txt (python3 tools/scripture.py episodes/verse/v039.json); main card text checked against the same WEB verse.",
+ "quotes": [
+  "They challenged Jesus: [[JOH 8:57|You are not yet fifty years old! Have you seen Abraham?]]",
+  "He answered, [[JOH 8:58|before Abraham came into existence, I AM.]]",
+  "[[JOH 8:59|Therefore they took up stones to throw at him]].",
+  "Why? Many scholars hear God’s name, given to Moses: [[EXO 3:14|I AM WHO I AM]]."
+ ],
+ "hook": "Frame 0: st1, a TRUE close-up of an enraged man raising a stone in the temple court, moving from frame 0; 'Why the / stones?' from frame 0; series tag hidden 0-2.5 s.",
+ "frames": "Every clip checked at 2 fps (0.25-4.75 s in 0.5 s steps; ar3 and st1 at 4 fps) and the master on the contact sheet: no extra fingers or limbs, no warped faces, no stray text; God the Father never depicted; no gore; no strike or force shown. st1 used to 3.15 s (USABLE): from ~3.25 s he throws the stone and the camera whips.",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1); spoken numbers are captioned as words.",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.' (checked on the last frame of each file)",
+ "interpretation_labels": "'Why? Many scholars hear God’s name, given to Moses: I AM WHO I AM' labels the Exodus 3:14 link as interpretation.",
+ "cheap_fixes": "",
+ "weak_spots": "Four clips only, so st2 is split around st1's tail; 1.0 s end-card hold under the drifting blurred card. The 8:58 card fades out over 'Therefore they'."
+}

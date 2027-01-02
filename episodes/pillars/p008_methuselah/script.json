@@ -1,0 +1,61 @@
+{
+ "episode": "pillars_p008_methuselah",
+ "note": "Narration for 'Methuselah died the year of the Flood' (3D, code-drawn, $0, length test <=25 s). Revised 2026-12-16 to docs/research/why-they-went-viral-2026-12-16.md section 4: hook at 0 s, the proof held to the end (969 and Gen 5:27 are the last claims), interpretation said out loud, ends on a question to the viewer (no spoken CTA; the YouTube end card still says Subscribe). Numbers are the Hebrew (Masoretic) text's, as in the WEB: Gen 5:25, 5:28-29, 7:6, 5:27. Hook reworked 2026-12-17 (owner: hook too weak): a question at 0 s about the Bible's oldest man ('Did he drown?'), answered last and plainly ('The Bible never says how he died.').",
+ "beats": [
+  {
+   "id": "m1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "The Bible's oldest man died the year of the Flood. Did he drown?"
+  },
+  {
+   "id": "m2",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "At a hundred eighty-seven, Methuselah had Lamech.",
+   "cards": [
+    {
+     "ref": "GEN 5:25",
+     "text": "Methuselah lived one hundred eighty-seven years, then became the father of Lamech."
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "At a hundred eighty-two, Lamech had Noah."
+  },
+  {
+   "id": "m4",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Noah was six hundred when the flood came."
+  },
+  {
+   "id": "m5",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Add them up: nine hundred sixty-nine."
+  },
+  {
+   "id": "m6",
+   "scene": "rkings",
+   "kind": "scripture",
+   "text": "[[GEN 5:27]]",
+   "cards": [
+    {
+     "ref": "GEN 5:27",
+     "text": "All the days of Methuselah were nine hundred sixty-nine years, then he died.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "scene": "rquiet",
+   "kind": "commentary",
+   "text": "Did he drown? The Bible never says how he died."
+  }
+ ]
+}

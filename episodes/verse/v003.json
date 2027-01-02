@@ -1,0 +1,58 @@
+{
+ "episode": "verse-v003",
+ "working_title": "Philippians 4:13 Was Written From Prison",
+ "beats": [
+  {
+   "id": "p1",
+   "scene": "hook",
+   "text": "[[PHI 4:13|I can do all things through Christ]]. It's on gym shirts and game-day eye black. But Paul first wrote it about something harder.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PHI 4:13",
+     "text": "I can do all things through Christ"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "scene": "prison",
+   "text": "He wrote as a prisoner, thanking a church for a gift. [[PHI 4:11|I have learned in whatever state I am, to be content in it.]] [[PHI 4:12|I know how to be humbled, and I also know how to abound.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PHI 4:11",
+     "text": "I have learned in whatever state I am, to be content in it."
+    },
+    {
+     "ref": "PHI 4:12",
+     "text": "I know how to be humbled, and I also know how to abound."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "scene": "verse",
+   "text": "Then, [[PHI 4:13|I can do all things through Christ who strengthens me.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "PHI 4:13",
+     "text": "I can do all things through Christ who strengthens me."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "scene": "point",
+   "text": "Here, 'all things' means contentment, in plenty and in need. Plenty of believers still pray it before a big game. But first, it's strength to be content, whatever you face.",
+   "kind": "commentary"
+  },
+  {
+   "id": "p5",
+   "scene": "send",
+   "text": "Follow for more verses in context.",
+   "kind": "commentary"
+  }
+ ]
+}

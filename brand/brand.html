@@ -1,0 +1,58 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"EB Garamond";src:url("../assets/fonts/EBGaramond-Italic[wght].ttf");font-style:italic;font-weight:400 800}
+@font-face{font-family:"Fraunces";src:url("../assets/fonts/Fraunces[SOFT,WONK,opsz,wght].ttf");font-weight:100 900}
+@font-face{font-family:"Nunito";src:url("../assets/fonts/Nunito[wght].ttf");font-weight:200 1000}
+body{margin:0;background:#000}svg{display:block}
+</style></head><body>
+<!-- Avatar 800x800: an open book whose pages rise into a path toward the sunrise -->
+<svg id="avatar" width="800" height="800" viewBox="0 0 800 800">
+ <defs><radialGradient id="aglow" cx="0.5" cy="0.42" r="0.6"><stop offset="0" stop-color="#fff8ea"/><stop offset="1" stop-color="#f6e6cc"/></radialGradient></defs>
+ <rect width="800" height="800" fill="url(#aglow)"/>
+ <g fill="#f0a93e">
+  <circle cx="400" cy="290" r="128"/>
+  <g stroke="#f0a93e" stroke-width="22" stroke-linecap="round">
+   <line x1="400" y1="110" x2="400" y2="132"/><line x1="268" y1="168" x2="284" y2="184"/><line x1="532" y1="168" x2="516" y2="184"/>
+   <line x1="212" y1="290" x2="236" y2="290"/><line x1="588" y1="290" x2="564" y2="290"/>
+  </g>
+ </g>
+ <!-- the path: one shape with the book, rising and narrowing into the sun -->
+ <path d="M352,520 C340,470 430,440 418,392 C410,360 386,338 396,300 L404,300 C400,336 436,360 444,396 C458,452 392,476 448,520 Z" fill="#c8643b"/>
+ <!-- open book -->
+ <path d="M400,520 C330,478 236,476 150,500 L150,650 C236,628 330,632 400,672 Z" fill="#c8643b"/>
+ <path d="M400,520 C470,478 564,476 650,500 L650,650 C564,628 470,632 400,672 Z" fill="#b2542f"/>
+ <g fill="none" stroke="#fbf3e4" stroke-width="10" stroke-linecap="round" opacity="0.9">
+  <path d="M190,540 C260,526 330,530 372,552"/><path d="M190,580 C260,566 330,570 372,592"/>
+  <path d="M610,540 C540,526 470,530 428,552"/><path d="M610,580 C540,566 470,570 428,592"/>
+ </g>
+ <path d="M400,520 L400,672" stroke="#7d3820" stroke-width="8"/>
+</svg>
+<!-- Banner 2560x1440; text inside the 1546x423 safe area (x 507-2053, y 508-931) -->
+<svg id="banner" width="2560" height="1440" viewBox="0 0 2560 1440">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2438"/><stop offset="0.38" stop-color="#5b3f5e"/><stop offset="0.58" stop-color="#c8643b"/><stop offset="0.68" stop-color="#f0a93e"/></linearGradient>
+  <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#fff1c8"/><stop offset="0.35" stop-color="#f7c86a"/><stop offset="1" stop-color="#f0a93e" stop-opacity="0"/></radialGradient>
+  <filter id="sh" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1a1424" flood-opacity="0.55"/></filter>
+ </defs>
+ <rect width="2560" height="1440" fill="url(#sky)"/>
+ <circle cx="1280" cy="860" r="300" fill="url(#sun)"/>
+ <circle cx="1280" cy="860" r="92" fill="#fff1c8"/>
+ <g fill="#fbf3e4" opacity="0.7"><circle cx="420" cy="180" r="3"/><circle cx="760" cy="300" r="2"/><circle cx="1100" cy="140" r="2.5"/><circle cx="1650" cy="230" r="2"/><circle cx="2010" cy="120" r="3"/><circle cx="2300" cy="330" r="2"/><circle cx="260" cy="420" r="2"/></g>
+ <path d="M0,880 C300,820 600,850 900,830 C1100,815 1200,850 1280,852 C1400,850 1600,800 1900,820 C2200,840 2400,800 2560,820 L2560,1440 L0,1440 Z" fill="#7a4a52"/>
+ <path d="M0,940 C400,900 800,950 1150,920 C1450,895 1800,960 2200,930 C2380,918 2480,930 2560,925 L2560,1440 L0,1440 Z" fill="#4a3446"/>
+ <path d="M0,1010 C500,980 900,1020 1280,1000 C1700,980 2100,1030 2560,1000 L2560,1440 L0,1440 Z" fill="#2f2436"/>
+ <!-- the path winding to the sun -->
+ <path d="M1110,1440 C1150,1300 1350,1200 1290,1080 C1260,1010 1240,960 1276,908 L1284,908 C1262,960 1300,1010 1330,1076 C1400,1210 1250,1320 1350,1440 Z" fill="#e9b27a" opacity="0.85"/>
+ <!-- the cast walking toward the sunrise (silhouettes) -->
+ <g fill="#2a2438">
+  <g transform="translate(1292,1030) scale(1.0)"><circle cx="0" cy="-74" r="13"/><path d="M-13,-58 Q0,-64 13,-58 L18,-10 L8,-10 L4,20 L-4,20 L-8,-10 L-18,-10 Z"/></g>
+  <g transform="translate(1268,990) scale(0.78)"><circle cx="0" cy="-74" r="13"/><path d="M-16,-58 Q0,-64 16,-58 L24,8 L-24,8 Z"/></g>
+  <g transform="translate(1246,990) scale(0.56)"><circle cx="0" cy="-74" r="13"/><path d="M-13,-58 Q0,-64 13,-58 L18,-10 L8,-10 L4,20 L-4,20 L-8,-10 L-18,-10 Z"/></g>
+ </g>
+ <g filter="url(#sh)">
+  <text x="560" y="725" font-family="Fraunces" font-weight="800" font-size="150" fill="#fbf3e4">The Bible,</text>
+  <text x="560" y="870" font-family="Fraunces" font-weight="800" font-size="150" fill="#f7c86a">Lived</text>
+  <text x="2000" y="690" text-anchor="end" font-family="EB Garamond" font-style="italic" font-weight="500" font-size="78" fill="#fbf3e4">Biblical wisdom</text>
+  <text x="2000" y="780" text-anchor="end" font-family="EB Garamond" font-style="italic" font-weight="500" font-size="78" fill="#fbf3e4">for real-life struggles</text>
+ </g>
+</svg>
+</body></html>

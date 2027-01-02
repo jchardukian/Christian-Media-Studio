@@ -1,0 +1,155 @@
+{
+ "episode": "verse-v029",
+ "working_title": "They Laughed at Jesus. Then a Dead Girl Stood Up (Mark 5)",
+ "status": "BUILT 2026-12-23 (owner approved the batch v029-v032, hard cap $10.00 incl. retakes). NOT uploaded, NOT scheduled. Build notes: publish.md '2026-12-23: new-format batch v029–v032'.",
+ "format": "NEW FORMAT TEST (2026-12-23): 15-25 s incl. the end card, one single moment, opening on the conflict. Built as v023/v028: photoreal picture -> 5 s Kling clip (produce.py / fal.py), forward-only hard-cut edit, big hook title from frame 0, Kokoro bm_george (tools/narrate.py --tight --speed 1.13 --pause_sentence 0.14 --tail 0.7), word captions, music.py, sfx_mix.py --events versen2 --max_chimes 2, silent blurred live end card (YouTube 'Subscribe / for more.', TikTok 'Follow / for more.').",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Mark 5:39–42",
+ "hook_title": {
+  "lines": [
+   "They laughed",
+   "at Jesus"
+  ],
+  "note": "Mark 5:40 'They ridiculed him.' Frame 0: the mourners laughing at Jesus (ja1)."
+ },
+ "beats": [
+  {
+   "id": "a1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "A twelve-year-old girl had died.",
+   "source_note": "Mark 5:35 'Your daughter is dead'; 5:42 'for she was twelve years old'."
+  },
+  {
+   "id": "a2",
+   "scene": "claim",
+   "kind": "scripture",
+   "text": "Jesus said, [[MAR 5:39|The child is not dead, but is asleep.]]",
+   "cards": [],
+   "source_note": "Spoken only (captions)."
+  },
+  {
+   "id": "a3",
+   "scene": "mock",
+   "kind": "scripture",
+   "text": "[[MAR 5:40|They ridiculed him.]]",
+   "cards": [],
+   "source_note": "Spoken only."
+  },
+  {
+   "id": "a4",
+   "scene": "hand",
+   "kind": "scripture",
+   "text": "He took her hand: [[MAR 5:41|Girl, I tell you, get up!]]",
+   "cards": [
+    {
+     "ref": "MAR 5:41",
+     "main": true,
+     "text": "Girl, I tell you, get up!",
+     "display_text": "…Girl, I tell you, get up!"
+    }
+   ],
+   "source_note": "Mark 5:41 'Taking the child by the hand, he said to her, \"Talitha cumi!\" which means, being interpreted, \"Girl, I tell you, get up!\"' THE VERSE (main card)."
+  },
+  {
+   "id": "a5",
+   "scene": "rise",
+   "kind": "scripture",
+   "text": "[[MAR 5:42|Immediately the girl rose up and walked]].",
+   "cards": [],
+   "source_note": "Payoff, spoken (captions); the picture carries it, so no card over her rising. Last spoken line; then the silent end card."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe",
+   "for more."
+  ],
+  "kicker": "VERSE IN CONTEXT",
+  "note": "YouTube master: SILENT card after the last spoken line, over the blurred live closing clip (finish.sh SILENT_END). TikTok master: the same card reading 'Follow / for more.' (build/v0NN_tt.json), also silent."
+ },
+ "characters": {
+  "Jesus": "Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) (refs m1/m5: the series Jesus of v008/v021/v023).",
+  "the girl": "a girl of about twelve, long dark hair, a plain cream linen dress; shown only peacefully lying as if asleep and then rising, smiling. No corpse imagery.",
+  "parents": "Jairus (forties, short greying beard, blue-grey robe) and her mother (dark head-covering)."
+ },
+ "period": "First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "ja1",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m1.png",
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the man in the cream robe and terracotta-red mantle walking in front in the first reference picture (same face, hair, beard, cream robe, terracotta mantle); take only him. Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the second reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "0-~2.6 s HOOK (big title \"They laughed / at Jesus\") + later \"They ridiculed him.\" (its tail)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Daylight in the small stone courtyard of a first-century Galilean house, a dark doorway behind. Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands calm in the right foreground, three-quarter view toward the camera, his face clearly visible, serene and patient. Facing him across the courtyard, five mourners laugh at him scornfully: two women in dark mourning shawls (one with tear streaks on her face, laughing in disbelief), two bearded men in plain tunics (one pointing at him and smirking) and a young flute player holding a wooden reed flute. Exactly six people, all fully inside the frame, everyone with two arms and two hands. Eye-level camera. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The mourners laugh mockingly at Jesus, shaking their heads; the man points at him and laughs; Jesus stays calm and still, looking at them with quiet patience. Very slow push-in. No new people appear."
+  },
+  {
+   "id": "ja2",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m5.png",
+    "m1.png"
+   ],
+   "ref_note": "Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the first reference picture (same face, hair, beard, clothes); take only him. Jesus looks exactly like the man in the cream robe and terracotta-red mantle walking in front in the second reference picture (same face, hair, beard, cream robe, terracotta mantle); take only him. ",
+   "covers": "~2.6-~5.7 s \"Jesus said, The child is not dead, but is asleep.\"",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Medium close-up, from the chest up: Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) stands in the doorway of the house, soft warm daylight on his face, his face clearly visible, calm, gentle and confident, about to speak, one hand lifted slightly with the palm open. Behind him, out of focus, two mourners in dark shawls. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks calmly and kindly to the mourners, a gentle reassuring expression; he lifts his open hand a little. Slow push-in. The people behind stay blurred. No new people appear."
+  },
+  {
+   "id": "ja3",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "m5.png"
+   ],
+   "ref_note": "Jesus looks exactly like the standing man in the cream robe and terracotta-red mantle in the first reference picture (same face, hair, beard, clothes); take only him. ",
+   "covers": "~7-~11.5 s \"He took her hand: Girl, I tell you, get up!\" (THE VERSE card)",
+   "picture_prompt": "Keep Jesus' face, hair, beard and clothing exactly as in the reference pictures of him. Inside a simple lamp-lit room of a first-century stone house, soft warm window light. A girl of about twelve (long dark hair, a plain cream linen dress, a wool blanket over her legs) lies peacefully on a low bed, eyes closed as if asleep, her face calm and natural. Jesus (a Middle-Eastern man of about thirty with a kind, reverent, warm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder) kneels beside the bed and gently holds her right hand in his, looking at her with tender confidence. Across the bed kneel her father (a dignified man in his forties, short greying beard, blue-grey robe) and her mother (dark head-covering, hands pressed to her mouth, hopeful). Exactly four people. Reverent and calm. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus holds the girl's hand gently and says a few quiet words to her; her parents watch, holding their breath. Very slow push-in. The girl lies still and peaceful. No new people appear."
+  },
+  {
+   "id": "ja4",
+   "kind": "clip",
+   "seconds": 5,
+   "refs": [
+    "ja3.png"
+   ],
+   "ref_note": "Keep every face exactly as in the reference picture. ",
+   "covers": "~11.5 s-end \"Immediately the girl rose up and walked.\" + silent end card",
+   "picture_prompt": "The same room, the same four people as in the reference picture (same Jesus, girl, father, mother, same clothes and light). The girl, eyes open and smiling, has risen and stands beside the bed, holding Jesus' hand; Jesus, now standing, smiles warmly; her mother reaches out to her with joy, her father stares in amazement. Exactly four people, everyone with two arms and two hands. Full figures, medium-wide shot. 9:16 vertical. First-century Galilee: historically plausible linen and wool clothing, stone and mud-brick houses; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The girl walks from the bed toward her mother, who embraces her with joy; the father covers his mouth in amazement; Jesus watches with a warm smile. Slow push-in. No new people appear."
+  }
+ ],
+ "publish": {
+  "youtube_title": "They Laughed at Jesus. Then a Dead Girl Stood Up | Mark 5",
+  "youtube_description": "Jairus' twelve-year-old daughter had died. Jesus said, \"The child is not dead, but is asleep.\" They ridiculed him. Then he took her by the hand: \"Girl, I tell you, get up!\" (Mark 5:35-42)\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated (a dramatization). Scripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Mark5 #VerseInContext #Christian",
+  "hashtags": [
+   "#Bible",
+   "#Jesus",
+   "#Mark5",
+   "#VerseInContext",
+   "#Christian"
+  ],
+  "tiktok_caption": "They laughed at Jesus. Then a dead girl stood up (Mark 5:39-42). #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "cost": {
+  "prices": "fal.py PRICE: picture $0.08, 5 s clip $0.21; narration/music/mix/build $0.",
+  "planned": "4 pictures + 4 clips = $1.16",
+  "batch_cap": "v029-v032 together: hard cap $10.00 incl. retakes (fal.py CAP 58.72 -> 68.72, lowered to the spend total after the build)"
+ },
+ "shot_id_note": "Shot id prefixes ja/ey/mo/ca: no files with these names existed in ai/img or ai/clip.",
+ "build": {
+  "edit": "ja1 0-2.50 (hook) | ja2 2.50-6.15 | ja1 6.15-7.70 (clip 2.40-3.95, 'They ridiculed him') | ja3 7.70-10.95 (THE VERSE 5:41 card ~7.8-10.9) | ja4 10.95-16.33 (end card from 13.77)",
+  "spend": 1.4,
+  "qc": "episodes/verse/qc_v029.json",
+  "weak_spots": "Mourners' laughter softens into smiles by ~2 s; in ja4 the girl is already standing when the shot begins (she rises out of shot) and hugs Jesus rather than walking to her mother; caption max offset 0.55 s is a chunk-edge artefact on 'Immediately' (snapped to the voice onset 11.04 s)."
+ }
+}

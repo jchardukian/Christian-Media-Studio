@@ -1,0 +1,83 @@
+{
+ "episode": "ep003-short4",
+ "working_title": "She Prayed the Same Prayer Every Night for 6 Months",
+ "extra": true,
+ "note": "Extra Short re-cut at $0 from existing narration and clips (tools/recut_narration.py). Draft, not approved.",
+ "beats": [
+  {
+   "id": "e1",
+   "scene": "hook",
+   "text": "Every night for six months, Elena has prayed the same prayer. For her son, Daniel. He moved away, stopped calling, stopped answering.",
+   "kind": "commentary",
+   "src": [
+    "long:b01.0",
+    "long:b01.1",
+    "long:b01.2"
+   ]
+  },
+  {
+   "id": "e2",
+   "scene": "night",
+   "text": "And every night, before she turns off the light, she checks her phone one more time. Nothing. Is God even listening?",
+   "kind": "commentary",
+   "src": [
+    "long:b01.3",
+    "long:b01.4",
+    "long:b02.1"
+   ]
+  },
+  {
+   "id": "e3",
+   "scene": "resolution",
+   "text": "Elena still prays for Daniel every night. One night she prayed the psalm instead of her own words. [[PSA 13:1|How long, LORD?]] And she found she could pray the end of it too. [[PSA 13:5|I trust in your loving kindness.]]",
+   "kind": "scripture",
+   "src": [
+    "long:b22.0",
+    "long:b22.1",
+    "long:b22.2",
+    "long:b22.3",
+    "long:b22.4"
+   ],
+   "cards": [
+    {
+     "ref": "PSA 13:1",
+     "text": "How long, LORD?"
+    },
+    {
+     "ref": "PSA 13:5",
+     "text": "I trust in your loving kindness."
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "scene": "friends",
+   "text": "Her phone is still quiet. But she isn't praying alone anymore. Two friends from church pray with her now, every Thursday.",
+   "kind": "commentary",
+   "src": [
+    "long:b22.5",
+    "long:b22.6",
+    "long:b22.7"
+   ]
+  },
+  {
+   "id": "e5",
+   "scene": "ending",
+   "text": "In the Bible, unanswered prayer isn't the end of the conversation. Sometimes it's where the most honest part begins.",
+   "kind": "commentary",
+   "src": [
+    "long:b23.0",
+    "long:b23.1"
+   ]
+  },
+  {
+   "id": "e6",
+   "scene": "send",
+   "text": "More in our full video.",
+   "kind": "commentary",
+   "src": [
+    "short2:w5.0"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1154 @@
+{
+ "read_at": "2026-12-17 ~16:45-17:00 UTC",
+ "cost": "$0; no vidIQ, no paid APIs, nothing downloaded except public thumbnails viewed for style notes",
+ "sources": [
+  "tools/channel_tracker.py RSS run 16:45 UTC",
+  "yt-dlp --flat-playlist YouTube search (sort by views, this week / this month filters; many queries returned 0 = throttled)",
+  "public youtube.com/shorts/<id> pages (date, views, likes, description <=600 chars)",
+  "public channel /shorts pages (subscriber counts)",
+  "Buffer list_posts includeMetrics (our YouTube + TikTok, 26 sent posts)"
+ ],
+ "shorts_pages": {
+  "CY--om4nph8": {
+   "date": "Nov 29, 2026",
+   "views": "979,193",
+   "likes": "20,371",
+   "comments": null,
+   "chid": "UCo8Eaezb1Z5cxQIigcgWyrg",
+   "desc": "In Genesis 5, every name ends the same way: \"and he died.\" Until one man breaks the pattern. Enoch never parted a sea or fought a giant. He just walked with God, so closely that one day, he never came back.\n\n\"By faith Enoch was taken up so that he should not see death, and he was not found, because God had taken him.\" Hebrews 11:5\n\nRead it yourself: Genesis ",
+   "title": "Only Two Men in Scripture Never Died",
+   "channel": "Pocket Bible Stories",
+   "duration_s": 79
+  },
+  "Sr1FB4SiWUU": {
+   "date": "Dec 4, 2026",
+   "views": "597,649",
+   "likes": "27,989",
+   "comments": null,
+   "chid": "UC5vjBnrIoO946sXfM6iVxuA",
+   "desc": "Every generation from Adam to Jesus, traced as one unbroken line. 🕊️\n\nEach line is a life from the Bible's genealogies. Watch for:\n• Lamech, Noah's father, was 56 when Adam died\n• Methuselah lived until the year of the Flood\n• The Flood cuts every line but eight\n• Lifespans shrink after the Flood\n• Jacob's sons, Jesse's sons and David's family branch off the line\n• The line continues through Nathan to Jesus\n\nScriptures: Genesis 5; Genesis 11; Ruth ",
+   "title": "Adam to Jesus: Every Generation in One Line #Shorts #faith #bible #christian",
+   "channel": "Luke 15",
+   "duration_s": 78
+  },
+  "cMAp7Z-cnFk": {
+   "date": "Dec 4, 2026",
+   "views": "587,735",
+   "likes": "17,225",
+   "comments": null,
+   "chid": "UCAq70Q4omh-RZZaaMTPHDUw",
+   "desc": "John 2:1-11 · John ",
+   "title": "if drinking is a sin, then why did Jesus make 150 gallons of wine? #wine #jesus #bible",
+   "channel": "Grace Remains",
+   "duration_s": 176
+  },
+  "dTmDCQyfwcY": {
+   "date": "Dec 12, 2026",
+   "views": "437,293",
+   "likes": "8,995",
+   "comments": null,
+   "chid": "UCPIuIrZkGWGtan1ZX1U2V6w",
+   "desc": "Most Christians picture heaven as the final stop. But Revelation 21 shows something bigger: a new heaven and a new earth, the holy city coming down out of heaven, and God Himself living with His people. Heaven isn't the end of the story. It's where the best part begins.\n\n📖 Revelation 21:1–3\n\n",
+   "title": "Why You WON'T Stay in Heaven Forever🤯🙏 #shorts #faith #animated",
+   "channel": "Ten Second Truth",
+   "duration_s": 21
+  },
+  "xyDJt0bL1BY": {
+   "date": "Nov 25, 2026",
+   "views": "424,253",
+   "likes": "14,093",
+   "comments": null,
+   "chid": "UCnID70bnA8CEptEdei-xQSw",
+   "desc": "What happened to the Virgin Mary after Jesus died? The Bible never says. The last time it shows her, she is praying in an upper room in Jerusalem with the disciples (Acts ",
+   "title": "What Happened to Mary After Jesus Died? The Bible Never Says",
+   "channel": "The Marian Light",
+   "duration_s": 133
+  },
+  "gBo8ILboiPs": {
+   "date": "Dec 12, 2026",
+   "views": "534,847",
+   "likes": "9,965",
+   "comments": null,
+   "chid": "UCKtlgiaWAiVOp3SmbNaXgRA",
+   "desc": "Seven angels pour out seven bowls of God's wrath: sores, the sea turned to blood, the rivers turned to blood, scorching fire, darkness on the beast's throne, the Euphrates dried up, and the greatest earthquake ever with hundred-pound hail. Revelation 16, as an animated retelling.\n\n",
+   "title": "The 7 Bowls of the End Times",
+   "channel": "Christian Tabernacle Radio",
+   "duration_s": 40
+  },
+  "TW2S5aqFkiY": {
+   "date": "Dec 1, 2026",
+   "views": "1,055,598",
+   "likes": "53,947",
+   "comments": null,
+   "chid": "UC5f7yO3WU_Ns0WDCQuP5bAw",
+   "desc": "There is a fascinating theory about the secret identity of the \"rich man\" in the Jesus Christ's famous parable of the \"rich man and Lazarus.\" But the most important part of this story is the WARNING Jesus is giving all of us.\n\nWatch this full episode of the Live Free Podcast here: ",
+   "title": "Could This Be the *SECRET* Identity of the \"Rich Man\" in Bible?",
+   "channel": "Lakepointe Church and Carlos Erazo",
+   "duration_s": 175
+  },
+  "5nTrKe8dKTc": {
+   "date": "Nov 29, 2026",
+   "views": "757,027",
+   "likes": "26,273",
+   "comments": null,
+   "chid": "UC8p6aqja2so3hfQCwaiutow",
+   "desc": "I've been studying the Bible for years and I've heard the Christmas nativity story literally hundreds of times, but I've never seen this insane detail that is linked to Jacob, the tribe of Judah, Jesus Christ and Herod the Great. Uncover this interesting Bible study looking at ancient history and the life of Herod the Great with Off The Kirb Ministries, Joe Kirby.\n\n",
+   "title": "The most *MIND-BLOWING* Christmas Nativity fact I've ever learned",
+   "channel": "Off The Kirb Ministries",
+   "duration_s": 146
+  },
+  "E6ox6BSE94c": {
+   "date": "Dec 5, 2026",
+   "views": "527,422",
+   "likes": "17,328",
+   "comments": null,
+   "chid": "UCp9DILzCDDC2AydCyS6BczA",
+   "desc": "After Jesus, 12 men walked out into the world. Only one died of old age.\nFollow each apostle's journey on the map: from Jerusalem to Rome, India, Ethiopia, Armenia and beyond.\n\nWhich journey surprised you the most? Tell me in the comments 👇\nSubscribe to Saga Routes for one epic journey every week.\n\n",
+   "title": "Story Of The12 Apostles #12apostles #history",
+   "channel": "Saga Routes",
+   "duration_s": 132
+  },
+  "JzClhdZVEns": {
+   "date": "Dec 4, 2026",
+   "views": "389,965",
+   "likes": null,
+   "comments": null,
+   "chid": "UCmfAsUD7APU0qWteMkf5OsA",
+   "desc": "What happens when two men face an entire enemy outpost?\nJonathan and his armour-bearer dared to step forward when fear held others back. Their courage became the beginning of an extraordinary victory as the Philistine camp fell into confusion.\nDiscover the powerful story of Jonathan's faith and courage.\n\n📖 Scripture: 1 Samuel 14:1–23.\n\nA powerful reminder that victory is not determined by numbers, but by the God in whom we put our trust.\nWelcome to Tossy Biblical Mysteries.\n\n",
+   "title": "JONATHAN: TWO MEN AGAINST AN ENTIRE ARMY! | Powerful Bible Story",
+   "channel": "Tossy Biblical Mysteries",
+   "duration_s": 171
+  },
+  "dXTITiSHyUc": {
+   "date": "Nov 19, 2026",
+   "views": "405,990",
+   "likes": "16,831",
+   "comments": null,
+   "chid": "UC150qr0ku5eYUR0nB0WDRBw",
+   "desc": "Is it a sin to wear a cross? Maybe you wear one. And the Ten Commandments say: \"Thou shalt not make unto thee any graven image… Thou shalt not bow down thyself to them\" (Exodus 20:4–5). Yet God once ordered a man to make one, and put it on a pole.\n\nThe man was Moses. Over three thousand years ago, fiery snakes poured into Israel's desert camp and people were dying. They begged for help, and God gave a cure: \"Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live\" (Numbers 21:6–9).\n\nCenturies later God's p",
+   "title": "Is It a Sin to Wear a Cross? #shorts",
+   "channel": "Why Would God",
+   "duration_s": 95
+  },
+  "7EVWyXXx0tw": {
+   "date": "Nov 18, 2026",
+   "views": "367,621",
+   "likes": "9,987",
+   "comments": null,
+   "chid": "UC150qr0ku5eYUR0nB0WDRBw",
+   "desc": "Is it a sin to cuss? You did it this week. And the Bible says the tongue \"is a fire… and it is set on fire of hell\" (James 3:6). But one man with an unclean mouth saw God… and fire touched his lips.\n\nThat man was Isaiah, about 2,700 years ago. In the temple he saw the Lord on His throne (Isaiah 6:1) and cried: \"I am undone; because I am a man of unclean lips\" (Isaiah 6:5). An angel, \"one of the seraphims\", flew to him with a live coal from the altar (Isaiah 6:6). The fire did not hurt him. It cleaned him: \"thine iniquity is taken away, and thy sin purged\" (Isaiah 6:7).\n\nThat was one coal, for ",
+   "title": "Is It a Sin to Cuss? #shorts",
+   "channel": "Why Would God",
+   "duration_s": 99
+  },
+  "sH5UlUKjpfM": {
+   "date": "Dec 12, 2026",
+   "views": "330,170",
+   "likes": "4,908",
+   "comments": null,
+   "chid": "UCBS-r7IF4woRE4xx6LoDOWg",
+   "desc": "God told Moses to throw down his staff.\n\nAt the burning bush on Mount Horeb, God told Moses to cast his staff on the ground. It became a serpent, and Moses fled from it. Then God told him to take it by the tail, and it became a staff again in his hand, a sign so the people would believe God had appeared to him.\n\n\"And he said, Cast it on the ground. And he cast it on the ground, and it became a serpent; and Moses fled from before it.\" — Exodus 4:3 (KJV)\n\nWhat is in your hand that God wants to use?\n\n",
+   "title": "Bible Story: God Turned Moses' Staff Into a Snake | Exodus 4:3",
+   "channel": "Epic Sky Music",
+   "duration_s": 23
+  },
+  "dAXi1II80_A": {
+   "date": "Dec 10, 2026",
+   "views": "320,815",
+   "likes": "1,921",
+   "comments": null,
+   "chid": "UC5xRLTsN3Ua9ybAZANbn5Bg",
+   "desc": "cstorybible.com\r\n\r\nThere's no space anywhere.\r\n\r\nBethlehem at night. The rooms were full. Door after door said the same thing.\r\n\r\nWhere could they go?\r\n\r\nCStory Bible Shorts\r\nLuke 2:1–7\r\n\r\nA glimpse of the story. The full episode is coming — follow along at\r\n",
+   "title": "cstorybible.com | There's No Space Anywhere #shorts",
+   "channel": "CStory Bible",
+   "duration_s": 21
+  },
+  "wJBNU3jgOSc": {
+   "date": "Dec 4, 2026",
+   "views": "499,168",
+   "likes": "10,832",
+   "comments": null,
+   "chid": "UC6myJeQhTMq-3LpFH-YlCjg",
+   "desc": "King Nebuchadnezzar erected a golden image and commanded everyone to bow down and worship it. Anyone who disobeyed would be thrown into a blazing furnace.\n\nBut Shadrach, Meshach and Abednego refused to compromise their faith.\n\nEven when threatened with death, they declared that their God was able to deliver them. And even if He did not, they would still refuse to worship the golden image.\n\nThe king ordered the furnace heated seven times hotter and had the three men thrown inside.\n\nBut when he looked into the fire, he saw FOUR men walking freely!\n\nThe three Hebrews emerged without injury. Not e",
+   "title": "Daniel Chapter 3 THEY REFUSED TO BOW AND WERE THROWN INTO FIRE! The Fiery Furnace #viral",
+   "channel": "NASmedia",
+   "duration_s": 179
+  },
+  "sO1cSuf6_T8": {
+   "date": "Dec 6, 2026",
+   "views": "2,203,364",
+   "likes": "20,118",
+   "comments": null,
+   "chid": "UCBRRq73kIUEfUtsKtaZwRzQ",
+   "desc": "Dropped keys. Coffee all over your coat. A car that won't start. A dog that refuses to move. 😩\n\nWorst day ever?\nOr the day He kept you. 🤍\n\n“He will not suffer thy foot to be moved: he that keepeth thee will not slumber.”\n— Psalm 121:3 (KJV)\n\nSome delays are protection. Send this to someone who is having a rough day 👇\n\nWatch Bible stories as cinematic series on HILA — link in bio.\n\n",
+   "title": "Worst day ever? Or the day He kept you 🤍 #shorts #jesus #faith",
+   "channel": "HILA Stories",
+   "duration_s": 25
+  },
+  "jSxpVDKF-mM": {
+   "date": "Dec 10, 2026",
+   "views": "1,935,112",
+   "likes": "42,350",
+   "comments": null,
+   "chid": "UC3SETrEGyeBPHBLSXRVkE3w",
+   "desc": null,
+   "title": "Jonah was inside the biggest fish for 3 days #biblestory #jonah #bible #jesus #movie #god",
+   "channel": "Chris and Jasmin",
+   "duration_s": 69
+  },
+  "TLBOzU_ingo": {
+   "date": "Dec 16, 2026",
+   "views": "285,600",
+   "likes": "12,113",
+   "comments": null,
+   "chid": "UCqhJDM8FLHAMr1EeUTp83bg",
+   "desc": "The Bible says God is love. But before the world, before people, before angels, who was there to love?\n\nIf God needed us in order to love, He would have changed the day He made us. Yet He says, \"I change not.\" The answer comes at night, just hours before the cross, when Jesus looks up and says: \"Father, you loved me before the creation of the world.\"\n\nA short look at the Trinity: the Father, the Son and the Holy Spirit. One God, and a love that was always there.\n\nVerses: 1 John 4:8, Malachi 3:6, Isaiah 64:8, John ",
+   "title": "This is why God cannot be alone  #animation #trinity",
+   "channel": "1260 Days",
+   "duration_s": 76
+  },
+  "x6sy6wTd-MM": {
+   "date": "Dec 7, 2026",
+   "views": "1,353,908",
+   "likes": "85,491",
+   "comments": null,
+   "chid": "UCqhJDM8FLHAMr1EeUTp83bg",
+   "desc": "Love needs a choice. The whole gospel in 87 seconds. ",
+   "title": "If You Were God, Would You Let Him Say No?  #animation",
+   "channel": "1260 Days",
+   "duration_s": 87
+  },
+  "OH0v_dKrafs": {
+   "date": "Dec 2, 2026",
+   "views": "1,585,192",
+   "likes": "114,289",
+   "comments": null,
+   "chid": "UC5CQMz_6bXy93QvNmRCFTxQ",
+   "desc": "33 years old. 3 in the afternoon. 3 crosses. Risen on the 3rd day. 3 women at the tomb. 3 denials, and 3 times \"Do you love me?\" ✝️\nFather, Son and Holy Spirit. Way, truth and life. Even creation seems to come in threes.\n\nI am protected. I am guided. I am loved. 🙏\nSay it with me, and share this with someone who needs it today.\n\n",
+   "title": "The number 3 is written all over Jesus' story ✝️ #shorts",
+   "channel": "ThinkBitz",
+   "duration_s": 91
+  },
+  "pO6Q3tdBakU": {
+   "date": "Dec 10, 2026",
+   "views": "172,739",
+   "likes": "6,054",
+   "comments": null,
+   "chid": "UC5CQMz_6bXy93QvNmRCFTxQ",
+   "desc": "7 days in a week. 7 colors in the rainbow. 7 notes in a scale. 7 trumpets at Jericho. Seventy times seven.\nWhy does this one number keep coming back, in nature, in history and all through the Bible?\nIn Hebrew, the word for seven is written with the same letters as the word for \"full\". Seven means complete.\n\nSend this to someone who still thinks it's just a number.\n\n",
+   "title": null,
+   "channel": null,
+   "duration_s": null
+  },
+  "mHBNf14powY": {
+   "date": "Dec 11, 2026",
+   "views": "399,595",
+   "likes": "4,306",
+   "comments": null,
+   "chid": "UCfgtqAZ0dpjkEvjwHSh0Zww",
+   "desc": "#elijahalejo",
+   "title": "A Raven Brought Him Bread #bible #short #miracle",
+   "channel": "Animated Bible Stories",
+   "duration_s": 23
+  },
+  "WD3c4wXlrUo": {
+   "date": "Dec 6, 2026",
+   "views": "145,232",
+   "likes": "2,099",
+   "comments": null,
+   "chid": "UCaYRTejx32T-JGDxL8khrYA",
+   "desc": "The house was packed. Four men opened the roof and lowered their paralyzed friend before Jesus.\n\nThen Jesus told him to rise — and he walked away carrying his mat.\n\n",
+   "title": null,
+   "channel": null,
+   "duration_s": null
+  },
+  "BMR1RWlkkvs": {
+   "date": "Dec 12, 2026",
+   "views": "91,883",
+   "likes": "1,744",
+   "comments": null,
+   "chid": "UCSdwCW11TH0HI9sNug8UYIA",
+   "desc": "God led him into a valley full of dry bones and asked:\n\"Son of man, can these bones live?\"\nHe spoke the word of the Lord… and they stood up. 😳🙏\n\n\"And he said unto me, Son of man, can these bones live? And I answered, O Lord GOD, thou knowest… O ye dry bones, hear the word of the LORD… Behold, I will cause breath to enter into you, and ye shall live… and they lived, and stood up upon their feet, an exceeding great army.\"\n— Ezekiel 37:3-5, 10 (KJV)\n\nDid you know this was in the Bible? Type \"AMEN\" if God has ever brought something in your life back to life. 🙏\n\n",
+   "title": null,
+   "channel": null,
+   "duration_s": null
+  }
+ },
+ "channel_subs": {
+  "Luke 15": {
+   "channel_id": "UC5vjBnrIoO946sXfM6iVxuA",
+   "handle": "@biblewithbro",
+   "subs_label": "4.14 thousand subscribers, 32 videos"
+  },
+  "Grace Remains": {
+   "channel_id": "UCAq70Q4omh-RZZaaMTPHDUw",
+   "handle": "@DGraceRemains",
+   "subs_label": "3.28 thousand subscribers, 71 videos"
+  },
+  "Christian Tabernacle Radio": {
+   "channel_id": "UCKtlgiaWAiVOp3SmbNaXgRA",
+   "handle": "@christiantabernacleradio",
+   "subs_label": "5.15 thousand subscribers, 1.3K videos"
+  },
+  "Saga Routes": {
+   "channel_id": "UCp9DILzCDDC2AydCyS6BczA",
+   "handle": "@SagaRoutes",
+   "subs_label": "4.73 thousand subscribers, 19 videos"
+  },
+  "1260 Days": {
+   "channel_id": "UCqhJDM8FLHAMr1EeUTp83bg",
+   "handle": "@1260d",
+   "subs_label": "7.43 thousand subscribers, 23 videos"
+  },
+  "ThinkBitz": {
+   "channel_id": "UC5CQMz_6bXy93QvNmRCFTxQ",
+   "handle": "@ThinkBitzz",
+   "subs_label": "11.3 thousand subscribers, 29 videos"
+  },
+  "Pocket Bible Stories": {
+   "channel_id": "UCo8Eaezb1Z5cxQIigcgWyrg",
+   "handle": "@PocketBibleStories",
+   "subs_label": "7.84 thousand subscribers, 47 videos"
+  },
+  "Ten Second Truth": {
+   "channel_id": "UCPIuIrZkGWGtan1ZX1U2V6w",
+   "handle": "@TruthInTenSeconds",
+   "subs_label": "12.6 thousand subscribers, 21 videos"
+  },
+  "HILA Stories": {
+   "channel_id": "UCBRRq73kIUEfUtsKtaZwRzQ",
+   "handle": "@hilastories_official",
+   "subs_label": "4.36 thousand subscribers, 33 videos"
+  },
+  "Animated Bible Stories": {
+   "channel_id": "UCfgtqAZ0dpjkEvjwHSh0Zww",
+   "handle": "@ladyleopublishing966",
+   "subs_label": "19.6 thousand subscribers, 655 videos"
+  },
+  "Thinking Through Theology": {
+   "channel_id": "UC-vQRPwNli9pH0vs7AZ7sEQ",
+   "handle": "@ThinkingThroughTheology-k2d",
+   "subs_label": "14 thousand subscribers, 41 videos"
+  },
+  "Lakepointe": {
+   "channel_id": "UC5f7yO3WU_Ns0WDCQuP5bAw",
+   "handle": "@LakepointeChurch",
+   "subs_label": "1.69 million subscribers, 1.1K videos"
+  },
+  "Epic Sky Music": {
+   "channel_id": "UCBS-r7IF4woRE4xx6LoDOWg",
+   "handle": "@EpicSkyMusic998",
+   "subs_label": "39.5 thousand subscribers, 79 videos"
+  },
+  "The Bible Lived": {
+   "channel_id": "UCnu5p9r-0hmIjZd5Bt_agAA",
+   "handle": "@TheBibleLived",
+   "subs_label": "73 subscribers, 14 videos"
+  }
+ },
+ "search_hits_300k_under_3min": [
+  {
+   "id": "g8VVqP8xQvI",
+   "channel": "RDK RUDRA GAMING ",
+   "title": "#animatedcarto",
+   "views": 24443967,
+   "duration_s": 47
+  },
+  {
+   "id": "kRgzwYuX290",
+   "channel": "KAIF ODDIN",
+   "title": "emotional story part 3#animatedcarto",
+   "views": 11999541,
+   "duration_s": 60
+  },
+  {
+   "id": "eHP7Y_RPTk0",
+   "channel": "Sol Amarelinho",
+   "title": "HOW TO DRAW JESUS",
+   "views": 11504378,
+   "duration_s": 97
+  },
+  {
+   "id": "BmYuVYywgjo",
+   "channel": "vinit Gamer Yt and 4 more",
+   "title": "#sheru #viral #core #tranding #animatedcarto #video #facts",
+   "views": 10359208,
+   "duration_s": 59
+  },
+  {
+   "id": "uS4sGmSg_Ew",
+   "channel": "Quiet With God",
+   "title": "Adam and Eve's Other Children (the part everybody skims) #faith #history #adam #eve #christianity",
+   "views": 6163994,
+   "duration_s": 180
+  },
+  {
+   "id": "jNaKVyuaOtQ",
+   "channel": "ZYLON_10K",
+   "title": "#sheru bhai",
+   "views": 6034938,
+   "duration_s": 75
+  },
+  {
+   "id": "78yC7HqSc0w",
+   "channel": "KAIF ODDIN",
+   "title": "emotional story part 2#animatedcarto",
+   "views": 5293869,
+   "duration_s": 60
+  },
+  {
+   "id": "rJlt79h17i8",
+   "channel": "KAIF ODDIN",
+   "title": "emotional story part 4#animatedcarto",
+   "views": 4778778,
+   "duration_s": 56
+  },
+  {
+   "id": "EbR2CGBvKtk",
+   "channel": "Animated Bible Stories",
+   "title": "Moses and the Burning Bush: The Staff Becomes a Serpent| Exodus 4:2-4 #bibleshorts",
+   "views": 4605623,
+   "duration_s": 16
+  },
+  {
+   "id": "DiiK8clq_NQ",
+   "channel": "Hazel Hailey Twins  and Joanna Joel",
+   "title": "We're going to tell a story🥰 Samuel Bible story🤍",
+   "views": 3151746,
+   "duration_s": 101
+  },
+  {
+   "id": "qm-Wq5nRp3o",
+   "channel": "ICE CREAM WORLD ",
+   "title": "#animation",
+   "views": 3036159,
+   "duration_s": 119
+  },
+  {
+   "id": "OuQUMpIP6Rw",
+   "channel": "Ajay-Babu- Hi-Teck",
+   "title": "#animatedcartoons",
+   "views": 2782172,
+   "duration_s": 153
+  },
+  {
+   "id": "VVuRAb9zOQM",
+   "channel": "GtfX",
+   "title": "#Sheru",
+   "views": 2380021,
+   "duration_s": 94
+  },
+  {
+   "id": "sO1cSuf6_T8",
+   "channel": "HILA Stories",
+   "title": "Worst day ever? Or the day He kept you 🤍 #shorts #jesus #faith",
+   "views": 2202943,
+   "duration_s": 25
+  },
+  {
+   "id": "Np8ncHKb8yM",
+   "channel": "Hᴀɴᴊɪ Gᴀᴍᴇʀ",
+   "title": "#animation #bts",
+   "views": 1999790,
+   "duration_s": 29
+  },
+  {
+   "id": "IuUmmma9hIo",
+   "channel": "KAIF ODDIN",
+   "title": "emotional story part 1 #animatedcarto",
+   "views": 1973401,
+   "duration_s": 60
+  },
+  {
+   "id": "jSxpVDKF-mM",
+   "channel": "Chris and Jasmin",
+   "title": "Jonah was inside the biggest fish for 3 days #biblestory #jonah #bible #jesus #movie #god",
+   "views": 1934713,
+   "duration_s": 69
+  },
+  {
+   "id": "YxbxAoOrS08",
+   "channel": "Abhishek ",
+   "title": "#animation",
+   "views": 1899176,
+   "duration_s": 57
+  },
+  {
+   "id": "Py-KX7etqPk",
+   "channel": "ICE CREAM WORLD ",
+   "title": "#animation",
+   "views": 1898885,
+   "duration_s": 127
+  },
+  {
+   "id": "sSpU8B2uLuk",
+   "channel": "TOXI CRAZES",
+   "title": "#sherubhai",
+   "views": 1686741,
+   "duration_s": 101
+  },
+  {
+   "id": "OH0v_dKrafs",
+   "channel": "ThinkBitz",
+   "title": "The number 3 is written all over Jesus' story ✝️ #shorts",
+   "views": 1585088,
+   "duration_s": 91
+  },
+  {
+   "id": "VK6GRdldF3o",
+   "channel": "ModoNox",
+   "title": "#animation",
+   "views": 1484364,
+   "duration_s": 102
+  },
+  {
+   "id": "krZbEYXITM4",
+   "channel": "ModoNox",
+   "title": "#animation",
+   "views": 1433402,
+   "duration_s": 121
+  },
+  {
+   "id": "SDsmWoc14fo",
+   "channel": "Afterhour Theory",
+   "title": "Codex Gigas: Did the Devil Write This Bible?",
+   "views": 1369137,
+   "duration_s": 160
+  },
+  {
+   "id": "x6sy6wTd-MM",
+   "channel": "1260 Days",
+   "title": "If You Were God, Would You Let Him Say No?  #animation",
+   "views": 1353757,
+   "duration_s": 87
+  },
+  {
+   "id": "Rl4tJ3sqYKs",
+   "channel": "BELIEFCLIPS ",
+   "title": "If Jesus is God... why did He cry \"My God, why have You forsaken Me?\" #bible #jesus #crucifixion",
+   "views": 1333612,
+   "duration_s": 178
+  },
+  {
+   "id": "elaTv4ZUAYA",
+   "channel": "Misty Sonaa",
+   "title": "#animation",
+   "views": 1120680,
+   "duration_s": 70
+  },
+  {
+   "id": "TW2S5aqFkiY",
+   "channel": "Lakepointe Church and Carlos Erazo",
+   "title": "Could This Be the *SECRET* Identity of the \"Rich Man\" in Bible?",
+   "views": 1055598,
+   "duration_s": 175
+  },
+  {
+   "id": "cNwSEIoKUo8",
+   "channel": "FFLEGENDZ006",
+   "title": "#animatedstory",
+   "views": 1039312,
+   "duration_s": 19
+  },
+  {
+   "id": "OJpoFEe-ago",
+   "channel": "BELIEFCLIPS ",
+   "title": "If Jonah was swallowed by a whale... how did he survive 3 days? #bible #jonah #christianshorts",
+   "views": 1033560,
+   "duration_s": 173
+  },
+  {
+   "id": "CY--om4nph8",
+   "channel": "Pocket Bible Stories",
+   "title": "Only Two Men in Scripture Never Died",
+   "views": 979005,
+   "duration_s": 79
+  },
+  {
+   "id": "V6LHVXPPepI",
+   "channel": "KAIF ODDIN",
+   "title": "maharani part 1#animatedcarto",
+   "views": 866940,
+   "duration_s": 60
+  },
+  {
+   "id": "oSxk8KJ6cCg",
+   "channel": "Kutty Bible Stories | Tamil",
+   "title": "ஆற்றில் மூழ்கிய இரும்புக் கோடாரி மிதந்தது எப்படி? | Elisha Floating Axehead Tamil Bible Story",
+   "views": 837205,
+   "duration_s": 89
+  },
+  {
+   "id": "5nTrKe8dKTc",
+   "channel": "Off The Kirb Ministries",
+   "title": "The most *MIND-BLOWING* Christmas Nativity fact I've ever learned",
+   "views": 757027,
+   "duration_s": 146
+  },
+  {
+   "id": "yjjqFY9dDU4",
+   "channel": "DEEPAK MEENA",
+   "title": "#animation",
+   "views": 641612,
+   "duration_s": 79
+  },
+  {
+   "id": "NTC-YtsPcfw",
+   "channel": "ModoNox",
+   "title": "#animation",
+   "views": 637399,
+   "duration_s": 108
+  },
+  {
+   "id": "_QS7FDoWAds",
+   "channel": "ANKUSH SR5 and N 1 TARZAN",
+   "title": "#animatedstory",
+   "views": 636309,
+   "duration_s": 31
+  },
+  {
+   "id": "xnKd9EWEYqM",
+   "channel": "Bible Chronicles Telugu",
+   "title": "యిర్మీయా ప్రాణాలను కాపాడిన ధైర్యవంతుడు ఎబెద్‌మెలెక్! 😱 | Bible Story Telugu",
+   "views": 625145,
+   "duration_s": 121
+  },
+  {
+   "id": "2yMzOirFai4",
+   "channel": "Pdx Rayan",
+   "title": "#animation",
+   "views": 615305,
+   "duration_s": 103
+  },
+  {
+   "id": "pXPzGwq8QbQ",
+   "channel": "Yash Shorts",
+   "title": "#Sheru",
+   "views": 600091,
+   "duration_s": 101
+  },
+  {
+   "id": "Sr1FB4SiWUU",
+   "channel": "Luke 15",
+   "title": "Adam to Jesus: Every Generation in One Line #Shorts #faith #bible #christian",
+   "views": 597550,
+   "duration_s": 78
+  },
+  {
+   "id": "cMAp7Z-cnFk",
+   "channel": "Grace Remains",
+   "title": "if drinking is a sin, then why did Jesus make 150 gallons of wine? #wine #jesus #bible",
+   "views": 587722,
+   "duration_s": 176
+  },
+  {
+   "id": "Fm54UmVz7cg",
+   "channel": "ADNAN VAI YT.99 and ADNAN VAI 99.0",
+   "title": "#animatedcarto",
+   "views": 570059,
+   "duration_s": 91
+  },
+  {
+   "id": "huzMeCtZYWA",
+   "channel": "MAISHA",
+   "title": "#banaraslitfest #cartoon",
+   "views": 554922,
+   "duration_s": 44
+  },
+  {
+   "id": "gBo8ILboiPs",
+   "channel": "Christian Tabernacle Radio",
+   "title": "The 7 Bowls of the End Times",
+   "views": 534771,
+   "duration_s": 40
+  },
+  {
+   "id": "E6ox6BSE94c",
+   "channel": "Saga Routes",
+   "title": "Story Of The12 Apostles #12apostles #history",
+   "views": 527422,
+   "duration_s": 132
+  },
+  {
+   "id": "ohJtX4pbibo",
+   "channel": "BELIEFCLIPS ",
+   "title": "If Noah's Flood Covered Everest..Where Did all the Water Go? #noahsark #bible #flood #genesis #jesus",
+   "views": 503124,
+   "duration_s": 174
+  },
+  {
+   "id": "wJBNU3jgOSc",
+   "channel": "NASmedia",
+   "title": "Daniel Chapter 3 THEY REFUSED TO BOW AND WERE THROWN INTO FIRE! The Fiery Furnace #viral",
+   "views": 499168,
+   "duration_s": 179
+  },
+  {
+   "id": "dTmDCQyfwcY",
+   "channel": "Ten Second Truth",
+   "title": "Why You WON'T Stay in Heaven Forever🤯🙏 #shorts #faith #animated",
+   "views": 437164,
+   "duration_s": 21
+  },
+  {
+   "id": "xyDJt0bL1BY",
+   "channel": "The Marian Light",
+   "title": "What Happened to Mary After Jesus Died? The Bible Never Says",
+   "views": 424251,
+   "duration_s": 133
+  },
+  {
+   "id": "dXTITiSHyUc",
+   "channel": "Why Would God",
+   "title": "Is It a Sin to Wear a Cross? #shorts",
+   "views": 405980,
+   "duration_s": 95
+  },
+  {
+   "id": "mHBNf14powY",
+   "channel": "Animated Bible Stories",
+   "title": "A Raven Brought Him Bread #bible #short #miracle",
+   "views": 399512,
+   "duration_s": 23
+  },
+  {
+   "id": "B-xm5dZXbZg",
+   "channel": "Pdx Rayan",
+   "title": "#animation",
+   "views": 395117,
+   "duration_s": 131
+  },
+  {
+   "id": "JzClhdZVEns",
+   "channel": "Tossy Biblical Mysteries",
+   "title": "JONATHAN: TWO MEN AGAINST AN ENTIRE ARMY! | Powerful Bible Story",
+   "views": 389961,
+   "duration_s": 171
+  },
+  {
+   "id": "LzsFd3DxZr0",
+   "channel": "Kunal gaming",
+   "title": "#animation",
+   "views": 382531,
+   "duration_s": 25
+  },
+  {
+   "id": "YP6Iewo9gq0",
+   "channel": "BELIEFCLIPS ",
+   "title": "If God hardened Pharaoh's heart... how could He punish him for it? #bible #exodus #christianity",
+   "views": 380053,
+   "duration_s": 180
+  },
+  {
+   "id": "5dR6qnUeZgA",
+   "channel": "Lumiverb",
+   "title": "What Stopped God's Answer for 21 Days? #shorts",
+   "views": 374994,
+   "duration_s": 106
+  },
+  {
+   "id": "7EVWyXXx0tw",
+   "channel": "Why Would God",
+   "title": "Is It a Sin to Cuss? #shorts",
+   "views": 367613,
+   "duration_s": 99
+  },
+  {
+   "id": "97uZMlaDJLI",
+   "channel": "Mr. Karan Aly",
+   "title": "#animation",
+   "views": 349457,
+   "duration_s": 96
+  },
+  {
+   "id": "uqYQK_NPjjg",
+   "channel": "Lumiverb",
+   "title": "Why Did a Mob Try to Burn Noah's Ark? #shorts",
+   "views": 340292,
+   "duration_s": 106
+  },
+  {
+   "id": "cf_NsrXHRts",
+   "channel": "BELIEFCLIPS ",
+   "title": "why did God let the Ark of the Covenant disappear?#arkofthecovenant #bible #jesus",
+   "views": 336240,
+   "duration_s": 176
+  },
+  {
+   "id": "GozyCw_EY84",
+   "channel": "GtfX",
+   "title": "#Sheru",
+   "views": 335591,
+   "duration_s": 71
+  },
+  {
+   "id": "sH5UlUKjpfM",
+   "channel": "Epic Sky Music",
+   "title": "Bible Story: God Turned Moses' Staff Into a Snake | Exodus 4:3",
+   "views": 329863,
+   "duration_s": 23
+  },
+  {
+   "id": "dAXi1II80_A",
+   "channel": "CStory Bible",
+   "title": "cstorybible.com | There's No Space Anywhere #shorts",
+   "views": 320391,
+   "duration_s": 21
+  },
+  {
+   "id": "ZXCCdtY9EmI",
+   "channel": "KAIF ODDIN",
+   "title": "part 1 #animatedcartoon",
+   "views": 304321,
+   "duration_s": 60
+  }
+ ],
+ "ours_buffer": [
+  {
+   "svc": "youtube",
+   "sent": "2026-12-17T13:31",
+   "age": 0.7,
+   "dur": 39,
+   "views": 82,
+   "likes": 8,
+   "com": 0,
+   "title": "\"I can do all things through Christ who strengthens me.\" Paul wrote it",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-17T01:05",
+   "age": -247.5,
+   "dur": 45,
+   "views": 0,
+   "likes": 0,
+   "com": 0,
+   "title": "3 things to try when worry wakes you at 3 a.m. #bible #jesus #anxiety ",
+   "extra": {
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-16T23:31",
+   "age": 14.7,
+   "dur": 45,
+   "views": 96,
+   "likes": 9,
+   "com": 2,
+   "title": "Three handles for 3 a.m.: split the list, turn each worry into a reque",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-16T22:04",
+   "age": 2.2,
+   "dur": 56,
+   "views": 58,
+   "likes": 0,
+   "com": 0,
+   "title": "The most-named woman in the Bible isn't Mary. We raced every woman's n",
+   "extra": {
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 8.78,
+    "averageTimeWatched": 9.09
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-16T18:09",
+   "age": 20.0,
+   "dur": 56,
+   "views": 228,
+   "likes": 7,
+   "com": 0,
+   "title": "Which woman is named most in the Bible? We raced every woman's name, G",
+   "extra": {}
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-15T23:31",
+   "age": 38.7,
+   "dur": 41,
+   "views": 1064,
+   "likes": 238,
+   "com": 4,
+   "title": "The law told a man with leprosy to live alone outside the camp and cry",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-15T20:05",
+   "age": 28.2,
+   "dur": 25,
+   "views": 87,
+   "likes": 3,
+   "com": 0,
+   "title": "Who lived 969 years? Biblical lifespans to scale, from Moses (120) to ",
+   "extra": {
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 8.38,
+    "averageTimeWatched": 5.59
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-15T18:05",
+   "age": 44.1,
+   "dur": 25,
+   "views": 2092,
+   "likes": 138,
+   "com": 2,
+   "title": "How long did people live in the Bible? Moses reached 120, Abraham 175,",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-15T18:09",
+   "age": 30.1,
+   "dur": 41,
+   "views": 51,
+   "likes": 1,
+   "com": 0,
+   "title": "Jesus could have healed him with a word. He touched him first. Mark 1:",
+   "extra": {
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 3.93,
+    "averageTimeWatched": 4.54
+   }
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-15T01:04",
+   "age": 47.2,
+   "dur": 37,
+   "views": 7,
+   "likes": 1,
+   "com": 0,
+   "title": "You lose about a month a year to worry. Jesus asked a question about t",
+   "extra": {
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0.22,
+    "averageTimeWatched": 1.94
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-14T18:10",
+   "age": 68.0,
+   "dur": 37,
+   "views": 982,
+   "likes": 26,
+   "com": 0,
+   "title": "2 hours a night of worry adds up to about a month a year. Jesus asked ",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-14T01:04",
+   "age": 71.2,
+   "dur": 362,
+   "views": 56,
+   "likes": 0,
+   "com": 0,
+   "title": "What Jesus said about worrying about tomorrow, for when worry wakes yo",
+   "extra": {
+    "shares": 0,
+    "reach": 55,
+    "totalTimeWatched": 6.98,
+    "averageTimeWatched": 7.11
+   }
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-13T22:03",
+   "age": 74.2,
+   "dur": 55,
+   "views": 75,
+   "likes": 2,
+   "com": 0,
+   "title": "Who's named most in the Bible? We raced every book, Genesis to Revelat",
+   "extra": {
+    "shares": 0,
+    "reach": 70,
+    "totalTimeWatched": 12.7,
+    "averageTimeWatched": 9.65
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-13T22:02",
+   "age": 88.1,
+   "dur": 362,
+   "views": 1,
+   "likes": 1,
+   "com": 0,
+   "title": "It's 3 a.m. and your mind won't stop running through tomorrow. In Matt",
+   "extra": {}
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-13T18:04",
+   "age": 92.1,
+   "dur": 55,
+   "views": 1504,
+   "likes": 63,
+   "com": 5,
+   "title": "We counted people's names, Genesis to Revelation (World English Bible,",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-13T01:03",
+   "age": 95.3,
+   "dur": 45,
+   "views": 64,
+   "likes": 3,
+   "com": 0,
+   "title": "Before Goliath, David had to get past his own brother, then the king. ",
+   "extra": {
+    "shares": 0,
+    "reach": 61,
+    "totalTimeWatched": 9.13,
+    "averageTimeWatched": 8.07
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-12T18:04",
+   "age": 116.1,
+   "dur": 45,
+   "views": 951,
+   "likes": 110,
+   "com": 0,
+   "title": "Before David ever faced Goliath, his oldest brother accused him of pri",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-12T01:05",
+   "age": 119.2,
+   "dur": 51,
+   "views": 62,
+   "likes": 1,
+   "com": 0,
+   "title": "What if they never apologize? Jesus prayed \"Father, forgive them\" over",
+   "extra": {
+    "shares": 0,
+    "reach": 56,
+    "totalTimeWatched": 5.78,
+    "averageTimeWatched": 5.43
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-11T18:06",
+   "age": 140.1,
+   "dur": 51,
+   "views": 389,
+   "likes": 24,
+   "com": 2,
+   "title": "Jesus prayed \"Father, forgive them\" over people who never asked (Luke ",
+   "extra": {}
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-10T23:30",
+   "age": 158.7,
+   "dur": 36,
+   "views": 151,
+   "likes": 27,
+   "com": 0,
+   "title": "\"Be still, and know that I am God.\" It's often read as a call to quiet",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-10T22:03",
+   "age": 146.2,
+   "dur": 36,
+   "views": 58,
+   "likes": 0,
+   "com": 0,
+   "title": "\"Be still, and know that I am God\" comes in a psalm about war. Here's ",
+   "extra": {
+    "shares": 0,
+    "reach": 54,
+    "totalTimeWatched": 3.82,
+    "averageTimeWatched": 3.83
+   }
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-10T01:04",
+   "age": 167.2,
+   "dur": 44,
+   "views": 74,
+   "likes": 5,
+   "com": 0,
+   "title": "Forgiveness isn't pretending it didn't hurt, saying it was okay, trust",
+   "extra": {
+    "shares": 1,
+    "reach": 70,
+    "totalTimeWatched": 7.8,
+    "averageTimeWatched": 5.93
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-09T18:07",
+   "age": 188.1,
+   "dur": 44,
+   "views": 253,
+   "likes": 10,
+   "com": 0,
+   "title": "Forgiveness isn't pretending it didn't hurt, saying it was okay, trust",
+   "extra": {}
+  },
+  {
+   "svc": "tiktok",
+   "sent": "2026-12-08T01:03",
+   "age": 215.3,
+   "dur": 59,
+   "views": 429,
+   "likes": 48,
+   "com": 0,
+   "title": "A debt that would take 164,000 years to repay. Jesus told this story i",
+   "extra": {
+    "shares": 0,
+    "reach": 413,
+    "totalTimeWatched": 141.8,
+    "averageTimeWatched": 19.25
+   }
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-07T18:04",
+   "age": 236.1,
+   "dur": 59,
+   "views": 811,
+   "likes": 57,
+   "com": 2,
+   "title": "A servant owed a king 10,000 talents, about 60 million days of wages. ",
+   "extra": {}
+  },
+  {
+   "svc": "youtube",
+   "sent": "2026-12-06T22:01",
+   "age": 256.2,
+   "dur": 606,
+   "views": 10,
+   "likes": 1,
+   "com": 0,
+   "title": "Someone hurt you, and they never apologized. As a Christian, you've be",
+   "extra": {}
+  }
+ ]
+}

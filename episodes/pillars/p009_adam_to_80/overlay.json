@@ -1,0 +1,175 @@
+{
+ "hook_lines": [
+  [
+   "ADAM LIVED",
+   104,
+   "cream",
+   290
+  ],
+  [
+   "930 YEARS.",
+   168,
+   "gold",
+   462
+  ],
+  [
+   "WHY DO WE ONLY",
+   96,
+   "cream",
+   610
+  ],
+  [
+   "LIVE TO 80?",
+   150,
+   "gold",
+   770
+  ]
+ ],
+ "hook_y": 300,
+ "hook_veil": 960,
+ "header_out": 4.17,
+ "tag": "BIBLE LIFESPANS · TO SCALE",
+ "kicker": "",
+ "gamma": 1.0,
+ "cards": [
+  {
+   "ref": "GENESIS 6:3 (WEB)",
+   "text": "so his days will be one hundred twenty years.",
+   "t0": 14.33,
+   "t1": 21.73,
+   "y": 280,
+   "size": 56
+  },
+  {
+   "ref": "PSALM 90:10 (WEB)",
+   "text": "“The days of our years are seventy, or even by reason of strength eighty years…”",
+   "t0": 22.31,
+   "t1": 28.67,
+   "y": 280,
+   "size": 54,
+   "main": true
+  }
+ ],
+ "chips": [
+  {
+   "text": "A LIFESPAN LIMIT?",
+   "t0": 18.83,
+   "t1": 21.73,
+   "y": 1300,
+   "size": 50
+  },
+  {
+   "text": "OR 120 YEARS UNTIL THE FLOOD?",
+   "t0": 19.43,
+   "t1": 21.73,
+   "y": 1400,
+   "size": 46
+  },
+  {
+   "text": "PSALM 90:10 · 70–80 YEARS",
+   "t0": 24.98,
+   "t1": 28.67,
+   "y": 712,
+   "size": 50
+  }
+ ],
+ "labels": [
+  {
+   "anchor": "ps80",
+   "t0": -0.3,
+   "t1": 2.2,
+   "small": "US?",
+   "big": "80",
+   "dx": -130,
+   "ymin": 820,
+   "scale": 1.25
+  },
+  {
+   "anchor": "flood",
+   "t0": 6.34,
+   "t1": 7.82,
+   "small": "",
+   "big": "THE FLOOD",
+   "ymin": 700,
+   "dot": false,
+   "scale": 1.15
+  },
+  {
+   "anchor": "line_r",
+   "t0": 17.5,
+   "t1": 18.78,
+   "small": "GENESIS 6:3",
+   "big": "120 YEARS",
+   "dy": -520,
+   "ymin": 720,
+   "dot": false,
+   "scale": 1.15
+  },
+  {
+   "anchor": "moses",
+   "t0": 30.52,
+   "t1": 33.66,
+   "small": "PSALM 90'S HEADING",
+   "big": "BY MOSES",
+   "switch": [
+    [
+     32.23,
+     "120 YEARS",
+     "MOSES"
+    ]
+   ],
+   "ymin": 410,
+   "scale": 1.2
+  },
+  {
+   "anchor": "adam",
+   "t0": 33.46,
+   "t1": 34.73,
+   "small": "ADAM",
+   "big": "930",
+   "ymin": 560,
+   "scale": 1.1
+  },
+  {
+   "anchor": "ps80",
+   "t0": 33.46,
+   "t1": 34.73,
+   "small": "US?",
+   "big": "80",
+   "dx": -60,
+   "dy": -260,
+   "ymin": 820,
+   "dot": false,
+   "scale": 1.1
+  }
+ ],
+ "captions_hide": [
+  [
+   22.31,
+   28.67
+  ],
+  [
+   21.91,
+   22.23
+  ],
+  [
+   14.01,
+   14.18
+  ]
+ ],
+ "highlight": "^(adam|noah|shem|abraham|moses|flood|psalm|eighty|seventy|hundred|thirty|fifty|six|seventy-five|twenty|nine|ninety|why|debate|lifespan|heading)$",
+ "end_t": 34.43,
+ "narration_end": 34.182,
+ "endcard": {
+  "kicker": "BIBLE LIFESPANS TO SCALE",
+  "ref": "Genesis 5:5 · Psalm 90:10",
+  "lines_yt": [
+   "Subscribe for more",
+   "Bible numbers"
+  ],
+  "lines_tt": [
+   "Follow for more",
+   "Bible numbers"
+  ]
+ }
+}

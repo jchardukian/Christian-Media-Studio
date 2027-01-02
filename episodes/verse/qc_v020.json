@@ -1,0 +1,44 @@
+{
+ "video": "deliverables/review/videos/verse_v020_v1.mp4",
+ "sha256": "5da18beee67b73222af37c788afb3371e0a75538da56ba5f3b977df6ac0899f8",
+ "tiktok_video": "deliverables/review/videos/verse_v020_v1_tt.mp4",
+ "tiktok_sha256": "cb9c7ea83400b60419d74913159cc567dc373ac2d740c441b18412d3d5bfb1ec",
+ "date": "2026-12-16",
+ "duration": {"youtube": 43.567, "tiktok": 43.249},
+ "video_info": {"width": 1080, "height": 1920, "fps": 30, "frames": {"youtube": 1307, "tiktok": 1297}, "audio": "AAC 48 kHz"},
+ "decode_errors": {"youtube": 0, "tiktok": 0},
+ "motion": {
+  "audit_motion": "audit_motion.py 20: VIOLATIONS 0 (7 clips, 8 shots, forward only, speeds 0.85-1.0 before the end card, no stills in the first 10 s; 1307 track frames: 0 frozen runs >= 0.3 s, 0 repeated frames; no end-card hold: q7 plays at 0.87x under the blurred live end card to 10.02 of 10.04 s)",
+  "freezes": "freezedetect (1 s): none in either file"
+ },
+ "loudness": {"youtube": {"lufs": -14.2, "true_peak_dbtp": -1.5, "lra": 1.3}, "tiktok": {"lufs": -14.2, "true_peak_dbtp": -1.5, "lra": 1.3}},
+ "chimes": {"count": 2, "at": [0.3, 23.3], "note": "tools/sfx_mix.py --events versen2, Shorts chime cap (7 -> 2): the open and THE VERSE (Exodus 7:12)"},
+ "asr": {"youtube": "112/112 (100%) on the final mp4", "tiktok": "112/112 (100%) on the final mp4 (close 'Follow for more verses in context.')", "method": "faster-whisper small.en on the final files' audio, against the script words"},
+ "scripture": "tools/scripture.py episodes/verse/v020.json: OK, 12 (6 spoken quotations, 6 cards, verbatim WEB). The on-screen display_text of every card was checked by hand against data/bible/engwebp_vpl.txt (only change: inner double quotes shown as single quotes inside the card's own quotation marks, and 8:19's trailing ';' dropped before '…').",
+ "second_check": [
+  "Who casts the rod: Aaron (7:9 'tell Aaron, Take your rod, and cast it down'; 7:10 'Aaron cast down his rod'). Moses is empty-handed in every shot; Aaron's rod is shown only BEFORE it is cast (q2); after 7:10 no rod is left in his hand or on the floor (q1/q3 pictures retaken to remove it).",
+  "The magicians: the Short says only what 7:11 says ('did the same thing with their enchantments'); no claim about how. 'Copied' = 'did the same thing'.",
+  "'By the third plague, the magicians couldn't copy it': blood 7:20-22 (they 'did the same thing'), frogs 8:6-7 (they 'did the same thing'), lice 8:16-18 ('they couldn't'); 8:19 'This is God's finger'. Third = lice. Checked in the WEB text.",
+  "'God had told Moses and Aaron that Pharaoh would say, Perform a miracle!': 7:8-9 ('The LORD spoke to Moses and to Aaron ... When Pharaoh speaks to you, saying, Perform a miracle!').",
+  "7:13 'Pharaoh's heart was hardened, and he didn't listen to them' quoted verbatim; the narration adds nothing about who hardened it."
+ ],
+ "hook": "'Pharaoh's magicians copied / Aaron's miracle. Then his / rod swallowed theirs' big title (68 px, y 520) from frame 0 over the moving q1 clip (the snakes on the palace floor, the largest sliding toward the others), spoken as the first two sentences (0.25-5.40 s); first card at ~7.0 s",
+ "contact_sheet": "deliverables/review/verse_v020_contact.png",
+ "frame_qc": [
+  "All pictures viewed before animating; every clip viewed as an 8-frame strip; final checked on the contact sheet and full-size frames at 3.9, 9, 24, 31 and 37 s, plus the TikTok end card.",
+  "q1 and q3 take 1: Aaron's rod still in his hand / lying on the floor next to his serpent (contradicts 7:10) -> both retaken as edits ($0.16).",
+  "q5 take 1 and take 2: rectangles of white robes pasted over the background -> take 3, a fresh picture with no people ($0.16 for takes 2-3).",
+  "q6 take 1: repeated band in the bottom third -> $0 crop to 9:16 from the clean part, upscaled (img/raw/q6_take1_band.png).",
+  "q1 clip take 1: from ~2.1 s a second blue-robed Aaron walks forward and extra magicians appear -> retaken locked-off ($0.21); take 2 used only to 3.60 s (USABLE) before its floor blurs.",
+  "q5 clip take 1: a modern man in shorts walks in from the top at ~1.8 s -> retaken ($0.21); take 2 clean.",
+  "q4 and q7: a light floor band at the bottom of the picture -> framed out ($0, build_track MOVE_EP push-in)."
+ ],
+ "weak_spots": [
+  "q5 (THE VERSE, 23.3-29.2 s, under the full card): the large snake opens its jaws over the smaller one and moves forward; it reads as attacking/swallowing rather than a clear swallow.",
+  "q7 shows four magicians (q4 shows three); the Bible gives no number.",
+  "q1's snakes are cobra-like and the 'largest' snake is only a little bigger than the others.",
+  "q6 is an upscaled crop (515 px wide), slightly softer than the other shots."
+ ],
+ "spend": "Part of the shared v020-v022 batch (owner cap $9.00): batch total $7.83 of $9.00 (ledger 40.14 -> 47.97). v020's own items: 7 pictures + 4 retakes $0.88, seven clips $1.68 + 2 clip retakes $0.42 = $2.98.",
+ "pass": true
+}

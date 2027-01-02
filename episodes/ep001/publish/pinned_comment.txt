@@ -1,0 +1,6 @@
+Which story should we tell next? Reply with a number:
+1 Can't stop worrying
+2 God, are you there?
+3 Completely alone
+4 Is doubt a sin?
+Or tell us what you're facing, and it might become a future story.

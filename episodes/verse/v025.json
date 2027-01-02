@@ -1,0 +1,261 @@
+{
+ "episode": "verse-v025",
+ "working_title": "A Dying Criminal Asked Jesus for One Thing. He Got More",
+ "status": "DRAFT 1 (viral slate, 2026-12-18): script, shot plan and cost only. NOT approved. Nothing generated, spent, uploaded or scheduled. Pack: docs/viral-slate-2026-12-18.md.",
+ "format": "story Short (Verse in Context frame), photoreal clips, forward-only edit, big hook title from frame 0, Kokoro bm_george narration (no character voices, no lip-sync), word captions, blurred live end card. Built exactly as v019-v022.",
+ "proven_source": "Topic from Thinking Through Theology 'The Thief on the Cross Arrives at Heaven's Gate' 2,044,713 [V, case_studies.md #1] and its thief sequels (Part 4 49K) plus its pre-hit 'Two thieves beside Jesus' 6.7K. The topic is live in the feed this week. Our angle is different: no heaven skit, no dialogue actors; it stays on the cross and on the Gospel text (Luke 23:39-43 with Matthew 27:44).",
+ "kicker": "VERSE IN CONTEXT",
+ "numFont": true,
+ "reference_pill": "Luke 23:39–43",
+ "hook_title": {
+  "lines": [
+   "A dying criminal asked Jesus for one thing.",
+   "He got more."
+  ],
+  "note": "Same promise as the spoken hook and title. Spoken hook, not scripture."
+ },
+ "frame_1": "0.0 s: narration starts on 'A dying criminal'. Big hook title over a moving clip: low angle on the criminal's cross beside Jesus' cross under a darkening sky; he slowly turns his head toward Jesus. Kicker VERSE IN CONTEXT, pill 'Luke 23:39–43' (digits Nunito). Chime 0.30 s.",
+ "beats": [
+  {
+   "id": "t1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "A dying criminal asked Jesus for one thing. He got more.",
+   "source_note": "Luke 23:42-43. 'One thing' = 'remember me when you come into your Kingdom'. 'More' = 'today ... in Paradise', held to the end."
+  },
+  {
+   "id": "t2",
+   "scene": "crosses",
+   "kind": "scripture",
+   "text": "Two criminals were crucified with him, [[LUK 23:33|one on the right and the other on the left.]]",
+   "cards": [],
+   "source_note": "Spoken only."
+  },
+  {
+   "id": "t3",
+   "scene": "mock",
+   "kind": "scripture",
+   "text": "And at first, Matthew says, [[MAT 27:44|The robbers also who were crucified with him cast on him the same reproach.]]",
+   "cards": [
+    {
+     "ref": "MAT 27:44",
+     "style": "label",
+     "text": "The robbers also who were crucified with him cast on him the same reproach."
+    }
+   ],
+   "source_note": "The broken assumption (the 'good thief' was not always good). Mark 15:32 agrees ('Those who were crucified with him also insulted him'). 'At first' = our reading of the order; labelled in t5."
+  },
+  {
+   "id": "t4",
+   "scene": "turn",
+   "kind": "scripture",
+   "text": "Both of them. But in Luke, one stops, and rebukes the other: [[LUK 23:41|we receive the due reward for our deeds, but this man has done nothing wrong.]]",
+   "cards": [],
+   "source_note": "Second open loop at the midpoint. Luke 23:39-41. Spoken only, captions show it."
+  },
+  {
+   "id": "t5",
+   "scene": "label",
+   "kind": "commentary",
+   "text": "The Gospels don't say what changed his mind.",
+   "source_note": "INTERPRETATION label: harmonising Matthew/Mark (both insulted) with Luke (one rebukes) as a change of heart is the common reading; we say plainly the text gives no reason."
+  },
+  {
+   "id": "t6",
+   "scene": "ask",
+   "kind": "scripture",
+   "text": "Then he said, [[LUK 23:42|Lord, remember me when you come into your Kingdom.]] Someday.",
+   "cards": [
+    {
+     "ref": "LUK 23:42",
+     "style": "label",
+     "text": "Lord, remember me when you come into your Kingdom."
+    }
+   ],
+   "source_note": "'Someday' is our one-word gloss of 'when you come into your Kingdom' (a future, undated time)."
+  },
+  {
+   "id": "t7",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "Jesus said to him, [[LUK 23:43|Assuredly I tell you, today you will be with me in Paradise.]]",
+   "cards": [
+    {
+     "ref": "LUK 23:43",
+     "main": true,
+     "text": "Jesus said to him, “Assuredly I tell you, today you will be with me in Paradise.”"
+    }
+   ],
+   "source_note": "THE VERSE (main card, second chime) in the last third. Jesus' face shown (owner rule 2026-12-09); he speaks only his recorded words, via the narrator (no lip-sync)."
+  },
+  {
+   "id": "t8",
+   "scene": "close",
+   "kind": "commentary",
+   "text": "He asked for someday. Jesus said today.",
+   "source_note": "Last line; loops to the hook ('one thing' -> 'more'). No exit CTA spoken."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "Silent card; TikTok default 'Follow for more verses in context'."
+ },
+ "characters": {
+  "Jesus": "Jesus (the Jesus of v008/v021/v022: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard), on the cross: bare-chested with a plain linen loincloth, a crown of thorns, a few small dark marks only, no gore",
+  "the criminal who asks": "the criminal on Jesus' right (the one who asks): a gaunt man of about forty, shaved head with dark stubble, short ragged black beard, sunburnt, linen loincloth, on a rough wooden cross; a hard face that softens",
+  "the other criminal": "the other criminal, on Jesus' left: a younger wiry man with long matted brown hair and a sneer, linen loincloth, on a rough wooden cross"
+ },
+ "face_consistency": [
+  "Jesus: references = v008 m1.png (face) + v022 o3.png (on the cross, same lighting family). Same Jesus as v008/v021/v022.",
+  "Criminals: one text-only reference picture each ($0.16), never on screen.",
+  "Picture gate as v023: every picture checked on a contact sheet before any clip money."
+ ],
+ "period": "First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+ "shots": [
+  {
+   "id": "th1",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "0.0-~3.2 s HOOK under the big title (frame 1).",
+   "picture_prompt": "Golgotha outside ancient Jerusalem at midday under a darkening sky. Low angle, close on two wooden crosses side by side: the criminal on Jesus' right (the one who asks): a gaunt man of about forty, shaved head with dark stubble, short ragged black beard, sunburnt, linen loincloth, on a rough wooden cross; a hard face that softens in the foreground, three-quarter view; beside him, slightly behind, Jesus (the Jesus of v008/v021/v022: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard), on the cross: bare-chested with a plain linen loincloth, a crown of thorns, a few small dark marks only, no gore, head bowed. Exactly two people visible. Reverent, no gore. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The criminal slowly turns his head toward Jesus; dark clouds drift; dust blows; slow push-in on the criminal's face. Natural speed."
+  },
+  {
+   "id": "th2",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~3.2-~6.8 s 'Two criminals were crucified with him, one on the right and the other on the left.'",
+   "picture_prompt": "Wide shot from below the hill: three wooden crosses on a rocky hilltop under a heavy dark sky; Jesus on the central cross, a criminal on each side. Exactly three people on crosses; at the foot of the hill, four Roman soldiers and three onlookers, small, counted. No gore. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Very slow push-in toward the three crosses; clouds darken; the soldiers stand still. Natural speed. No new people appear."
+  },
+  {
+   "id": "th3",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~6.8-~12.4 s 'And at first, Matthew says, The robbers also ... the same reproach.' (card MAT 27:44)",
+   "picture_prompt": "Medium shot from the side: the other criminal, on Jesus' left: a younger wiry man with long matted brown hair and a sneer, linen loincloth, on a rough wooden cross shouting toward the central cross with contempt; behind him, out of focus, the criminal on Jesus' right (the one who asks): a gaunt man of about forty, shaved head with dark stubble, short ragged black beard, sunburnt, linen loincloth, on a rough wooden cross; a hard face that softens also turned toward Jesus with a hard face. Dark sky. No gore. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The man on the left shouts and sneers toward the centre; the other criminal's hard face; slow drift. Natural speed. No lip-sync needed, no readable words."
+  },
+  {
+   "id": "th4",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~12.4-~19.0 s 'Both of them. But in Luke, one stops, and rebukes the other...'",
+   "picture_prompt": "Close-up: the criminal on Jesus' right (the one who asks): a gaunt man of about forty, shaved head with dark stubble, short ragged black beard, sunburnt, linen loincloth, on a rough wooden cross; a hard face that softens, his face changing from anger to stillness, turning his head away from the camera toward the other criminal, eyes wet. Dark sky behind. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "He stops, his jaw tightens, then he turns and speaks firmly toward the other cross; slow push-in. Natural speed."
+  },
+  {
+   "id": "th5",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~19.0-~21.2 s 'The Gospels don't say what changed his mind.'",
+   "picture_prompt": "Close-up from below: Jesus (the Jesus of v008/v021/v022: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard), on the cross: bare-chested with a plain linen loincloth, a crown of thorns, a few small dark marks only, no gore, his head lifted slightly, eyes open, calm and full of compassion, looking toward his right. Dark clouds, a thin edge of light. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus slowly turns his face toward the criminal beside him; light shifts across the clouds. Natural speed."
+  },
+  {
+   "id": "th6",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~21.2-~26.0 s 'Then he said, Lord, remember me when you come into your Kingdom. Someday.' (card LUK 23:42)",
+   "picture_prompt": "Over-the-shoulder from beside Jesus' cross: the criminal on Jesus' right (the one who asks): a gaunt man of about forty, shaved head with dark stubble, short ragged black beard, sunburnt, linen loincloth, on a rough wooden cross; a hard face that softens, exhausted, tears on his face, looking at Jesus with humility and hope. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "The criminal lifts his eyes to Jesus and speaks quietly; a tear runs down; slow push-in. Natural speed."
+  },
+  {
+   "id": "th7",
+   "kind": "clip",
+   "seconds": 5,
+   "covers": "~26.0-~31.5 s THE VERSE 'Jesus said to him, Assuredly I tell you, today you will be with me in Paradise.' (main card)",
+   "picture_prompt": "Close-up: Jesus (the Jesus of v008/v021/v022: a Middle-Eastern man of about thirty with a kind, reverent face, warm brown eyes, shoulder-length dark brown hair, short dark beard), on the cross: bare-chested with a plain linen loincloth, a crown of thorns, a few small dark marks only, no gore, looking directly at the criminal on his right, a gentle, certain expression, the faint beginning of a smile. A break in the dark clouds behind lets a shaft of pale light fall. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "Jesus speaks a few words calmly to the man beside him (mouth barely moving); the shaft of light widens; slow push-in. Natural speed."
+  },
+  {
+   "id": "th8",
+   "kind": "clip",
+   "seconds": 10,
+   "covers": "~31.5-end 'He asked for someday. Jesus said today.' + silent end card over the blurred live clip.",
+   "picture_prompt": "Close on the criminal on Jesus' right (the one who asks): a gaunt man of about forty, shaved head with dark stubble, short ragged black beard, sunburnt, linen loincloth, on a rough wooden cross; a hard face that softens: his face relaxing into peace, eyes closing, the hard lines gone, pale light falling on him through the clouds. First-century Judea: period-accurate linen and wool clothing, Roman soldiers in period kit, stone and mud-brick buildings; no modern objects. No text, letters or signs anywhere in the picture.",
+   "clip_prompt": "His face softens, he breathes out, a faint peaceful smile; the light slowly grows; the camera pulls back very slowly to show Jesus' cross beside him. Natural speed."
+  }
+ ],
+ "clip_negative_prompt": "Clip negative prompt (fal.py default): blur, distortion, morphing face, extra fingers, text, subtitles, fast motion, camera shake. Add for this Short: blood, gore, wounds.",
+ "shot_timing_note": "PLAN at ~2.9 words/s. 8 clips, forward only, no stills; first 10 s = th1, th2, th3 (moving). Longest hold ~6.6 s (th4). Chimes: 2 (open; THE VERSE). Cards: MAT 27:44 label (~7 s), LUK 23:42 label (~21 s), LUK 23:43 main (~26 s).",
+ "cost": {
+  "prices": "fal prices as in episodes/verse/ai/fal.py (PRICE): picture (edit with references or text) $0.08; 5 s clip $0.21; 10 s clip $0.42. Narration (Kokoro bm_george, local), music, sound mix, build: $0.",
+  "planned": {
+   "pictures": "10 x $0.08 = $0.80",
+   "clips_5s": "7 x $0.21 = $1.47",
+   "clips_10s": "1 x $0.42 = $0.42",
+   "total": 2.69
+  },
+  "retake_reserve": {
+   "pictures": "2 x $0.08 = $0.16",
+   "clips_5s": "2 x $0.21 = $0.42",
+   "total": 0.58
+  },
+  "hard_cap": 3.27,
+  "rule": "All pictures are made and checked on a contact sheet first; no clip money until every face/hand/group passes. Trim before any retake; a picture retake ($0.08) before a clip retake ($0.21). Nothing is spent without the owner's yes on this pack."
+ },
+ "cost_note": "10 pictures = 2 reference pictures (two criminals) + 8 shot pictures; Jesus refs reused from v008/v022 ($0).",
+ "self_review": [
+  "HOOK (8/10): stakes ('dying', 'criminal'), a promise ('asked for one thing'), a curiosity gap ('he got more'); 12 words, ~3.2 s. Weak spot: 'more' is a soft word; the end line 'He asked for someday. Jesus said today.' is the strongest line in the slate and is held back on purpose. Alt hook to A/B on TikTok: 'He mocked Jesus from a cross. Then he asked Him for one thing.' (no harmonisation claim in the hook itself, but 'he' must then be labelled; our default avoids that).",
+  "PROOF: 2.04M topic, hot this week; TTT sequels show the audience binges the thief. Our version is narrated (our best-converting style) rather than a skit, so no voice-actor risk (owner rule after s001).",
+  "ACCURACY: all quotes WEB verbatim. Matthew 27:44 and Mark 15:32 say both insulted him; Luke 23:39-41 says one did and the other rebuked him. We say 'at first' and label that the Gospels give no reason for the change. 'Someday' glosses 'when you come into your Kingdom'. We don't explain 'Paradise' or the 'today' comma debate (description notes it).",
+  "SENSITIVITY: crucifixion shown with dignity, no gore (negative prompt adds blood/gore/wounds); Jesus speaks only His recorded words, through the narrator.",
+  "RISK: three-cross wide shot (th2) is the group risk; v022 o1/o7 solved a similar composition. Faces on crosses: arms/hands on crossbeams are the main AI-hand risk; frame chest-up where possible."
+ ],
+ "publish": {
+  "youtube_title": "A Dying Criminal Asked Jesus for One Thing. He Got More #shorts",
+  "alt_titles": [
+   "He Asked Jesus for Someday. Jesus Said Today #shorts",
+   "Both Criminals Mocked Jesus. Then One Stopped #shorts"
+  ],
+  "youtube_description": "Two criminals were crucified with Jesus (Luke 23:32-33). Matthew 27:44 and Mark 15:32 say both of them insulted him. Luke 23:39-43 records that one of them then rebuked the other - \"this man has done nothing wrong\" - and said, \"Lord, remember me when you come into your Kingdom.\" Jesus answered, \"Assuredly I tell you, today you will be with me in Paradise.\"\n\nMany readers take Matthew/Mark and Luke together to mean one man changed his mind on the cross; the Gospels don't say why. (Readers also discuss where the comma falls in Luke 23:43; most translations, like the WEB, read \"today you will be with me\".)\n\nRead the context: Luke 23:32-43; Matthew 27:38-44; Mark 15:27-32.\n\nThe narration is a synthetic (AI) voice, and the illustrations are AI-generated. This video is for learning, not a substitute for your church; for personal questions, talk with a pastor, priest or counselor you trust.\nScripture quotations are from the World English Bible (WEB), which is in the public domain.\n\n#Bible #Jesus #Luke23 #VerseInContext #Christian",
+  "tiktok_caption": "He asked Jesus for someday. Jesus said today. (Luke 23:39-43) #Bible #Jesus #BibleTok #VerseInContext #Christian (Synthetic voice; AI-generated illustrations; Scripture: WEB, public domain.)",
+  "ai_label": "on (YouTube and TikTok)"
+ },
+ "measured_narration": {
+  "note": "Rendered 2026-12-18 at $0 for timing only (local Kokoro bm_george, house settings), to episodes/verse/build/slate_v025_narration.wav (git-ignored). Re-render as v025_narration at build; shot 'covers' times above are plan estimates and get cut on build/v025_words.json.",
+  "words": 117,
+  "speech_plus_tail_s": 41.672,
+  "est_total_with_endcard_s": 44.2,
+  "hook_sentence_ends_s": 2.966,
+  "beats": {
+   "t1": [
+    0.25,
+    3.976
+   ],
+   "t2": [
+    4.426,
+    9.051
+   ],
+   "t3": [
+    9.501,
+    15.672
+   ],
+   "t4": [
+    16.122,
+    24.463
+   ],
+   "t5": [
+    24.913,
+    27.475
+   ],
+   "t6": [
+    27.925,
+    32.288
+   ],
+   "t7": [
+    32.738,
+    37.562
+   ],
+   "t8": [
+    38.012,
+    40.972
+   ]
+  }
+ },
+ "shot_id_note": "Shot ids use the unique prefix 'th' because episodes/verse/ai/img and clip already hold files named a-g, j, k, m-o, q, r, t-z + digit (shots.py looks clips up by id)."
+}

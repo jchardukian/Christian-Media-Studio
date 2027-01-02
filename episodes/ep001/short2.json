@@ -1,0 +1,12 @@
+{
+ "episode": "ep001-short2",
+ "working_title": "What Forgiveness Is NOT",
+ "beats": [
+  {"id": "a1", "scene": "hook", "kind": "commentary", "text": "Unforgiveness doesn't usually feel like hatred. It feels like carrying something. And the person who hurt you may not be carrying it at all."},
+  {"id": "a2", "scene": "not1", "kind": "commentary", "text": "So here's what forgiveness is not. It's not pretending it didn't hurt. In Jesus' story, the king looked at the full debt, and then released it."},
+  {"id": "a3", "scene": "not2", "kind": "commentary", "text": "It's not saying what they did was okay."},
+  {"id": "a4", "scene": "not3", "kind": "commentary", "text": "It doesn't mean trusting them again, or staying anywhere you aren't safe."},
+  {"id": "a5", "scene": "not4", "kind": "commentary", "text": "And it doesn't mean you'll forget. Forgiveness is a decision about the debt, not a memory wipe."},
+  {"id": "a6", "scene": "send", "kind": "commentary", "text": "The full story, and four practical steps, are in our long video."}
+ ]
+}

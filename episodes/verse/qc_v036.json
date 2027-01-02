@@ -1,0 +1,86 @@
+{
+ "video": "deliverables/review/videos/verse_v036_v1.mp4",
+ "sha256": "d474efc112da3d1ae54e0eafdd4944b0889ef4a4107732ba131c501457efd01f",
+ "tiktok_video": "deliverables/review/videos/verse_v036_v1_tt.mp4",
+ "tiktok_sha256": "a996f01c7a4b45d49ab40f5099290c4e8ed5746aa1a8b73e8b6cf18dc7af349a",
+ "date": "2026-12-26",
+ "duration": {
+  "youtube": 23.443,
+  "tiktok": 23.443
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "edit": "gh1 0-3.75 (hook, TRUE close-up of the scowling Pharisee, the meal behind; used to 3.38 s < USABLE 4.10) | gh2 3.75-7.65 (Franklin) | gh3 7.65-9.95 (the meal) | gh4 9.95-14.25 (THE VERSE 2:17 card ~10.1-14.4) | gh5 14.25-20.95 at 0.75x | hold 20.95-23.44 under the silent end card (from 20.89)",
+  "audit_motion": "VIOLATIONS 0 — track frames 703 (23.43 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.00; end-card hold 2.49 s (allowed, under the blurred end card)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.2,
+   "lra": 2.6
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.2,
+   "lra": 2.6
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   7.68
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beats of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 59,
+   "words": 59,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 59,
+   "words": 59,
+   "diffs": []
+  }
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 59,
+   "median_s": 0.0,
+   "max_s": 0.28
+  },
+  "tiktok": {
+   "matched_words": 59,
+   "median_s": 0.0,
+   "max_s": 0.28
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the beat start +0.03 s; first caption on frame 0."
+ },
+ "scripture": "OK: 2 scripture quotations verified verbatim against engwebp_vpl.txt (python3 tools/scripture.py episodes/verse/v036.json)",
+ "hook": "Frame 0: a dedicated TRUE close-up picture and clip of the doubter (not a punch-in of a wide shot), moving from frame 0; big 2-line hook title from frame 0, clear of the face; series tag hidden 0-2.5 s (tagIn 2.5), in by 2.8 s.",
+ "frames": "Every clip checked at 2 fps (0.25-4.75 s in 0.5 s steps) and the masters on the contact sheet: no extra fingers or limbs, no warped faces, no stray text; God the Father never depicted; no gore. Flaws cut (USABLE): sk3 3.30 s (a wave washes through Jesus), gh1 4.10 s (vapour puff), rf2 2.60 s (clay dust stream).",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "spend": {
+  "total": 1.53,
+  "pictures": "6 ($0.48: gh1-gh5 + gh2 re-frame)",
+  "clips": "5 ($1.05)"
+ },
+ "weak_spots": "gh2 is an AI likeness of Benjamin Franklin (an 18th-century shot inside a first-century Short); the almanac sheet shows only illegible marks. gh5 runs at 0.75x and holds 2.5 s under the end card. gh1's out-of-focus meal reads a little like a separate layer below the Pharisee."
+}

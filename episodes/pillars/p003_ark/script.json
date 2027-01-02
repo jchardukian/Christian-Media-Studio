@@ -1,0 +1,14 @@
+{
+ "episode": "pillars_p003_ark",
+ "note": "Narration for 'Noah's ark to scale' (3D, code-drawn, $0). Scripture in [[...]] is checked against the WEB by tools/scripture.py. The WEB renders the Hebrew tevah ('ark') as 'ship' in Genesis 6:14-16; commentary says 'ark'.",
+ "beats": [
+  {"id": "a1", "scene": "rhook", "kind": "commentary", "text": "Noah's ark was longer than a football field."},
+  {"id": "a2", "scene": "rhook", "kind": "scripture", "text": "God told Noah: [[GEN 6:15|The length of the ship shall be three hundred cubits, its width fifty cubits, and its height thirty cubits.]]",
+   "cards": [{"ref": "GEN 6:15", "text": "The length of the ship shall be three hundred cubits, its width fifty cubits, and its height thirty cubits.", "main": true}]},
+  {"id": "a3", "scene": "rkings", "kind": "commentary", "text": "A common cubit is about eighteen inches. That's four hundred fifty feet long, seventy-five wide, forty-five high."},
+  {"id": "a4", "scene": "rkings", "kind": "commentary", "text": "Nearly two jumbo jets, nose to tail."},
+  {"id": "a5", "scene": "rkings", "kind": "commentary", "text": "As tall as a four-story building."},
+  {"id": "a6", "scene": "rkings", "kind": "scripture", "text": "Inside, three decks: [[GEN 6:16|lower, second, and third levels]]."},
+  {"id": "a7", "scene": "rkings", "kind": "commentary", "text": "With the longer royal cubit, it's over five hundred feet."}
+ ]
+}

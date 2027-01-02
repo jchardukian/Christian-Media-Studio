@@ -1,0 +1,222 @@
+{
+ "episode": "race002-short",
+ "working_title": "Which Woman Is Named Most in the Bible?",
+ "race_start": "GEN 4:1",
+ "opening_note": "Chart and Eve's spotlight on screen from frame 0; Adah and Zillah pass Eve under 'Which woman is named', Sarai, Milcah and Iscah pop in on 'Bible?' and Sarai takes the lead on 'Mary.' Every value on screen is a real cumulative count at a real verse (verse-level table).",
+ "beats": [
+  {
+   "id": "s1",
+   "scene": "rhook",
+   "kind": "commentary",
+   "text": "Which woman is named most in the Bible? It isn't Mary. We counted every woman's name, Genesis to Revelation.",
+   "sync": [
+    [
+     "woman",
+     "GEN 4:19"
+    ],
+    [
+     "named",
+     "GEN 5:1"
+    ],
+    [
+     "Bible?",
+     "GEN 11:29"
+    ],
+    [
+     "It",
+     "GEN 12:1"
+    ],
+    [
+     "Mary.",
+     "GEN 12:6"
+    ],
+    [
+     "counted",
+     "GEN 16:1"
+    ],
+    [
+     "Revelation.",
+     "GEN 17:15"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Sarai leads early. Renamed Sarah, she passes her own old name.",
+   "sync": [
+    [
+     "Renamed",
+     "GEN 18:1"
+    ],
+    [
+     "passes",
+     "pass:Sarah>Sarai"
+    ],
+    [
+     "name.",
+     "GEN 24:1"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "scene": "rgen",
+   "kind": "commentary",
+   "text": "Then Rachel takes first place, in the very verse that records her death.",
+   "sync": [
+    [
+     "Then",
+     "GEN 29:1"
+    ],
+    [
+     "place,",
+     "pass:Rachel>Sarah"
+    ],
+    [
+     "death.",
+     "GEN 38:1"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "scene": "rlaw",
+   "kind": "commentary",
+   "text": "She stays on top through Moses, the judges and the kings.",
+   "sync": [
+    [
+     "Moses,",
+     "EXO 15:1"
+    ],
+    [
+     "judges",
+     "JDG 4:1"
+    ],
+    [
+     "kings.",
+     "2KI 1:1"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "scene": "rkings",
+   "kind": "commentary",
+   "text": "Until Esther. In just ten chapters, she races past Rachel.",
+   "sync": [
+    [
+     "Esther.",
+     "EST 1:1"
+    ],
+    [
+     "chapters,",
+     "EST 5:1"
+    ],
+    [
+     "past",
+     "pass:Esther>Rachel"
+    ],
+    [
+     "Rachel.",
+     "EST 10:1"
+    ]
+   ]
+  },
+  {
+   "id": "s6",
+   "scene": "rgospel",
+   "kind": "commentary",
+   "text": "Now the Gospels. Mary climbs fast. At the empty tomb, she passes Rachel too.",
+   "sync": [
+    [
+     "Now",
+     "end:MAL"
+    ],
+    [
+     "Mary",
+     "MAT 1:16"
+    ],
+    [
+     "fast.",
+     "LUK 24:1"
+    ],
+    [
+     "tomb,",
+     "JOH 20:1"
+    ],
+    [
+     "passes",
+     "pass:Mary>Rachel"
+    ],
+    [
+     "too.",
+     "JOH 21:1"
+    ]
+   ]
+  },
+  {
+   "id": "s7",
+   "scene": "rletters",
+   "kind": "commentary",
+   "text": "Will she catch Esther?",
+   "sync": [
+    [
+     "catch",
+     "ACT 12:1"
+    ],
+    [
+     "Esther?",
+     "ROM 16:7"
+    ]
+   ]
+  },
+  {
+   "id": "s8",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "On the last page: Esther, 55. Mary, 54. One short.",
+   "sync": [
+    [
+     "page:",
+     "end"
+    ]
+   ],
+   "highlight": [
+    [
+     "Esther,",
+     "Esther"
+    ],
+    [
+     "Mary,",
+     "Mary"
+    ]
+   ]
+  },
+  {
+   "id": "s9",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "And that's every Mary together, at least six women. Count Sarai and Sarah as one woman, and Sarah leads, with 59.",
+   "extend": [
+    "Count",
+    "Sarah"
+   ],
+   "highlight": [
+    [
+     "Mary",
+     "Mary"
+    ]
+   ]
+  },
+  {
+   "id": "s10",
+   "scene": "rend",
+   "kind": "commentary",
+   "text": "A new Bible race every Sunday and Wednesday. Follow so you don't miss the next one.",
+   "endcard": true,
+   "note": "Follow CTA (owner approval 2026-12-12, docs/research/follow-cta-2026-12-12.md)."
+  }
+ ]
+}

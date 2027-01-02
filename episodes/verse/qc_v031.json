@@ -1,0 +1,87 @@
+{
+ "video": "deliverables/review/videos/verse_v031_v1.mp4",
+ "sha256": "54d41c9dbdeb3c8f81457e5d16563876b4c8ae895a04fa56f0f89b79c3cfe58c",
+ "tiktok_video": "deliverables/review/videos/verse_v031_v1_tt.mp4",
+ "tiktok_sha256": "8015addb6e8cc226ab9990fb3d3427a72032eb945907af81e75a33beab98458a",
+ "date": "2026-12-23",
+ "duration": {
+  "youtube": 18.968,
+  "tiktok": 18.968
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "audit_motion": "VIOLATIONS 0 — track frames 569 (18.97 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.42",
+  "edit": "mo1 0-3.75 (hook) | mo2 3.75-5.95 | mo3 5.95-9.35 (THE VERSE 6:10 card ~5.8-9.5) | mo4 9.35-11.75 (used to 2.28 s; hands distort from ~2.6 s) | mo2 11.75-13.30 (clip 2.15-3.62) | mo5 13.30-18.97 (6:6 label 13.3-16.2; end card from 16.42)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.4,
+   "lra": 3.1
+  },
+  "tiktok": {
+   "lufs": -14.3,
+   "true_peak_dbtp": -1.4,
+   "lra": 3.1
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   3.88
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beat gaps of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 46,
+   "words": 46,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 46,
+   "words": 46,
+   "diffs": []
+  },
+  "note": "46/46"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 46,
+   "median_s": 0.01,
+   "max_s": 0.25
+  },
+  "tiktok": {
+   "matched_words": 46,
+   "median_s": 0.01,
+   "max_s": 0.25
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the voice onset; first caption on frame 1 (voice at 0.25 s, house lead-in)."
+ },
+ "scripture": "OK: 4 scripture quotations verified verbatim against engwebp_vpl.txt",
+ "hook": "Big hook title on frame 1 over a moving clip; the first spoken line ends by ~2.2-3.6 s.",
+ "frames": "checked at 2 fps (YouTube master) and every clip at 1 s steps: no extra fingers/limbs, no warped faces, no stray text; God is never depicted. Picture fixes listed in shots.py (QC 2026-12-23).",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1; v032 hook title set in Nunito 900).",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.'",
+ "spend": {
+  "total": 1.77,
+  "pictures": "9 ($0.72: mo1-mo5 + mo1 two retakes, mo3 re-frame; mo3 cropped above a seam, $0)",
+  "clips": "5 ($1.05)"
+ },
+ "weak_spots": "Paul's face is close to, not identical with, the race001 portrait between mo2 and mo5; papyrus shows illegible scribble marks; mo3 is upscaled ~1.27x from a crop (under the dimmed card)."
+}

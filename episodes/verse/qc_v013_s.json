@@ -1,0 +1,74 @@
+{
+ "short": "v013_s",
+ "reference": "2 Kings 6:1–7",
+ "script": "episodes/verse/v013_s.json",
+ "based_on": "episodes/verse/v013.json",
+ "first_spoken_line": "A borrowed ax head sank in the Jordan.",
+ "hook_title": [
+  "A borrowed",
+  "ax head"
+ ],
+ "kicker": "ELIJAH & ELISHA · 3 of 3",
+ "hook_timing": "hook title on screen from frame 0 (y 1250, over the river under the swing), shrinks into the tag at 2.6-3.2 s; voice starts 0.25 s, hook line ends 2.71 s; t4 moving from frame 0; first card 4.06 s",
+ "shots": "t4 0-2.20 (swing, before the whole-ax flaw at ~2.35 s) | t5 0-0.80 s 2.20-3.00 | t4 3.40-4.50 s 3.00-4.10 (splash only) | t1 2.30-5.00 s 4.10-7.10 (0.9x, the cry) | t6 0-2.45 s 7.10-9.95 (0.858x, USABLE 2.45) | t7 0-1.20 s 9.95-11.15 (framed wide: the floating iron on screen) | t5 0.80-2.65 s 11.15-13.10 | t7 1.20-4.07 s 13.10-16.44 (0.86x, MOVE[t7] push-in hides the staff flaw) | t7 4.07-5.02 s at 0.5x under the end card, then a 1.82 s hold under the blurred end card with END_DRIFT. 5 clips",
+ "cards": "2KI 6:5 THE VERSE (low, y 1560) 4.06-7.22 s; 2KI 6:6 label \"…made the iron float.\" (low, y 1620, no dimming) 9.38-11.13 s",
+ "chimes": "2: 0.30 s open, 3.01 s THE VERSE (2KI 6:5)",
+ "narration_note": "--phon \"Elisha=ɪlˈaɪʃə\" (ih-LY-shuh): the default ih-LEE-shuh was heard as \"Alicia\" by small.en and medium.en in the chunked ASR; v013/v014 originals keep the old pronunciation",
+ "endcard": {
+  "youtube": "Subscribe for / the next story / in context",
+  "tiktok": "Follow for / the next story / in context"
+ },
+ "date": "2026-12-23",
+ "cost_usd": 0,
+ "digits_in_nunito": "numFont overlay + ENDCARD_NUM_NUNITO=1",
+ "audit_motion": "0 violations (forward-only edit: no stills in the first 10 s, no clip footage reused, nothing past a clip end or QC trim, speed >= 0.85 before the end card; track frames: 0 frozen runs, 0 repeated/reversed frames)",
+ "scripture": "scripture.py OK, 4 verbatim WEB (YouTube and TikTok scripts)",
+ "asr_method": "faster-whisper small.en on the final master audio, chunked at beat gaps (beat start - 0.2 s to end + 0.2 s), word timestamps; caption sync = |caption word start - ASR word start| for every matched word",
+ "masters": {
+  "youtube": {
+   "file": "deliverables/review/videos/verse_v013_s_yt.mp4",
+   "sha256": "8008304ac01be70c8dd90ca82f0a94629e6be7ac6ad4735f54322d7e95e2d197",
+   "duration_s": 20.167,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.3,
+   "true_peak_dbtp": -2.0,
+   "lra_lu": 1.1,
+   "asr_faster_whisper_small_en_chunked": "51/52",
+   "asr_differences": [
+    "s1: 'ax' -> 'axe' (homophone)"
+   ],
+   "captions": {
+    "median_offset_s": 0.01,
+    "max_abs_offset_s": 0.38,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25,
+    "quotes": "curly apostrophes"
+   }
+  },
+  "tiktok": {
+   "file": "deliverables/review/videos/verse_v013_s_tt.mp4",
+   "sha256": "6776db4f4d18abbcdfa6edc126fc49cd1a73287a5414c3b96bacde134e2cfadd",
+   "duration_s": 19.803,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.3,
+   "true_peak_dbtp": -2.0,
+   "lra_lu": 1.1,
+   "asr_faster_whisper_small_en_chunked": "51/52",
+   "asr_differences": [
+    "s1: 'ax' -> 'axe' (homophone)"
+   ],
+   "captions": {
+    "median_offset_s": 0.01,
+    "max_abs_offset_s": 0.3,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25,
+    "quotes": "curly apostrophes"
+   }
+  }
+ },
+ "contact_sheet": "deliverables/review/verse_v013_s_contact.png"
+}

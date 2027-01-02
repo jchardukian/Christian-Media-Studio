@@ -1,0 +1,147 @@
+{
+ "hook_lines": [
+  [
+   "THE BIBLE'S OLDEST MAN",
+   108,
+   "gold"
+  ],
+  [
+   "DIED THE YEAR",
+   112,
+   "cream"
+  ],
+  [
+   "OF THE FLOOD.",
+   112,
+   "cream"
+  ],
+  [
+   "DID HE DROWN?",
+   124,
+   "gold"
+  ],
+  [
+   "BY GENESIS' HEBREW AGES",
+   56,
+   "cream"
+  ]
+ ],
+ "hook_y": 260,
+ "hook_veil": 840,
+ "header_out": 4.2,
+ "tag": "GENESIS 5 \u00b7 HEBREW (MASORETIC) AGES",
+ "kicker": "",
+ "gamma": 1.0,
+ "cards": [
+  {
+   "ref": "GENESIS 5:25 (WEB)",
+   "text": "Methuselah lived one hundred eighty-seven years, then became the father of Lamech.",
+   "t0": 4.6,
+   "t1": 7.95,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "GENESIS 5:27 (WEB)",
+   "text": "All the days of Methuselah were nine hundred sixty-nine years, then he died.",
+   "t0": 16.6,
+   "t1": 21.55,
+   "y": 280,
+   "size": 52,
+   "main": true
+  }
+ ],
+ "chips": [
+  {
+   "text": "187 + 182 + 600 = 969",
+   "t0": 14.9,
+   "t1": 16.55,
+   "y": 1400,
+   "size": 52
+  },
+  {
+   "text": "HEBREW (MASORETIC) NUMBERS",
+   "t0": 21.6,
+   "t1": 24.25,
+   "y": 1400,
+   "size": 36
+  }
+ ],
+ "labels": [
+  {
+   "anchor": "seg1",
+   "t0": 5.9,
+   "t1": 7.9,
+   "small": "METHUSELAH",
+   "big": "187",
+   "ymin": 800,
+   "scale": 1.45
+  },
+  {
+   "anchor": "seg2",
+   "t0": 9.5,
+   "t1": 10.9,
+   "small": "LAMECH",
+   "big": "+182",
+   "ymin": 400,
+   "scale": 1.45
+  },
+  {
+   "anchor": "seg3",
+   "t0": 12.8,
+   "t1": 16.55,
+   "small": "NOAH",
+   "big": "+600",
+   "ymin": 400,
+   "switch": [
+    [
+     14.9,
+     "= 969",
+     "TOTAL"
+    ]
+   ],
+   "scale": 1.45
+  },
+  {
+   "anchor": "life",
+   "t0": 19.3,
+   "t1": 21.6,
+   "small": "METHUSELAH'S LIFE",
+   "big": "969 YEARS",
+   "ymin": 800,
+   "scale": 1.45
+  },
+  {
+   "anchor": "line",
+   "t0": 21.6,
+   "t1": 24.25,
+   "small": "",
+   "big": "THE FLOOD YEAR",
+   "scale": 1.0,
+   "ymin": 400,
+   "dot": false
+  }
+ ],
+ "captions_hide": [
+  [
+   16.6,
+   21.55
+  ]
+ ],
+ "highlight": "^(methuselah|lamech|noah|flood|hundred|eighty-seven|eighty-two|six|sixty-nine|nine|died|math|noticed|oldest|drown|bible|never)$",
+ "end_t": 24.3,
+ "narration_end": 25.2,
+ "endcard": {
+  "kicker": "METHUSELAH AND THE FLOOD",
+  "ref": "Genesis 5:25\u201327; 7:6",
+  "lines_yt": [
+   "Subscribe to see",
+   "the next one"
+  ],
+  "lines_tt": [
+   "Follow to see",
+   "the next one"
+  ]
+ },
+ "hook_spacing": "next"
+}

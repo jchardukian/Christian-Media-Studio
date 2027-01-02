@@ -1,0 +1,257 @@
+{
+ "hook_lines": [
+  [
+   "SOLOMON'S BRONZE SEA",
+   108,
+   "gold"
+  ],
+  [
+   "HELD 2,000 BATHS. WHY?",
+   108,
+   "cream"
+  ]
+ ],
+ "hook_y": 330,
+ "hook_veil": 620,
+ "hook_spacing": "next",
+ "header_out": 4.1,
+ "tag": "1 KINGS 7:23–26 · 1 CUBIT ≈ 18 IN",
+ "kicker": "",
+ "gamma": 1.0,
+ "cards": [
+  {
+   "ref": "1 KINGS 7:39 (WEB)",
+   "text": "He set the sea on the right side of the house eastward and toward the south.",
+   "t0": 8.4,
+   "t1": 12.8,
+   "y": 280,
+   "size": 54
+  },
+  {
+   "ref": "1 KINGS 7:23 (WEB)",
+   "text": "He made the molten sea ten cubits from brim to brim, round in shape. Its height was five cubits",
+   "t0": 13.05,
+   "t1": 19.3,
+   "y": 280,
+   "size": 54
+  },
+  {
+   "ref": "1 KINGS 7:46 (WEB)",
+   "text": "The king cast them in the plain of the Jordan, in the clay ground between Succoth and Zarethan.",
+   "t0": 31.55,
+   "t1": 37.3,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "1 KINGS 7:26 (WEB)",
+   "text": "It was a hand width thick. Its brim was worked like the brim of a cup, like the flower of a lily.",
+   "t0": 37.55,
+   "t1": 43.75,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "1 KINGS 7:25 (WEB)",
+   "text": "It stood on twelve oxen, three looking toward the north, and three looking toward the west, and three looking toward the south, and three looking toward the east",
+   "t0": 44.0,
+   "t1": 52.7,
+   "y": 280,
+   "size": 48
+  },
+  {
+   "ref": "2 CHRONICLES 4:6 (WEB)",
+   "text": "He also made ten basins, and put five on the right hand and five on the left, to wash in them. The things that belonged to the burnt offering were washed in them, but the sea was for the priests to wash in.",
+   "t0": 78.45,
+   "t1": 90.3,
+   "y": 280,
+   "size": 48,
+   "main": true
+  },
+  {
+   "ref": "EXODUS 30:19 (WEB)",
+   "text": "Aaron and his sons shall wash their hands and their feet in it.",
+   "t0": 98.1,
+   "t1": 101.8,
+   "y": 280,
+   "size": 56
+  },
+  {
+   "ref": "2 KINGS 25:13 (WEB)",
+   "text": "The Chaldeans broke up the pillars of bronze that were in the LORD’s house and the bases and the bronze sea that were in the LORD’s house, and carried the bronze pieces to Babylon.",
+   "t0": 106.6,
+   "t1": 115.95,
+   "y": 280,
+   "size": 48
+  }
+ ],
+ "chips": [
+  {
+   "text": "SOLOMON'S TEMPLE · ILLUSTRATION",
+   "t0": 4.4,
+   "t1": 8.2,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "1 CUBIT ≈ 18 IN · ESTIMATES VARY",
+   "t0": 19.5,
+   "t1": 21.7,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "MOLTEN = CAST BRONZE",
+   "t0": 28.0,
+   "t1": 31.4,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "1 BATH ≈ 22 L · ESTIMATES VARY",
+   "t0": 63.0,
+   "t1": 67.1,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "BASINS: OFFERINGS · SEA: PRIESTS",
+   "t0": 90.6,
+   "t1": 94.0,
+   "y": 1420,
+   "size": 36
+  }
+ ],
+ "labels": [
+  {
+   "anchor": "brim_mid",
+   "t0": 1.0,
+   "t1": 3.9,
+   "small": "IT HELD",
+   "big": "2,000 BATHS",
+   "ymin": 900,
+   "dy": -40,
+   "scale": 1.15
+  },
+  {
+   "anchor": "brim_mid",
+   "t0": 19.5,
+   "t1": 23.3,
+   "small": "BRIM TO BRIM",
+   "big": "10 CUBITS",
+   "ymin": 900,
+   "dy": -40,
+   "scale": 1.3,
+   "switch": [
+    [
+     21.8,
+     "≈ 15 FT",
+     "≈ 4.5 M ACROSS"
+    ]
+   ]
+  },
+  {
+   "anchor": "dim_h",
+   "t0": 23.6,
+   "t1": 27.5,
+   "small": "HIGH",
+   "big": "5 CUBITS",
+   "ymin": 700,
+   "dy": -10,
+   "scale": 1.2,
+   "switch": [
+    [
+     23.85,
+     "≈ 7.5 FT",
+     "≈ 2.3 M HIGH"
+    ]
+   ]
+  },
+  {
+   "anchor": "man",
+   "t0": 25.9,
+   "t1": 27.5,
+   "small": "A MAN",
+   "big": "6 FT",
+   "ymin": 700,
+   "dy": -20,
+   "scale": 0.85
+  },
+  {
+   "anchor": "ox_s",
+   "t0": 46.2,
+   "t1": 52.6,
+   "small": "3 FACING EACH WAY",
+   "big": "12 OXEN",
+   "ymin": 900,
+   "dy": -200,
+   "scale": 1.2,
+   "dot": false
+  },
+  {
+   "anchor": "water",
+   "t0": 53.2,
+   "t1": 58.5,
+   "small": "IT HELD",
+   "big": "2,000 BATHS",
+   "ymin": 760,
+   "dy": -60,
+   "scale": 1.3,
+   "dot": false
+  },
+  {
+   "anchor": "water",
+   "t0": 67.4,
+   "t1": 73.8,
+   "small": "IT HELD",
+   "big": "2,000 BATHS",
+   "ymin": 760,
+   "dy": -60,
+   "scale": 1.3,
+   "switch": [
+    [
+     68.9,
+     "≈ 44,000 L",
+     "2,000 BATHS"
+    ],
+    [
+     71.1,
+     "≈ 11,600 GAL",
+     "≈ 44,000 LITERS"
+    ]
+   ],
+   "dot": false
+  },
+  {
+   "anchor": "priests",
+   "t0": 94.4,
+   "t1": 97.3,
+   "small": "BEFORE THEY SERVED",
+   "big": "PRIESTS WASHED",
+   "ymin": 700,
+   "dy": -60,
+   "scale": 1.0
+  }
+ ],
+ "captions_hide": [
+  [
+   78.45,
+   90.3
+  ]
+ ],
+ "highlight": "^(why|held|solomon's|temple|bronze|sea|ten|cubits|fifteen|feet|five|cast|lily|twelve|oxen|three|thousand|baths|liters|eleven|gallons|water|priests|wash|washed|babylon|subscribe|follow|mystery)$",
+ "end_t": 116.0,
+ "narration_end": 118.6,
+ "endcard": {
+  "kicker": "SOLOMON'S BRONZE SEA",
+  "ref": "1 Kings 7:23–26; 2 Chronicles 4:6",
+  "lines_yt": [
+   "Subscribe for the",
+   "next Bible mystery"
+  ],
+  "lines_tt": [
+   "Follow for the",
+   "next Bible mystery"
+  ]
+ }
+}

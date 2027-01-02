@@ -1,0 +1,38 @@
+{
+ "video": "deliverables/review/videos/verse_v017_v1.mp4",
+ "date": "2026-12-13",
+ "duration": 40.9,
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1227
+ },
+ "decode_errors": 0,
+ "motion": {
+  "audit_motion": "episodes/verse/ai/audit_motion.py 17: VIOLATIONS 0 (forward only, no reuse, 0.85-1x before end card, 9 clips, no stills in first 10 s)",
+  "freezes": []
+ },
+ "loudness": {
+  "lufs": -14.1,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.2
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   25.0
+  ]
+ },
+ "asr": {
+  "match": "109/113 raw; digits (40, 100) and 'There' heard as 'Though' (soft onset, words otherwise all present)"
+ },
+ "scripture": "tools/scripture.py episodes/verse/v017.json: OK, 6 quotations verbatim (WEB); LORD's spoken as 'Lord's'",
+ "hook": "'The only one left? / God said 7,000' big title from frame 0 over Elijah's face (moving clip), spoken in the first two sentences",
+ "contact_sheet": "deliverables/review/verse_v017_contact.png",
+ "weak_spots": [
+  "no cave clip at Horeb: h4 ('There he said it, twice') plays the angel close-up r5; the 1KI 18:13 card ('hidden in caves') plays over the sons-of-the-prophets clip t3 from v013"
+ ],
+ "pass": true
+}

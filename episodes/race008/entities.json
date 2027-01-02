@@ -1,0 +1,109 @@
+{
+ "_note": "race008 entity style: colour follows the mountain (never the rank). No faces: each bar and the spotlight show a code-drawn gold mountain on a jewel ground (tools/race/mountain_emblems.py -> episodes/race008/portraits, $0, no AI images). Outlines are a design choice, not the real mountain's shape. Subtitles are one short line each; the WEB verse behind each is listed in docs/research/race-mountains-method.md. tie_order keeps the earlier leader first on a tie (Sinai stays #1 at the 17-17 tie in Lamentations 5:18; Seir stays ahead of Olives at 14-14 until Acts 1:12).",
+ "entities": {
+  "Zion": {
+   "label": "Mount Zion",
+   "color": "#c0392b",
+   "subtitle": "Jerusalem’s holy mountain"
+  },
+  "Sinai": {
+   "label": "Mount Sinai",
+   "color": "#2a7fc9",
+   "subtitle": "Where the Law was given"
+  },
+  "Olives": {
+   "label": "Mount of Olives",
+   "color": "#4f9a4a",
+   "subtitle": "East of Jerusalem"
+  },
+  "Seir": {
+   "label": "Mount Seir",
+   "color": "#d0702e",
+   "subtitle": "Edom’s mountain country"
+  },
+  "Hor": {
+   "label": "Mount Hor",
+   "color": "#8a5cc9",
+   "subtitle": "Where Aaron died"
+  },
+  "Hermon": {
+   "label": "Mount Hermon",
+   "color": "#3aa6a0",
+   "subtitle": "The northern limit"
+  },
+  "Gilboa": {
+   "label": "Mount Gilboa",
+   "color": "#7a2e3a",
+   "subtitle": "Where Saul fell"
+  },
+  "Ebal": {
+   "label": "Mount Ebal",
+   "color": "#a0704a",
+   "subtitle": "The mountain of the curse"
+  },
+  "Gilead": {
+   "label": "Mount Gilead",
+   "color": "#5a64d8",
+   "subtitle": "Where Laban caught Jacob"
+  },
+  "Gerizim": {
+   "label": "Mount Gerizim",
+   "color": "#e0a830",
+   "subtitle": "The mountain of blessing"
+  },
+  "Carmel": {
+   "label": "Mount Carmel",
+   "color": "#b8508f",
+   "subtitle": "Elijah against Baal’s prophets"
+  },
+  "Tabor": {
+   "label": "Mount Tabor",
+   "color": "#2a9bb0",
+   "subtitle": "Where Barak’s army gathered"
+  },
+  "Horeb": {
+   "label": "Mount Horeb",
+   "color": "#6a8aa0",
+   "subtitle": "“God’s mountain”"
+  },
+  "Nebo": {
+   "label": "Mount Nebo",
+   "color": "#8a7a4a",
+   "subtitle": "Where Moses saw the land"
+  },
+  "Paran": {
+   "label": "Mount Paran",
+   "color": "#9a5a5a",
+   "subtitle": "“He shone from Mount Paran”"
+  },
+  "Shepher": {
+   "label": "Mount Shepher",
+   "color": "#5a8a6a",
+   "subtitle": "A wilderness camp"
+  },
+  "Halak": {
+   "label": "Mount Halak",
+   "color": "#6a7a9a",
+   "subtitle": "Joshua’s southern limit"
+  }
+ },
+ "tie_order": [
+  "Sinai",
+  "Zion",
+  "Seir",
+  "Olives",
+  "Gilead",
+  "Hor",
+  "Hermon",
+  "Gilboa",
+  "Ebal",
+  "Gerizim",
+  "Carmel",
+  "Tabor",
+  "Horeb",
+  "Nebo",
+  "Paran",
+  "Shepher",
+  "Halak"
+ ]
+}

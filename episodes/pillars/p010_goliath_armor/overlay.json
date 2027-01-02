@@ -1,0 +1,256 @@
+{
+ "hook_lines": [
+  [
+   "GOLIATH'S COAT: 5,000 SHEKELS.",
+   100,
+   "gold"
+  ],
+  [
+   "HOW HEAVY IS THAT?",
+   112,
+   "cream"
+  ]
+ ],
+ "hook_y": 330,
+ "hook_veil": 620,
+ "hook_spacing": "next",
+ "header_out": 4.1,
+ "tag": "1 SAMUEL 17:5–7 · WEIGHTS APPROXIMATE",
+ "kicker": "",
+ "gamma": 1.0,
+ "cards": [
+  {
+   "ref": "1 SAMUEL 17:5 (WEB)",
+   "text": "He had a helmet of bronze on his head, and he wore a coat of mail; and the weight of the coat was five thousand shekels of bronze.",
+   "t0": 10.25,
+   "t1": 17.4,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "1 SAMUEL 17:6 (WEB)",
+   "text": "He had bronze shin armor on his legs and a bronze javelin between his shoulders.",
+   "t0": 27.05,
+   "t1": 31.95,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "1 SAMUEL 17:7 (WEB)",
+   "text": "The staff of his spear was like a weaver’s beam; and his spear’s head weighed six hundred shekels of iron.",
+   "t0": 32.05,
+   "t1": 38.35,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "1 SAMUEL 17:16 (WEB)",
+   "text": "The Philistine came near morning and evening, and presented himself forty days.",
+   "t0": 65.05,
+   "t1": 69.6,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "1 SAMUEL 17:39 (WEB)",
+   "text": "“I can’t go with these, for I have not tested them.” Then David took them off.",
+   "t0": 88.05,
+   "t1": 92.6,
+   "y": 280,
+   "size": 50
+  },
+  {
+   "ref": "1 SAMUEL 17:45 (WEB)",
+   "text": "You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies",
+   "t0": 97.0,
+   "t1": 103.5,
+   "y": 280,
+   "size": 52,
+   "main": true
+  }
+ ],
+ "chips": [
+  {
+   "text": "NOT IN POUNDS · IN SHEKELS",
+   "t0": 7.9,
+   "t1": 9.9,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "HEBREW: “A COAT OF SCALES”",
+   "t0": 18.0,
+   "t1": 22.8,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "SCALE ARMOR · ILLUSTRATION",
+   "t0": 23.2,
+   "t1": 26.8,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "1 SHEKEL ≈ 11.5 g · ESTIMATES VARY",
+   "t0": 46.6,
+   "t1": 50.0,
+   "y": 1420,
+   "size": 40
+  },
+  {
+   "text": "TAKE A GUESS",
+   "t0": 76.1,
+   "t1": 78.6,
+   "y": 1420,
+   "size": 40
+  }
+ ],
+ "labels": [
+  {
+   "anchor": "coat",
+   "t0": 1.0,
+   "t1": 3.9,
+   "small": "COAT OF MAIL",
+   "big": "5,000 SHEKELS",
+   "ymin": 760,
+   "dy": -130,
+   "scale": 1.15
+  },
+  {
+   "anchor": "spear",
+   "t0": 34.6,
+   "t1": 38.3,
+   "small": "SPEAR HEAD",
+   "big": "600 SHEKELS",
+   "ymin": 1000,
+   "dy": -40,
+   "scale": 1.2
+  },
+  {
+   "anchor": "weights",
+   "t0": 42.6,
+   "t1": 46.4,
+   "small": "STONE WEIGHTS · ILLUSTRATION",
+   "big": "SHEKEL WEIGHTS",
+   "ymin": 900,
+   "dy": -90,
+   "scale": 1.0
+  },
+  {
+   "anchor": "spear",
+   "t0": 50.8,
+   "t1": 55.5,
+   "small": "SPEAR HEAD",
+   "big": "600 SHEKELS",
+   "ymin": 900,
+   "dy": -40,
+   "scale": 1.3,
+   "switch": [
+    [
+     54.0,
+     "≈ 15 LB",
+     "SPEAR HEAD · ≈ 6.9 KG"
+    ]
+   ]
+  },
+  {
+   "anchor": "ball0",
+   "t0": 56.6,
+   "t1": 58.8,
+   "small": "BOWLING BALL",
+   "big": "≈ 15 LB",
+   "ymin": 900,
+   "dy": -30,
+   "scale": 1.3
+  },
+  {
+   "anchor": "coat",
+   "t0": 59.4,
+   "t1": 64.7,
+   "small": "COAT OF MAIL",
+   "big": "5,000 SHEKELS",
+   "ymin": 760,
+   "dy": -130,
+   "scale": 1.25
+  },
+  {
+   "anchor": "helmet",
+   "t0": 70.1,
+   "t1": 74.5,
+   "small": "NO WEIGHT GIVEN",
+   "big": "HELMET · SHIN ARMOR",
+   "ymin": 1100,
+   "dy": -20,
+   "scale": 0.8
+  },
+  {
+   "anchor": "coat",
+   "t0": 75.6,
+   "t1": 83.0,
+   "small": "COAT OF MAIL",
+   "big": "5,000 SHEKELS",
+   "ymin": 760,
+   "dy": -130,
+   "scale": 1.25,
+   "switch": [
+    [
+     78.75,
+     "≈ 125 LB",
+     "COAT OF MAIL · ≈ 57 KG"
+    ]
+   ]
+  },
+  {
+   "anchor": "pan_r",
+   "t0": 81.0,
+   "t1": 83.0,
+   "small": "8 BOWLING BALLS",
+   "big": "8 × 15 = 120 LB",
+   "ymin": 900,
+   "dy": -30,
+   "scale": 1.0
+  },
+  {
+   "anchor": "stones",
+   "t0": 93.6,
+   "t1": 96.8,
+   "small": "1 SAMUEL 17:40",
+   "big": "5 SMOOTH STONES",
+   "ymin": 900,
+   "dy": -60,
+   "scale": 1.1
+  },
+  {
+   "anchor": "coat",
+   "t0": 104.0,
+   "t1": 107.3,
+   "small": "BRONZE",
+   "big": "≈ 125 LB",
+   "ymin": 760,
+   "dy": -130,
+   "scale": 1.1
+  }
+ ],
+ "captions_hide": [
+  [
+   97.0,
+   103.5
+  ]
+ ],
+ "highlight": "^(that|weighed|goliath's|heavy|shekels|shekel|scales|fish|bronze|iron|spear|fifteen|pounds|bowling|coat|mail|hundred|twenty-five|eight|forty|david|sling|stones|saul|lord|name|guess|subscribe|follow|mystery)$",
+ "end_t": 109.7,
+ "narration_end": 111.8,
+ "endcard": {
+  "kicker": "GOLIATH'S ARMOR",
+  "ref": "1 Samuel 17:5–7, 16, 39–40, 45",
+  "lines_yt": [
+   "Subscribe for the",
+   "next Bible mystery"
+  ],
+  "lines_tt": [
+   "Follow for the",
+   "next Bible mystery"
+  ]
+ }
+}

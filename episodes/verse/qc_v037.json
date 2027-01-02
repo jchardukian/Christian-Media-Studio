@@ -1,0 +1,92 @@
+{
+ "video": "deliverables/review/videos/verse_v037_v1.mp4",
+ "sha256": "fd7b70228bdef63957f8af18109cf3223a4dfa6b31a770c46f6cf694d5023791",
+ "tiktok_video": "deliverables/review/videos/verse_v037_v1_tt.mp4",
+ "tiktok_sha256": "1669ce84535940836fdb7818d7c4f369596377b5586d0efd243099f0b8b93bff",
+ "contact_sheet": "deliverables/review/verse_v037_contact.png",
+ "date": "2027-01-01",
+ "title": "Why Did Soldiers Fall Down When They Came to Arrest Jesus? | John 18",
+ "duration": {
+  "youtube": 21.5,
+  "tiktok": 21.5
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "edit": "0.00-  4.45 anim  ar1 clip 0.00-4.00 of 5.04 s at 0.9x | 4.45-  7.40 anim  ar2 clip 0.00-2.66 of 5.04 s at 0.9x | 7.40- 10.20 anim  ar3 clip 0.00-2.52 of 2.60 s at 0.9x | 10.20- 14.35 anim  ar4 clip 0.00-3.74 of 5.04 s at 0.9x | 14.35- 18.95 anim  ar5 clip 0.00-3.91 of 5.04 s at 0.85x | 18.95- 21.48 anim  ar5 clip 3.91-4.92 of 5.04 s at 0.4x (same shot, under the end card)",
+  "audit_motion": "VIOLATIONS 0 — track frames 645 (21.50 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.68",
+  "stills": "no still image anywhere; the first 10 s are all moving clips; the only held frame is the opt-in end-card hold under the drifting blurred card (none in this Short)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.1,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.9
+  },
+  "tiktok": {
+   "lufs": -14.1,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.9
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   14.38
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beats of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 56,
+   "words": 56,
+   "diffs": []
+  },
+  "tiktok": {
+   "matched": 56,
+   "words": 56,
+   "diffs": []
+  },
+  "note": "56/56"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 56,
+   "median_s": 0.01,
+   "max_s": 0.28
+  },
+  "tiktok": {
+   "matched_words": 56,
+   "median_s": 0.01,
+   "max_s": 0.28
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the beat start +0.03 s; first caption on frame 0."
+ },
+ "scripture": "OK: 4 scripture quotations verified verbatim against engwebp_vpl.txt (python3 tools/scripture.py episodes/verse/v037.json); main card text checked against the same WEB verse.",
+ "quotes": [
+  "He went out to them and said, [[JOH 18:5|I am he.]]",
+  "[[JOH 18:6|they went backward and fell to the ground.]]",
+  "Yet he gave himself up: [[JOH 18:8|If therefore you seek me, let these go their way]]."
+ ],
+ "hook": "Frame 0: ar1, a torch-lit Roman soldier marching in with the armed crowd behind him (danger), punched in 1.45-1.52x so his face sits above the hook title; moving from frame 0; 'Why did they / fall down?' from frame 0; series tag hidden 0-2.5 s.",
+ "frames": "Every clip checked at 2 fps (0.25-4.75 s in 0.5 s steps; ar3 and st1 at 4 fps) and the master on the contact sheet: no extra fingers or limbs, no warped faces, no stray text; God the Father never depicted; no gore; no strike or force shown. ar3 used to 2.60 s (USABLE): later the falling soldier in front smears and dust rises.",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1); spoken numbers are captioned as words.",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.' (checked on the last frame of each file)",
+ "interpretation_labels": "'John doesn’t say why. Many see a glimpse of who he is.' labels the reading; nobody strikes or pushes the soldiers on screen (ar3 prompt: nobody touches them).",
+ "cheap_fixes": "ar1 re-framed ($0): at 1.45x/cy .36 the hook title covered the soldier's chin; now cy .49 (face ~0.38 of the frame).",
+ "weak_spots": "ar1 is a medium shot punched in 1.45x (softer than a true close-up). ar3's falling men are a little chaotic; used only to 2.60 s. ar5's tail runs at 0.40x under the end card."
+}

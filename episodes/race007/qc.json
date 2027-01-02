@@ -1,0 +1,50 @@
+{
+ "video": "deliverables/review/videos/race007_short_v1.mp4",
+ "date": "2026-12-13",
+ "duration": 52.467,
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 1574
+ },
+ "decode_errors": 0,
+ "motion": {
+  "freezes": [],
+  "note": "chart moves from frame 0 (no title card); lead changes at 0.67, 1.23, 2.43, 7.03, 8.27, 9.7, 11.5, 16.37 s"
+ },
+ "loudness": {
+  "lufs": -14.2,
+  "true_peak_dbtp": -1.5,
+  "lra": 1.2
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   21.05
+  ]
+ },
+ "asr": {
+  "match": "113/115 (98.3%)",
+  "diffs": [
+   [
+    "twelve",
+    "12"
+   ],
+   [
+    "first",
+    "1 (First Chronicles)"
+   ]
+  ]
+ },
+ "pronunciation_fixes": {
+  "cherubim": "kˈɛɹəbɪm"
+ },
+ "scripture": "no scripture quotations in the narration (word counts only)",
+ "facts": "python3 tools/race/count_numbers.py: finals and lead changes as in docs/research/race-number-words-method.md; second WEB edition agrees",
+ "labeling": "on screen: 'Number words as written · World English Bible · 66 books · compounds count: “twenty-seven” adds a seven' / 'Only two to twelve + forty · “one” left out (mostly “no one”, “the one who”)'",
+ "contact_sheet": "deliverables/review/race007_short_v1_contact.png",
+ "pass": true,
+ "revision": "2026-12-13 coordinator fixes: spoken hook now 'But of these twelve number words, it doesn't even finish second' (re-narrated, same voice); title 'Seven Finishes 3rd of 12 Bible Number Words'; on-screen footnote adds 'compounds count: “twenty-seven” adds a seven' and 'Only two to twelve + forty'; chart rows enlarged for phone (pitch 46, 28 px labels)."
+}

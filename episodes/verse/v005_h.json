@@ -1,0 +1,97 @@
+{
+ "episode": "verse-v005-h",
+ "working_title": "Romans 8:28 Was Written Next to Suffering",
+ "beats": [
+  {
+   "id": "r0",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "The verse on sympathy cards was written in a chapter about suffering.",
+   "source_note": "Romans 8:17 ('if indeed we suffer with him'), 8:18 ('the sufferings of this present time'), 8:23, 8:35-36. 'On sympathy cards' keeps the old hook's observation (it is printed on mugs and sympathy cards)."
+  },
+  {
+   "id": "r1",
+   "scene": "hook",
+   "kind": "scripture",
+   "text": "[[ROM 8:28|all things work together for good]].",
+   "cards": [
+    {
+     "ref": "ROM 8:28",
+     "text": "all things work together for good",
+     "display_text": "…all things work together for good …",
+     "style": "label"
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "scene": "groaning",
+   "text": "Just before, he says, [[ROM 8:23|even we ourselves groan within ourselves]], and [[ROM 8:26|the Spirit also helps our weaknesses]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:23",
+     "text": "even we ourselves groan within ourselves"
+    },
+    {
+     "ref": "ROM 8:26",
+     "text": "the Spirit also helps our weaknesses"
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "scene": "verse",
+   "text": "Then Paul writes, [[ROM 8:28|We know that all things work together for good for those who love God, for those who are called according to his purpose.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:28",
+     "text": "We know that all things work together for good for those who love God, for those who are called according to his purpose.",
+     "main": true
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "scene": "good",
+   "text": "Many find the 'good' in verse 29: [[ROM 8:29|to be conformed to the image of his Son]].",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "ROM 8:29",
+     "text": "to be conformed to the image of his Son"
+    }
+   ]
+  },
+  {
+   "id": "r5",
+   "scene": "point",
+   "text": "Not 'it's all fine', and not 'stop grieving'. Many Christians read it as God at work even in suffering, making his people like Christ.",
+   "kind": "commentary"
+  },
+  {
+   "id": "r6",
+   "scene": "send",
+   "text": "Subscribe for more verses in context.",
+   "kind": "commentary",
+   "tiktok_text": "Follow for more verses in context."
+  }
+ ],
+ "status": "2026-12-22 hook re-edit of the scheduled Short (owner: fix the opening). Opens on a twist line over a moving clip with a big hook_title from frame 0 and no scripture card in the hook (analytics: quote-card openings lose ~65% in the first second; moving shot + twist line keeps 50-56%). Everything after the hook is the original script. YouTube master: close beat and card 'Subscribe for more verses in context'; TikTok master: the close beat's tiktok_text and the default 'Follow for more' card (build/v00N_h_tt.json).",
+ "based_on": "v005.json",
+ "hook_title": {
+  "lines": [
+   "Written in a chapter",
+   "about suffering"
+  ],
+  "note": "Spoken hook, not scripture, so no quotation marks. Romans 8:17-18 ('if indeed we suffer with him'; 'the sufferings of this present time'), 8:23 (groaning), 8:35-36 (oppression, persecution, 'killed all day long')."
+ },
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "YouTube master (owner 2026-12-14: 'Subscribe' close on YouTube). TikTok master: the close beat's tiktok_text and the default 'Follow for more / verses in context' card."
+ }
+}

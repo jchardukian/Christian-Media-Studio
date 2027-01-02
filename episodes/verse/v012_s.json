@@ -1,0 +1,84 @@
+{
+ "episode": "verse-v012-s",
+ "working_title": "Elijah Asked to Die. God Sent Bread First",
+ "status": "2026-12-23 ~20 s cut of the scheduled v012 ($0 test: do shorter, single-moment Shorts hold more viewers than the ~40 s cuts?). Opens on Elijah's face moving from frame 0 with a big hook title; four beats, then the close. Same clips (r1-r8), no new pictures or clips. YouTube master: close 'Subscribe so you don't miss it' and its card; TikTok master: the close beat's tiktok_text and card (build/v012_s_tt.json). Originals untouched.",
+ "based_on": "v012.json",
+ "series": {
+  "name": "Elijah & Elisha",
+  "part": 1,
+  "of": 3,
+  "marker": "Elijah & Elisha · 1 of 3"
+ },
+ "reference_pill": "1 Kings 19:1–8",
+ "hook_title": {
+  "lines": [
+   "Elijah asked",
+   "to die"
+  ],
+  "series_line": "Elijah & Elisha · 1 of 3",
+  "note": "Spoken hook, not scripture, so no quotation marks (1 Kings 19:4 'he requested for himself that he might die')."
+ },
+ "beats": [
+  {
+   "id": "q1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Elijah asked God to let him die.",
+   "source_note": "1 Kings 19:4 ('he requested for himself that he might die')."
+  },
+  {
+   "id": "q2",
+   "scene": "hook",
+   "kind": "scripture",
+   "text": "He prayed, [[1KI 19:4|It is enough. Now, O LORD, take away my life]].",
+   "cards": [
+    {
+     "ref": "1KI 19:4",
+     "main": true,
+     "text": "It is enough. Now, O LORD, take away my life",
+     "display_text": "…It is enough. Now, O LORD, take away my life …"
+    }
+   ],
+   "source_note": "The first half of Elijah's prayer; the rest ('for I am not better than my fathers') is in the description of v012."
+  },
+  {
+   "id": "q3",
+   "scene": "first",
+   "kind": "scripture",
+   "text": "God's first answer wasn't a lecture. An angel touched him: [[1KI 19:5|Arise and eat!]]",
+   "cards": [
+    {
+     "ref": "1KI 19:5",
+     "style": "label",
+     "text": "Arise and eat!",
+     "display_text": "…Arise and eat!"
+    }
+   ],
+   "source_note": "'God's first answer wasn't a lecture' is commentary (as in v012): the first response to the prayer is sleep, the angel's touch and food (19:5-6); the LORD's word comes in 19:9. 'An angel touched him' is 19:5 ('an angel touched him, and said to him')."
+  },
+  {
+   "id": "q4",
+   "scene": "point",
+   "kind": "commentary",
+   "text": "Bread. Water. Sleep. Twice. Only then the journey.",
+   "source_note": "19:6 ('a cake baked on the coals, and a jar of water. He ate and drank, and lay down again'), 19:7 ('came again the second time'), 19:8 (the forty-day journey to Horeb)."
+  },
+  {
+   "id": "q5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Part 2 is next: Naaman. Subscribe so you don't miss it.",
+   "tiktok_text": "Part 2 is next: Naaman. Follow so you don't miss it.",
+   "source_note": "Series order follows the text (v014 Naaman is Part 2). YouTube 'Subscribe' close (owner 2026-12-14); TikTok keeps 'Follow'."
+  }
+ ],
+ "endcard": {
+  "kicker": "ELIJAH & ELISHA · 1 of 3",
+  "lines": [
+   "Part 2 is next:",
+   "Naaman"
+  ],
+  "follow": "Subscribe so you don’t miss it",
+  "note": "YouTube master. TikTok master: build/v012_s_tt.json ('Follow so you don't miss it')."
+ }
+}

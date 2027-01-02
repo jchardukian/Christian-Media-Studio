@@ -1,0 +1,18 @@
+{
+ "_note": "race007 entity style: colour follows the number word (never the rank). No faces: each bar and the spotlight show the numeral in polished gold, drawn in code by tools/race/race.py (emblem 'numeral:N'). $0, no AI images.",
+ "entities": {
+  "Two":    {"color": "#2a7fc9", "subtitle": "The word “two”", "emblem": "numeral:2"},
+  "Three":  {"color": "#4f9a4a", "subtitle": "The word “three”", "emblem": "numeral:3"},
+  "Four":   {"color": "#d0702e", "subtitle": "The word “four”", "emblem": "numeral:4"},
+  "Five":   {"color": "#8a5cc9", "subtitle": "The word “five”", "emblem": "numeral:5"},
+  "Six":    {"color": "#3aa6a0", "subtitle": "The word “six”", "emblem": "numeral:6"},
+  "Seven":  {"color": "#c0392b", "subtitle": "The word “seven”", "emblem": "numeral:7"},
+  "Eight":  {"color": "#b8508f", "subtitle": "The word “eight”", "emblem": "numeral:8"},
+  "Nine":   {"color": "#a0704a", "subtitle": "The word “nine”", "emblem": "numeral:9"},
+  "Ten":    {"color": "#5a64d8", "subtitle": "The word “ten”", "emblem": "numeral:10"},
+  "Eleven": {"color": "#6a8aa0", "subtitle": "The word “eleven”", "emblem": "numeral:11"},
+  "Twelve": {"color": "#e0a830", "subtitle": "The word “twelve”", "emblem": "numeral:12"},
+  "Forty":  {"color": "#2a9bb0", "subtitle": "The word “forty”", "emblem": "numeral:40"}
+ },
+ "tie_order": ["Two", "Seven", "Three", "Five", "Four", "Eight", "Nine", "Forty", "Ten", "Six", "Twelve", "Eleven"]
+}

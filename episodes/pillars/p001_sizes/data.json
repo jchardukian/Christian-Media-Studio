@@ -1,0 +1,90 @@
+{
+  "id": "pillars_p001_sizes",
+  "note": "Bible sizes to scale. Pillar height is proportional to the size in feet, at 1 cubit = 18 in (a common estimate; the cubit varied, ~17.5-20.6 in). Sorted ascending at build time.",
+  "kicker": "THE BIBLE, LIVED",
+  "w": 1080,
+  "h": 1920,
+  "fps": 30,
+  "duration": "auto",
+  "dt": 2.05,
+  "dwell": 0.5,
+  "end_hold": 3.3,
+  "hook": "90 FEET OF GOLD",
+  "title": "Bible Sizes, to Scale",
+  "subline": "1 cubit ≈ 18 inches (about 45 cm), WEB",
+  "unit": "FEET TALL",
+  "hmax": 23.0,
+  "ruler": 10,
+  "ruler_fmt": "{} FT",
+  "end_caption": "60 CUBITS OF GOLD · DANIEL 3:1",
+  "end_caption2": "3 MEN REFUSED TO BOW · DAN 3:18",
+  "items": [
+    {
+      "name": "GOLIATH",
+      "value": 9.75,
+      "display": "9¾",
+      "sub": "6½ CUBITS · 1 SAM 17:4",
+      "sub2": "SOME OLD MSS: 4½ CUBITS (6¾ FT)",
+      "emblem": "sword",
+      "tint": "bronze",
+      "portrait": "episodes/pillars/portraits/Goliath.png"
+    },
+    {
+      "name": "OG'S BED",
+      "value": 13.5,
+      "display": "13½",
+      "unit": "FEET LONG",
+      "sub": "9 CUBITS · DEUT 3:11",
+      "emblem": "bed",
+      "tint": "iron",
+      "portrait": "episodes/pillars/portraits/OgsBed.png"
+    },
+    {
+      "name": "CHERUBIM",
+      "value": 15,
+      "sub": "10 CUBITS · 1 KINGS 6:23",
+      "emblem": "wings",
+      "tint": "lapis",
+      "portrait": "episodes/pillars/portraits/Cherubim.png"
+    },
+    {
+      "name": "MOST HOLY PLACE",
+      "value": 30,
+      "sub": "20 CUBITS · 1 KINGS 6:20",
+      "emblem": "cube",
+      "tint": "marble",
+      "portrait": "episodes/pillars/portraits/MostHolyPlace.png"
+    },
+    {
+      "name": "SOLOMON'S TEMPLE",
+      "value": 45,
+      "sub": "30 CUBITS · 1 KINGS 6:2",
+      "emblem": "temple",
+      "tint": "verdigris",
+      "portrait": "episodes/pillars/portraits/SolomonsTemple.png"
+    },
+    {
+      "name": "HAMAN'S GALLOWS",
+      "value": 75,
+      "sub": "50 CUBITS · ESTHER 5:14",
+      "emblem": "scroll",
+      "tint": "porphyry",
+      "portrait": "episodes/pillars/portraits/HamansGallows.png"
+    },
+    {
+      "name": "GOLDEN IMAGE",
+      "value": 90,
+      "sub": "60 CUBITS · DANIEL 3:1",
+      "emblem": "statue",
+      "tint": "gold",
+      "portrait": "episodes/pillars/portraits/GoldenImage.png"
+    }
+  ],
+  "hero_halo": false,
+  "end_caption_y": 250,
+  "crown_energy": 700,
+  "crown_dz": 1.4,
+  "end_caption_t": 14.7,
+  "end_caption2_t": 16.5,
+  "cam_lift": 0.7
+}

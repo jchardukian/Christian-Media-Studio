@@ -1,0 +1,102 @@
+{
+ "video": "deliverables/review/videos/verse_v038_v1.mp4",
+ "sha256": "b4b6567c5b8ad121fc3304bf6229bbb7ade5c8080e59a8f974922ed500caca80",
+ "tiktok_video": "deliverables/review/videos/verse_v038_v1_tt.mp4",
+ "tiktok_sha256": "942ee67947f8e1a6ec61e2b09949fb5c16064ea03a7ad6b83453279d252dd3e1",
+ "contact_sheet": "deliverables/review/verse_v038_contact.png",
+ "date": "2027-01-01",
+ "title": "Why Did Jesus Ask \"Who Touched Me?\" in a Crowd? | Mark 5",
+ "duration": {
+  "youtube": 22.7,
+  "tiktok": 22.7
+ },
+ "video_info": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "H.264 + AAC 48 kHz"
+ },
+ "decode_errors": {
+  "youtube": 0,
+  "tiktok": 0
+ },
+ "freezes_1s": {
+  "youtube": [],
+  "tiktok": []
+ },
+ "motion": {
+  "edit": "0.00-  2.55 anim  wt1 clip 0.00-2.29 of 5.04 s at 0.9x | 2.55-  4.70 anim  wt2 clip 0.00-1.94 of 5.04 s at 0.9x | 4.70-  7.55 anim  wt3 clip 0.00-2.56 of 5.04 s at 0.9x | 7.55-  9.50 anim  wt1 clip 2.35-4.11 of 5.04 s at 0.9x | 9.50- 11.55 anim  wt3 clip 2.60-4.45 of 5.04 s at 0.9x | 11.55- 15.40 anim  wt4 clip 0.00-3.46 of 5.04 s at 0.9x | 15.40- 20.15 anim  wt5 clip 0.00-4.04 of 5.04 s at 0.85x | 20.15- 22.68 anim  wt5 clip 4.04-4.92 of 5.04 s at 0.35x (same shot, under the end card)",
+  "audit_motion": "VIOLATIONS 0 — track frames 681 (22.70 s): frozen runs >= 0.3 s: 0; repeated frames: 0; min frame-to-frame change 0.28",
+  "stills": "no still image anywhere; the first 10 s are all moving clips; the only held frame is the opt-in end-card hold under the drifting blurred card (none in this Short)"
+ },
+ "loudness": {
+  "youtube": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.0
+  },
+  "tiktok": {
+   "lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra": 2.0
+  }
+ },
+ "chimes": {
+  "count": 2,
+  "at": [
+   0.3,
+   15.49
+  ],
+  "note": "tools/sfx_mix.py --events versen2 --max_chimes 2: the open and THE VERSE card."
+ },
+ "asr": {
+  "method": "faster-whisper small.en, chunked at the beats of the narration timings, on the final mp4",
+  "youtube": {
+   "matched": 54,
+   "words": 55,
+   "diffs": [
+    [
+     "twelve",
+     "12"
+    ]
+   ]
+  },
+  "tiktok": {
+   "matched": 54,
+   "words": 55,
+   "diffs": [
+    [
+     "twelve",
+     "12"
+    ]
+   ]
+  },
+  "note": "54/55 ('twelve' transcribed as the numeral '12': same word)"
+ },
+ "captions": {
+  "youtube": {
+   "matched_words": 54,
+   "median_s": 0.01,
+   "max_s": 0.23
+  },
+  "tiktok": {
+   "matched_words": 54,
+   "median_s": 0.01,
+   "max_s": 0.23
+  },
+  "note": "caption word starts vs ASR word starts; beat-initial words snapped to the beat start +0.03 s; first caption on frame 0."
+ },
+ "scripture": "OK: 4 scripture quotations verified verbatim against engwebp_vpl.txt (python3 tools/scripture.py episodes/verse/v038.json); main card text checked against the same WEB verse.",
+ "quotes": [
+  "He turned around: [[MAR 5:30|Who touched my clothes?]]",
+  "His disciples said, [[MAR 5:31|You see the multitude pressing against you]].",
+  "Perhaps he asked so she’d hear this: [[MAR 5:34|Daughter, your faith has made you well.]]"
+ ],
+ "hook": "Frame 0: wt1, a TRUE close-up of the desperate woman squeezed in the pressing crowd, moving from frame 0; 'Who touched / me?' from frame 0; series tag hidden 0-2.5 s.",
+ "frames": "Every clip checked at 2 fps (0.25-4.75 s in 0.5 s steps; ar3 and st1 at 4 fps) and the master on the contact sheet: no extra fingers or limbs, no warped faces, no stray text; God the Father never depicted; no gore; no strike or force shown.",
+ "digits": "all digits on screen in Nunito (pill, card refs, end card pill via ENDCARD_NUM_NUNITO=1); spoken numbers are captioned as words.",
+ "end_card": "silent card after the last spoken line over the blurred live closing clip: YouTube 'Subscribe / for more.', TikTok 'Follow / for more.' (checked on the last frame of each file)",
+ "interpretation_labels": "'Perhaps he asked so she’d hear this' labels the reading; no claim about what Jesus knew.",
+ "cheap_fixes": "wt5 framed high (1.33-1.36x, $0): a dark-haired head that read as a boy filled the bottom of the clip; the 5:34 card moved down to y 1290 so it no longer covers Jesus' face.",
+ "weak_spots": "23 s with the end card (the payoff line needs it); 'Who touched me?' in the title and hook is the disciples' wording (5:31), the narration quotes 5:30 'Who touched my clothes?'. wt5 is punched in 1.33x (softer); its tail runs at 0.35x under the end card."
+}

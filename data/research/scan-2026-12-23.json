@@ -1,0 +1,632 @@
+{
+ "read_at": "2026-12-23 16:45-17:10 UTC",
+ "cost": "$0; no vidIQ, no paid APIs, no videos downloaded; Buffer read-only queries (no mutations)",
+ "sources": [
+  "tools/channel_tracker.py RSS run 2026-12-23 16:45 UTC (50 channels; subscriber counts did not come through)",
+  "yt-dlp --flat-playlist YouTube search (Shorts sorted by views, this month): 3 queries, all empty (throttled); stopped",
+  "yt-dlp --flat-playlist on #bibleshorts and #biblestory hashtag pages (96 video ids, no counts) -> YouTube oEmbed for channel names -> 32 channel pages for channel ids -> Shorts RSS (UUSH) for views/median",
+  "yt-dlp metadata (--skip-download) for 13 outlier Shorts: length, likes, comments, description start; stopped at the first 'confirm you're not a bot' response, not retried or bypassed",
+  "3 web searches: no dated December 2026 coverage",
+  "Buffer GraphQL posts(status sent) for YouTube 6b12b86c8541f09ecb4288c9 and TikTok 6b12ba8e8541f09ecb42c2ca; YouTube metrics refreshed 2026-12-23 07:13 UTC, TikTok 2026-12-22 18:25 UTC"
+ ],
+ "outliers": [
+  {
+   "channel": "Lumen Salvation (@LumenSalvation)",
+   "id": "RbQIAL9gxdk",
+   "title": "The Whole World Laughed at His Boat, Who Was Laughing When It Rained?",
+   "published": "2026-12-21T13:07Z",
+   "views": 181775,
+   "age_h": 51.8,
+   "length_s": 40,
+   "likes": 4145,
+   "comments": 30,
+   "channel_median_latest15": 62,
+   "x_median": 2932,
+   "same_title_shape_siblings": {
+    "David/Goliath": 4553,
+    "Daniel/lions": 4371,
+    "Red Sea": 2300
+   }
+  },
+  {
+   "channel": "Ten Second Truth",
+   "id": "1_l-dFEPDs4",
+   "title": "He Blocked 53 Arrows Alone. Then This Happened",
+   "published": "2026-12-21",
+   "views": 1301822,
+   "age_h": 46.5,
+   "length_s": 30,
+   "likes": 16537,
+   "comments": 173,
+   "followers": 32500,
+   "series": {
+    "WPaQpbTRg6c Carry It vs YOU": 5278716,
+    "V-YqYfkyrKE 10 Years Digging Alone": 739903,
+    "S9h4P0WI5wU Tried to Climb Alone (20.8 h)": 587908
+   }
+  },
+  {
+   "channel": "Jesus Christ (@JesusChristStoriesTV)",
+   "id": "WCclkhXEonM",
+   "title": "He Had 10 Seconds Left... Then God Did This",
+   "published": "2026-12-19",
+   "views": 833410,
+   "age_h": 112.8,
+   "length_s": 18,
+   "likes": 22169,
+   "comments": 15000,
+   "followers": 23600,
+   "verse_in_description": "Psalm 31:15 (WEB)",
+   "sibling": {
+    "VwhvR6E_lVw Who's Holding His Last String?": 1014753,
+    "length_s": 21,
+    "verse": "John 10:28 (WEB)"
+   }
+  },
+  {
+   "channel": "Christian Tabernacle Radio",
+   "id": "zEBdV6Uucr0",
+   "title": "The Thief Who Asked Jesus to Remember Him",
+   "published": "2026-12-21",
+   "views": 130774,
+   "age_h": 48.7,
+   "length_s": 34,
+   "likes": 4758,
+   "comments": 1200,
+   "x_median": 185.5
+  },
+  {
+   "channel": "Faith in 5 (@Faith_in_5)",
+   "id": "oNMuVTHvrNU",
+   "title": "No Room at the Inn (Cinematic Bible Scene)",
+   "published": "2026-12-20",
+   "views": 165843,
+   "age_h": 79.9,
+   "length_s": 22,
+   "likes": 1665,
+   "followers": 1690,
+   "channel_median_latest15": 1055,
+   "x_median": 157,
+   "sibling": {
+    "VEOcZLY1CGg Fire From Heaven": 120381
+   }
+  },
+  {
+   "channel": "Holy Mind (@HooolyMind)",
+   "id": "RiSsOSIgSmA",
+   "title": "What Angels ACTUALLY Look Like In The Bible",
+   "published": "2026-12-18",
+   "views": 211546,
+   "age_h": 118.9,
+   "length_s": 22,
+   "likes": 3939,
+   "followers": 899,
+   "shorts_in_feed": 4
+  },
+  {
+   "channel": "Rest by Grace",
+   "id": "bXG5hhc4tMo",
+   "title": "They Tried to Keep the Children Away From Jesus",
+   "published": "2026-12-20",
+   "views": 129014,
+   "age_h": 77.0,
+   "length_s": 10,
+   "likes": 1299,
+   "followers": 4650,
+   "x_median": 55.5
+  },
+  {
+   "channel": "Animated Bible Stories",
+   "id": "PKu8az22Dks",
+   "title": "Aaron's Staff Becomes a Serpent | Exodus 7:10-13",
+   "published": "2026-12-21",
+   "views": 433625,
+   "age_h": 61.0,
+   "length_s": 28,
+   "x_median": 36.4
+  },
+  {
+   "channel": "BIBLE WISDOM",
+   "id": "MRb6KZE2JiE",
+   "title": "Adam lived 930 years, then why do we only live to 80?",
+   "views": 159236,
+   "age_h": 117.8,
+   "length_s": 169,
+   "note": "same question as our v026 (1,263 views at 48.7 h)"
+  }
+ ],
+ "other_500k_last_14d": [
+  {
+   "channel": "F_H_A",
+   "title": "They threw him to Lions | Biblical Movie",
+   "views": 2004063,
+   "published": "2026-12-14"
+  },
+  {
+   "channel": "1260 Days",
+   "title": "This is why God cannot be alone",
+   "views": 1516458,
+   "published": "2026-12-16"
+  },
+  {
+   "channel": "VisuBlox",
+   "title": "pray for Jesus (engagement prompt)",
+   "views": 1353325,
+   "published": "2026-12-17",
+   "note": "not usable: prayer-bait edit"
+  },
+  {
+   "channel": "Jesus Responds",
+   "title": "Can Christians Get Piercings? Jesus Answers",
+   "views": 814295,
+   "published": "2026-12-19"
+  },
+  {
+   "channel": "TheoLogic",
+   "title": "What If Jesus Was a Public School Teacher?",
+   "views": 542837,
+   "published": "2026-12-15"
+  },
+  {
+   "channel": "The Curious Truth",
+   "title": "A DANCING JESUS STATUE?!",
+   "views": 506262,
+   "published": "2026-12-18",
+   "x_median": 320.6,
+   "note": "mystery/news, not text-based"
+  },
+  {
+   "channel": "JoltFilms (adjacent fiction)",
+   "titles_over_1M": [
+    "Grandpa Hunted Lightning (1.46M, 55 s)",
+    "My Baby Brother Woke Up a Mountain (1.30M)",
+    "Why Did Every T. Rex Kneel? (1.15M)"
+   ]
+  }
+ ],
+ "new_channels_added": [
+  "Lumen Salvation",
+  "Faith in 5",
+  "Holy Mind",
+  "Kingdom Blueprint Daily",
+  "Divine Truths"
+ ],
+ "ours_fixed_age": {
+  "_method": "views_48h_est is linear interpolation between RSS reads (and 0 at publish); reliable when a read is near 48 h. Latest = RSS at 2026-12-23 16:45 UTC",
+  "shorts": [
+   {
+    "video_id": "HByZ5RB3ZBQ",
+    "title": "A Debt That Would Take 164,000 Years to Repay #shorts",
+    "published": "2026-12-07T18:05",
+    "format": "number hook (Debt)",
+    "views_48h_est": 684,
+    "latest_views": 812,
+    "latest_age_h": 286.7,
+    "rss_reads": 6
+   },
+   {
+    "video_id": "RIdS4UV7-60",
+    "title": "What Forgiveness Is NOT #shorts",
+    "published": "2026-12-09T18:08",
+    "format": "advice",
+    "views_48h_est": 234,
+    "latest_views": 254,
+    "latest_age_h": 238.6,
+    "rss_reads": 6
+   },
+   {
+    "video_id": "OxblMiXHQfc",
+    "title": "'Be Still' Comes in a Psalm About War #shorts",
+    "published": "2026-12-10T23:31",
+    "format": "flat quote explainer",
+    "views_48h_est": 140,
+    "latest_views": 152,
+    "latest_age_h": 209.2,
+    "rss_reads": 5
+   },
+   {
+    "video_id": "RaYiNqdVAC0",
+    "title": "What If They Never Apologize? #shorts",
+    "published": "2026-12-11T18:08",
+    "format": "advice",
+    "views_48h_est": 373,
+    "latest_views": 391,
+    "latest_age_h": 238.6,
+    "rss_reads": 6
+   },
+   {
+    "video_id": "J4vhTjm54Iw",
+    "title": "David's First Giant Was His Own Brother #shorts",
+    "published": "2026-12-12T18:04",
+    "format": "story twist",
+    "views_48h_est": 853,
+    "latest_views": 953,
+    "latest_age_h": 214.7,
+    "rss_reads": 6
+   },
+   {
+    "video_id": "f_16RUuXRms",
+    "title": "Who's Named Most in the Bible? #shorts",
+    "published": "2026-12-13T18:04",
+    "format": "data race",
+    "views_48h_est": 1418,
+    "latest_views": 1512,
+    "latest_age_h": 190.7,
+    "rss_reads": 5
+   },
+   {
+    "video_id": "sP_ZjVaLNxA",
+    "title": "You Lose a Month a Year to Worry #shorts",
+    "published": "2026-12-14T18:10",
+    "format": "number hook (advice)",
+    "views_48h_est": 982,
+    "latest_views": 985,
+    "latest_age_h": 166.6,
+    "rss_reads": 5
+   },
+   {
+    "video_id": "wVpBd9YuoDw",
+    "title": "Who Lived 969 Years? Bible Lifespans Compared #shorts",
+    "published": "2026-12-15T18:06",
+    "format": "3D numbers",
+    "views_48h_est": 2126,
+    "latest_views": 2345,
+    "latest_age_h": 190.7,
+    "rss_reads": 5
+   },
+   {
+    "video_id": "TuTYMbBFi4A",
+    "title": "Why Did Jesus Touch Him Before Healing Him? | Mark 1 #shorts",
+    "published": "2026-12-15T23:31",
+    "format": "story twist",
+    "views_48h_est": 1113,
+    "latest_views": 1252,
+    "latest_age_h": 185.2,
+    "rss_reads": 5
+   },
+   {
+    "video_id": "h7qd_x20Dm4",
+    "title": "The Most-Named Woman in the Bible Isn't Mary #shorts",
+    "published": "2026-12-16T18:09",
+    "format": "data race",
+    "views_48h_est": 240,
+    "latest_views": 251,
+    "latest_age_h": 166.6,
+    "rss_reads": 4
+   },
+   {
+    "video_id": "2RNvn7r4DDE",
+    "title": "3 Things to Do When Worry Wakes You at 3 a.m. #shorts",
+    "published": "2026-12-16T23:31",
+    "format": "advice",
+    "views_48h_est": 106,
+    "latest_views": 110,
+    "latest_age_h": 161.2,
+    "rss_reads": 4
+   },
+   {
+    "video_id": "5zF5OX4oKc8",
+    "title": "Philippians 4:13 Was Written From Prison #shorts",
+    "published": "2026-12-17T13:32",
+    "format": "flat quote explainer",
+    "views_48h_est": 169,
+    "latest_views": 173,
+    "latest_age_h": 147.2,
+    "rss_reads": 4
+   },
+   {
+    "video_id": "QH71SDhHY9M",
+    "title": "Elijah Thought He Was Alone. God Said 7,000 #shorts",
+    "published": "2026-12-18T18:08",
+    "format": "story twist",
+    "views_48h_est": 1189,
+    "latest_views": 1206,
+    "latest_age_h": 118.6,
+    "rss_reads": 3
+   },
+   {
+    "video_id": "y59Sa9YkI4k",
+    "title": "‘Judge Not’: What Jesus Said Next #shorts",
+    "published": "2026-12-19T18:07",
+    "format": "verse twist (reversal-promise title)",
+    "views_48h_est": 998,
+    "latest_views": 1012,
+    "latest_age_h": 94.6,
+    "rss_reads": 2
+   },
+   {
+    "video_id": "FFyozDivLQE",
+    "title": "A 90-Foot Gold Statue? Bible Sizes to Scale #shorts",
+    "published": "2026-12-19T23:31",
+    "format": "3D numbers",
+    "views_48h_est": 738,
+    "latest_views": 779,
+    "latest_age_h": 89.2,
+    "rss_reads": 2
+   },
+   {
+    "video_id": "bEUOqoma5YQ",
+    "title": "Faith, Hope or Love: Which Does the New Testament Say Most? #shorts",
+    "published": "2026-12-20T21:03",
+    "format": "data race",
+    "views_48h_est": 122,
+    "latest_views": 137,
+    "latest_age_h": 67.7,
+    "rss_reads": 2
+   },
+   {
+    "video_id": "ON73LI-zZjk",
+    "title": "A Wind Tore the Mountains. God Wasn't in It | Elijah Part 2",
+    "published": "2026-12-21T00:31",
+    "format": "story twist (sequel)",
+    "views_48h_est": 1096,
+    "latest_views": 1136,
+    "latest_age_h": 64.2,
+    "rss_reads": 2
+   },
+   {
+    "video_id": "8-zCRbz8z7A",
+    "title": "If Adam Lived 930 Years, Why Do We Only Live to 80?",
+    "published": "2026-12-21T16:05",
+    "format": "number question",
+    "views_48h_est": 1247,
+    "latest_views": 1263,
+    "latest_age_h": 48.7,
+    "rss_reads": 2
+   },
+   {
+    "video_id": "e8-NjAEuKmM",
+    "title": "Revelation 12 Has a Birth and a Dragon | William Blake",
+    "published": "2026-12-22T01:05",
+    "format": "painting explainer",
+    "views_48h_est": null,
+    "latest_views": 641,
+    "latest_age_h": 39.7,
+    "rss_reads": 1
+   },
+   {
+    "video_id": "_DOwM8OYbn0",
+    "title": "It Rained 40 Days. How Long Was Noah in the Ark?",
+    "published": "2026-12-22T16:06",
+    "format": "number question (3D)",
+    "views_48h_est": null,
+    "latest_views": 889,
+    "latest_age_h": 24.7,
+    "rss_reads": 1
+   },
+   {
+    "video_id": "QOniTsDigcM",
+    "title": "After One Healing, Jesus Couldn't Openly Enter a Town | Part 2",
+    "published": "2026-12-23T01:03",
+    "format": "story twist (sequel)",
+    "views_48h_est": null,
+    "latest_views": 935,
+    "latest_age_h": 15.7,
+    "rss_reads": 1
+   },
+   {
+    "video_id": "vpUhB47HybA",
+    "title": "Which Continent Has the Most Christians?",
+    "published": "2026-12-23T16:07",
+    "format": "data race",
+    "views_48h_est": null,
+    "latest_views": 62,
+    "latest_age_h": 0.6,
+    "rss_reads": 1
+   }
+  ]
+ },
+ "ours_buffer_youtube": [
+  {
+   "sent_at": "2026-12-06T22:01:57.153Z",
+   "text_start": "Someone hurt you, and they never apologized. As a Christian,",
+   "views": 15,
+   "likes": 1,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-07T18:04:45.073Z",
+   "text_start": "A servant owed a king 10,000 talents, about 60 million days ",
+   "views": 812,
+   "likes": 57,
+   "comments": 2,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-09T18:07:58.330Z",
+   "text_start": "Forgiveness isn't pretending it didn't hurt, saying it was o",
+   "views": 254,
+   "likes": 10,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-10T23:30:37.924Z",
+   "text_start": "\"Be still, and know that I am God.\" It's often read as a cal",
+   "views": 152,
+   "likes": 27,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-11T18:06:57.178Z",
+   "text_start": "Jesus prayed \"Father, forgive them\" over people who never as",
+   "views": 391,
+   "likes": 23,
+   "comments": 2,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-12T18:04:07.149Z",
+   "text_start": "Before David ever faced Goliath, his oldest brother accused ",
+   "views": 953,
+   "likes": 110,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-13T18:04:12.491Z",
+   "text_start": "We counted people's names, Genesis to Revelation (World Engl",
+   "views": 1512,
+   "likes": 64,
+   "comments": 5,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-13T22:02:43.077Z",
+   "text_start": "It's 3 a.m. and your mind won't stop running through tomorro",
+   "views": 4,
+   "likes": 1,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-14T18:10:02.428Z",
+   "text_start": "2 hours a night of worry adds up to about a month a year. Je",
+   "views": 985,
+   "likes": 26,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-15T18:05:45.067Z",
+   "text_start": "How long did people live in the Bible? Moses reached 120, Ab",
+   "views": 2345,
+   "likes": 161,
+   "comments": 2,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-15T23:31:05.352Z",
+   "text_start": "The law told a man with leprosy to live alone outside the ca",
+   "views": 1252,
+   "likes": 301,
+   "comments": 4,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-16T18:09:08.670Z",
+   "text_start": "Which woman is named most in the Bible? We raced every woman",
+   "views": 251,
+   "likes": 7,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-16T23:31:27.628Z",
+   "text_start": "Three handles for 3 a.m.: split the list, turn each worry in",
+   "views": 109,
+   "likes": 10,
+   "comments": 2,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-17T13:31:53.812Z",
+   "text_start": "\"I can do all things through Christ who strengthens me.\" Pau",
+   "views": 173,
+   "likes": 14,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-18T18:07:35.176Z",
+   "text_start": "After the fire on Mount Carmel, Jezebel swore to kill Elijah",
+   "views": 1206,
+   "likes": 104,
+   "comments": 4,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-18T22:03:56.478Z",
+   "text_start": "Every night for six months, Elena has prayed the same prayer",
+   "views": 3,
+   "likes": 1,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-19T18:07:23.333Z",
+   "text_start": "\"Don’t judge, so that you won’t be judged.\" Jesus kept going",
+   "views": 1004,
+   "likes": 149,
+   "comments": 6,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-19T23:30:49.687Z",
+   "text_start": "How big were the things the Bible measures? Converted from c",
+   "views": 779,
+   "likes": 19,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-20T21:03:17.912Z",
+   "text_start": "Faith, hope and love (1 Corinthians 13:13): which one does t",
+   "views": 137,
+   "likes": 7,
+   "comments": 2,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-21T00:30:58.145Z",
+   "text_start": "Part 2 of Elijah at God's mountain (1 Kings 19). In Part 1, ",
+   "views": 1133,
+   "likes": 60,
+   "comments": 4,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-21T16:04:58.084Z",
+   "text_start": "Adam lived 930 years (Genesis 5:5) and Noah 950 (9:29). Afte",
+   "views": 1226,
+   "likes": 19,
+   "comments": 4,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-22T01:04:46.248Z",
+   "text_start": "Many Christians see a Christmas scene in Revelation 12, and ",
+   "views": 609,
+   "likes": 17,
+   "comments": 2,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-22T16:05:55.654Z",
+   "text_start": "It rained forty days (Genesis 7:12). But how long was Noah i",
+   "views": 887,
+   "likes": 34,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-23T01:03:18.835Z",
+   "text_start": "Part 2 of the man with leprosy in Mark 1. In Part 1, Jesus t",
+   "views": 554,
+   "likes": 74,
+   "comments": 3,
+   "metrics_updated": "2026-12-23T07:13:06.665Z"
+  },
+  {
+   "sent_at": "2026-12-23T16:07:31.369Z",
+   "text_start": "Which continent has the most Christians? Not Europe anymore.",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "metrics_updated": "2026-12-23T16:08:59.985Z"
+  }
+ ],
+ "subscribers_owner": {
+  "2026-12-19": 103,
+  "2026-12-20": 111,
+  "2026-12-22": 133
+ },
+ "candidates": [
+  "C3 'An Eye for an Eye': What Jesus Said Next (Matt 5:38-39)",
+  "C4 They Laughed at Jesus. Then He Took Her Hand (Mark 5:35-42)",
+  "carried: C1 money (1 Tim 6:10), C2 neighbor (Luke 10), I1 Elijah Part 3"
+ ],
+ "quote_check": "python3 tools/scripture.py data/research/scan-2026-12-23-quotes.json -> OK: 9 quotations"
+}

@@ -1,0 +1,250 @@
+{
+ "cap": 4.0,
+ "total": 3.0,
+ "items": [
+  {
+   "time": "2026-12-04T03:03:50Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "anna_ref.png",
+   "refs": [],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich warm palette with cool night accents. Not photorealistic, not 3D render, no text, no logos. Character reference sheet on a plain cream background: Anna, a woman in her early thirties, warm light-brown skin, dark brown shoulder-length wavy hair, kind tired eyes, wearing a soft oatmeal knit sweater. Three views side by side: front, three-quarter, profile. Neutral expression, full head and shoulders.",
+   "cost": 0.08,
+   "secs": 12.7
+  },
+  {
+   "time": "2026-12-04T03:04:13Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "anna_a_reading.png",
+   "refs": [
+    "anna_ref.png"
+   ],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces. Not photorealistic, not 3D render, no text, no logos. Use the woman from the reference sheet exactly (same face, hair, oatmeal knit sweater). Cinematic medium close-up, 16:9: it is 2 a.m.; she sits up in bed against a wooden headboard, holding a phone in both hands, reading it. Her face is lit cool blue-white from below by the phone screen; the rest of the cosy bedroom is deep blue night, moonlight through a window with a sheer curtain behind her, a small shelf of books, rumpled duvet. Her expression: quietly focused, slightly tense. Leave some empty dark space on the right of frame.",
+   "cost": 0.08,
+   "secs": 13.2
+  },
+  {
+   "time": "2026-12-04",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "(HTTP 502, no output)",
+   "refs": [],
+   "prompt": "anna clip attempt 1",
+   "cost": 0.35,
+   "note": "counted conservatively: unknown whether fal charged"
+  },
+  {
+   "time": "2026-12-04",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "(HTTP 502 after 300 s, no output)",
+   "refs": [],
+   "prompt": "timing probe (prompt 'x')",
+   "cost": 0.35,
+   "note": "counted conservatively: the sync endpoint hit the proxy's 5-min limit; fal likely ran and charged it"
+  },
+  {
+   "time": "2026-12-04T03:21:03Z",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "anna_clip.mp4",
+   "refs": [],
+   "prompt": "Hand-painted storybook animation, keep the painterly 2D style. The woman reads her phone; her face slowly falls, her eyes well up and glisten, a single tear rolls down her cheek, she lowers her gaze and gently closes her eyes, shoulders sinking with a quiet breath. Phone light flickers softly on her face. Slow gentle camera push-in. Nothing else moves except a slight drift of the sheer curtain.",
+   "cost": 0.35,
+   "secs": 172.6
+  },
+  {
+   "time": "2026-12-04T03:21:27Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "cast_ref.png",
+   "refs": [],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich warm palette. Not photorealistic, not 3D render, no text, no logos. Character reference sheet on a plain cream background, two first-century Middle Eastern characters for a parable, each shown front and three-quarter view, full body: (1) THE KING: a dignified man about fifty, olive-brown skin, short greying black beard, deep crimson robe with gold embroidered border, simple gold circlet, stern but capable of mercy. (2) THE SERVANT: a thin man about thirty-five, tan skin, short dark beard, messy dark hair, plain undyed linen tunic with a brown rope belt and worn sandals, anxious eyes.",
+   "cost": 0.08,
+   "secs": 8.6
+  },
+  {
+   "time": "2026-12-04T03:21:39Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2/edit",
+   "out": "king_a.png",
+   "refs": [
+    "cast_ref.png"
+   ],
+   "prompt": "Warm hand-painted 2D storybook illustration, gouache and soft watercolour texture, clean confident shapes, expressive but natural faces, gentle rim light, rich warm palette. Not photorealistic, not 3D render, no text, no logos. Use the king and the servant from the reference sheet exactly (same faces, beards, costumes). Cinematic wide-medium shot, 16:9: a first-century royal hall at golden hour, warm light shafts through tall arched windows, stone pillars, hanging bronze oil lamps, a raised dais with a carved wooden throne. The king sits on the throne holding an unrolled scroll ledger, looking down sternly. The servant kneels on the stone floor before the dais, hands clasped, pleading, face turned up. Leave clear space between them.",
+   "cost": 0.08,
+   "secs": 12.1
+  },
+  {
+   "time": "2026-12-04T03:26:00Z",
+   "kind": "video",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "out": "king_clip.mp4",
+   "refs": [],
+   "prompt": "Hand-painted storybook animation, keep the painterly 2D style. The stern king looks at the kneeling servant; his face slowly softens into compassion, he rises from the throne and tears the scroll in two with both hands. The kneeling servant looks up in disbelief, hands still clasped. Dust motes drift in the warm light shafts, the oil lamp flames flicker. Slow gentle camera push-in. Faces stay consistent.",
+   "cost": 0.35,
+   "secs": 253.6
+  },
+  {
+   "time": "2026-12-13T20:31:45Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Methuselah.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. An extremely old patriarch from before the flood, very long flowing white beard and white hair, deeply lined gentle face, patient wise eyes, plain undyed wool robe and mantle, rolling hills at dusk softly blurred behind (Genesis 5:27).",
+   "cost": 0.08,
+   "secs": 17.3
+  },
+  {
+   "time": "2026-12-13T20:31:54Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Shem.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. Noah's son Shem as a strong patriarch in his prime, dark beard with first streaks of grey, steady earnest eyes, layered brown wool mantle, mountains of Ararat and weathered timber softly blurred behind (Genesis 11:10).",
+   "cost": 0.08,
+   "secs": 9.1
+  },
+  {
+   "time": "2026-12-13T20:32:06Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Lamech.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. Lamech, Noah's father, an old farmer-patriarch, grey beard, weathered sun-darkened face, weary but hopeful eyes, plain coarse brown robe, ploughed fields at dusk softly blurred behind (Genesis 5:29).",
+   "cost": 0.08,
+   "secs": 11.6
+  },
+  {
+   "time": "2026-12-13T20:32:19Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Rehoboam.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Rehoboam of Judah in his early forties, son of Solomon, proud stubborn expression, neat black beard, gold crown, rich crimson-and-gold royal robe, Jerusalem palace stonework softly blurred behind (1 Kings 12).",
+   "cost": 0.08,
+   "secs": 12.6
+  },
+  {
+   "time": "2026-12-13T20:32:30Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Jehoshaphat.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Jehoshaphat of Judah in his fifties, devout and steady, greying dark beard, calm resolute eyes, gold crown, deep blue royal robe with gold trim, Jerusalem stonework softly blurred behind (2 Chronicles 17).",
+   "cost": 0.08,
+   "secs": 10.7
+  },
+  {
+   "time": "2026-12-13T20:32:42Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Josiah.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Josiah of Judah as a young man in his twenties, earnest reverent face, short dark beard, simple gold circlet, white-and-blue royal robe, holding an old scroll of the Law, temple stonework softly blurred behind (2 Kings 22).",
+   "cost": 0.08,
+   "secs": 12.0
+  },
+  {
+   "time": "2026-12-13T20:32:55Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Asa.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Asa of Judah, an older king in his sixties, white-streaked beard, stern faithful face, gold crown, olive-green and gold royal robe, Jerusalem walls softly blurred behind (1 Kings 15).",
+   "cost": 0.08,
+   "secs": 12.5
+  },
+  {
+   "time": "2026-12-13T20:33:06Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Uzziah.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Uzziah of Judah in his fifties, strong builder-king, trimmed greying beard, confident face, gold crown, purple-and-gold royal robe, stone watchtowers of Jerusalem softly blurred behind (2 Chronicles 26).",
+   "cost": 0.08,
+   "secs": 10.7
+  },
+  {
+   "time": "2026-12-13T20:33:18Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "KingManasseh.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic portrait, head and shoulders, ancient Near-Eastern dress, warm late-afternoon light, shallow depth of field, softly blurred background, natural skin texture, no text, no letters, square 1:1, face centred. King Manasseh of Judah, a crowned king in his forties, heavy brows, hard proud unsmiling face, black beard, ornate gold crown, dark crimson royal robe, dim palace with braziers softly blurred behind (2 Kings 21). An ordinary human king, no halo, no glow.",
+   "cost": 0.08,
+   "secs": 12.4
+  },
+  {
+   "time": "2026-12-13T20:33:29Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Goliath.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. Goliath the Philistine champion, a giant warrior shown from the waist up, bronze helmet, bronze scale armour, bronze javelin across his shoulders, thick dark beard, fierce face, Valley of Elah battlefield softly blurred behind (1 Samuel 17:4-7). Only this one man, two arms, natural anatomy.",
+   "cost": 0.08,
+   "secs": 10.8
+  },
+  {
+   "time": "2026-12-13T20:33:42Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "OgsBed.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. An enormous ancient bedstead made of dark forged iron (Deuteronomy 3:11), far longer than a man, heavy plain iron frame and legs with simple Bronze-Age rivets, standing in a dim stone hall, a small clay oil lamp on the floor beside it for scale. No people.",
+   "cost": 0.08,
+   "secs": 12.2
+  },
+  {
+   "time": "2026-12-13T20:33:53Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "Cherubim.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. The two great cherubim of olive wood overlaid with gold inside the Most Holy Place of Solomon's temple (1 Kings 6:23-28), standing side by side, their outstretched wings touching the walls and each other in the middle, dim interior lit by warm lamplight. No people.",
+   "cost": 0.08,
+   "secs": 10.7
+  },
+  {
+   "time": "2026-12-13T20:34:05Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "MostHolyPlace.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. Interior of the Most Holy Place of Solomon's temple, a cube-shaped room lined with cedar overlaid with pure gold (1 Kings 6:20), carved palm trees and open flowers on the walls, the ark of the covenant beneath two large golden cherubim, dim warm lamplight. No people.",
+   "cost": 0.08,
+   "secs": 12.1
+  },
+  {
+   "time": "2026-12-13T20:34:16Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "SolomonsTemple.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. Exterior of Solomon's temple in Jerusalem, a tall rectangular cut-stone sanctuary with a high porch and two great bronze pillars at the entrance (1 Kings 6-7), stone courtyard and bronze altar in front, golden late-afternoon light. No people.",
+   "cost": 0.08,
+   "secs": 10.5
+  },
+  {
+   "time": "2026-12-13T20:34:28Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "HamansGallows.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. A towering bare wooden pole structure of rough timber, about 75 feet tall, rising high above the courtyard of a wealthy Persian house in Susa (Esther 5:14), ominous dusk sky. No people, no rope, nothing hanging, not graphic.",
+   "cost": 0.08,
+   "secs": 11.6
+  },
+  {
+   "time": "2026-12-13T20:34:40Z",
+   "kind": "image",
+   "endpoint": "fal-ai/nano-banana-2",
+   "out": "GoldenImage.png",
+   "refs": [],
+   "prompt": "Photoreal cinematic image, warm late-afternoon light, rich detail, ancient Near-Eastern setting, historically plausible, no text, no letters, no people unless stated, square 1:1, subject centred. A very tall, slender, plain gold statue of a standing robed figure with a simple featureless face on a stone base on the plain of Dura near Babylon (Daniel 3:1), about ten times taller than it is wide, seen from far away under hazy desert light, a tiny crowd of standing people at its base for scale. Plain and austere, not glorified, no worship, no bowing, no glow, no rays.",
+   "cost": 0.08,
+   "secs": 12.4
+  }
+ ]
+}

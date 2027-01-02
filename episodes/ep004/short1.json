@@ -1,0 +1,54 @@
+{
+ "episode": "ep004-short1",
+ "working_title": "Peter Failed Jesus 3 Times. Here's What Jesus Did Next",
+ "beats": [
+  {
+   "id": "p1",
+   "scene": "hook",
+   "text": "Peter failed Jesus three times in one night. And Jesus saw it coming.",
+   "kind": "commentary"
+  },
+  {
+   "id": "p2",
+   "scene": "supper",
+   "text": "Before it happened, Jesus told him, [[LUK 22:32|I prayed for you, that your faith wouldn’t fail. You, when once you have turned again, establish your brothers.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 22:32",
+     "text": "I prayed for you, that your faith wouldn’t fail. You, when once you have turned again, establish your brothers."
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "scene": "courtyard",
+   "text": "Hours later, Peter denied knowing him, and [[LUK 22:62|went out, and wept bitterly.]]",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "LUK 22:62",
+     "text": "went out, and wept bitterly."
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "scene": "shore",
+   "text": "But after the resurrection, Jesus met him on a beach and gave him work to do. [[JOH 21:17|Feed my sheep.]] Your worst failure doesn't have to be the end of your story.",
+   "kind": "scripture",
+   "cards": [
+    {
+     "ref": "JOH 21:17",
+     "text": "Feed my sheep."
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "scene": "send",
+   "text": "What the Bible says when you keep failing is in our full video.",
+   "kind": "commentary"
+  }
+ ]
+}

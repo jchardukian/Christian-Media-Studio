@@ -1,0 +1,136 @@
+{
+ "read_at": "2026-12-21 16:45-16:57 UTC",
+ "cost": "$0; no vidIQ credits, no paid APIs, no videos downloaded",
+ "sources": [
+  "tools/channel_tracker.py RSS run 16:45 UTC (subscriber counts did not come through)",
+  "yt-dlp --flat-playlist YouTube search, Shorts type, sorted by views, this-month filter: 25 distinct queries, 3 returned results (bible story animation, christmas jesus birth, noah ark); the rest came back empty (throttled; one paced retry, then stopped). A this-week query for \"bible story\" returned 40 results sorted by date",
+  "channel Shorts RSS feeds (UUSH...) for publish time, exact views and channel median of latest 15 Shorts",
+  "public /shorts/ pages: most hit a bot check; stopped, not bypassed",
+  "one web search (no dated December 2026 coverage found)"
+ ],
+ "outliers": [
+  {
+   "channel": "Ten Second Truth",
+   "id": null,
+   "title": "Jesus Carries It vs. YOU Carry It",
+   "published": "2026-12-19T17:03:21Z",
+   "views": 4908722,
+   "age_h": 47.7,
+   "per_day": 2469668,
+   "length_s": null,
+   "note": "re-angle of its own Dec 15 Short (991,671 views)"
+  },
+  {
+   "channel": "Jesus Christ (@JesusChristStoriesTV)",
+   "id": "VwhvR6E_lVw",
+   "title": "Who's Holding His Last String?",
+   "published": "2026-12-20T16:00:05Z",
+   "views": 816566,
+   "age_h_approx": 25,
+   "length_s": 21,
+   "channel_median_latest15": 5014,
+   "x_median": 162.9
+  },
+  {
+   "channel": "Jesus Responds",
+   "id": "c_xyxeIKy_M",
+   "title": "Can Christians Get Piercings? Jesus Answers",
+   "published": "2026-12-19T19:28:25Z",
+   "views": 449019,
+   "age_h_approx": 45,
+   "length_s": 43,
+   "channel_shorts_in_feed": 4,
+   "channel_median_latest15": 39472,
+   "x_median": 11.4
+  },
+  {
+   "channel": "JoltFilms",
+   "id": "4Bv4x9QICEo",
+   "title": "My Mom Hid Me From Noah for 40 Days",
+   "published": "2026-12-19T00:00:06Z",
+   "views": 1080486,
+   "age_h_approx": 65,
+   "length_s": 53,
+   "channel_median_latest15": 156496,
+   "x_median": 6.9
+  },
+  {
+   "channel": "Christian Tabernacle Radio",
+   "id": null,
+   "title": "Why Does Jesus Separate the Sheep From the Goats?",
+   "published": "2026-12-19T19:55:16Z",
+   "views": 290037,
+   "age_h": 44.8,
+   "per_day": 155248,
+   "length_s": null,
+   "note": "its other Shorts this week: 275-1,296 views"
+  },
+  {
+   "channel": "God,Truth&Life",
+   "id": "0SI_VSj9VMQ",
+   "title": "WHY JUDGE FELLOW BELIEVERS FOR CELEBRATING CHRISTIMAS?",
+   "published": "2026-12-14T16:15:34Z",
+   "views": 528676,
+   "length_s": 145,
+   "channel_median_latest15": 1921,
+   "x_median": 275.2
+  },
+  {
+   "channel": "BIBLE WISDOM",
+   "id": "MRb6KZE2JiE",
+   "title": "Adam lived 930 years, then why do we only live to 80?",
+   "published": "2026-12-18T18:54:42Z",
+   "views": 91679,
+   "length_s": 169,
+   "channel_median_latest15": 1322,
+   "x_median": 69.3,
+   "note": "same question as our v026, whose title was committed 2026-12-18 04:29 UTC, before theirs was published"
+  },
+  {
+   "channel": "The Power of the Word",
+   "kind": "long",
+   "title": "Jesus' True Birthday Was Written in Luke All Along",
+   "published": "2026-12-19T00:53:28Z",
+   "views": 1124080,
+   "per_day": 422406
+  },
+  {
+   "channel": "Carlos Güemes (Spanish)",
+   "id": "fTUmR8Ps2hM",
+   "title": "¿JESÚS nació en NAVIDAD?",
+   "published": "2026-12-20T03:03:02Z",
+   "views": 927920,
+   "length_s": 43,
+   "channel_median_latest15": 638281,
+   "x_median": 1.5,
+   "note": "not an outlier for its channel"
+  }
+ ],
+ "ours_at_snapshot_2026-12-21T16:45Z": {
+  "v028 Elijah Part 2": {
+   "views": 1019,
+   "age_h": 16.2
+  },
+  "v002 Judge Not": {
+   "views": 998,
+   "age_h": 46.6
+  },
+  "3D gold statue to scale": {
+   "views": 731,
+   "age_h": 41.2
+  },
+  "race Faith/Hope/Love": {
+   "views": 100,
+   "age_h": 19.7
+  },
+  "v026 Adam 930 vs 80": {
+   "views": 140,
+   "age_h": 0.7
+  },
+  "v017 Elijah Part 1": {
+   "views": 1200,
+   "age_h": 70.6,
+   "prev": 1177
+  }
+ }
+}

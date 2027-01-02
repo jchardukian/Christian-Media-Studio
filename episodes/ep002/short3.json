@@ -1,0 +1,63 @@
+{
+ "episode": "ep002-short3",
+ "working_title": "Jesus' Most Practical Line About Worry",
+ "extra": true,
+ "note": "Extra Short re-cut at $0 from existing narration and clips (tools/recut_narration.py). Draft, not approved.",
+ "beats": [
+  {
+   "id": "t1",
+   "scene": "hook",
+   "text": "Worry asks you to live every day at once. Jesus invites you to live one.",
+   "kind": "commentary",
+   "src": [
+    "long:b26.0",
+    "long:b26.1"
+   ]
+  },
+  {
+   "id": "t2",
+   "scene": "tomorrow",
+   "text": "[[MAT 6:34|Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient.]]",
+   "kind": "scripture",
+   "src": [
+    "long:b17.1",
+    "long:b17.2"
+   ],
+   "cards": [
+    {
+     "ref": "MAT 6:34",
+     "text": "Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "scene": "carry",
+   "text": "Jesus doesn't pretend there will be no trouble. But worry makes you carry tomorrow's trouble today, on top of today's. Jesus asks you to carry one day at a time.",
+   "kind": "commentary",
+   "src": [
+    "long:b18.0",
+    "long:b18.1",
+    "long:b18.2"
+   ]
+  },
+  {
+   "id": "t4",
+   "scene": "today",
+   "text": "If something came to mind while you were watching, write it down today, and give it to God.",
+   "kind": "commentary",
+   "src": [
+    "long:b26.2"
+   ]
+  },
+  {
+   "id": "t5",
+   "scene": "send",
+   "text": "The full story is in our long video.",
+   "kind": "commentary",
+   "src": [
+    "short2:k5.1"
+   ]
+  }
+ ]
+}

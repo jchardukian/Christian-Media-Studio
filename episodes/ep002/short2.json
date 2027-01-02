@@ -1,0 +1,42 @@
+{
+ "episode": "ep002-short2",
+ "working_title": "3 Things to Do When Worry Wakes You at 3 a.m.",
+ "beats": [
+  {
+   "id": "k1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Three in the morning, and your mind won't stop. Here are three things to try, straight from what Jesus and Paul taught."
+  },
+  {
+   "id": "k2",
+   "scene": "one",
+   "kind": "commentary",
+   "text": "One. Split the list. Write each worry down and mark it: today, or tomorrow. Many belong to a day that hasn't come yet."
+  },
+  {
+   "id": "k3",
+   "scene": "two",
+   "kind": "scripture",
+   "text": "Two. Turn each worry into a request, with thanks. [[1PE 5:7|casting all your worries on him, because he cares for you.]]",
+   "cards": [
+    {
+     "ref": "1PE 5:7",
+     "text": "casting all your worries on him, because he cares for you."
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "scene": "three",
+   "kind": "commentary",
+   "text": "Three. Do today's next thing. Not the whole future. Just the next small, faithful thing."
+  },
+  {
+   "id": "k5",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "If worry has become constant, talk to a doctor or counselor too. The full story is in our long video."
+  }
+ ]
+}

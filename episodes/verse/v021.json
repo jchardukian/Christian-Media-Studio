@@ -1,0 +1,194 @@
+{
+ "episode": "verse-v021",
+ "working_title": "His Own Hometown Tried to Throw Jesus Off a Cliff",
+ "status": "v1 built and QC'd (2026-12-16) under the owner's approval of 2026-12-16 (three story Shorts v020-v022, hard cap $9.00 incl. retries; batch spent $7.83). Masters: deliverables/review/videos/verse_v021_v1.mp4 and deliverables/review/videos/verse_v021_v1_tt.mp4; QC qc_v021.json. NOT uploaded, NOT scheduled (proposed slot Sat Jan 16, YT 12 PM / TT 1 PM CT). Publish pack: publish.md.",
+ "format": "story Short (Verse in Context frame), built exactly as v019 (photoreal clips, forward-only edit, big hook title from frame 0, blurred live end card)",
+ "reference_pill": "Luke 4:16–30",
+ "hook_title": {
+  "lines": [
+   "His own hometown tried to",
+   "throw Jesus off a cliff"
+  ],
+  "note": "Spoken hook, not scripture, so no quotation marks. Luke 4:16 (Nazareth, 'where he had been brought up') and 4:29 ('that they might throw him off the cliff')."
+ },
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "His own hometown tried to throw Jesus off a cliff.",
+   "source_note": "Luke 4:16, 4:29. 'Tried to' = 'that they might throw him off the cliff' (4:29); he was not thrown (4:30)."
+  },
+  {
+   "id": "h2",
+   "scene": "synagogue",
+   "kind": "scripture",
+   "text": "In Nazareth, where he grew up, Jesus read from Isaiah in the synagogue: [[LUK 4:18|The Spirit of the Lord is on me]].",
+   "cards": [
+    {
+     "ref": "LUK 4:18",
+     "text": "The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor.",
+     "display_text": "The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. …",
+     "style": "label"
+    }
+   ],
+   "source_note": "Luke 4:16 ('He came to Nazareth, where he had been brought up ... into the synagogue on the Sabbath day, and stood up to read'), 4:17 ('The book of the prophet Isaiah was handed to him'). The passage is Isaiah 61:1-2 (with a line from Isaiah 58:6). On screen the label shows the first sentence of 4:18 a little past the spoken words, all verbatim WEB."
+  },
+  {
+   "id": "h3",
+   "scene": "synagogue",
+   "kind": "scripture",
+   "text": "Then he said, [[LUK 4:21|Today, this Scripture has been fulfilled in your hearing.]]",
+   "cards": [
+    {
+     "ref": "LUK 4:21",
+     "text": "Today, this Scripture has been fulfilled in your hearing.",
+     "display_text": "Today, this Scripture has been fulfilled in your hearing.",
+     "style": "label"
+    }
+   ],
+   "source_note": "Luke 4:20: he closed the book, sat down, and 'The eyes of all in the synagogue were fastened on him.'"
+  },
+  {
+   "id": "h4",
+   "scene": "amazed",
+   "kind": "scripture",
+   "text": "At first they were amazed. They asked, [[LUK 4:22|Isn’t this Joseph’s son?]]",
+   "cards": [
+    {
+     "ref": "LUK 4:22",
+     "text": "Isn’t this Joseph’s son?",
+     "display_text": "…they said, ‘Isn’t this Joseph’s son?’",
+     "style": "label"
+    }
+   ],
+   "source_note": "Luke 4:22: 'All testified about him and wondered at the gracious words which proceeded out of his mouth; and they said, Isn’t this Joseph’s son?' 'Amazed' = 'wondered'. On screen: 'they said,' and the question are verbatim WEB 4:22; the inner quote takes single marks inside the label's own quotation marks."
+  },
+  {
+   "id": "h5",
+   "scene": "amazed",
+   "kind": "scripture",
+   "text": "But he told them, [[LUK 4:24|no prophet is acceptable in his hometown]].",
+   "cards": [],
+   "source_note": "Luke 4:24. He goes on (4:25-27): Elijah was sent to a widow in Zarephath of Sidon, and of the many lepers in Elisha's time only Naaman the Syrian was cleansed; the description says so. No card (spoken only), to keep the screen clear."
+  },
+  {
+   "id": "h6",
+   "scene": "wrath",
+   "kind": "scripture",
+   "text": "[[LUK 4:28|They were all filled with wrath]].",
+   "cards": []
+  },
+  {
+   "id": "h7",
+   "scene": "cliff",
+   "kind": "scripture",
+   "text": "They led him to the brow of the hill, [[LUK 4:29|that they might throw him off the cliff.]]",
+   "cards": [
+    {
+     "ref": "LUK 4:29",
+     "text": "led him to the brow of the hill that their city was built on, that they might throw him off the cliff.",
+     "display_text": "…led him to the brow of the hill that their city was built on, that they might throw him off the cliff.",
+     "style": "label"
+    }
+   ],
+   "source_note": "Luke 4:29: 'They rose up, threw him out of the city, and led him to the brow of the hill that their city was built on, that they might throw him off the cliff.' The narration paraphrases the first part ('They led him to the brow of the hill') and quotes the end."
+  },
+  {
+   "id": "h8",
+   "scene": "verse",
+   "kind": "scripture",
+   "text": "[[LUK 4:30|But he, passing through the middle of them, went his way.]]",
+   "cards": [
+    {
+     "ref": "LUK 4:30",
+     "main": true,
+     "text": "But he, passing through the middle of them, went his way.",
+     "display_text": "But he, passing through the middle of them, went his way."
+    }
+   ]
+  },
+  {
+   "id": "h9",
+   "scene": "verse",
+   "kind": "commentary",
+   "text": "Luke doesn't say how. The next verse finds him in Capernaum, teaching again.",
+   "source_note": "Luke 4:30 gives no explanation. Luke 4:31: 'He came down to Capernaum, a city of Galilee. He was teaching them on the Sabbath day'."
+  },
+  {
+   "id": "h10",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Subscribe for more verses in context.",
+   "tiktok_text": "Follow for more verses in context."
+  }
+ ],
+ "endcard": {
+  "lines": [
+   "Subscribe for more",
+   "verses in context"
+  ],
+  "note": "YouTube master. The TikTok variant (verse_v021_v1_tt.mp4) uses beat h10's tiktok_text and the default card."
+ },
+ "characters": {
+  "Jesus": "the Jesus of v008 (ai/img/m1.png, passed as the reference): a Middle-Eastern man of about thirty with a kind, calm face, warm brown eyes, shoulder-length dark brown hair, short dark beard, cream linen robe, terracotta-red mantle over one shoulder",
+  "the people of Nazareth": "Galilean villagers, men in plain wool tunics and mantles and head-cloths, bearded; ordinary people, not soldiers; angry but no weapons"
+ },
+ "period": "First-century Galilee: a small hill village of stone houses (Nazareth), a small stone synagogue with stone benches, a scroll (the WEB says 'book'); historically plausible clothing; no modern objects.",
+ "shots": [
+  {
+   "id": "u1",
+   "kind": "clip",
+   "covers": "HOOK (0 s): 'His own hometown tried to throw Jesus off a cliff.' under the big hook title",
+   "picture_prompt": "Late afternoon on a rocky hilltop above a small Galilean village of stone houses: an angry crowd of village men in plain tunics and head-cloths surrounds Jesus and pushes him up a rough path toward the brow of the hill, where the ground drops away steeply into a valley; Jesus walks in the middle of the crowd, calm and upright, his face clearly visible; the men around him shout and point toward the edge. Jesus is well back from the edge, safe. About eight people, none cut off awkwardly at the frame edge, seen from slightly below.",
+   "clip_prompt": "The crowd surges up the path, shouting and pushing around Jesus; Jesus keeps walking calmly in the middle of them, looking straight ahead; dust rises from their feet; nobody falls."
+  },
+  {
+   "id": "u2",
+   "kind": "clip",
+   "covers": "'In Nazareth, where he grew up, Jesus read from Isaiah in the synagogue: The Spirit of the Lord is on me' (LUK 4:18 label)",
+   "picture_prompt": "Inside a small, plain first-century stone synagogue lit by daylight from high windows: Jesus stands in the middle of the frame, seen from the front, reading aloud from an open parchment scroll held in both hands; villagers sit on stone benches along the walls, listening, seen from behind and the side. The scroll's writing is tiny, faint and not readable. Exactly one standing man and about six seated people.",
+   "clip_prompt": "Jesus reads aloud from the scroll, his lips moving, then slowly lifts his eyes from the scroll toward the people; the listeners sit still; dust motes float in the light from the windows."
+  },
+  {
+   "id": "u3",
+   "kind": "clip",
+   "covers": "'Then he said, Today, this Scripture has been fulfilled in your hearing.' (LUK 4:21 label) and 'At first they were amazed.'",
+   "picture_prompt": "Inside the small stone synagogue: a row of seated village men and older men in plain tunics and head-cloths, seen from the front at eye level, all staring forward in surprise and wonder, eyes wide; one older man leans to whisper to the man beside him. Daylight from a high window. About five people, all fully inside the frame.",
+   "clip_prompt": "The seated men stare forward in astonishment; one turns and whispers to his neighbour, who nods slowly, frowning; another raises his eyebrows; daylight falls across them."
+  },
+  {
+   "id": "u4",
+   "kind": "clip",
+   "covers": "'They asked, Isn’t this Joseph’s son?' (LUK 4:22 label), 'no prophet is acceptable in his hometown', 'They were all filled with wrath.'",
+   "picture_prompt": "Inside the small stone synagogue: the village men rise from the stone benches in anger, faces furious, one man in front shouting and pointing toward the camera, others clenching their fists; plain tunics and head-cloths, daylight from a high window. About six people, all fully inside the frame; no weapons.",
+   "clip_prompt": "The men rise to their feet in anger, shouting; the man in front jabs his finger forward; others push forward behind him; their mantles swing."
+  },
+  {
+   "id": "u5",
+   "kind": "clip",
+   "covers": "'They led him to the brow of the hill, that they might throw him off the cliff.' (LUK 4:29 label)",
+   "picture_prompt": "A wide view at dusk of a small Galilean village of stone houses built on a hillside, with a steep rocky drop at the brow of the hill above a deep valley: a crowd of villagers in dark tunics moves along the hilltop path toward the edge, small in the frame, Jesus in a cream robe and terracotta mantle among them, well back from the edge; dramatic amber sky. Many small figures; nobody near the drop.",
+   "clip_prompt": "The crowd moves slowly along the hilltop path toward the brow of the hill; dust drifts; the amber sky glows; the camera slowly pushes in."
+  },
+  {
+   "id": "u6",
+   "kind": "clip",
+   "covers": "LUK 4:30 (THE VERSE, full card): 'But he, passing through the middle of them, went his way.'",
+   "picture_prompt": "On the rocky hilltop at dusk: Jesus walks calmly toward the camera through the middle of the crowd of village men, who stand frozen on both sides of him, staring, their angry faces turned to shock; nobody touches him; his face is clearly visible, calm and quiet. About seven people, none cut off awkwardly at the frame edge, the valley and amber sky behind.",
+   "clip_prompt": "Jesus walks slowly and calmly toward the camera between the frozen men, who turn their heads to watch him pass; nobody moves to stop him; the camera moves backward in front of him."
+  },
+  {
+   "id": "u7",
+   "kind": "clip10",
+   "covers": "'Luke doesn't say how. The next verse finds him in Capernaum, teaching again.' and the end card (10 s)",
+   "picture_prompt": "Early evening on a quiet dirt road through olive trees, leaving the hills behind: Jesus walks alone along the road away from the hilltop village, seen from the side and a little behind, calm, his terracotta mantle over one shoulder; the village on its hill is small in the far background under a soft fading sky. Exactly one person, fully inside the frame.",
+   "clip_prompt": "Jesus walks steadily along the road away from the village, his mantle moving softly; the olive leaves stir in the evening breeze; the camera follows him slowly."
+  }
+ ],
+ "publish": {
+  "proposed_slot": "Sat Jan 16 2027, YouTube 12 PM / TikTok 1 PM America/Chicago",
+  "scheduled": false,
+  "pack": "episodes/verse/publish.md"
+ }
+}

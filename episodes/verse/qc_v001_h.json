@@ -1,0 +1,75 @@
+{
+ "short": "v001_h",
+ "date": "2026-12-22",
+ "reference": "Jeremiah 29:11",
+ "script": "episodes/verse/v001_h.json",
+ "first_spoken_line": "Everyone quotes Jeremiah 29:11. But it was first written to exiles in Babylon.",
+ "hook_title": [
+  "First written",
+  "to exiles"
+ ],
+ "hook_timing": "hook title on screen from frame 0, shrinks into the tag at 3.0-3.6 s; voice starts 0.25 s; first clip moving from frame 0; no scripture card before the first context card",
+ "shots": "a1 (exiles at Babylon gate, forward only) 0-5.0 s, a2 from 4.6 s, a3 from 19.15 s (THE VERSE)",
+ "audit_motion": "0 violations (no stills in the first 10 s, no picture run > 5 s)",
+ "chimes": "2: 0.30 s open, 19.42 s THE VERSE (JER 29:11)",
+ "scripture": "scripture.py OK, 8 verbatim WEB",
+ "digits_in_nunito": "numFont overlay + ENDCARD_NUM_NUNITO=1",
+ "cost_usd": 0,
+ "masters": {
+  "youtube": {
+   "file": "deliverables/review/videos/verse_v001_h_yt.mp4",
+   "sha256": "54782365a015f4c5d0bbb065431df4d2ee87c4542ecf03779db563c4af8526ab",
+   "duration_s": 38.238,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra_lu": 1.3,
+   "captions": {
+    "words": 105,
+    "matched": 100,
+    "median_offset_s": -0.0,
+    "max_abs_offset_s": 0.7,
+    "within_0.4s": 99,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25
+   },
+   "asr_faster_whisper_small_en_chunked": "100/105",
+   "asr_differences": [
+    "j1: '29:11.' -> '29 11,'",
+    "j3: 'seventy' -> '70'",
+    "j5: 'here is' -> 'hear as'",
+    "j6: 'verses' -> 'versus'"
+   ]
+  },
+  "tiktok": {
+   "file": "deliverables/review/videos/verse_v001_h_tt.mp4",
+   "sha256": "7a94299d461a820cd67527ae9e500a73de16a745787f2bb5ed89bab37819e3d9",
+   "duration_s": 37.933,
+   "video": "h264,1080,1920,30/1",
+   "decode_errors": 0,
+   "freezes_over_1s": [],
+   "integrated_lufs": -14.2,
+   "true_peak_dbtp": -1.5,
+   "lra_lu": 1.3,
+   "captions": {
+    "words": 105,
+    "matched": 101,
+    "median_offset_s": -0.0,
+    "max_abs_offset_s": 0.4,
+    "within_0.4s": 101,
+    "first_caption_s": 0.0,
+    "voice_start_s": 0.25
+   },
+   "asr_faster_whisper_small_en_chunked": "101/105",
+   "asr_differences": [
+    "j1: '29:11.' -> '29 11,'",
+    "j3: 'seventy' -> '70'",
+    "j5: 'here is' -> 'hear as'"
+   ]
+  }
+ },
+ "asr_note": "Same misses as the original QC: \"29:11\"->\"29 11\" (format), \"seventy\"->\"70\", \"here is\"->\"hear as\"; YouTube also \"verses\"->\"versus\". Every word heard; differences are number formatting or homophones.",
+ "captions_note": "Captions are the script words (align_words.py); straight quotes made curly. Caption offsets > 0.4 s only on the close beat (hidden under the end card) and one word at a card hand-over (captions hidden under the card)."
+}

@@ -1,0 +1,263 @@
+{
+ "_note": "race001 entity style: colour follows the person (never the rank); emblem = simple code-drawn symbol, else the initial. Kings: crown; Jesus: cross; Moses: tablets; Jacob: stairway (Gen 28:12); Abraham/Abram: star (Gen 15:5); Joseph: sheaf (Gen 37:7); Aaron: budding staff (Num 17:8); Joshua: ram's horn; Peter: key (Mat 16:19); Paul, Samuel, Jeremiah: scroll; Noah: ark; Adam, Eve: leaf.",
+ "entities": {
+  "David": {
+   "color": "#e0a830",
+   "emblem": "crown",
+   "subtitle": "King of Israel"
+  },
+  "Jesus": {
+   "color": "#b5283f",
+   "emblem": "cross",
+   "subtitle": "Jesus of Nazareth"
+  },
+  "Moses": {
+   "color": "#d0662e",
+   "emblem": "tablets",
+   "subtitle": "Lawgiver"
+  },
+  "Saul": {
+   "color": "#3f6fd1",
+   "emblem": "crown",
+   "subtitle": "King of Israel"
+  },
+  "Jacob": {
+   "color": "#2fa37a",
+   "emblem": "stairs",
+   "subtitle": "Patriarch"
+  },
+  "Aaron": {
+   "color": "#8a5cc9",
+   "emblem": "staff",
+   "subtitle": "High priest"
+  },
+  "Solomon": {
+   "color": "#c9773a",
+   "emblem": "crown",
+   "subtitle": "King of Israel"
+  },
+  "Abraham": {
+   "color": "#2a9bb0",
+   "emblem": "star",
+   "subtitle": "Patriarch"
+  },
+  "Abram": {
+   "color": "#5cc2d4",
+   "emblem": "star",
+   "subtitle": "Patriarch"
+  },
+  "Joseph": {
+   "color": "#c8506e",
+   "emblem": "sheaf",
+   "subtitle": "Son of Jacob"
+  },
+  "Joshua": {
+   "color": "#6fa84a",
+   "emblem": "horn",
+   "subtitle": "Leader of Israel"
+  },
+  "Peter": {
+   "color": "#5a64d8",
+   "emblem": "key",
+   "subtitle": "Apostle"
+  },
+  "Paul": {
+   "color": "#b8508f",
+   "emblem": "scroll",
+   "subtitle": "Apostle"
+  },
+  "Isaac": {
+   "color": "#d8c07a",
+   "subtitle": "Patriarch"
+  },
+  "Esau": {
+   "color": "#c07a52",
+   "subtitle": "Son of Isaac"
+  },
+  "Laban": {
+   "color": "#a8a47c",
+   "subtitle": "Brother of Rebekah"
+  },
+  "Rachel": {
+   "color": "#f0b3a0",
+   "subtitle": "Wife of Jacob"
+  },
+  "Leah": {
+   "color": "#c99ad0",
+   "subtitle": "Wife of Jacob"
+  },
+  "Rebekah": {
+   "color": "#7fcfb6",
+   "subtitle": "Wife of Isaac"
+  },
+  "Sarah": {
+   "color": "#f0c9a0",
+   "subtitle": "Wife of Abraham"
+  },
+  "Sarai": {
+   "color": "#f5dcc0",
+   "subtitle": "Wife of Abram"
+  },
+  "Lot": {
+   "color": "#9fb0c8",
+   "subtitle": "Nephew of Abraham"
+  },
+  "Noah": {
+   "color": "#7ab8e8",
+   "emblem": "ark",
+   "subtitle": "Builder of the ark"
+  },
+  "Adam": {
+   "color": "#9cc97a",
+   "emblem": "leaf",
+   "subtitle": "The first man"
+  },
+  "Eve": {
+   "color": "#e3a0b8",
+   "emblem": "leaf",
+   "subtitle": "The first woman"
+  },
+  "Cain": {
+   "color": "#c47a6a",
+   "subtitle": "Son of Adam"
+  },
+  "Abel": {
+   "color": "#d8d08a",
+   "subtitle": "Son of Adam"
+  },
+  "Seth": {
+   "color": "#a0a0d0",
+   "subtitle": "Son of Adam"
+  },
+  "Enoch": {
+   "color": "#90c0b0",
+   "subtitle": "Walked with God"
+  },
+  "Balaam": {
+   "color": "#c09a88",
+   "subtitle": "Son of Beor"
+  },
+  "Eleazar": {
+   "color": "#a8c0a8",
+   "subtitle": "Priest, son of Aaron"
+  },
+  "Samuel": {
+   "color": "#a890d8",
+   "emblem": "scroll",
+   "subtitle": "Prophet and judge"
+  },
+  "Joab": {
+   "color": "#c8a878",
+   "subtitle": "David's commander"
+  },
+  "Absalom": {
+   "color": "#d88aa8",
+   "subtitle": "Son of David"
+  },
+  "Jonathan": {
+   "color": "#78c0b8",
+   "subtitle": "Son of Saul"
+  },
+  "Hezekiah": {
+   "color": "#e0c060",
+   "emblem": "crown",
+   "subtitle": "King of Judah"
+  },
+  "Jeremiah": {
+   "color": "#98a8e0",
+   "emblem": "scroll",
+   "subtitle": "Prophet"
+  }
+ },
+ "tie_order": [
+  "David",
+  "Jesus",
+  "Moses",
+  "Saul",
+  "Jacob",
+  "Aaron",
+  "Solomon",
+  "Abraham",
+  "Joseph",
+  "Joshua",
+  "Peter",
+  "Paul",
+  "Jeremiah",
+  "Joab",
+  "Samuel",
+  "John",
+  "Isaac",
+  "Hezekiah",
+  "Jonathan",
+  "Absalom",
+  "Jeroboam",
+  "Esau",
+  "Elijah",
+  "Ahab",
+  "Nebuchadnezzar",
+  "Daniel",
+  "Simon",
+  "Eleazar",
+  "Abram",
+  "Balaam",
+  "Abner",
+  "Zedekiah",
+  "Elisha",
+  "Mordecai",
+  "Jehu",
+  "Job",
+  "Noah",
+  "Laban",
+  "Pilate",
+  "Josiah",
+  "Esther",
+  "Mary",
+  "Isaiah",
+  "Haman",
+  "Rehoboam",
+  "Rachel",
+  "Nathan",
+  "Herod",
+  "Sarah",
+  "James",
+  "Gideon",
+  "Samson",
+  "Lot",
+  "Korah",
+  "Caleb",
+  "Leah",
+  "Eli",
+  "Philip",
+  "Jonah",
+  "Rebekah",
+  "Judas",
+  "Boaz",
+  "Barnabas",
+  "Phinehas",
+  "Ezra",
+  "Zerubbabel",
+  "Timothy",
+  "Jezebel",
+  "Cain",
+  "Naomi",
+  "Adam",
+  "Sarai",
+  "Abel",
+  "Miriam",
+  "Lazarus",
+  "Enoch",
+  "Ruth",
+  "Andrew",
+  "Martha",
+  "Silas",
+  "Bathsheba",
+  "Thomas",
+  "Deborah",
+  "Seth",
+  "Nehemiah",
+  "Stephen",
+  "Matthew",
+  "Eve",
+  "Ezekiel"
+ ]
+}

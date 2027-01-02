@@ -1,0 +1,48 @@
+{
+ "episode": "ep001-short",
+ "working_title": "Jesus Hid a Math Problem in This Story",
+ "beats": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "kind": "commentary",
+   "text": "Jesus told a story about a debt that would take a hundred and sixty-four thousand years to repay."
+  },
+  {
+   "id": "h2",
+   "scene": "smath",
+   "kind": "context",
+   "text": "A servant owed a king ten thousand talents. One talent was about six thousand denarii, and a denarius was about a day's wage. That's sixty million days of work. Over a hundred and sixty thousand years."
+  },
+  {
+   "id": "h3",
+   "scene": "sfree",
+   "kind": "scripture",
+   "text": "And the king forgave all of it."
+  },
+  {
+   "id": "h4",
+   "scene": "sgrab",
+   "kind": "scripture",
+   "text": "Then that same servant found a man who owed him a hundred denarii, a few months' wages. And he grabbed him by the throat."
+  },
+  {
+   "id": "h5",
+   "scene": "scontrast",
+   "kind": "commentary",
+   "text": "That's the twist. The man forgiven a mountain couldn't release a far smaller debt. The king asks him, [[MAT 18:33|Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?]]",
+   "cards": [
+    {
+     "ref": "MAT 18:33",
+     "text": "Shouldn’t you also have had mercy on your fellow servant, even as I had mercy on you?"
+    }
+   ]
+  },
+  {
+   "id": "h6",
+   "scene": "send",
+   "kind": "commentary",
+   "text": "Your hurt is real. But forgiveness starts with remembering how much you've been forgiven. The full story is in our long video."
+  }
+ ]
+}

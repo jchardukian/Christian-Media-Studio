@@ -1,0 +1,97 @@
+{
+ "_note": "race009 entity style: colour follows the person (never the rank). One bar = one prophet (counted only where the name means that prophet; tools/race/count_prophets.py), so no bar is grouped. Faces reused ($0): Moses, Samuel, Jeremiah, Elijah, Elisha, Balaam from episodes/race001/portraits; Isaiah, Jonah from episodes/race005/portraits. New AI portraits (2026-12-14, $0.32, 4 x $0.08, no redos, episodes/race009/make_portraits.py): Miriam, Daniel, Nathan, Micaiah in episodes/race009/portraits. Gad, Ahijah, Shemaiah and Jehu show the code-drawn 'man' emblem, Deborah the 'woman' cameo. tie_order keeps the earlier holder of a place first on a tie.",
+ "entities": {
+  "Moses": {
+   "color": "#d08a2e",
+   "subtitle": "Lawgiver and prophet"
+  },
+  "Samuel": {
+   "color": "#2a7fc9",
+   "subtitle": "Prophet and last judge"
+  },
+  "Jeremiah": {
+   "color": "#8a5cc9",
+   "subtitle": "Prophet of Judah’s fall"
+  },
+  "Elijah": {
+   "color": "#c0392b",
+   "subtitle": "The prophet of Mount Carmel"
+  },
+  "Daniel": {
+   "color": "#3f6fd1",
+   "subtitle": "Prophet in Babylon"
+  },
+  "Balaam": {
+   "color": "#7a6a5a",
+   "subtitle": "His donkey talked"
+  },
+  "Elisha": {
+   "color": "#4f9a4a",
+   "subtitle": "Elijah’s successor"
+  },
+  "Isaiah": {
+   "color": "#a05a8a",
+   "subtitle": "Prophet in Jerusalem"
+  },
+  "Nathan": {
+   "color": "#e0a830",
+   "subtitle": "Prophet at David’s court"
+  },
+  "Jonah": {
+   "color": "#2a9bb0",
+   "subtitle": "Sent to Nineveh"
+  },
+  "Micaiah": {
+   "color": "#9a5a5a",
+   "subtitle": "Ahab’s unwelcome prophet"
+  },
+  "Miriam": {
+   "color": "#b8508f",
+   "subtitle": "Prophetess, Moses’ sister"
+  },
+  "Gad": {
+   "color": "#3aa6a0",
+   "subtitle": "David’s seer and prophet",
+   "emblem": "man"
+  },
+  "Ahijah": {
+   "color": "#6a8aa0",
+   "subtitle": "The prophet from Shiloh",
+   "emblem": "man"
+  },
+  "Deborah": {
+   "color": "#c9773a",
+   "subtitle": "Prophetess and judge",
+   "emblem": "woman"
+  },
+  "Shemaiah": {
+   "color": "#5a64d8",
+   "subtitle": "Prophet to Rehoboam",
+   "emblem": "man"
+  },
+  "Jehu": {
+   "color": "#8a7a4a",
+   "subtitle": "Son of Hanani, a prophet",
+   "emblem": "man"
+  }
+ },
+ "tie_order": [
+  "Moses",
+  "Miriam",
+  "Balaam",
+  "Samuel",
+  "Elijah",
+  "Jeremiah",
+  "Elisha",
+  "Daniel",
+  "Isaiah",
+  "Nathan",
+  "Jonah",
+  "Micaiah",
+  "Gad",
+  "Ahijah",
+  "Deborah",
+  "Shemaiah",
+  "Jehu"
+ ]
+}
