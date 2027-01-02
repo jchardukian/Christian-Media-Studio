@@ -683,3 +683,11 @@ YouTube: 30 scheduled from v036 (Dec 31 20:00Z) to Jan 14 18:00Z, 2 a day (1 lon
 
 ## 2027-01-02 ~02:20Z (owner message)
 - 330 YouTube subscribers (313 at ~19:00Z Jan 1).
+
+## 2027-01-02 ~13:30Z owner Studio (yt-dashboard-2027-01-02.png, yt-views-28d-2027-01-02.png, yt-watchtime-28d-2027-01-02.png)
+- **Subscribers:** 344 (330 at ~02:20Z, 313 at ~19:00Z on Jan 1).
+- **28 days:** 35.2K views and 200.2 watch hours. The daily views line hit about 4.2K on Jan 1, the best day yet. Daily watch time jumped from about 3 h to about 56 h.
+- **Ark (126 s, $0 3D mystery):** 3.7K views, 133 likes, 3 comments at 1 day 12 h. **76.6 watch hours = 38% of all 28-day watch hours from one Short in 36 h.** It's the #1 Short by views over 28 days.
+- **v021 Hometown cliff (Jesus):** 924 views and 114 likes at 11 h. A good pace for a Jesus story (likes about 12%).
+- **8 Lives in Genesis 5:** 832 views and 75 likes at 19 h.
+- **YPP caution:** Studio's watch hours include Shorts. The 4,000-hour YPP route counts long-form watch hours only. Shorts count through the 10M-views-in-90-days route. So the Ark's hours help reach, not the 4,000-hour counter.
