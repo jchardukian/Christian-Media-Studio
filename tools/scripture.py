@@ -14,7 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 BIBLE = ROOT / "data/bible/engwebp_vpl.txt"
 BOOK_NAMES = {
     "GEN": "Genesis", "MAT": "Matthew", "MAR": "Mark", "2CO": "2 Corinthians", "LUK": "Luke", "JOH": "John", "ACT": "Acts",
-    "ROM": "Romans", "EPH": "Ephesians", "COL": "Colossians", "PHI": "Philippians", "1PE": "1 Peter",
+    "ROM": "Romans", "EPH": "Ephesians", "COL": "Colossians", "PHI": "Philippians", "1PE": "1 Peter", "2PE": "2 Peter",
     "HEB": "Hebrews", "PSA": "Psalm", "PRO": "Proverbs", "ISA": "Isaiah", "JAM": "James", "JUD": "Jude", "GAL": "Galatians", "JER": "Jeremiah", "LAM": "Lamentations", "1JO": "1 John", "1CO": "1 Corinthians", "REV": "Revelation",
     "DEU": "Deuteronomy", "EXO": "Exodus", "NUM": "Numbers", "1SA": "1 Samuel", "1KI": "1 Kings", "2KI": "2 Kings", "2CH": "2 Chronicles", "MAL": "Malachi", "1TH": "1 Thessalonians", "1TI": "1 Timothy",
 }

@@ -31,6 +31,8 @@ CUES = [  # scene where cue begins -> mood
     # ep006 (Enoch & Elijah, "never died"); scene names unique to it
     ("nhook", "night"), ("ngen5", "reflect"), ("nenoch", "warm"), ("nelijah", "story"), ("nwhirl", "tense"), ("nsearch", "reflect"),
     ("nthird", "story"), ("nmelchi", "reflect"), ("nmoses", "story"), ("nscore", "warm"), ("npuzzle", "reflect"), ("nend", "warm"),
+    # pillars p012 (why hasn't God destroyed Satan yet?, 2027-01-02; scene names unique to it)
+    ("whook", "tense"), ("wtime", "night"), ("wfield", "story"), ("wcross", "reflect"), ("wmercy", "warm"), ("wend", "warm"),
     # Short
     # verse v023 (2026-12-18): warm turn on "People came to him from everywhere" (scene name unique to v023)
     ("pcame", "warm"),

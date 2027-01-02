@@ -1,0 +1,152 @@
+{
+ "hook_lines": [
+  [
+   "WHY HASN'T GOD",
+   118,
+   "gold"
+  ],
+  [
+   "DESTROYED SATAN YET?",
+   118,
+   "cream"
+  ]
+ ],
+ "hook_y": 330,
+ "hook_veil": 620,
+ "hook_spacing": "next",
+ "header_out": 4.1,
+ "tag": "WHY HASN'T GOD DESTROYED SATAN YET?",
+ "kicker": "",
+ "gamma": 1.0,
+ "cards": [
+  {
+   "ref": "2 PETER 3:9 (WEB)",
+   "text": "The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish",
+   "t0": 67.35,
+   "t1": 75.3,
+   "y": 280,
+   "size": 50,
+   "main": true
+  },
+  {
+   "ref": "ROMANS 16:20 (WEB)",
+   "text": "the God of peace will quickly crush Satan under your feet.",
+   "t0": 95.2,
+   "t1": 99.4,
+   "y": 280,
+   "size": 56
+  }
+ ],
+ "chips": [
+  {
+   "text": "MATTHEW 8:29",
+   "t0": 9.1,
+   "t1": 14.0,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "MATTHEW 13:29–30",
+   "t0": 26.4,
+   "t1": 34.7,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "MATTHEW 13:39",
+   "t0": 37.0,
+   "t1": 41.9,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "JOHN 12:31",
+   "t0": 45.6,
+   "t1": 48.9,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "HEBREWS 2:14",
+   "t0": 49.1,
+   "t1": 54.9,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "COLOSSIANS 2:15",
+   "t0": 55.3,
+   "t1": 59.1,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "2 PETER 3:9",
+   "t0": 67.3,
+   "t1": 75.2,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "REVELATION 20:10",
+   "t0": 87.3,
+   "t1": 91.8,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "GENESIS 3:15",
+   "t0": 92.1,
+   "t1": 95.0,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "ROMANS 16:20",
+   "t0": 95.2,
+   "t1": 99.3,
+   "y": 1440,
+   "size": 40
+  },
+  {
+   "text": "JESUS' PARABLE · MATTHEW 13",
+   "t0": 19.6,
+   "t1": 26.1,
+   "y": 360,
+   "size": 38
+  },
+  {
+   "text": "ONE READING OF 2 PETER 3:9",
+   "t0": 75.5,
+   "t1": 84.1,
+   "y": 360,
+   "size": 38
+  }
+ ],
+ "labels": [],
+ "captions_hide": [
+  [
+   67.3,
+   75.2
+  ],
+  [
+   95.15,
+   99.4
+  ]
+ ],
+ "highlight": "^(why|god|satan|destroyed|wait|second|time|demons|set|jesus|wheat|weeds|darnel|harvest|devil|cross|death|nothing|blow|patient|mercy|perish|room|you|fixed|fire|crush|feet|head|ask|subscribe|follow)$",
+ "end_t": 103.0,
+ "narration_end": 105.2,
+ "endcard": {
+  "kicker": "WHY THE WAIT?",
+  "ref": "2 Peter 3:9 · Revelation 20:10",
+  "lines_yt": [
+   "Subscribe for",
+   "the next one"
+  ],
+  "lines_tt": [
+   "Follow for",
+   "the next one"
+  ]
+ }
+}

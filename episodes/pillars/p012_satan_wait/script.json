@@ -1,0 +1,23 @@
+{
+ "episode": "pillars_p012_satan_wait",
+ "note": "Why hasn't God destroyed Satan yet? $0 code-drawn 3D (owner approval 2027-01-02). Matthew 8:29; Matthew 13:29-30, 39 (Jesus' parable); John 12:31; Hebrews 2:14; Colossians 2:15; Genesis 3:15; 2 Peter 3:9 (applied here as interpretation, labelled); Revelation 20:10; Romans 16:20. Hook: 'Why hasn't God destroyed Satan yet?' from 0.05 s.",
+ "beats": [
+  {"id": "w1", "scene": "whook", "kind": "commentary", "text": "Why hasn't God destroyed Satan yet?"},
+  {"id": "w2", "scene": "whook", "kind": "commentary", "text": "He could. In a second. So why the wait?"},
+  {"id": "w3", "scene": "wtime", "kind": "scripture", "text": "Even the demons knew a day was set. When they met Jesus, they cried out, [[MAT 8:29|Have you come here to torment us before the time?]]"},
+  {"id": "w4", "scene": "wtime", "kind": "commentary", "text": "Before the time. They knew a time was coming. So what is God waiting for?"},
+  {"id": "w5", "scene": "wfield", "kind": "commentary", "text": "Jesus gave a picture. An enemy sows weeds in a field of wheat. The servants want to pull them up now."},
+  {"id": "w6", "scene": "wfield", "kind": "scripture", "text": "The owner says, [[MAT 13:29|No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them.]] [[MAT 13:30|Let both grow together until the harvest]]."},
+  {"id": "w7", "scene": "wfield", "kind": "scripture", "text": "Then Jesus explains it. [[MAT 13:39|The enemy who sowed them is the devil. The harvest is the end of the age]]."},
+  {"id": "w8", "scene": "wcross", "kind": "scripture", "text": "And the wait is not weakness. Before the cross, Jesus said, [[JOH 12:31|Now the prince of this world will be cast out.]]"},
+  {"id": "w9", "scene": "wcross", "kind": "scripture", "text": "He died [[HEB 2:14|that through death he might bring to nothing him who had the power of death, that is, the devil]]."},
+  {"id": "w10", "scene": "wcross", "kind": "scripture", "text": "At the cross, [[COL 2:15|he made a show of them openly, triumphing over them]]. The decisive blow has already landed."},
+  {"id": "w11", "scene": "wmercy", "kind": "commentary", "text": "So why is he still here? Peter gives one reason the end has not come yet."},
+  {"id": "w12", "scene": "wmercy", "kind": "scripture", "text": "[[2PE 3:9|The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish]]."},
+  {"id": "w13", "scene": "wmercy", "kind": "commentary", "text": "Read that way, the wait is mercy. Every day the end holds back is a day someone can still turn to him. There is still room for you."},
+  {"id": "w14", "scene": "wend", "kind": "scripture", "text": "But the end is fixed. John saw it. [[REV 20:10|The devil who deceived them was thrown into the lake of fire and sulfur]]."},
+  {"id": "w15", "scene": "wend", "kind": "scripture", "text": "It was promised in the garden, [[GEN 3:15|He will bruise your head]]. And Paul wrote, [[ROM 16:20|the God of peace will quickly crush Satan under your feet.]]"},
+  {"id": "w16", "scene": "wend", "kind": "commentary", "text": "What would you ask God about the wait? Tell me below."},
+  {"id": "w17", "scene": "wend", "kind": "commentary", "text": "Subscribe for the next one."}
+ ]
+}
